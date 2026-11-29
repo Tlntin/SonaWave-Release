@@ -102,7 +102,7 @@ On HarmonyOS, switch the landscape player between Large artwork, Tablet style, a
     <td width="50%"><a href="screenshots/en/devices/tv-favorites.jpg"><img src="screenshots/en/devices/tv-favorites.jpg" width="480" height="270" alt="Browse your favorites with the remote."></a><br>Browse your favorites with the remote.</td>
   </tr>
   <tr>
-    <td width="50%"><a href="screenshots/en/devices/tv-artist-picks.jpg"><img src="screenshots/en/devices/tv-artist-picks.jpg" width="480" height="270" alt="Use the featured cards to browse personalized recommendations."></a><br>Use the featured cards to browse personalized recommendations.</td>
+    <td width="50%"><a href="screenshots/en/devices/tv-artist-picks.jpg"><img src="screenshots/en/devices/tv-artist-picks.jpg" width="480" height="270" alt="Discover more music based on recent listening."></a><br>Discover more music based on recent listening.</td>
     <td width="50%"><a href="screenshots/en/devices/tv-equalizer.jpg"><img src="screenshots/en/devices/tv-equalizer.jpg" width="480" height="270" alt="Choose an equalizer preset on your TV."></a><br>Choose an equalizer preset on your TV.</td>
   </tr>
   <tr>
@@ -110,7 +110,7 @@ On HarmonyOS, switch the landscape player between Large artwork, Tablet style, a
     <td width="50%"><a href="screenshots/en/devices/tv-search.jpg"><img src="screenshots/en/devices/tv-search.jpg" width="480" height="270" alt="Search by track title and see separate song and album results."></a><br>Search by track title and see separate song and album results.</td>
   </tr>
   <tr>
-    <td width="50%"><a href="screenshots/en/devices/tv-connect.jpg"><img src="screenshots/en/devices/tv-connect.jpg" width="480" height="270" alt="Choose a music source with your TV remote."></a><br>Choose a music source with your TV remote.</td>
+    <td width="50%"><a href="screenshots/en/devices/tv-connect.jpg"><img src="screenshots/en/devices/tv-connect.jpg" width="480" height="270" alt="Manage or add music sources with the TV remote."></a><br>Manage or add music sources with the TV remote.</td>
     <td width="50%"><a href="screenshots/en/devices/tv-android.jpg"><img src="screenshots/en/devices/tv-android.jpg" width="480" height="270" alt="Android TV uses large tiles and clear remote-control focus."></a><br>Android TV uses large tiles and clear remote-control focus.</td>
   </tr>
 </table>
