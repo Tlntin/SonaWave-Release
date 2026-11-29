@@ -1,176 +1,247 @@
 <div align="center">
 
-<img src="https://music.http5.cn/logo_full.png" alt="听澜盒 SonaWave" width="360">
+<img src="https://music.http5.cn/logo_full.png" alt="SonaWave" width="360">
 
-# 听澜盒
+# SonaWave
 
-最多连接 **12 种音源**（鸿蒙版）：Navidrome / Subsonic、Emby、Jellyfin、飞牛音乐、绿联音乐、Audiobookshelf、WebDAV、SMB、华为云空间、百度网盘与本地文件。
+Connect to up to **12 sources** (HarmonyOS): Navidrome / Subsonic, Emby, Jellyfin, fnOS Music, UGREEN Music, Audiobookshelf, WebDAV, SMB, Huawei Cloud Drive, Baidu Netdisk and local files.
 
-鸿蒙版支持全部 12 种；安卓 / Windows / Linux 版支持 11 种（不含华为云空间），macOS 版支持 10 种（另不含 SMB）。
+HarmonyOS supports all 12 sources; Android / Windows / Linux support 11 (excluding Huawei Cloud Drive), and macOS supports 10 (also excluding SMB).
 
-Android（手机 / 平板 / 电视 / 车机）· Windows · macOS · Linux · HarmonyOS · OpenHarmony PC（实验性支持）
+Android (phone / tablet / TV / car) · Windows · macOS · Linux · HarmonyOS · OpenHarmony PC (experimental support)
 
-简体中文 | [English](README.en.md)
+English | [简体中文](README.zh-CN.md)
 
-[官网](https://music.http5.cn/) · [使用文档](https://music.http5.cn/docs/quickly_start.html) · [更新日志](https://music.http5.cn/changelog.html)
+[Website](https://music.http5.cn/?lang=en) · [Docs](https://music.http5.cn/docs/quickly_start.html) · [Changelog](https://music.http5.cn/changelog.html?lang=en) · [Membership](#membership-payments-and-device-limits)
 
 </div>
 
-> 本仓库用于发布安装包和收集反馈。应用主体保持闭源，所用开源组件分别遵循其各自许可证。
+> This repository hosts release packages and issue reports. The application remains proprietary; its open-source components are governed by their respective licences.
 
-## 截图
+## Screenshots
 
-**跨平台版 · 电脑**
+Select a screenshot to open it. The [website gallery](https://music.http5.cn/?lang=en#screenshots) also shows the HarmonyOS PC and Android layouts.
 
-<p align="center">
-  <img src="screenshots/zh/pc-home.jpg" alt="电脑 首页" width="49%">
-  <img src="screenshots/zh/pc-player.jpg" alt="电脑 播放页" width="49%">
-</p>
+<details open>
+<summary>Windows desktop</summary>
 
-**跨平台版 · 手机**
+|  |  |
+| --- | --- |
+| <a href="screenshots/en/pc-home.jpg"><img src="screenshots/en/pc-home.jpg" alt="Discover recent additions selected from your music library."></a><br>Discover recent additions selected from your music library. | <a href="screenshots/en/devices/windows-discovery.jpg"><img src="screenshots/en/devices/windows-discovery.jpg" alt="Explore artists and favorites, and rediscover songs you haven't played in a while."></a><br>Explore artists and favorites, and rediscover songs you haven't played in a while. |
+| <a href="screenshots/en/pc-player.jpg"><img src="screenshots/en/pc-player.jpg" alt="See Attention’s cover art, synced lyrics and controls in the PC player."></a><br>See Attention’s cover art, synced lyrics and controls in the PC player. | <a href="screenshots/en/devices/windows-audiobooks.jpg"><img src="screenshots/en/devices/windows-audiobooks.jpg" alt="Connect Audiobookshelf and resume listening from your shelf."></a><br>Connect Audiobookshelf and resume listening from your shelf. |
+| <a href="screenshots/en/devices/windows-chapters.jpg"><img src="screenshots/en/devices/windows-chapters.jpg" alt="Open an audiobook and jump directly to a chapter."></a><br>Open an audiobook and jump directly to a chapter. | <a href="screenshots/en/devices/windows-albums.jpg"><img src="screenshots/en/devices/windows-albums.jpg" alt="Browse your albums by their cover art."></a><br>Browse your albums by their cover art. |
+| <a href="screenshots/en/devices/windows-songs.jpg"><img src="screenshots/en/devices/windows-songs.jpg" alt="See tracks, albums and running times in one desktop list."></a><br>See tracks, albums and running times in one desktop list. | <a href="screenshots/en/pc-radio.jpg"><img src="screenshots/en/pc-radio.jpg" alt="Save internet radio stations and organize them by genre."></a><br>Save internet radio stations and organize them by genre. |
 
-<p align="center">
-  <img src="screenshots/zh/phone-home.jpg" alt="手机 首页" width="24%">
-  <img src="screenshots/zh/phone-player.jpg" alt="手机 播放页" width="24%">
-  <img src="screenshots/zh/phone-albums.jpg" alt="手机 专辑" width="24%">
-  <img src="screenshots/zh/phone-mine.jpg" alt="手机 我的" width="24%">
-</p>
+</details>
 
-**跨平台版 · 平板 / 电视**
+<details>
+<summary>Phone (HarmonyOS shown)</summary>
 
-<p align="center">
-  <img src="screenshots/zh/tablet-home.jpg" alt="平板 首页" width="49%">
-  <img src="screenshots/zh/tv-home.jpg" alt="电视 首页" width="49%">
-</p>
+The Android app has a similar home screen, library, and player.
 
-**鸿蒙版 · 12 种音源与横屏播放**
+<table width="100%">
+  <tr>
+    <td width="33.33%"><a href="screenshots/en/devices/phone-real-home.jpg"><img src="screenshots/en/devices/phone-real-home.jpg" width="280" height="604" alt="See new albums and recommendations based on your listening on the home screen."></a><br>Home and For You</td>
+    <td width="33.33%"><a href="screenshots/en/devices/phone-real-player.jpg"><img src="screenshots/en/devices/phone-real-player.jpg" width="280" height="604" alt="See the artwork and playback controls for Attention."></a><br>Player</td>
+    <td width="33.33%"><a href="screenshots/en/devices/phone-real-lyrics.jpg"><img src="screenshots/en/devices/phone-real-lyrics.jpg" width="280" height="604" alt="Follow the synced word-by-word lyrics for Attention."></a><br>Synced lyrics</td>
+  </tr>
+  <tr>
+    <td width="33.33%"><a href="screenshots/en/devices/phone-real-discover.jpg"><img src="screenshots/en/devices/phone-real-discover.jpg" width="280" height="604" alt="Pick up where you left off and discover music by decade."></a><br>Music by decade</td>
+    <td width="33.33%"><a href="screenshots/en/devices/phone-real-artists.jpg"><img src="screenshots/en/devices/phone-real-artists.jpg" width="280" height="604" alt="Discover more songs from familiar artists and related styles."></a><br>Artist picks</td>
+    <td width="33.33%"><a href="screenshots/en/devices/phone-real-folders.jpg"><img src="screenshots/en/devices/phone-real-folders.jpg" width="280" height="604" alt="Browse the music library by folder."></a><br>Browse folders</td>
+  </tr>
+  <tr>
+    <td width="33.33%"><a href="screenshots/en/devices/phone-real-library.jpg"><img src="screenshots/en/devices/phone-real-library.jpg" width="280" height="604" alt="Find favorites, your library, and your playlists in one place."></a><br>My library</td>
+    <td width="33.33%"><a href="screenshots/en/devices/phone-real-playlist.jpg"><img src="screenshots/en/devices/phone-real-playlist.jpg" width="280" height="604" alt="Open a playlist to see its artwork and tracks."></a><br>Playlist details</td>
+    <td width="33.33%"><a href="screenshots/en/devices/phone-real-stats.jpg"><img src="screenshots/en/devices/phone-real-stats.jpg" width="280" height="604" alt="See your total listening time and most-played tracks."></a><br>Listening stats</td>
+  </tr>
+  <tr>
+    <td width="33.33%"><a href="screenshots/en/devices/phone-real-radio.jpg"><img src="screenshots/en/devices/phone-real-radio.jpg" width="280" height="604" alt="Browse internet radio stations and favorites."></a><br>Radio</td>
+    <td width="33.33%"></td>
+    <td width="33.33%"></td>
+  </tr>
+</table>
 
-音源海报展示鸿蒙版全部 12 种音源；播放页实拍来自鸿蒙 1.7.25 邀请测试版，展示沉浸封面与横屏大封面样式。华为云空间仅鸿蒙版支持，其他平台的音源数量见上方说明。
+**Phone landscape playback**
 
-<p align="center">
-  <img src="screenshots/zh/sources-12.jpg" alt="鸿蒙版支持的 12 种音源" width="49%">
-  <img src="screenshots/harmony/tablet-immersive.jpg" alt="鸿蒙横屏沉浸封面播放页" width="49%">
-</p>
-<p align="center">
-  <img src="screenshots/harmony/tablet-large-cover.jpg" alt="鸿蒙横屏大封面播放页" width="49%">
-  <img src="screenshots/harmony/pc-immersive.jpg" alt="鸿蒙电脑沉浸封面播放页" width="49%">
-</p>
+On HarmonyOS, switch the landscape player between Large artwork, Tablet style, and PC layout.
 
-## 下载
+<table width="100%">
+  <tr>
+    <td width="33.33%"><a href="screenshots/en/devices/phone-landscape-cover.jpg"><img src="screenshots/en/devices/phone-landscape-cover.jpg" width="480" height="218" alt="Large artwork"></a><br>Large artwork</td>
+    <td width="33.33%"><a href="screenshots/en/devices/phone-landscape-tablet.jpg"><img src="screenshots/en/devices/phone-landscape-tablet.jpg" width="480" height="218" alt="Tablet style"></a><br>Tablet style</td>
+    <td width="33.33%"><a href="screenshots/en/devices/phone-landscape-pc.jpg"><img src="screenshots/en/devices/phone-landscape-pc.jpg" width="480" height="218" alt="PC layout"></a><br>PC layout</td>
+  </tr>
+</table>
 
-| 渠道 | 地址 |
+</details>
+
+<details>
+<summary>HarmonyOS tablet</summary>
+
+|  |  |
+| --- | --- |
+| <a href="screenshots/en/devices/tablet-overview.jpg"><img src="screenshots/en/devices/tablet-overview.jpg" alt="Music sources on HarmonyOS tablets"></a><br>Music sources on HarmonyOS tablets | <a href="screenshots/en/devices/tablet-player.jpg"><img src="screenshots/en/devices/tablet-player.jpg" alt="Play Attention in landscape"></a><br>Play Attention in landscape |
+| <a href="screenshots/en/devices/tablet-desktop-player.jpg"><img src="screenshots/en/devices/tablet-desktop-player.jpg" alt="Playback in the tablet's desktop layout"></a><br>Playback in the tablet's desktop layout | <a href="screenshots/en/devices/tablet-home.jpg"><img src="screenshots/en/devices/tablet-home.jpg" alt="Home and recommendations"></a><br>Home and recommendations |
+| <a href="screenshots/en/devices/tablet-library.jpg"><img src="screenshots/en/devices/tablet-library.jpg" alt="Music library and playlists"></a><br>Music library and playlists | <a href="screenshots/en/devices/tablet-connect.jpg"><img src="screenshots/en/devices/tablet-connect.jpg" alt="Add a music server"></a><br>Add a music server |
+| <a href="screenshots/en/devices/tablet-settings.jpg"><img src="screenshots/en/devices/tablet-settings.jpg" alt="Manage music sources"></a><br>Manage music sources | <a href="screenshots/en/devices/tablet-dark.jpg"><img src="screenshots/en/devices/tablet-dark.jpg" alt="Dark-mode home screen"></a><br>Dark-mode home screen |
+| <a href="screenshots/en/devices/tablet-desktop.jpg"><img src="screenshots/en/devices/tablet-desktop.jpg" alt="Desktop layout on a tablet"></a><br>Desktop layout on a tablet |  |
+
+</details>
+
+<details>
+<summary>TV</summary>
+
+<table width="100%">
+  <tr>
+    <td width="50%"><a href="screenshots/en/devices/tv-home.jpg"><img src="screenshots/en/devices/tv-home.jpg" width="480" height="270" alt="Browse TV recommendations with a remote."></a><br>Browse TV recommendations with a remote.</td>
+    <td width="50%"><a href="screenshots/en/devices/tv-player.jpg"><img src="screenshots/en/devices/tv-player.jpg" width="480" height="270" alt="See Attention's cover art and lyrics on the big screen."></a><br>See Attention's cover art and lyrics on the big screen.</td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="screenshots/en/devices/tv-library.jpg"><img src="screenshots/en/devices/tv-library.jpg" width="480" height="270" alt="Open songs, albums, playlists and radio from the TV library."></a><br>Open songs, albums, playlists and radio from the TV library.</td>
+    <td width="50%"><a href="screenshots/en/devices/tv-favorites.jpg"><img src="screenshots/en/devices/tv-favorites.jpg" width="480" height="270" alt="Browse your favorites with the remote."></a><br>Browse your favorites with the remote.</td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="screenshots/en/devices/tv-artist-picks.jpg"><img src="screenshots/en/devices/tv-artist-picks.jpg" width="480" height="270" alt="Use the featured cards to browse personalized recommendations."></a><br>Use the featured cards to browse personalized recommendations.</td>
+    <td width="50%"><a href="screenshots/en/devices/tv-equalizer.jpg"><img src="screenshots/en/devices/tv-equalizer.jpg" width="480" height="270" alt="Choose an equalizer preset on your TV."></a><br>Choose an equalizer preset on your TV.</td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="screenshots/en/devices/tv-vinyl.jpg"><img src="screenshots/en/devices/tv-vinyl.jpg" width="480" height="270" alt="Switch Attention to the vinyl view while keeping synced lyrics in view."></a><br>Switch Attention to the vinyl view while keeping synced lyrics in view.</td>
+    <td width="50%"><a href="screenshots/en/devices/tv-search.jpg"><img src="screenshots/en/devices/tv-search.jpg" width="480" height="270" alt="Search by track title and see separate song and album results."></a><br>Search by track title and see separate song and album results.</td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="screenshots/en/devices/tv-connect.jpg"><img src="screenshots/en/devices/tv-connect.jpg" width="480" height="270" alt="Choose a music source with your TV remote."></a><br>Choose a music source with your TV remote.</td>
+    <td width="50%"><a href="screenshots/en/devices/tv-android.jpg"><img src="screenshots/en/devices/tv-android.jpg" width="480" height="270" alt="Android TV uses large tiles and clear remote-control focus."></a><br>Android TV uses large tiles and clear remote-control focus.</td>
+  </tr>
+</table>
+
+</details>
+
+## Download
+
+| Source | Link |
 |---|---|
-| 国内（GitCode） | <https://gitcode.com/Tlntin/SonaWave-Release/releases> |
 | GitHub | <https://github.com/Tlntin/SonaWave-Release/releases/latest> |
-| 鸿蒙（华为应用市场） | <https://appgallery.huawei.com/app/detail?id=com.tlntin.sonawave> |
-| Google Play 封闭测试：加入测试 | <https://play.google.com/apps/testing/com.tlntin.sonawave> |
-| Google Play 封闭测试：下载 / 更新 | <https://play.google.com/store/apps/details?id=com.tlntin.sonawave> |
+| GitCode (faster in mainland China) | <https://gitcode.com/Tlntin/SonaWave-Release/releases> |
+| HarmonyOS (Huawei AppGallery) | <https://appgallery.huawei.com/app/detail?id=com.tlntin.sonawave> |
+| Google Play closed test: opt in | <https://play.google.com/apps/testing/com.tlntin.sonawave> |
+| Google Play closed test: download / update | <https://play.google.com/store/apps/details?id=com.tlntin.sonawave> |
 
-两个仓库的安装包完全一样，选速度快的就行。
+Both repositories host identical files.
 
-Google Play 封闭测试仅向已获邀的 Google 账号开放；请先打开「加入测试」链接完成加入，再下载或更新。尚未获邀，请先查看下方测试招募说明。
+The Google Play closed test is available to invited Google accounts. Opt in using the test link before downloading or updating. If you have not been invited, see the tester recruitment section below first.
 
-### 接收更新通知
+### Receive update notifications
 
-在应用内打开 **我的 → 设置 → 关于 → 接收更新通知**，按需开启：
+In the app, open **Me → Settings → About → Receive update notifications** and enable the channel you want:
 
-- **鸿蒙版**：目前支持华为消息推送，用于邀请测试更新通知。
-- **其它版本（站外 Android、Windows、macOS、Linux）**：通过邮件接收正式版更新通知；先登录应用账号并绑定已验证邮箱。
-- 通知默认关闭，可随时在应用内关闭；邮件也提供退订入口。Google Play 版目前不提供此订阅入口，请通过 Google Play 获取更新。
+- **HarmonyOS**: currently supports Huawei push notifications for invitation-test updates.
+- **Other editions (Android outside Google Play, Windows, macOS and Linux)**: receive stable-release updates by email. Sign in to your app account and link a verified email address first.
+- Notifications are off by default. You can turn them off in the app or unsubscribe using the email link. The Google Play edition currently has no subscription entry; get updates through Google Play.
 
-### 0.6.10 更新
+### What's new in 0.6.10
 
-- 安卓手机和平板可选下载目录，也可扫描当前目录恢复下载记录。音频文件留在原处。
-- 桌面端悬浮可查看完整下载路径。安卓点开目录后可查看或复制路径。
-- 播放页外观支持即时预览，竖屏播放页与歌词页之间的切换更流畅。
+- Choose a download folder on Android phones and tablets. Scan it to restore your download list and keep the files in place.
+- Hover to see the full download path on desktop, or tap the folder setting to view and copy it on Android.
+- Preview player appearance changes as you make them, and enjoy smoother portrait transitions between the player and lyrics.
 
-[阅读完整更新说明及下载 0.6.10](https://github.com/Tlntin/SonaWave-Release/releases/tag/v0.6.10)
+[Read the full update and download 0.6.10](https://github.com/Tlntin/SonaWave-Release/releases/tag/v0.6.10)
 
 
-直通默认关闭，实际支持取决于设备、驱动与编码；Windows DoP 建议使用完整版，Android HDMI 暂不支持 DSD 直通。无缝播放与 USB 独占保留既有实验性及格式限制，DST 压缩 DSD 使用 PCM。
+Passthrough is off by default and depends on the device, driver and codec. Use the full Windows build for DoP; Android HDMI does not currently pass through DSD. Gapless playback and USB output retain their existing experimental and format limits; compressed DST uses PCM.
 
-### Google Play 测试招募
+### Join the Google Play test
 
-邀请你加入听澜盒 Google Play 版测试！**最多招募 20 人，先到先得。**
+Help test SonaWave on Google Play! **Up to 20 testers, first come, first served.**
 
-**领取条件：须实际加入 Google Play 封闭式测试，并持续保留测试资格，中途不退出，直到应用在 Google Play 正式上架。仅填写问卷或报名不具备领取资格。** 符合上述条件的用户将在正式上架后获赠一份 **Google Play 版会员（价值 10 美元）**，并可通过邮箱额外登录 **5 台其他系统设备**。
+**To qualify, you must actually join the Google Play closed test and remain opted in without leaving until the app officially launches on Google Play. Completing the questionnaire or applying alone does not qualify.** Eligible testers will receive a **Google Play edition membership (US$10 value)** after launch, with email sign-in on **5 additional devices across other systems**.
 
-[填写问卷，申请加入测试](https://wj.qq.com/s2/28222572/meeq/)
+[Complete the questionnaire to apply](https://wj.qq.com/s2/28222572/meeq/)
 
-已获邀的用户请使用报名时填写的 Google 账号，打开[Google Play 封闭式测试地址](https://play.google.com/apps/testing/com.tlntin.sonawave)，点击加入测试，再[前往 Google Play 下载测试版](https://play.google.com/store/apps/details?id=com.tlntin.sonawave)。加入后请保持测试资格，直到正式上架。
+Already invited? Use the Google account you registered with to open the [Google Play closed-test page](https://play.google.com/apps/testing/com.tlntin.sonawave), opt in, then [download the test version on Google Play](https://play.google.com/store/apps/details?id=com.tlntin.sonawave). Remain opted in until the official launch.
 
-### 会员与登录设备限制
+### Membership payments and device limits
 
-| 会员类型 | 登录方式 | 本平台设备 | 其他系统设备 |
+Open the membership center in the app to purchase a membership. The payment method depends on where you installed SonaWave.
+
+| Edition | Payment method |
+|---|---|
+| HarmonyOS from Huawei AppGallery | Huawei in-app purchases |
+| Direct-download Android, Windows, macOS and Linux | Alipay |
+| Google Play edition (currently in closed testing) | Google Play Billing at public launch |
+
+With a direct-download purchase, sign in to SonaWave on your other devices with the same email address. For a HarmonyOS or Google Play purchase, link an email address in the membership center, then sign in with that address on your other devices.
+
+| Membership | Sign-in method | Home platform devices | Devices on other systems |
 |---|---|---|---|
-| 鸿蒙会员 | 使用同一华为账号登录 | 鸿蒙设备数量不限 | 可在会员中心绑定邮箱，再用该邮箱额外登录 5 台其他系统设备（合计） |
-| Google Play 版会员 | 使用 Google 账号登录，且设备必须登录对应的同一 Google Play 账号 | 使用 Google Play 版的安卓设备数量不限 | 可在会员中心绑定邮箱，再用该邮箱额外登录 5 台其他系统设备（合计） |
-| 邮箱会员 | 使用注册的邮箱账号登录 | 所有系统合计最多登录 5 台设备 | 包含在合计 5 台内 |
+| HarmonyOS membership | Sign in with the same Huawei account | Unlimited HarmonyOS devices | Link an email address in the membership center, then use it to sign in on up to 5 additional devices across other systems in total |
+| Google Play edition membership | Sign in with your Google account; the device must also be signed in to the same corresponding Google Play account | Unlimited Android devices using the Google Play edition | Link an email address in the membership center, then use it to sign in on up to 5 additional devices across other systems in total |
+| Email membership | Sign in with your registered email account | Up to 5 devices in total across all systems | Included in the 5-device total |
 
-鸿蒙会员和 Google Play 版会员的“额外 5 台”，是其他系统设备的合计额度；邮箱会员的 5 台，是所有系统设备的合计额度。
+The 5 additional devices for HarmonyOS and Google Play memberships are a combined allowance across other systems. Email membership allows 5 devices in total across all systems.
 
-### 下哪个文件
+### Which file do I need?
 
-**Android（Android 7.0 及以上，含 Android TV / 车机）**
+**Android (Android 7.0 or later, including Android TV and car units)**
 
-华为 / 荣耀装 HarmonyOS 2~4 的老机型也能装 APK；HarmonyOS 5（纯血鸿蒙）及以上请到华为应用市场下载鸿蒙版。
+Older Huawei / Honor devices on HarmonyOS 2–4 can install the APK too. On HarmonyOS 5 or later, get the native HarmonyOS app from Huawei AppGallery.
 
-| 文件 | 适用 |
+| File | For |
 |---|---|
-| `SonaWave-<版本>-android-arm64-v8a.apk` | 绝大多数手机、平板、电视 / 盒子、车机，**不确定就选这个** |
-| `SonaWave-<版本>-android-armeabi-v7a.apk` | 老款电视盒子、32 位设备（装 arm64 版提示「解析错误」时换这个） |
-| `SonaWave-<版本>-android-x86_64.apk` | 电脑上的安卓模拟器 |
+| `SonaWave-<version>-android-arm64-v8a.apk` | Almost all phones, tablets, TVs / boxes and car units. **Pick this one if unsure.** |
+| `SonaWave-<version>-android-armeabi-v7a.apk` | Older TV boxes and 32-bit devices (use it if the arm64 build fails with "There was a problem parsing the package") |
+| `SonaWave-<version>-android-x86_64.apk` | Android emulators on a PC |
 
-**Windows（Windows 10 / 11，64 位）**
+**Windows (Windows 10 / 11, 64-bit)**
 
-| 文件 | 说明 |
+| File | Notes |
 |---|---|
-| `…-windows-x64-full-setup.exe` | **推荐**。完整版播放内核：DSD、均衡器、网络流兼容性最好 |
-| `…-windows-x64-lite-setup.exe` | 精简版，体积不到完整版的一半，常见格式都能放；少数冷门格式和网络流的兼容性不如完整版 |
+| `…-windows-x64-full-setup.exe` | **Recommended.** Full playback engine with the best support for DSD, the equalizer and network streams |
+| `…-windows-x64-lite-setup.exe` | Less than half the size; plays all common formats, but a few rare formats and network streams work better in the full build |
 
-安装包装到当前用户目录，不需要管理员权限；覆盖安装即可升级，设置和曲库都会保留。
+The installer installs for the current user and does not need administrator rights. Install a new version over the old one to upgrade; settings and libraries are kept.
 
-**Linux（x86_64，glibc 2.35 及以上：Ubuntu 22.04+、Debian 12+、Fedora 36+ 等）**
+**Linux (x86_64, glibc 2.35 or later: Ubuntu 22.04+, Debian 12+, Fedora 36+ and similar)**
 
-| 文件 | 说明 |
+| File | Notes |
 |---|---|
-| `SonaWave-<版本>-x86_64.AppImage` | **Linux 便携版，推荐**。播放内核（libmpv）和中文字体都打包在里面，下载后 `chmod +x` 直接运行，不用装别的 |
-| `SonaWave-<版本>-linux-amd64.deb` | Debian / Ubuntu 系。`sudo apt install ./SonaWave-<版本>-linux-amd64.deb`，播放内核由 apt 自动装系统的 libmpv |
+| `SonaWave-<version>-x86_64.AppImage` | **Linux portable build, recommended.** The playback engine (libmpv) and a CJK font are bundled; `chmod +x` it and run, nothing else to install |
+| `SonaWave-<version>-linux-amd64.deb` | Debian / Ubuntu. `sudo apt install ./SonaWave-<version>-linux-amd64.deb`; apt installs the system libmpv automatically |
 
-0.5.1 起的 AppImage 附带 `.AppImage.zsync` 更新索引，供 AppImageUpdate 等工具使用；下载运行请选择 `.AppImage` 文件。0.5.1 之前的历史版本也已统一去掉文件名中的 `-linux-`，程序内容保持原样。
+AppImage releases from 0.5.1 include a `.AppImage.zsync` update index for tools such as AppImageUpdate. Download the `.AppImage` file to run the app. Releases before 0.5.1 have also been renamed to remove `-linux-`; their application contents are unchanged.
 
-**macOS（12 及以上，实验性支持，0.2.0 起）**
+**macOS (12 or later, experimental, since 0.2.0)**
 
-| 文件 | 说明 |
+| File | Notes |
 |---|---|
-| `SonaWave-<版本>-macos-arm64.dmg` | Apple 芯片（M1 及以后） |
-| `SonaWave-<版本>-macos-x86_64.dmg` | Intel 芯片 |
+| `SonaWave-<version>-macos-arm64.dmg` | Apple silicon (M1 and later) |
+| `SonaWave-<version>-macos-x86_64.dmg` | Intel |
 
-打开 DMG，把 SonaWave 拖进「应用程序」。macOS 是首个版本，还没在多少真机上验证过：功能和 Linux 版基本相同，但暂时没有桌面歌词、菜单栏图标、系统「正在播放」和媒体键，遇到问题欢迎提 Issue。
+Open the DMG and drag SonaWave into Applications. This is the first macOS release and it hasn't been tested on many real Macs yet: it matches the Linux build, except there are no desktop lyrics, menu bar icon, Now Playing or media keys for now. Please open an issue if something goes wrong.
 
-**OpenHarmony PC（x86_64，实验性支持）**
+**OpenHarmony PC (x86_64, experimental support)**
 
-实验性支持 **OpenHarmony / HarmonyOS 6.1.0+ 的 x86_64 环境**。**已在鸿蒙 PC x86_64 模拟器验证；深开鸿 PC x86_64 虚拟机大部分功能通过、少部分未通过。**
+Experimental support for **OpenHarmony / HarmonyOS 6.1.0+ x86_64 environments**. **Validated in a HarmonyOS PC x86_64 emulator. Most features pass in a Kaihong PC x86_64 VM; a small number do not yet pass.**
 
-| 文件 | 说明 |
+| File | Notes |
 |---|---|
-| `SonaWave-<版本>-openharmony-x86_64-signed.hap` | 普通用户安装此预签名包，沿用系统验签 |
-| `…-openharmony-x86_64-unsigned.hap` | 仅供具备设备签名条件的开发者重签 |
-| `…-openharmony-x86_64-README.md` | 安装说明、验证范围与已知限制 |
+| `SonaWave-<version>-openharmony-x86_64-signed.hap` | Pre-signed package for installation, with OS signature verification kept enabled |
+| `…-openharmony-x86_64-unsigned.hap` | For developers with their own device signing setup |
+| `…-openharmony-x86_64-README.md` | Installation guide, validation scope and known limitations |
 
-深开鸿 PC 的托盘、系统桌面歌词和公共下载目录仍有兼容性限制；实体外设与长期稳定性仍需继续验证。
-使用保留的 OpenHarmony SDK 测试签名进行实验性分发，不代表华为商店发行签名；Profile 有效期见随版说明。
-公开附件提供必要的组件对应源码和许可证，完整应用源码快照仅本地保存，应用主体继续保持闭源。
+Tray integration, system desktop lyrics and public downloads have compatibility limitations on Kaihong PC. Physical peripherals and long-term stability need further validation.
+The preserved OpenHarmony SDK test identity is used for experimental distribution, rather than AppGallery store signing. See the bundled guide for the profile expiry date.
+Required component sources and licences are distributed. Full application source snapshots stay local; the application remains proprietary.
 
-**iOS**：暂未提供。
+**iOS**: not available yet.
 
-### 校验
+### Verify your download
 
-每个版本附带 `SHA256SUMS.txt`。下载后可以核对：
+Every release includes `SHA256SUMS.txt`:
 
 ```powershell
 # Windows PowerShell
-Get-FileHash .\SonaWave-<版本>-windows-x64-full-setup.exe -Algorithm SHA256
+Get-FileHash .\SonaWave-<version>-windows-x64-full-setup.exe -Algorithm SHA256
 ```
 
 ```bash
@@ -178,121 +249,121 @@ Get-FileHash .\SonaWave-<版本>-windows-x64-full-setup.exe -Algorithm SHA256
 sha256sum -c SHA256SUMS.txt --ignore-missing
 ```
 
-### 开源组件与许可
+### Open-source components and licences
 
-Android 使用 mpv、FFmpeg 等音频开源组件。`android-audio-components-source.tar.gz` 附件提供这些库的对应源码、库内修改、公开 C 接口及重建说明，供开发者按相应许可使用，普通用户无需下载或安装。
+Android uses mpv, FFmpeg and other audio libraries. The `android-audio-components-source.tar.gz` asset supplies the corresponding library sources, modifications within those libraries, public C ABI and rebuilding instructions under the applicable licences. End users do not need to download or install it.
 
-应用主体及独立 USB 引擎保持闭源；该附件不包含 USB 传输、设备解析、硬件音量及 JNI 实现。仅供重建库使用的链接辅助代码不得替换进正式 APK。
+The application and independent USB engine remain proprietary. The archive excludes the USB transport, descriptor parsing, hardware-volume and JNI implementations. The link-only helper must never replace the real engine in an APK.
 
-### 安装时的提示
+### Installation notes
 
-- **Windows 弹出「Windows 已保护你的电脑」**：安装包暂未做代码签名，点「更多信息」→「仍要运行」。请只从上面列出的地址下载。
-- **macOS 提示「无法验证开发者」或「已损坏」**：安装包暂未用 Apple 开发者证书签名和公证。在「应用程序」里右键 SonaWave →「打开」，再点「打开」；还不行就到「系统设置 → 隐私与安全性」底部点「仍要打开」；提示「已损坏」时在终端运行 `xattr -cr /Applications/SonaWave.app`。
-- **Android 提示「禁止安装未知来源应用」**：按提示允许浏览器 / 文件管理器安装应用即可。
-- **电视 / 盒子**：把 APK 拷到 U 盘，用盒子自带的文件管理器安装；或用「当贝助手」之类的工具推送。
+- **Windows shows "Windows protected your PC"**: the installer is not code-signed yet. Click "More info" → "Run anyway". Only download from the links above.
+- **macOS says the developer can't be verified, or that the app is damaged**: the app isn't signed with an Apple Developer ID or notarized yet. Right-click SonaWave in Applications → Open, then Open again; if that doesn't work, click "Open Anyway" at the bottom of System Settings → Privacy & Security. If it says the app is damaged, run `xattr -cr /Applications/SonaWave.app` in Terminal.
+- **Android blocks installs from unknown sources**: allow your browser or file manager to install apps when prompted.
+- **TV boxes**: copy the APK to a USB drive and install it with the box's file manager, or push it with a sideloading tool.
 
-## 功能
+## Features
 
-- **最多 12 种音源**：Navidrome / Subsonic、Emby、Jellyfin、飞牛音乐、绿联音乐、Audiobookshelf（有声书）、WebDAV、SMB、百度网盘、本机文件夹与华为云空间（仅鸿蒙），可同时添加多个
-- **播放**：无损、CUE 分轨，Android 与 Windows 完整版支持 DSD（dsf / dff）；均衡器；Android USB / Windows WASAPI 独占输出；边下边播与离线下载
-- **歌词**：同步歌词、逐字歌词、歌词翻译；电脑桌面歌词
-- **发现**：按你的喜欢推荐、搜索联想、听歌统计；网络电台
-- **整理**：收藏、歌单，M3U / TXT 歌单导入
-- **多设备**：手机 / 平板 / 电脑自适应布局；Android TV 与车机遥控器操作；系统媒体控制（Windows 媒体浮窗、安卓通知栏 / 锁屏 / 蓝牙）
-- 简体中文、繁體中文、English 三语界面，深色模式
+- **Up to 12 sources**: Navidrome / Subsonic, Emby, Jellyfin, fnOS Music, UGREEN Music, Audiobookshelf (audiobooks), WebDAV, SMB, Baidu Netdisk, local folders and Huawei Cloud Drive (HarmonyOS only), with multiple sources at once
+- **Playback**: lossless and CUE sheets, DSD (dsf / dff) on Android and Windows Full; equalizer; Android USB / Windows WASAPI exclusive output; play while caching and offline downloads
+- **Lyrics**: synced and word-by-word lyrics, translation; desktop lyrics on PC
+- **Discovery**: recommendations based on what you like, search suggestions, listening stats; internet radio
+- **Library**: favorites and playlists, M3U / TXT playlist import
+- **Every screen**: adaptive layouts for phone, tablet and desktop; remote-control navigation on Android TV and car units; system media controls (Windows media overlay, Android notification / lock screen / Bluetooth)
+- English, Simplified Chinese and Traditional Chinese, with a dark mode
 
-## 各版本功能对比
+## Feature comparison
 
-✅ 已支持 · 🚧 部分支持 · ❌ 暂不支持 · — 不适用。鸿蒙版在华为应用市场，其余是本仓库发布的安卓 / Windows / macOS / Linux 版。macOS 版是实验性支持（0.2.0 起），还没在多少真机上验证过。
+✅ supported · 🚧 partial · ❌ not yet · — not applicable. The HarmonyOS app is on Huawei AppGallery; the other columns are the Android / Windows / macOS / Linux builds released here. The macOS build is experimental (since 0.2.0) and hasn't been tested on many real Macs yet.
 
-| 音源 | 鸿蒙 | 安卓手机 / 平板 | 安卓电视 / 车机 | Windows | macOS | Linux |
+| Sources | HarmonyOS | Android phone / tablet | Android TV / car | Windows | macOS | Linux |
 |---|:-:|:-:|:-:|:-:|:-:|:-:|
-| Navidrome / Subsonic、Emby、Jellyfin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| 飞牛音乐 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| 绿联音乐 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Audiobookshelf | ✅ 有声书 + 播客 | ✅ 有声书 + 播客 | ✅ 同左 | ✅ 同左 | ✅ 同左 | ✅ 同左 |
-| WebDAV、百度网盘、本地音乐 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| SMB（含局域网发现） | ✅ | ✅ | ✅ | ✅ | — | ✅ |
-| 华为云空间 | ✅ | — | — | — | — | — |
-| 多服务器、多地址自动切换、曲库同步到本机（含增量同步） | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| 切换服务器时保存进度、切回来接着播 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| 一个服务器下选多个音乐库 | ✅ | ✅ 全部 / 只看某一个库 | ✅ 同左 | ✅ 同左 | ✅ 同左 | ✅ 同左 |
+| Navidrome / Subsonic, Emby, Jellyfin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| fnOS Music | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| UGREEN Music | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Audiobookshelf | ✅ audiobooks + podcasts | ✅ audiobooks + podcasts | ✅ same | ✅ same | ✅ same | ✅ same |
+| WebDAV, Baidu Netdisk, local music | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| SMB (with LAN discovery) | ✅ | ✅ | ✅ | ✅ | — | ✅ |
+| Huawei Drive | ✅ | — | — | — | — | — |
+| Multiple servers, address auto-switch, library sync (incl. incremental sync) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Switching servers saves progress and resumes when you switch back | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Multiple music libraries per server | ✅ | ✅ All / one library | ✅ Same | ✅ Same | ✅ Same | ✅ Same |
 
-| 播放 | 鸿蒙 | 安卓手机 / 平板 | 安卓电视 / 车机 | Windows | macOS | Linux |
+| Playback | HarmonyOS | Android phone / tablet | Android TV / car | Windows | macOS | Linux |
 |---|:-:|:-:|:-:|:-:|:-:|:-:|
-| 无损、CUE 分轨、均衡器、回放增益、淡入淡出、定时关闭 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| DSD（dsf / dff） | ✅ 实验性 | 🚧 PCM / USB DoP / Native（实验性，取决于 DAC；DST 转 PCM） | 🚧 同左 | ✅ 完整版 | 未验证 | 未验证 |
-| 独占输出 | ✅ USB 解码器 | 🚧 USB 解码器（安卓 7.0+，实验性） | 🚧 同左 | ✅ WASAPI | ❌ | ❌ |
-| 边下边播、离线下载 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| 下载暂停 / 继续、缓存转下载、导入已下载 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| 服务器转码 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| 倍速播放 | ✅ 听书模式 | ✅ 听书模式 | ✅ 听书模式 | ✅ 听书模式 | ✅ 听书模式 | ✅ 听书模式 |
-| 网络电台 | ✅ | ✅ | 🚧 导入 / 导出文件要设备带文件管理器 | ✅ | ✅ | ✅ |
+| Lossless, CUE tracks, equalizer, ReplayGain, fade, sleep timer | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| DSD (dsf / dff) | ✅ experimental | 🚧 PCM / USB DoP / Native (experimental, DAC-dependent; DST uses PCM) | 🚧 same | ✅ Full build | not verified | not verified |
+| Exclusive output | ✅ USB DAC | 🚧 USB DAC (Android 7.0+, experimental) | 🚧 same | ✅ WASAPI | ❌ | ❌ |
+| Play while downloading, offline downloads | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Pause / resume downloads, cache to download, import downloaded files | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Server-side transcoding | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Playback speed | ✅ audiobook mode | ✅ audiobook mode | ✅ audiobook mode | ✅ audiobook mode | ✅ audiobook mode | ✅ audiobook mode |
+| Internet radio | ✅ | ✅ | 🚧 file import / export needs a file manager on the device | ✅ | ✅ | ✅ |
 
-| 歌词 | 鸿蒙 | 安卓手机 / 平板 | 安卓电视 / 车机 | Windows | macOS | Linux |
+| Lyrics | HarmonyOS | Android phone / tablet | Android TV / car | Windows | macOS | Linux |
 |---|:-:|:-:|:-:|:-:|:-:|:-:|
-| 同步歌词、逐字歌词、歌词翻译、编辑歌词 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| 读取歌曲内嵌 / 同名 .lrc 歌词和封面（本地、SMB、WebDAV） | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| 逐句校准时间轴 | ✅ | ✅ | 🚧 只能整体偏移 | ✅ | ✅ | ✅ |
-| 桌面 / 悬浮歌词 | ✅ | ✅ 悬浮歌词 | ❌ | ✅ | ❌ | ✅ |
-| 车载蓝牙歌词 | ✅ | ✅ | ✅ | — | — | — |
+| Synced & word-by-word lyrics, translation, editing | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Embedded / same-name .lrc lyrics and covers (local, SMB, WebDAV) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Per-line timing calibration | ✅ | ✅ | 🚧 global offset only | ✅ | ✅ | ✅ |
+| Desktop / floating lyrics | ✅ | ✅ floating lyrics | ❌ | ✅ | ❌ | ✅ |
+| Car Bluetooth lyrics | ✅ | ✅ | ✅ | — | — | — |
 
-| 曲库与歌单 | 鸿蒙 | 安卓手机 / 平板 | 安卓电视 / 车机 | Windows | macOS | Linux |
+| Library & playlists | HarmonyOS | Android phone / tablet | Android TV / car | Windows | macOS | Linux |
 |---|:-:|:-:|:-:|:-:|:-:|:-:|
-| 首页智能推荐、搜索联想、收藏、多选批量操作、听歌统计 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| 文件夹浏览 | ✅ | 🚧 Audiobookshelf 不支持 | 🚧 同左 | 🚧 同左 | 🚧 同左 | 🚧 同左 |
-| 按文件夹生成歌单（整个文件夹加歌单 / 收藏 / 加队列） | ✅ | 🚧 Audiobookshelf 不支持；加歌单只支持服务器音源 | 🚧 同左 | 🚧 同左 | 🚧 同左 | 🚧 同左 |
-| 文件夹管理（新建 / 重命名 / 移动 / 删除） | ✅ | ✅ 本地 / SMB / WebDAV / 百度网盘 | ✅ 同左 | ✅ 同左 | ✅ 同左 | ✅ 同左 |
-| 歌单：新建、添加歌曲、删除、导入 | ✅ | ✅ | ✅ 导入要设备带文件管理器 | ✅ | ✅ | ✅ |
-| 歌单：重命名、排序、移除歌曲、导出 / 分享 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| 编辑歌曲信息 / 封面 / 歌词 | ✅ | ✅ 本地音乐可写进文件（MP3 / FLAC）或存外置文件 | ✅ 同左 | ✅ 同左 | ✅ 同左 | ✅ 同左 |
-| 屏蔽 Emby / Jellyfin 的纯视频播放列表 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| 元数据补齐（批量补封面 / 歌词） | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| 相似歌曲 | ✅ | 🚧 Navidrome / Subsonic、Emby、Jellyfin | 🚧 同左 | 🚧 同左 | 🚧 同左 | 🚧 同左 |
-| 歌单 / 收藏 / 电台自动备份与恢复 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| 上传到网盘 | ✅ 华为云空间 / 百度网盘 | ✅ 百度网盘 | ✅ 百度网盘 | ✅ 百度网盘 | ✅ 百度网盘 | ✅ 百度网盘 |
-| 默认封面可选（音乐 / 电台各一套，可用自己的图片） | 🚧 固定一张 | ✅ | ✅ | ✅ | ✅ | ✅ |
-| 历史播放列表 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| 听书模式（书架、续播、倍速）、书城 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Smart home page, search suggestions, favorites, multi-select, listening stats | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Folder browsing | ✅ | 🚧 not for Audiobookshelf | 🚧 same | 🚧 same | 🚧 same | 🚧 same |
+| Playlist from a folder (add a whole folder to a playlist / favorites / queue) | ✅ | 🚧 not for Audiobookshelf; playlists only on server sources | 🚧 same | 🚧 same | 🚧 same | 🚧 same |
+| Folder management (create / rename / move / delete) | ✅ | ✅ local / SMB / WebDAV / Baidu Netdisk | ✅ same | ✅ same | ✅ same | ✅ same |
+| Playlists: create, add songs, delete, import | ✅ | ✅ | ✅ import needs a file manager on the device | ✅ | ✅ | ✅ |
+| Playlists: rename, reorder, remove songs, export / share | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Edit song info / cover / lyrics | ✅ | ✅ local MP3 / FLAC can be written into the file, or saved as sidecar files | ✅ same | ✅ same | ✅ same | ✅ same |
+| Hide video-only Emby / Jellyfin playlists | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Metadata fill (batch covers / lyrics) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Similar songs | ✅ | 🚧 Navidrome / Subsonic, Emby, Jellyfin | 🚧 same | 🚧 same | 🚧 same | 🚧 same |
+| Automatic backup & restore of playlists / favorites / radio | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Upload to cloud drive | ✅ Huawei Drive / Baidu Netdisk | ✅ Baidu Netdisk | ✅ Baidu Netdisk | ✅ Baidu Netdisk | ✅ Baidu Netdisk | ✅ Baidu Netdisk |
+| Choose the default cover (separate for music and radio, or use your own image) | 🚧 one fixed image | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Queue history | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Audiobook mode (bookshelf, resume, speed), book store | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 
-| 系统与账号 | 鸿蒙 | 安卓手机 / 平板 | 安卓电视 / 车机 | Windows | macOS | Linux |
+| System & account | HarmonyOS | Android phone / tablet | Android TV / car | Windows | macOS | Linux |
 |---|:-:|:-:|:-:|:-:|:-:|:-:|
-| 系统媒体控制（通知栏 / 锁屏 / 耳机按键 / 媒体浮窗） | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ |
-| 跨设备接续、投播 | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
-| 遥控器操作；平板 / 电视界面可手动切换 | — | ✅ 可切换 | ✅ | — | — | — |
-| 托盘、快捷键、拖文件播放 | — | — | — | ✅ | 🚧 快捷键、拖文件播放；没有托盘（菜单栏图标） | ✅ |
-| 打开方式（从文件管理器用听澜盒打开） | ✅ | ✅ 含分享过来的音频 / m3u | ✅ 要设备带文件管理器 | ✅ | ❌ | ❌ |
-| 车机投屏（Android Auto） | — | — | 🚧 浏览 / 点歌 / 语音点歌，未在真车验证 | — | — | — |
-| 登录 | ✅ 华为帐号 | ✅ 邮箱 / 扫码 | ✅ 邮箱 / 扫码 | ✅ 邮箱 / 扫码 | ✅ 邮箱 / 扫码 | ✅ 邮箱 / 扫码 |
-| 扫码同步配置：只同步服务器和设置（电台、自定义排序等不在内，电台请用「导出 / 导入配置」迁移） | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| 会员（各平台通用） | ✅ 华为支付 | ✅ 支付宝 | ✅ 支付宝 | ✅ 支付宝 | ✅ 支付宝 | ✅ 支付宝 |
-| 主题、强调色、深色模式、简繁英三语 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| 导出 / 导入配置 | ✅ | ✅ | 🚧 要设备带文件管理器 | ✅ | ✅ | ✅ |
+| System media controls (notification / lock screen / headset keys / media overlay) | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ |
+| Cross-device continuation, casting | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| Remote-control navigation; switch between tablet and TV layouts | — | ✅ switchable | ✅ | — | — | — |
+| Tray, shortcuts, drag-and-drop | — | — | — | ✅ | 🚧 shortcuts, drag-and-drop; no tray (menu bar icon) | ✅ |
+| Open with (open files from the file manager) | ✅ | ✅ incl. audio / m3u shared from other apps | ✅ needs a file manager on the device | ✅ | ❌ | ❌ |
+| Android Auto | — | — | 🚧 browse, pick songs, voice search; not yet tested in a real car | — | — | — |
+| Sign-in | ✅ Huawei ID | ✅ email / QR | ✅ email / QR | ✅ email / QR | ✅ email / QR | ✅ email / QR |
+| QR sync of settings: servers and settings only (radio stations, custom sort orders etc. aren't included; move radio stations with Export / Import profile) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Membership payments | Huawei in-app purchases | Alipay (direct download) / Google Play Billing (at public launch) | Alipay (direct download) | Alipay | Alipay | Alipay |
+| Themes, accent colors, dark mode, 3 languages | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Export / import settings | ✅ | ✅ | 🚧 needs a file manager on the device | ✅ | ✅ | ✅ |
 
-## 反馈
+## Feedback
 
-遇到问题或有建议，请在 [Issues](../../issues) 里新建问题，最好写上：
+Found a bug or have an idea? Open an [issue](../../issues) and include:
 
-- 系统和设备（例如 Windows 11、小米 14、当贝盒子 B1）
-- 听澜盒版本（「我的」→「关于」）
-- 用的是哪种音源（Navidrome、Emby、SMB…）
-- 怎么复现，有截图更好
+- Your OS and device (for example Windows 11, Pixel 8, Chromecast with Google TV)
+- The app version (Me → About)
+- Your source type (Navidrome, Emby, SMB…)
+- Steps to reproduce, ideally with a screenshot
 
-**请不要在 Issue 里贴服务器地址、账号密码或令牌。**
+**Never post server addresses, passwords or tokens in an issue.**
 
-### 附上调试日志
+### Sending debug logs
 
-播放失败、连不上服务器这类问题，有调试日志会快很多：
+For playback or connection problems, a debug log helps a lot:
 
-1. 打开「我的」→ 右上角「设置」→「高级设置」→「调试日志」，打开「记录调试日志」。
-2. **不要重启 App**，回去把出问题的操作再做一遍。
-3. 回到「调试日志」，点右上角「复制」。
-4. 把日志粘贴到邮件里发到 **tlntindeng01@gmail.com**，并在 Issue 里说一声「日志已发邮件」。
+1. Go to Me → Settings (top right) → Advanced Settings → Debug logs, and turn on "Record debug logs".
+2. **Without restarting the app**, repeat whatever went wrong.
+3. Go back to Debug logs and tap Copy (top right).
+4. Paste the log into an email to **tlntindeng01@gmail.com**, and mention "log sent by email" in your issue.
 
-日志里的密码和令牌已经自动抹掉，但仍然带着你的服务器地址，**请不要直接贴到 Issue 里**。调试日志只记录本次启动以后的内容，排查完可以把开关关掉。
+Passwords and tokens are masked automatically, but the log still contains your server address, so **please don't paste it into a public issue**. Only logs since the current launch are kept; you can turn recording off when you're done.
 
-## 协议
+## Legal
 
-- [用户协议](https://music.http5.cn/flutter-terms.html)
-- [隐私政策](https://music.http5.cn/flutter-privacy.html)
-- [会员服务协议](https://music.http5.cn/flutter-member.html)
+- [Terms of Service](https://music.http5.cn/flutter-terms.html?lang=en)
+- [Privacy Policy](https://music.http5.cn/flutter-privacy.html?lang=en)
+- [Membership Agreement](https://music.http5.cn/flutter-member.html?lang=en)
