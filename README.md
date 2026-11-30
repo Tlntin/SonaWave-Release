@@ -160,6 +160,13 @@ Help test SonaWave on Google Play! **Up to 20 testers, first come, first served.
 
 Already invited? Use the Google account you registered with to open the [Google Play closed-test page](https://play.google.com/apps/testing/com.tlntin.sonawave), opt in, then [download the test version on Google Play](https://play.google.com/store/apps/details?id=com.tlntin.sonawave). Remain opted in until the official launch.
 
+### Free and VIP features in the upcoming HarmonyOS update
+
+The features below are planned for an upcoming HarmonyOS update. Check the in-app membership center for features available in the current release and on Android, Windows, macOS, and Linux.
+
+- **Free** · Stream your library, play local music, and follow synced lyrics. On supported sources, download tracks, audiobooks, and podcast episodes individually or in batches, or save cached items as downloads. Local Cache First uses downloaded files when available. Song metadata editing, radio management, and folder tools are also free.
+- **VIP** · Use multiple servers and addresses, play while caching, pre-cache tracks, and share cached audio across servers. VIP also includes metadata sync, smart recommendations, listening stats, duplicate checking, cross-server playlist and favorites import, text playlist import, backup and restore, Huawei Cloud Drive uploads, EQ, USB exclusive output, gapless playback, themes, accent colors, and custom default covers.
+
 ### Membership payments and device limits
 
 Open the membership center in the app to purchase a membership. The payment method depends on where you installed SonaWave.
