@@ -211,8 +211,8 @@ This table covers the upcoming HarmonyOS update. The notes also show when select
 | **Configuration and cross-device playback** |  |  |
 | Import and export configuration files | Included | Included |
 | Restore servers and app settings by QR code *7 | Included | Included |
-| Manually sync settings between devices *8 | HarmonyOS devices on the same HUAWEI ID | Same as Free |
-| Continue playback on another device *9 | Enable cross-device data sync on both HarmonyOS devices | Same as Free |
+| Manually sync settings between devices (HarmonyOS only) *8 | HarmonyOS devices on the same HUAWEI ID | Same as Free |
+| Continue playback on another device (HarmonyOS only) *9 | Enable cross-device data sync on both HarmonyOS devices | Same as Free |
 
 Downloads, track editing, and file operations depend on the source.
 
