@@ -162,7 +162,7 @@ Already invited? Use the Google account you registered with to open the [Google 
 
 ### Free and VIP features in the upcoming HarmonyOS update
 
-This table covers the upcoming HarmonyOS update. The notes also identify when selected features became free in the Flutter edition. Check the membership center in your installed app for other benefits.
+This table covers the upcoming HarmonyOS update. The notes also show when selected features became free on other platforms. Check the membership center in your installed app for other benefits.
 
 | Feature | Free | VIP |
 | --- | --- | --- |
@@ -202,17 +202,17 @@ This table covers the upcoming HarmonyOS update. The notes also identify when se
 | **Audio, appearance, and backup** |  |  |
 | Equalizer | / | Included |
 | USB exclusive output *4 | / | Depends on the device |
-| Gapless playback | / | Experimental |
+| Gapless playback *5 | / | Included |
 | Themes | / | Included |
 | Custom accent colors | / | Included |
 | Custom default cover | / | Included |
 | Automatic backup and restore for playlists, stations, and favorites | / | Included |
-| Upload files to Huawei Cloud Drive (HarmonyOS only) *5 | / | Included |
+| Upload files to Huawei Cloud Drive (HarmonyOS only) *6 | / | Included |
 | **Configuration and cross-device playback** |  |  |
 | Import and export configuration files | Included | Included |
-| Restore servers and app settings by QR code *6 | Included | Included |
-| Manually sync settings between devices *7 | HarmonyOS devices on the same HUAWEI ID | Same as Free |
-| Continue playback on another device *8 | Enable cross-device data sync on both HarmonyOS devices | Same as Free |
+| Restore servers and app settings by QR code *7 | Included | Included |
+| Manually sync settings between devices *8 | HarmonyOS devices on the same HUAWEI ID | Same as Free |
+| Continue playback on another device *9 | Enable cross-device data sync on both HarmonyOS devices | Same as Free |
 
 Downloads, track editing, and file operations depend on the source.
 
@@ -220,12 +220,13 @@ Downloads, track editing, and file operations depend on the source.
 
 1. Free and VIP can each add one local source and switch it between music and audiobook mode. The local source does not count toward the remote-source limit. HarmonyOS phones and tablets can select multiple audio files. HarmonyOS computers with folder selection can add multiple folders.
 2. DLNA casting needs a compatible receiver, such as a TV, speaker, or player that accepts DLNA audio. Available receivers appear in the HarmonyOS casting picker.
-3. Music, audiobook, and podcast downloads, saving cached tracks as downloads, metadata editing, radio management, and folder management became free in HarmonyOS 1.7.34 and Flutter 0.6.17 for Android, Windows, macOS, and Linux.
+3. Music, audiobook, and podcast downloads, saving cached tracks as downloads, metadata editing, radio management, and folder management are free starting in HarmonyOS 1.7.34 and version 0.6.17 on Android, Windows, macOS, and Linux.
 4. USB exclusive output needs a HarmonyOS device with USB audio output and a compatible USB DAC. Available sample rates and formats depend on the DAC.
-5. Huawei Cloud Drive uploads are available in the HarmonyOS edition after you authorize access with your HUAWEI ID.
-6. For QR transfer, the receiver shows a configuration QR code and the sender signs in to SonaWave and scans it. Supported builds on HarmonyOS, Android, and desktop can take part.
-7. Manual settings sync requires two HarmonyOS devices using the same HUAWEI ID. Enable cross-device data sync and open its settings page on both devices.
-8. Playback can continue between phones, tablets, and computers that support HarmonyOS app continuation. Enable cross-device data sync on both devices and use the destinations listed by the system.
+5. Gapless playback joins consecutive tracks without adding a pause between them. It is useful for live albums and movements meant to play continuously.
+6. Huawei Cloud Drive uploads are available in the HarmonyOS edition after you authorize access with your HUAWEI ID.
+7. For QR transfer, the receiver shows a configuration QR code and the sender signs in to SonaWave and scans it. Supported builds on HarmonyOS, Android, and desktop can take part.
+8. Manual settings sync requires two HarmonyOS devices using the same HUAWEI ID. Enable cross-device data sync and open its settings page on both devices.
+9. Playback can continue between phones, tablets, and computers that support HarmonyOS app continuation. Enable cross-device data sync on both devices and use the destinations listed by the system.
 
 ### Membership payments and device limits
 
