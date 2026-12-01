@@ -162,7 +162,7 @@ Already invited? Use the Google account you registered with to open the [Google 
 
 ### Free and VIP features in the upcoming HarmonyOS update
 
-The features below are planned for an upcoming HarmonyOS update. Check the in-app membership center for features available in the current release and on Android, Windows, macOS, and Linux.
+This table covers the upcoming HarmonyOS update. The notes also identify when selected features became free in the Flutter edition. Check the membership center in your installed app for other benefits.
 
 | Feature | Free | VIP |
 | --- | --- | --- |
@@ -220,7 +220,7 @@ Downloads, track editing, and file operations depend on the source.
 
 1. Free and VIP can each add one local source and switch it between music and audiobook mode. The local source does not count toward the remote-source limit. HarmonyOS phones and tablets can select multiple audio files. HarmonyOS computers with folder selection can add multiple folders.
 2. DLNA casting needs a compatible receiver, such as a TV, speaker, or player that accepts DLNA audio. Available receivers appear in the HarmonyOS casting picker.
-3. Starting with HarmonyOS version 1.7.34, Free users can download music, audiobooks, and podcasts, save cached tracks as downloads, edit metadata, manage radio stations, and organize folders.
+3. Music, audiobook, and podcast downloads, saving cached tracks as downloads, metadata editing, radio management, and folder management became free in HarmonyOS 1.7.34 and Flutter 0.6.17 for Android, Windows, macOS, and Linux.
 4. USB exclusive output needs a HarmonyOS device with USB audio output and a compatible USB DAC. Available sample rates and formats depend on the DAC.
 5. Huawei Cloud Drive uploads are available in the HarmonyOS edition after you authorize access with your HUAWEI ID.
 6. For QR transfer, the receiver shows a configuration QR code and the sender signs in to SonaWave and scans it. Supported builds on HarmonyOS, Android, and desktop can take part.
