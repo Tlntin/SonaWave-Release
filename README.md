@@ -12,7 +12,7 @@ Android (phone / tablet / TV / car) · Windows · macOS · Linux · HarmonyOS ·
 
 English | [简体中文](README.zh-CN.md)
 
-[Website](https://music.http5.cn/?lang=en) · [Docs](https://music.http5.cn/docs/quickly_start.html) · [Changelog](https://music.http5.cn/changelog.html?lang=en) · [Membership](#membership-payments-and-device-limits)
+[Website](https://music.http5.cn/?lang=en) · [Docs](https://music.http5.cn/docs/quickly_start.html) · [Changelog](https://music.http5.cn/changelog.html?lang=en) · [Free vs. VIP](#free-and-vip-features-in-the-upcoming-harmonyos-update) · [Membership](#membership-payments-and-device-limits)
 
 </div>
 
@@ -164,8 +164,65 @@ Already invited? Use the Google account you registered with to open the [Google 
 
 The features below are planned for an upcoming HarmonyOS update. Check the in-app membership center for features available in the current release and on Android, Windows, macOS, and Linux.
 
-- **Free** · Stream your library, play local music, and follow synced lyrics. On supported sources, download tracks, audiobooks, and podcast episodes individually or in batches, or save cached items as downloads. Local Cache First uses downloaded files when available. Song metadata editing, radio management, and folder tools are also free.
-- **VIP** · Use multiple servers and addresses, play while caching, pre-cache tracks, and share cached audio across servers. VIP also includes metadata sync, smart recommendations, listening stats, duplicate checking, cross-server playlist and favorites import, text playlist import, backup and restore, Huawei Cloud Drive uploads, EQ, USB exclusive output, gapless playback, themes, accent colors, and custom default covers.
+| Feature | Free | VIP |
+| --- | --- | --- |
+| **Playback and sources** |  |  |
+| Browse and stream your library | Included | Included |
+| Scan and play local audio | Included | Included |
+| Synced lyrics and external lyric files | Included | Included |
+| DLNA casting (compatible receiver required) *1 | Included | Included |
+| Music server connections | 1 server | Multiple servers, with switching |
+| Connection addresses per server | 1 address | Multiple addresses, with auto-switching |
+| Manage multiple libraries or folders on one server | Included | Included |
+| **Downloads and caching** |  |  |
+| Music downloads | Individual or batch | Included |
+| Audiobook downloads | Individual or batch | Included |
+| Podcast downloads | Individual or batch | Included |
+| Offline playback and downloaded files first | Included | Included |
+| Save cached tracks as downloads | Included | Included |
+| Playback from Feiniu Music, UGREEN Music, SMB, Huawei Cloud Drive, and Baidu Netdisk | Caches the current track automatically | Same as Free |
+| WebDAV playback | Caches with Local Cache First. Streams directly in Online Only. | Same as Free, plus a separate cache-while-playing setting |
+| Direct-streaming sources such as Navidrome, Subsonic, Emby, and Jellyfin | Direct streaming | Optional caching during playback |
+| Pre-cache upcoming tracks | / | Included |
+| Reuse cached audio across servers | / | Included |
+| **Library, playlists, and discovery** |  |  |
+| Edit track information, artwork, and lyrics | Included | Included |
+| Radio management | Full access | Same as Free |
+| Folder management | Full access | Same as Free |
+| M3U playlist import and export | Included | Included |
+| Text playlist import | / | Included |
+| Import playlists and favorites across servers | / | Included |
+| Scan local and file-based libraries | Included | Included |
+| Full server library metadata sync | / | Included |
+| Automatically cache and reuse track metadata when browsing online | Included | Included |
+| Smart recommendations | Includes Recommended for you | Also includes recommendations by era, genre, and related favorites |
+| Listening statistics | / | Included |
+| Find duplicate tracks | / | Included |
+| **Audio, appearance, and backup** |  |  |
+| Equalizer | / | Included |
+| USB exclusive output *2 | / | Depends on the device |
+| Gapless playback | / | Experimental |
+| Themes | / | Included |
+| Custom accent colors | / | Included |
+| Custom default cover | / | Included |
+| Automatic backup and restore for playlists, stations, and favorites | / | Included |
+| Upload files to Huawei Cloud Drive (HarmonyOS only) *3 | / | Included |
+| **Configuration and cross-device playback** |  |  |
+| Import and export configuration files | Included | Included |
+| Restore servers and app settings by QR code *4 | Included | Included |
+| Manually sync settings between devices *5 | HarmonyOS devices on the same HUAWEI ID | Same as Free |
+| Continue playback on another device *6 | Enable cross-device data sync on both HarmonyOS devices | Same as Free |
+
+Downloads, track editing, and file operations depend on the source.
+
+**Device and platform requirements**
+
+1. DLNA casting needs a compatible receiver, such as a TV, speaker, or player that accepts DLNA audio. Available receivers appear in the HarmonyOS casting picker.
+2. USB exclusive output needs a HarmonyOS device with USB audio output and a compatible USB DAC. Available sample rates and formats depend on the DAC.
+3. Huawei Cloud Drive uploads are available in the HarmonyOS edition after you authorize access with your HUAWEI ID.
+4. For QR transfer, the receiver shows a configuration QR code and the sender signs in to SonaWave and scans it. Supported builds on HarmonyOS, Android, and desktop can take part.
+5. Manual settings sync requires two HarmonyOS devices using the same HUAWEI ID. Enable cross-device data sync and open its settings page on both devices.
+6. Playback can continue between phones, tablets, and computers that support HarmonyOS app continuation. Enable cross-device data sync on both devices and use the destinations listed by the system.
 
 ### Membership payments and device limits
 
