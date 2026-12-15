@@ -12,7 +12,7 @@ Android（手机 / 平板 / 电视 / 车机）· Windows · macOS · Linux · Ha
 
 [English](README.md) | 简体中文
 
-[官网](https://music.http5.cn/) · [使用文档](https://music.http5.cn/docs/quickly_start.html) · [更新日志](https://music.http5.cn/changelog.html) · [免费与会员对比](#鸿蒙版后续更新的免费版与会员权益) · [会员购买](#会员购买与设备限制)
+[Google Play](https://play.google.com/store/apps/details?id=com.tlntin.sonawave) · [官网](https://music.http5.cn/) · [使用文档](https://music.http5.cn/docs/quickly_start.html) · [更新日志](https://music.http5.cn/changelog.html) · [免费与会员对比](#鸿蒙版后续更新的免费版与会员权益) · [会员购买](#会员购买与设备限制)
 
 </div>
 
@@ -124,12 +124,11 @@ Android（手机 / 平板 / 电视 / 车机）· Windows · macOS · Linux · Ha
 | 国内（GitCode） | <https://gitcode.com/Tlntin/SonaWave-Release/releases> |
 | GitHub | <https://github.com/Tlntin/SonaWave-Release/releases/latest> |
 | 鸿蒙（华为应用市场） | <https://appgallery.huawei.com/app/detail?id=com.tlntin.sonawave> |
-| Google Play 封闭测试：加入测试 | <https://play.google.com/apps/testing/com.tlntin.sonawave> |
-| Google Play 封闭测试：下载 / 更新 | <https://play.google.com/store/apps/details?id=com.tlntin.sonawave> |
+| Google Play (Android 手机和平板) | <https://play.google.com/store/apps/details?id=com.tlntin.sonawave> |
 
 两个仓库的安装包完全一样，选速度快的就行。
 
-Google Play 封闭测试仅向已获邀的 Google 账号开放；请先打开「加入测试」链接完成加入，再下载或更新。尚未获邀，请先查看下方测试招募说明。
+Google Play 版和 GitHub、GitCode 提供的 APK 签名不同，日常更新请沿用原渠道。如需切换，请先备份配置和本地数据，再卸载原版本并安装新版本。
 
 ### 接收更新通知
 
@@ -150,15 +149,9 @@ Google Play 封闭测试仅向已获邀的 Google 账号开放；请先打开「
 
 直通默认关闭，实际支持取决于设备、驱动与编码；Windows DoP 建议使用完整版，Android HDMI 暂不支持 DSD 直通。无缝播放与 USB 独占保留既有实验性及格式限制，DST 压缩 DSD 使用 PCM。
 
-### Google Play 测试招募
+### 首发封闭测试会员赠送说明
 
-邀请你加入听澜盒 Google Play 版测试！**最多招募 20 人，先到先得。**
-
-**领取条件：须实际加入 Google Play 封闭式测试，并持续保留测试资格，中途不退出，直到应用在 Google Play 正式上架。仅填写问卷或报名不具备领取资格。** 符合上述条件的用户将在正式上架后获赠一份 **Google Play 版会员（价值 10 美元）**，并可通过邮箱额外登录 **5 台其他系统设备**。
-
-[填写问卷，申请加入测试](https://wj.qq.com/s2/28222572/meeq/)
-
-已获邀的用户请使用报名时填写的 Google 账号，打开[Google Play 封闭式测试地址](https://play.google.com/apps/testing/com.tlntin.sonawave)，点击加入测试，再[前往 Google Play 下载测试版](https://play.google.com/store/apps/details?id=com.tlntin.sonawave)。加入后请保持测试资格，直到正式上架。
+感谢参与首发封闭测试的朋友！实际加入测试并一直保留测试资格至正式上架的用户，将获赠一份 Google Play 版永久会员（价值 10 美元）。仅报名或填写问卷不符合条件。在会员中心绑定邮箱后，可用该邮箱额外登录其他系统的设备，合计 5 台。
 
 ### 鸿蒙版后续更新的免费版与会员权益
 
@@ -236,7 +229,7 @@ Google Play 封闭测试仅向已获邀的 Google 账号开放；请先打开「
 |---|---|
 | 华为应用市场的鸿蒙版 | 华为支付（应用内购买） |
 | 站外下载的 Android 版、Windows、macOS 和 Linux | 支付宝（Alipay） |
-| Google Play 版（目前为封闭测试） | 正式上线后通过 Google Play 应用内购买 |
+| Google Play 版 | 通过 Google Play 一次性购买永久会员 |
 
 在站外版购买后，用同一个听澜盒邮箱账号登录其他设备即可使用会员权益。鸿蒙版和 Google Play 版可在会员中心绑定邮箱，再到其他平台登录。
 
@@ -404,7 +397,7 @@ Android 使用 mpv、FFmpeg 等音频开源组件。`android-audio-components-so
 | 车机投屏（Android Auto） | — | — | 🚧 浏览 / 点歌 / 语音点歌，未在真车验证 | — | — | — |
 | 登录 | ✅ 华为帐号 | ✅ 邮箱 / 扫码 | ✅ 邮箱 / 扫码 | ✅ 邮箱 / 扫码 | ✅ 邮箱 / 扫码 | ✅ 邮箱 / 扫码 |
 | 扫码同步配置：只同步服务器和设置（电台、自定义排序等不在内，电台请用「导出 / 导入配置」迁移） | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| 会员购买 | 华为支付 | 支付宝（站外版）／Google Play（正式上线后） | 支付宝（站外版） | 支付宝 | 支付宝 | 支付宝 |
+| 会员购买 | 华为支付 | 支付宝（站外版）／Google Play 应用内购买 | 支付宝（站外版） | 支付宝 | 支付宝 | 支付宝 |
 | 主题、强调色、深色模式、简繁英三语 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | 导出 / 导入配置 | ✅ | ✅ | 🚧 要设备带文件管理器 | ✅ | ✅ | ✅ |
 

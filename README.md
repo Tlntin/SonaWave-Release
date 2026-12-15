@@ -12,7 +12,7 @@ Android (phone / tablet / TV / car) · Windows · macOS · Linux · HarmonyOS ·
 
 English | [简体中文](README.zh-CN.md)
 
-[Website](https://music.http5.cn/?lang=en) · [Docs](https://music.http5.cn/docs/quickly_start.html) · [Changelog](https://music.http5.cn/changelog.html?lang=en) · [Free vs. VIP](#free-and-vip-features-in-the-upcoming-harmonyos-update) · [Membership](#membership-payments-and-device-limits)
+[Google Play](https://play.google.com/store/apps/details?id=com.tlntin.sonawave) · [Website](https://music.http5.cn/?lang=en) · [Docs](https://music.http5.cn/docs/quickly_start.html) · [Changelog](https://music.http5.cn/changelog.html?lang=en) · [Free vs. VIP](#free-and-vip-features-in-the-upcoming-harmonyos-update) · [Membership](#membership-payments-and-device-limits)
 
 </div>
 
@@ -124,12 +124,11 @@ On HarmonyOS, switch the landscape player between Large artwork, Tablet style, a
 | GitHub | <https://github.com/Tlntin/SonaWave-Release/releases/latest> |
 | GitCode (faster in mainland China) | <https://gitcode.com/Tlntin/SonaWave-Release/releases> |
 | HarmonyOS (Huawei AppGallery) | <https://appgallery.huawei.com/app/detail?id=com.tlntin.sonawave> |
-| Google Play closed test: opt in | <https://play.google.com/apps/testing/com.tlntin.sonawave> |
-| Google Play closed test: download / update | <https://play.google.com/store/apps/details?id=com.tlntin.sonawave> |
+| Google Play (Android phones and tablets) | <https://play.google.com/store/apps/details?id=com.tlntin.sonawave> |
 
 Both repositories host identical files.
 
-The Google Play closed test is available to invited Google accounts. Opt in using the test link before downloading or updating. If you have not been invited, see the tester recruitment section below first.
+The Google Play edition and the APK from GitHub or GitCode have different signatures. To switch editions, back up your settings and local files before uninstalling the current edition. For routine updates, use the same channel.
 
 ### Receive update notifications
 
@@ -150,15 +149,9 @@ In the app, open **Me → Settings → About → Receive update notifications** 
 
 Passthrough is off by default and depends on the device, driver and codec. Use the full Windows build for DoP; Android HDMI does not currently pass through DSD. Gapless playback and USB output retain their existing experimental and format limits; compressed DST uses PCM.
 
-### Join the Google Play test
+### Membership for launch testers
 
-Help test SonaWave on Google Play! **Up to 20 testers, first come, first served.**
-
-**To qualify, you must actually join the Google Play closed test and remain opted in without leaving until the app officially launches on Google Play. Completing the questionnaire or applying alone does not qualify.** Eligible testers will receive a **Google Play edition membership (US$10 value)** after launch, with email sign-in on **5 additional devices across other systems**.
-
-[Complete the questionnaire to apply](https://wj.qq.com/s2/28222572/meeq/)
-
-Already invited? Use the Google account you registered with to open the [Google Play closed-test page](https://play.google.com/apps/testing/com.tlntin.sonawave), opt in, then [download the test version on Google Play](https://play.google.com/store/apps/details?id=com.tlntin.sonawave). Remain opted in until the official launch.
+Thank you to everyone who joined the closed test. Testers who joined and stayed enrolled through launch will receive a lifetime Google Play membership (US$10 value). Applying or completing the survey alone did not qualify. Link an email in the membership center to sign in on up to 5 additional devices across other systems.
 
 ### Free and VIP features in the upcoming HarmonyOS update
 
@@ -236,7 +229,7 @@ Open the membership center in the app to purchase a membership. The payment meth
 |---|---|
 | HarmonyOS from Huawei AppGallery | Huawei in-app purchases |
 | Direct-download Android, Windows, macOS and Linux | Alipay |
-| Google Play edition (currently in closed testing) | Google Play Billing at public launch |
+| Google Play edition | One-time purchase through Google Play Billing |
 
 With a direct-download purchase, sign in to SonaWave on your other devices with the same email address. For a HarmonyOS or Google Play purchase, link an email address in the membership center, then sign in with that address on your other devices.
 
@@ -404,7 +397,7 @@ The application and independent USB engine remain proprietary. The archive exclu
 | Android Auto | — | — | 🚧 browse, pick songs, voice search; not yet tested in a real car | — | — | — |
 | Sign-in | ✅ Huawei ID | ✅ email / QR | ✅ email / QR | ✅ email / QR | ✅ email / QR | ✅ email / QR |
 | QR sync of settings: servers and settings only (radio stations, custom sort orders etc. aren't included; move radio stations with Export / Import profile) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Membership payments | Huawei in-app purchases | Alipay (direct download) / Google Play Billing (at public launch) | Alipay (direct download) | Alipay | Alipay | Alipay |
+| Membership payments | Huawei in-app purchases | Alipay (direct download) / Google Play Billing | Alipay (direct download) | Alipay | Alipay | Alipay |
 | Themes, accent colors, dark mode, 3 languages | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Export / import settings | ✅ | ✅ | 🚧 needs a file manager on the device | ✅ | ✅ | ✅ |
 
