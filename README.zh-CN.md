@@ -16,7 +16,17 @@ Android（手机 / 平板 / 电视 / 车机）· Windows · macOS · Linux · Ha
 
 </div>
 
-> 本仓库用于发布安装包和收集反馈。应用主体保持闭源，所用开源组件分别遵循其各自许可证。
+> 本仓库用于发布安装包、收集反馈和维护[社区翻译](translations/)。应用主体保持闭源，所用开源组件分别遵循其各自许可证。
+
+## 贡献翻译与纠错
+
+**只改一句也欢迎。** 直接[提交翻译反馈](https://github.com/Tlntin/SonaWave-Release/issues/new?template=3-translation.yml)，写明语言、平台、英语原文或词条键名，以及建议译文即可。无需写代码或准备 JSON。
+
+1. 打开[翻译中心](https://music.http5.cn/translate/?lang=zh-CN)，选择目标语言。Android 和 Windows 请选择 **Flutter**，默认包含两端通用词条。
+2. 搜索原文，或点 **待校对**。对照英语原文修改译文，保留 `{name}`、`%d` 等占位符，然后点 **确认译文**。已有译文准确时可直接确认。
+3. 选择 **导出 JSON → 仅我的修改**，将文件附在[翻译反馈](https://github.com/Tlntin/SonaWave-Release/issues/new?template=3-translation.yml)里。若无法直接上传 JSON，可先压缩为 ZIP。编辑器只在本地保存进度，不会自动提交。
+
+换设备继续时，选择全部平台和 **全部修改（含导入）**，保留 **导出审核状态** 勾选。到新设备选择相同的目标语言，点 **导入** 即可继续。离线编辑和提交 PR 的方法见[翻译文件与贡献指南](translations/)。
 
 ## 截图
 

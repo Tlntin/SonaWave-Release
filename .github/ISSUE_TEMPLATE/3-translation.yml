@@ -1,0 +1,23 @@
+name: 翻译校对 / Translation
+description: Contribute a language file or suggest a wording change.
+title: "[Translation] "
+body:
+  - type: input
+    id: locale
+    attributes:
+      label: 语言 / Language
+      placeholder: "Español (es)"
+    validations:
+      required: true
+  - type: textarea
+    id: changes
+    attributes:
+      label: 修改内容 / Proposed changes
+      description: Attach your export from the Translation Center or paste the affected key, English text and suggested translation. If JSON uploads are unavailable, zip the file first.
+    validations:
+      required: true
+  - type: input
+    id: credit
+    attributes:
+      label: 署名（可选） / Preferred credit (optional)
+      description: Leave blank if you prefer no credit. Please keep personal information private.

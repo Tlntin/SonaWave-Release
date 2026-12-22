@@ -1,0 +1,21 @@
+{
+  "es": {
+    "Play": "Reproducir",
+    "Playback": "Reproducción",
+    "Song": "Canción",
+    "Playlist": "Lista de reproducción",
+    "Queue": "Cola de reproducción",
+    "Shuffle": "Reproducción aleatoria",
+    "Library": "Biblioteca",
+    "Album": "Álbum",
+    "Artist": "Artista",
+    "Cover": "Portada",
+    "Lyrics": "Letra",
+    "Audiobook": "Audiolibro",
+    "Metadata": "Metadatos",
+    "Cache": "Caché",
+    "Settings": "Ajustes",
+    "Music source": "Fuente de música",
+    "Download": "Descargar"
+  }
+}
