@@ -159,7 +159,8 @@ else if (cmd === 'site' && arg && rows.length) {
     locales[locale] = data
   }
   mkdirSync(folder,{recursive:true})
-  copyFileSync(join(root,'tools/model.mjs'),join(folder,'model.mjs'))
+  // EdgeOne serves .mjs as application/octet-stream, which browsers reject for modules.
+  copyFileSync(join(root,'tools/model.mjs'),join(folder,'model.js'))
   writeFileSync(join(folder,'catalog.json'),JSON.stringify({rows:rows.filter(r=>r.en),locales,glossary:read(join(root,'glossary.json'))})+'\n')
 } else if (Object.hasOwn(languages,arg) && rows.length) {
   const base = load(arg)

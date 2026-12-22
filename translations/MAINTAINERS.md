@@ -35,7 +35,7 @@ node tools/catalog.mjs native es /path/to/staging/es --draft
 node tools/catalog.mjs native zh-cn /path/to/staging/zh-cn
 ```
 
-site 同步官网 translate/catalog.json 和 translate/model.mjs，随后在官网仓库执行 `npm run build:cloudflare`。两个部署配置都会复制 translate 目录。不要直接修改生成的快照。
+site 同步官网 translate/catalog.json 和 translate/model.js，随后在官网仓库执行 `npm run build:cloudflare`。两个部署配置都会复制 translate 目录。不要直接修改生成的快照。
 
 native 写入独立目录的 ARB 和 string.json。默认采用现有客户端文案和已审核译文，其他回退到英语。--draft 额外带入 AI 和未确认的编辑，原文已过期的条目仍回退。按客户端现有格式将 zh-cn 映射到 app_zh.arb，zh-hk 映射到 app_zh_HK.arb。将生成资源接入客户端前检查语言选择、复数、超长文本和系统语言回退。
 
