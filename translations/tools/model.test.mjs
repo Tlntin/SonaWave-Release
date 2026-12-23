@@ -1,7 +1,7 @@
 import {test} from 'node:test'
 import assert from 'node:assert/strict'
 import {readFileSync} from 'node:fs'
-import {fileName,inScope,merge,packet,problem,same} from './model.mjs'
+import {fileName,inScope,merge,packet,problem,same,sourceProblem} from './model.mjs'
 
 const rows = [
   {id:'flutter.play',en:'Play',harmonyKey:'play'},
@@ -105,6 +105,18 @@ test('Spanish keeps numeric values, example addresses and paired punctuation',()
   }
 })
 
+test('English source checks flag damaged punctuation and misplaced count tokens',()=>{
+  const check=(en,reference)=>sourceProblem({id:'harmonyos.example',en},reference)
+  assert.ok(check('Failed ({})','失败（%d）'))
+  assert.ok(check('Restoring library backup?', '正在恢复曲库备份…'))
+  assert.ok(check('This song?s folder'))
+  assert.ok(check('Automatic ? DoP / native / PCM'))
+  assert.equal(check('Which folder?', '哪个文件夹？'),'')
+  assert.equal(check('Invalid: * ? " < > |'),'')
+  assert.equal(check('Selected {} songs','共选中{}首歌曲'),'')
+  assert.equal(check('Failed (%d)','失败（%d）'),'')
+})
+
 test('repository packs match English and contain no invalid parameters',()=>{
   const read=path=>JSON.parse(readFileSync(new URL('../'+path,import.meta.url)))
   const catalog=read('en.json').filter(row=>row.en)
@@ -113,6 +125,7 @@ test('repository packs match English and contain no invalid parameters',()=>{
     assert.equal(file.entries.length,catalog.length)
     file.entries.forEach((entry,i)=>{
       const row=catalog[i]
+      if (locale==='zh-cn') assert.equal(sourceProblem(row,entry.text),'',row.id)
       assert.equal(entry.id,row.id)
       assert.equal(entry.en,row.en)
       if (!['missing','stale'].includes(entry.state)) assert.equal(problem(row,entry.text,locale),'',entry.id)

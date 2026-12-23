@@ -12818,7 +12818,7 @@
     },
     {
       "id": "flutter.backupRestoring",
-      "en": "Restoring library backup?",
+      "en": "Restoring library backup…",
       "group": "Connections & sync",
       "revision": "01d9c15370d7b7e1",
       "text": "正在還原音樂庫備份…",
@@ -12826,7 +12826,7 @@
     },
     {
       "id": "flutter.backupBackgroundWorking",
-      "en": "Processing automatic library backup?",
+      "en": "Processing automatic library backup…",
       "group": "Connections & sync",
       "revision": "b1f2e4e67e92c0bb",
       "text": "正在處理自動音樂庫備份…",
@@ -16912,7 +16912,7 @@
     },
     {
       "id": "flutter.usbDsdAuto",
-      "en": "Automatic ? DoP / native / PCM",
+      "en": "Automatic · DoP / native / PCM",
       "group": "Playback & audio",
       "revision": "713d1436d46f1553",
       "text": "自動 · DoP / 原生 / PCM",
@@ -18667,7 +18667,7 @@
     },
     {
       "id": "flutter.folderLocationUnavailable",
-      "en": "This song?s folder is unavailable on this server.",
+      "en": "This song’s folder is unavailable on this server.",
       "group": "Library & metadata",
       "revision": "745a24ac33ea6637",
       "text": "目前伺服器無法存取這首歌曲所在的資料夾。",
@@ -25655,18 +25655,16 @@
     },
     {
       "id": "harmonyos.partial_match_count",
-      "en": "Partial Match ({})",
+      "en": "Partial Match (%d)",
       "group": "General",
-      "hint": "Use %d for the match count. The English resource uses a legacy token.",
       "revision": "0e3b4b4378932f3a",
       "text": "部分匹配（%d）",
       "state": "existing"
     },
     {
       "id": "harmonyos.failed_count",
-      "en": "Failed ({})",
+      "en": "Failed (%d)",
       "group": "General",
-      "hint": "Use %d for the failure count. The English resource uses a legacy token.",
       "revision": "e6be6924e912452d",
       "text": "失敗（%d）",
       "state": "existing"

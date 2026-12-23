@@ -12818,7 +12818,7 @@
     },
     {
       "id": "flutter.backupRestoring",
-      "en": "Restoring library backup?",
+      "en": "Restoring library backup…",
       "group": "Connections & sync",
       "revision": "9ba563d4781c0204",
       "text": "Restaurando la copia de seguridad de la biblioteca…",
@@ -12826,7 +12826,7 @@
     },
     {
       "id": "flutter.backupBackgroundWorking",
-      "en": "Processing automatic library backup?",
+      "en": "Processing automatic library backup…",
       "group": "Connections & sync",
       "revision": "0488cf97d24e573c",
       "text": "Procesando la copia de seguridad automática de la biblioteca…",
@@ -16912,7 +16912,7 @@
     },
     {
       "id": "flutter.usbDsdAuto",
-      "en": "Automatic ? DoP / native / PCM",
+      "en": "Automatic · DoP / native / PCM",
       "group": "Playback & audio",
       "revision": "827c72002d763007",
       "text": "Automático · DoP / nativo / PCM",
@@ -18667,7 +18667,7 @@
     },
     {
       "id": "flutter.folderLocationUnavailable",
-      "en": "This song?s folder is unavailable on this server.",
+      "en": "This song’s folder is unavailable on this server.",
       "group": "Library & metadata",
       "revision": "65e8200e1ab5aea2",
       "text": "La carpeta de esta canción no está disponible en este servidor.",
@@ -25655,18 +25655,16 @@
     },
     {
       "id": "harmonyos.partial_match_count",
-      "en": "Partial Match ({})",
+      "en": "Partial Match (%d)",
       "group": "General",
-      "hint": "Use %d for the match count. The English resource uses a legacy token.",
       "revision": "89df8ffa6b7b176e",
       "text": "Coincidencia parcial (%d)",
       "state": "ai"
     },
     {
       "id": "harmonyos.failed_count",
-      "en": "Failed ({})",
+      "en": "Failed (%d)",
       "group": "General",
-      "hint": "Use %d for the failure count. The English resource uses a legacy token.",
       "revision": "72f23dca4408af15",
       "text": "Falló (%d)",
       "state": "ai"

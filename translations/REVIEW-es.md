@@ -1,6 +1,6 @@
 # Spanish draft review
 
-The initial Spanish pack contains 5,920 editable strings. The review changed 1,465 distinct translations. All remain **AI drafts**. No community approvals were assigned. The source for each entry is English. Chinese client strings and the application context helped distinguish ambiguous actions.
+The initial Spanish pack contains 5,920 editable strings. The review changed 1,465 distinct translations. The initial pack marked every entry as an AI draft. [Ezequiel later contributed 1,038 edits](https://github.com/Tlntin/SonaWave-Release/issues/15#issuecomment-7974297931). His export marked those entries as edited. The source for each entry is English. Chinese client strings and the application context helped distinguish ambiguous actions.
 
 ## Method
 

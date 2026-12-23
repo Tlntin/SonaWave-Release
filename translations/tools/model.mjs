@@ -62,15 +62,30 @@ function signature(text,compactPlural) {
   return JSON.stringify(tree)
 }
 
+// Distinguish a broken apostrophe, separator or ellipsis from an actual
+// question. The character list in filename validation includes a literal '?'.
+export function sourceProblem(row,reference='') {
+  const en = row.en.replace('* ? "', '')
+  if (/\w\?\w|\s\?\s|\uFFFD/.test(en) ||
+      (en.endsWith('?') && /(?:…|\.{3})$/.test(reference))) {
+    return 'Check unexpected punctuation in English.'
+  }
+  // HarmonyOS also uses manually substituted {} slots. Compare them with
+  // the base client resource rather than banning those slots outright.
+  if (row.id.startsWith('harmonyos.') && reference &&
+      row.en.split('{}').length !== reference.split('{}').length) {
+    return 'Check anonymous placeholders against the base resource.'
+  }
+  return ''
+}
+
 export function problem(row,text,locale='es') {
   if (typeof text !== 'string' || !text.trim()) return 'Enter a translation.'
   if (text.length > 5000 || /[\u0000-\u0008\u000b-\u001f]/.test(text)) return 'Invalid text or length.'
   try {
     const zh = locale==='zh-cn' || locale==='zh-hk'
-    const source = ['harmonyos.partial_match_count','harmonyos.failed_count'].includes(row.id)
-      ? row.en.replace('{}','%d') : row.en
     const compact = zh && row.en.includes(', plural,')
-    if (signature(source,compact) !== signature(text,compact)) return 'Check placeholders, % signs and plural branches.'
+    if (signature(row.en,compact) !== signature(text,compact)) return 'Check placeholders, % signs and plural branches.'
   } catch { return 'Check braces and plural syntax.' }
   if (row.en.trimEnd().split('\n').length !== text.trimEnd().split('\n').length) return 'Keep the original line breaks.'
   return ''

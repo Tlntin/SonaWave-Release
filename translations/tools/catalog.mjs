@@ -2,7 +2,7 @@ import {readFileSync, writeFileSync, mkdirSync, copyFileSync, existsSync} from '
 import {resolve, join} from 'node:path'
 import {fileURLToPath} from 'node:url'
 import {createHash} from 'node:crypto'
-import {languages, merge, packet, problem} from './model.mjs'
+import {languages, merge, packet, problem, sourceProblem} from './model.mjs'
 
 const root = fileURLToPath(new URL('../',import.meta.url))
 const read = path => JSON.parse(readFileSync(path,'utf8').replace(/^\uFEFF/,''))
@@ -55,8 +55,6 @@ const modules = {
   'Appearance & settings': /theme|color|style|accent|setting|font|layout|language|widget|wallpaper|icon/i
 }
 const hints = {
-  partial_match_count:'Use %d for the match count. The English resource uses a legacy token.',
-  failed_count:'Use %d for the failure count. The English resource uses a legacy token.',
   next:'Continue to the next step', nextTrack:'Skip to the next song',
   selectNone:'Deselect all items', clearHistory:'Erase history', clearCache:'Clear cached files',
   debugLogClear:'Clear diagnostic logs', devicesUnbind:'Unlink a device', shelfRemoveSelected:'Remove from the bookshelf',
@@ -81,6 +79,8 @@ function extract(flutter,harmony) {
   const arb = read(join(flutter,'lib/l10n/app_en.arb'))
   const strings = read(join(harmony,'entry/src/main/resources/en_US/element/string.json')).string
   const h = new Map(strings.map(s=>[s.name,s.value]))
+  const zh = read(join(flutter,'lib/l10n/app_zh.arb'))
+  const base = new Map(read(join(harmony,'entry/src/main/resources/base/element/string.json')).string.map(s=>[s.name,s.value]))
   const pairs = read(join(root,'common.json'))
   if (h.size !== strings.length || new Set(Object.values(pairs)).size !== Object.keys(pairs).length)
     throw Error('Duplicate HarmonyOS key or mapping')
@@ -94,6 +94,8 @@ function extract(flutter,harmony) {
     if (typeof en !== 'string') throw Error('Invalid resource: '+key)
     const id = platform+'.'+key
     const group = Object.keys(modules).find(m=>modules[m].test(key)) ?? 'General'
+    const issue = sourceProblem({id,en},platform==='flutter' ? zh[key] : base.get(key))
+    if (issue) throw Error(id+' '+issue)
     next.push({id,en,group,harmonyKey,hint:hints[key]})
   }
   for (const [key,en] of Object.entries(arb)) if (!key.startsWith('@')) add('flutter',key,en,pairs[key])

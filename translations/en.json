@@ -8070,12 +8070,12 @@
   },
   {
     "id": "flutter.backupRestoring",
-    "en": "Restoring library backup?",
+    "en": "Restoring library backup…",
     "group": "Connections & sync"
   },
   {
     "id": "flutter.backupBackgroundWorking",
-    "en": "Processing automatic library backup?",
+    "en": "Processing automatic library backup…",
     "group": "Connections & sync"
   },
   {
@@ -10655,7 +10655,7 @@
   },
   {
     "id": "flutter.usbDsdAuto",
-    "en": "Automatic ? DoP / native / PCM",
+    "en": "Automatic · DoP / native / PCM",
     "group": "Playback & audio"
   },
   {
@@ -11753,7 +11753,7 @@
   },
   {
     "id": "flutter.folderLocationUnavailable",
-    "en": "This song?s folder is unavailable on this server.",
+    "en": "This song’s folder is unavailable on this server.",
     "group": "Library & metadata"
   },
   {
@@ -16139,15 +16139,13 @@
   },
   {
     "id": "harmonyos.partial_match_count",
-    "en": "Partial Match ({})",
-    "group": "General",
-    "hint": "Use %d for the match count. The English resource uses a legacy token."
+    "en": "Partial Match (%d)",
+    "group": "General"
   },
   {
     "id": "harmonyos.failed_count",
-    "en": "Failed ({})",
-    "group": "General",
-    "hint": "Use %d for the failure count. The English resource uses a legacy token."
+    "en": "Failed (%d)",
+    "group": "General"
   },
   {
     "id": "harmonyos.view_all",

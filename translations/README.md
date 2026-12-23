@@ -2,7 +2,11 @@
 
 [Open the Translation Center](https://music.http5.cn/translate/) · [Suggest a correction](https://github.com/Tlntin/SonaWave-Release/issues/new?template=3-translation.yml) · [Maintainer guide](MAINTAINERS.md)
 
-English is the source language. Help with one button, one screen or a whole language. The [Spanish draft](REVIEW-es.md) uses neutral Spanish and still needs native-speaker review.
+English is the source language. Help with one button, one screen or a whole language. The [initial Spanish draft](REVIEW-es.md) has received a native-speaker review. Further suggestions from using the app are welcome.
+
+## Contributors
+
+- [Ezequiel (@ezearis)](https://github.com/ezearis) reviewed neutral Spanish across Flutter and HarmonyOS and contributed [1,038 corrections](https://github.com/Tlntin/SonaWave-Release/issues/15#issuecomment-7974297931).
 
 ## Interface language
 

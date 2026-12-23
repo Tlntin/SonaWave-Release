@@ -12,7 +12,7 @@ node tools/catalog.mjs seed-zh /path/to/sona_wave_flutter /path/to/SonaWave
 - `en.json` 包含 Flutter 英文 ARB、鸿蒙 entry 英文 string.json 的原始键、模块、场景和共用映射。客户端里的硬编码文案暂不在内。
 - `common.json` 明确列出已确认共用的键对。新增键默认各自独立。保持相同键名和含义才能共用。跨端原文不再一致时，先人工拆分映射，再执行提取。
 - 英文变化时保留原译文并标为 stale。删除的键会在控制台提示，请查看 Git 差异。seed-zh 只填入现有客户端翻译，保留社区编辑、已审核及待复核内容。
-- 鸿蒙 song_unit 原文为空，原样回写，网页不展示。partial_match_count 和 failed_count 的英语资源使用旧式空花括号，调用点传入数字，译文按 %d 校验。中文复数允许省略英语的单复数分支。
+- 鸿蒙 song_unit 原文为空，原样回写，网页不展示。传入数字的计数词条使用 %d，按原文校验。中文复数允许省略英语的单复数分支。
 
 ## 2. 接收贡献
 
