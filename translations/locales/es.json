@@ -9920,8 +9920,8 @@
       "en": "Found {count} audio files",
       "group": "Library & metadata",
       "revision": "9354d4eaf385fa00",
-      "text": "Se encontraron {count} archivos de audio",
-      "state": "ai"
+      "text": "Archivos de audio encontrados: {count}",
+      "state": "edited"
     },
     {
       "id": "flutter.obScanFoundDesc",
@@ -36392,8 +36392,8 @@
       "en": "Found %d audio files",
       "group": "Library & metadata",
       "revision": "0fe5951fc72c5a0b",
-      "text": "Se encontraron %d archivos de audio",
-      "state": "ai"
+      "text": "Archivos de audio encontrados: %d",
+      "state": "edited"
     },
     {
       "id": "harmonyos.ob_scan_found_desc",
