@@ -4930,7 +4930,7 @@
       "en": "Finish the current song before stopping",
       "group": "Playback & audio",
       "revision": "951e0499f0a45106",
-      "text": "Terminar la canción actual antes de detener",
+      "text": "Terminar la canción actual antes de detener la reproducción",
       "state": "edited"
     },
     {
@@ -5427,15 +5427,15 @@
       "en": "Syncing… {n} songs",
       "group": "Connections & sync",
       "revision": "fc5e9a20a327aa17",
-      "text": "Sincronizando… {n} canciones",
-      "state": "ai"
+      "text": "Sincronizando… Canciones: {n}",
+      "state": "edited"
     },
     {
       "id": "flutter.syncDone",
       "en": "Synced {n} songs",
       "group": "Connections & sync",
       "revision": "206f79746dfeef10",
-      "text": "Se sincronizaron {n} canciones",
+      "text": "Canciones sincronizadas: {n}",
       "state": "edited"
     },
     {
@@ -5499,8 +5499,8 @@
       "en": "{n} songs · {time}",
       "group": "Library & metadata",
       "revision": "6a82f0699aa8b377",
-      "text": "{n} canciones · {time}",
-      "state": "ai"
+      "text": "Canciones: {n} · {time}",
+      "state": "edited"
     },
     {
       "id": "flutter.statsTotalPlays",
@@ -10493,8 +10493,8 @@
       "en": "{n} songs",
       "group": "Playlists & queue",
       "revision": "55094239ede4eb38",
-      "text": "{n} canciones",
-      "state": "ai"
+      "text": "Canciones: {n}",
+      "state": "edited"
     },
     {
       "id": "flutter.queueClear",
