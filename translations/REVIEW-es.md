@@ -2,6 +2,8 @@
 
 The initial Spanish pack contains 5,920 editable strings. The review changed 1,465 distinct translations. The initial pack marked every entry as an AI draft. [Ezequiel later contributed 1,038 edits](https://github.com/Tlntin/SonaWave-Release/issues/15#issuecomment-7974297931). His export marked those entries as edited. The source for each entry is English. Chinese client strings and the application context helped distinguish ambiguous actions.
 
+In a [second review](https://github.com/Tlntin/SonaWave-Release/issues/15#issuecomment-7990023523), Ezequiel compared the apps side by side and changed 856 entries. These include 164 Flutter entries and 692 HarmonyOS entries. Sixteen of the Flutter entries also supply HarmonyOS resources. The two reviews overlap on 218 entries.
+
 ## Method
 
 Each pass examined a particular translation risk. Checks included automated scans, local language tools, comparison of related keys and contextual review of flagged phrases. A pass did not mean a line-by-line native-speaker reading of the whole catalog. Editor, build and resource generation tests were separate.
