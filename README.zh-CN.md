@@ -17,7 +17,8 @@
 | 平台 | 下载渠道 |
 | --- | --- |
 | 安卓手机、平板 | [Google Play](https://play.google.com/store/apps/details?id=com.tlntin.sonawave) 或 [APK 安装包](https://gitcode.com/Tlntin/SonaWave-Release/releases) |
-| 鸿蒙 | [华为应用市场](https://appgallery.huawei.com/app/detail?id=com.tlntin.sonawave) |
+| 鸿蒙 · 正式版 | [华为应用市场](https://appgallery.huawei.com/app/detail?id=com.tlntin.sonawave) |
+| 鸿蒙 · 邀请测试 | 在听澜盒内选择 **我的 → 设置 → 关于 → 加入邀请测试**，体验最新测试版。 |
 | Windows、macOS、Linux、安卓电视及车机 | [GitCode](https://gitcode.com/Tlntin/SonaWave-Release/releases) · [GitHub](https://github.com/Tlntin/SonaWave-Release/releases/latest) |
 
 Google Play 版和站外 APK 签名不同，安卓更新请沿用原下载渠道。[查看安装包选择与校验方法](docs/guide.zh-CN.md#下载安装)

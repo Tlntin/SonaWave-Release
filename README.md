@@ -17,7 +17,8 @@ English · [简体中文](README.zh-CN.md)
 | Platform | Get SonaWave |
 | --- | --- |
 | Android phones and tablets | [Google Play](https://play.google.com/store/apps/details?id=com.tlntin.sonawave) or [APK](https://github.com/Tlntin/SonaWave-Release/releases/latest) |
-| HarmonyOS | [Huawei AppGallery](https://appgallery.huawei.com/app/detail?id=com.tlntin.sonawave) |
+| HarmonyOS stable | [Huawei AppGallery](https://appgallery.huawei.com/app/detail?id=com.tlntin.sonawave) |
+| HarmonyOS beta | In SonaWave, go to **My → Settings → About → Join the beta test** to try the latest beta. |
 | Windows, macOS, Linux, Android TV and car displays | [GitHub](https://github.com/Tlntin/SonaWave-Release/releases/latest) · [GitCode](https://gitcode.com/Tlntin/SonaWave-Release/releases) |
 
 Use the same channel for Android updates. Google Play and direct downloads use different signatures. [Choose a package and verify your download](docs/guide.md#installation).

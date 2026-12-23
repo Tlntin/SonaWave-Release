@@ -15,6 +15,8 @@
 
 Both repositories host identical files.
 
+**Try the latest HarmonyOS beta.** In SonaWave, go to **My → Settings → About → Join the beta test**. If you already joined, update SonaWave in AppTest.
+
 The Google Play edition and the APK from GitHub or GitCode have different signatures. To switch editions, back up your settings and local files before uninstalling the current edition. For routine updates, use the same channel.
 
 ### Which file do I need?
