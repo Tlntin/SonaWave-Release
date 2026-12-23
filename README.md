@@ -6,7 +6,7 @@ Play music and audiobooks from your own server, cloud drive or local library.
 
 English · [简体中文](README.zh-CN.md)
 
-[Download](#download) · [Website](https://music.http5.cn/?lang=en) · [User guide](docs/guide.md) · [Changelog](https://music.http5.cn/changelog.html?lang=en) · [Translation Center](https://music.http5.cn/translate/?lang=en)
+[Download](#download) · [Website](https://music.http5.cn/?lang=en) · [User guide](docs/guide.md) · [Changelog](https://github.com/Tlntin/SonaWave-Release/releases) · [Translation Center](https://music.http5.cn/translate/?lang=en)
 
 <a href="screenshots/README.md"><img src="screenshots/en/pc-player.jpg" width="600" alt="SonaWave desktop player with album artwork and synced lyrics. Open the screenshot gallery."></a>
 

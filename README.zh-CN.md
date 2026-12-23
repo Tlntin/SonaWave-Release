@@ -6,7 +6,7 @@
 
 [English](README.md) · 简体中文
 
-[下载](#下载) · [官网](https://music.http5.cn/) · [使用指南](docs/guide.zh-CN.md) · [更新日志](https://music.http5.cn/changelog.html) · [翻译中心](https://music.http5.cn/translate/?lang=zh-CN)
+[下载](#下载) · [官网](https://music.http5.cn/) · [使用指南](docs/guide.zh-CN.md) · [更新日志](https://github.com/Tlntin/SonaWave-Release/releases) · [翻译中心](https://music.http5.cn/translate/?lang=zh-CN)
 
 <a href="screenshots/README.zh-CN.md"><img src="screenshots/zh/pc-player.jpg" width="600" alt="听澜盒桌面播放器的专辑封面与同步歌词，点击查看各端截图"></a>
 
