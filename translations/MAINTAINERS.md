@@ -5,13 +5,13 @@
 ## 1. 更新英文基准
 
 ```sh
-node tools/catalog.mjs extract /path/to/sona_wave_flutter /path/to/SonaWave
-node tools/catalog.mjs seed-zh /path/to/sona_wave_flutter /path/to/SonaWave
+node tools/catalog.mjs sync /path/to/sona_wave_flutter /path/to/SonaWave /path/to/sonawave-website
 ```
 
-- `en.json` 包含 Flutter 英文 ARB、鸿蒙 entry 英文 string.json 的原始键、模块、场景和共用映射。客户端里的硬编码文案暂不在内。
+- 每次更新应用或安装器文案后，运行上面的命令。`sync` 依次运行 `extract`、`seed-clients` 和 `site`。省略官网路径时只更新本仓库。检查两边的 Git 差异后再发布。
+- `extract` 读取 Flutter 英文 ARB、鸿蒙 entry 英文 string.json 和 Flutter 项目 `tools/installer/sonawave.iss` 的 `[CustomMessages]`。安装器键使用 `flutter.installer.` 前缀，归入 Flutter 的 Windows installer 分组。标准向导文案随 Inno Setup 的语言文件提供。
 - `common.json` 明确列出已确认共用的键对。新增键默认各自独立。保持相同键名和含义才能共用。跨端原文不再一致时，先人工拆分映射，再执行提取。
-- 英文变化时保留原译文并标为 stale。删除的键会在控制台提示，请查看 Git 差异。seed-zh 只填入现有客户端翻译，保留社区编辑、已审核及待复核内容。
+- 英文变化时保留原译文并标为 stale。删除的键会在控制台提示，请查看 Git 差异。seed-clients 从已有客户端资源填入缺失项并更新 existing，保留社区编辑、已审核及待复核内容。seed-zh 仅同步两种中文。
 - 鸿蒙 song_unit 原文为空，原样回写，网页不展示。传入数字的计数词条使用 %d，按原文校验。中文复数允许省略英语的单复数分支。
 
 ## 2. 接收贡献
@@ -37,7 +37,9 @@ node tools/catalog.mjs native zh-cn /path/to/staging/zh-cn
 
 site 同步官网 translate/catalog.json 和 translate/model.js，随后在官网仓库执行 `npm run build:cloudflare`。两个部署配置都会复制 translate 目录。不要直接修改生成的快照。
 
-native 写入独立目录的 ARB 和 string.json。默认采用现有客户端文案和已审核译文，其他回退到英语。--draft 额外带入 AI 和未确认的编辑，原文已过期的条目仍回退。按客户端现有格式将 zh-cn 映射到 app_zh.arb，zh-hk 映射到 app_zh_HK.arb。将生成资源接入客户端前检查语言选择、复数、超长文本和系统语言回退。
+native 写入独立目录的 ARB、string.json 和 windows-installer.iss。默认采用现有客户端文案和已审核译文，其他回退到英语。--draft 额外带入 AI 和未确认的编辑，原文已过期的条目仍回退。按客户端现有格式将 zh-cn 映射到 app_zh.arb，zh-hk 映射到 app_zh_HK.arb。将生成资源接入客户端前检查语言选择、复数、超长文本和系统语言回退。
+
+新增 Windows 语言时，先检查 `windows-installer.iss` 里的译文、编号参数和 `%n` 换行。将审核后的条目合入 `sonawave.iss` 的 `[CustomMessages]`，避免重复定义。在 `[Languages]` 登记同名语言并指定对应的 .isl。语言名默认去掉标签中的连字符，例如 pt-br 对应 ptbr，zh-cn 和 zh-hk 分别对应 zh 和 zhhant。重新编译并核对语言下拉框、安装任务和卸载提示。可先接收翻译，待标准向导语言文件就绪后再启用该语言。
 
 ## 4. 发布前
 

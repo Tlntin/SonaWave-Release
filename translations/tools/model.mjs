@@ -1,5 +1,6 @@
 // Shared by the maintainer CLI and the static editor. No dependencies.
 export const empty = Object.freeze({text: '', state: 'missing'})
+export const installerPrefix = 'flutter.installer.'
 export const languages = {
   es: 'Español', 'zh-cn': '简体中文', 'zh-hk': '繁體中文（香港）', fr: 'Français', de: 'Deutsch', it: 'Italiano',
   'pt-br': 'Português (Brasil)', ja: '日本語', ko: '한국어',
@@ -82,6 +83,14 @@ export function sourceProblem(row,reference='') {
 export function problem(row,text,locale='es') {
   if (typeof text !== 'string' || !text.trim()) return 'Enter a translation.'
   if (text.length > 5000 || /[\u0000-\u0008\u000b-\u001f]/.test(text)) return 'Invalid text or length.'
+  if (row.id?.startsWith(installerPrefix)) {
+    // One literal Inno Setup assignment per line. %1 and %2 are distinct
+    // parameters, not bare percent signs. %n is a line break.
+    const tokens = s => (s.match(/%[0-9]+|%n|%%|%/g) ?? []).sort().join('|')
+    if (/[\r\n{}\u2028\u2029]/.test(text) || text.trim() !== text ||
+        tokens(row.en) !== tokens(text)) return 'Keep installer placeholders and %n. Use a single line without braces.'
+    return ''
+  }
   try {
     const zh = locale==='zh-cn' || locale==='zh-hk'
     const compact = zh && row.en.includes(', plural,')

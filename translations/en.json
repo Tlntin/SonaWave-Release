@@ -1,5 +1,80 @@
 [
   {
+    "id": "flutter.desktopCard",
+    "en": "Desktop music card",
+    "group": "Desktop music card"
+  },
+  {
+    "id": "flutter.desktopCardShow",
+    "en": "Show card",
+    "group": "Desktop music card"
+  },
+  {
+    "id": "flutter.desktopCardHide",
+    "en": "Hide card",
+    "group": "Desktop music card"
+  },
+  {
+    "id": "flutter.desktopCardKeep",
+    "en": "Keep the desktop card after quitting",
+    "group": "Desktop music card"
+  },
+  {
+    "id": "flutter.desktopCardKeepHint",
+    "en": "Quitting stops playback and leaves the last track and artwork on the card. Click Play to resume in the background or click the cover or title to open the player.",
+    "group": "Desktop music card"
+  },
+  {
+    "id": "flutter.desktopCardClose",
+    "en": "Close card",
+    "group": "Desktop music card"
+  },
+  {
+    "id": "flutter.desktopCardHint",
+    "en": "Click the cover or title to open the player. Drag the card to move it. Click or drag a horizontal progress bar to seek. Right-click to change the style or keep the card on top.",
+    "group": "Desktop music card"
+  },
+  {
+    "id": "flutter.cardStyle",
+    "en": "Card style",
+    "group": "Desktop music card"
+  },
+  {
+    "id": "flutter.cardMini",
+    "en": "Mini",
+    "group": "Desktop music card"
+  },
+  {
+    "id": "flutter.cardBar",
+    "en": "Player bar",
+    "group": "Desktop music card"
+  },
+  {
+    "id": "flutter.cardSquare",
+    "en": "Square",
+    "group": "Desktop music card"
+  },
+  {
+    "id": "flutter.cardVinyl",
+    "en": "Vinyl",
+    "group": "Desktop music card"
+  },
+  {
+    "id": "flutter.cardPin",
+    "en": "Always on top",
+    "group": "Desktop music card"
+  },
+  {
+    "id": "flutter.cardLock",
+    "en": "Lock position",
+    "group": "Desktop music card"
+  },
+  {
+    "id": "flutter.cardOpacity",
+    "en": "Opacity",
+    "group": "Desktop music card"
+  },
+  {
     "id": "flutter.downloadSettings",
     "en": "Download settings",
     "group": "Downloads & cache"
@@ -12701,6 +12776,65 @@
     "id": "flutter.lockBackspace",
     "en": "Backspace",
     "group": "General"
+  },
+  {
+    "id": "flutter.installer.AppDisplayName",
+    "en": "SonaWave",
+    "group": "Windows installer"
+  },
+  {
+    "id": "flutter.installer.AssocAudio",
+    "en": "Add SonaWave to \"Open with\" for audio files",
+    "group": "Windows installer"
+  },
+  {
+    "id": "flutter.installer.AppRunning",
+    "en": "SonaWave is running.%n%nClick OK to close it and continue, or Cancel to quit.",
+    "group": "Windows installer",
+    "hint": "Keep %n for line breaks and preserve numbered parameters."
+  },
+  {
+    "id": "flutter.installer.AppStillRunning",
+    "en": "SonaWave could not be closed automatically (it may be running as administrator).%n%nRight-click its tray icon, choose Exit, then click Retry.",
+    "group": "Windows installer",
+    "hint": "Keep %n for line breaks and preserve numbered parameters."
+  },
+  {
+    "id": "flutter.installer.AppRunningAbort",
+    "en": "SonaWave is still running. Cancelled.",
+    "group": "Windows installer"
+  },
+  {
+    "id": "flutter.installer.VCRuntimeTitle",
+    "en": "Install or update Microsoft Visual C++ Runtime (x64)",
+    "group": "Windows installer"
+  },
+  {
+    "id": "flutter.installer.VCRuntimeMissing",
+    "en": "The required VC++ x64 runtime is missing or outdated (version %1 or later is required).%n%nClick Download x64 runtime to download the official Microsoft vc_redist.x64.exe. No version or architecture selection is needed. Run the downloaded file to install or update the runtime; if it is already installed, choose Repair. Then return here and click Check again to continue installing SonaWave.%n%nOfficial download: %2",
+    "group": "Windows installer",
+    "hint": "Keep %n for line breaks and preserve numbered parameters."
+  },
+  {
+    "id": "flutter.installer.VCRuntimeDownload",
+    "en": "Download x64 runtime",
+    "group": "Windows installer"
+  },
+  {
+    "id": "flutter.installer.VCRuntimeRetry",
+    "en": "Check again",
+    "group": "Windows installer"
+  },
+  {
+    "id": "flutter.installer.VCRuntimeCancel",
+    "en": "Return to setup",
+    "group": "Windows installer"
+  },
+  {
+    "id": "flutter.installer.VCRuntimeBrowserError",
+    "en": "Could not start the download. Copy this official download URL into your browser:%n%n%1",
+    "group": "Windows installer",
+    "hint": "Keep %n for line breaks and preserve numbered parameters."
   },
   {
     "id": "harmonyos.music_widget_name",
@@ -29879,5 +30013,265 @@
     "id": "harmonyos.cl_lockRate",
     "en": "Too many attempts. Try again later.",
     "group": "General"
+  },
+  {
+    "id": "harmonyos.subsonic_signin_help",
+    "en": "Enter your password or Subsonic API token. For music-tag-web, find your Subsonic password in User Settings on the web. You can browse online. Sync metadata from Home for faster browsing, smart playlists and accurate library counts.",
+    "group": "General"
+  },
+  {
+    "id": "harmonyos.emby_signin_help",
+    "en": "Enter your password or an Emby API key from Advanced → API Keys in the dashboard. Administrators can also delete songs and edit metadata. Emby does not support ratings or sharing.",
+    "group": "Connections & sync"
+  },
+  {
+    "id": "harmonyos.switch_to_subsonic_hint",
+    "en": "This is not a Navidrome server. Switch to Subsonic and try again.",
+    "group": "General"
+  },
+  {
+    "id": "harmonyos.share_link_unavailable",
+    "en": "This server does not support share links.",
+    "group": "General"
+  },
+  {
+    "id": "harmonyos.playlist_import_matching",
+    "en": "Matching songs · %s",
+    "group": "Playlists & queue"
+  },
+  {
+    "id": "harmonyos.playlist_import_eta",
+    "en": "Elapsed %s · About %s left",
+    "group": "Playlists & queue"
+  },
+  {
+    "id": "harmonyos.playlist_import_totals",
+    "en": "Exact matches %s · Partial matches %s · Failed %s",
+    "group": "Playlists & queue"
+  },
+  {
+    "id": "harmonyos.playlist_import_limit_notice",
+    "en": "The playlist has %s songs. Only the first %s were kept.",
+    "group": "Playlists & queue"
+  },
+  {
+    "id": "harmonyos.playlist_import_limit_uncached",
+    "en": "Caching is off. The playlist has %s songs. Only the first %s were kept.",
+    "group": "Downloads & cache"
+  },
+  {
+    "id": "harmonyos.metadata_sync_background_title",
+    "en": "Syncing metadata in the background",
+    "group": "Library & metadata"
+  },
+  {
+    "id": "harmonyos.metadata_sync_streaming_busy",
+    "en": "Streaming is unavailable during sync because it could slow down or interrupt the process.\n\nYou can play cached or downloaded songs until sync finishes.",
+    "group": "Library & metadata"
+  },
+  {
+    "id": "harmonyos.playback_error_with_code",
+    "en": "Playback failed (%s) %s",
+    "group": "Playback & audio"
+  },
+  {
+    "id": "harmonyos.metadata_sync_cancel_question",
+    "en": "Cancel metadata sync? Cached data will be kept. You will need to sync again later.",
+    "group": "Library & metadata"
+  },
+  {
+    "id": "harmonyos.metadata_sync_completed",
+    "en": "Metadata sync complete",
+    "group": "Library & metadata"
+  },
+  {
+    "id": "harmonyos.quick_sync_books_done",
+    "en": "Incremental sync complete. Books updated · %s. Removed · %s.",
+    "group": "Audiobooks & podcasts"
+  },
+  {
+    "id": "harmonyos.quick_sync_mismatch_hint",
+    "en": "Song or album counts differ from the server. Some items may have been removed or changed.\n\nIncremental sync only adds items. Run a full sync to remove deleted items.",
+    "group": "Connections & sync"
+  },
+  {
+    "id": "harmonyos.metadata_sync_wait",
+    "en": "Syncing metadata. Please wait…",
+    "group": "Library & metadata"
+  },
+  {
+    "id": "harmonyos.recommendations_wait",
+    "en": "Generating recommendations. Please wait…",
+    "group": "General"
+  },
+  {
+    "id": "harmonyos.refresh_network_error",
+    "en": "Refresh failed. Check your connection and try again.",
+    "group": "General"
+  },
+  {
+    "id": "harmonyos.history_list_empty",
+    "en": "No history yet",
+    "group": "General"
+  },
+  {
+    "id": "harmonyos.checking_playlist_cache",
+    "en": "Checking playlist cache %s/%s",
+    "group": "Downloads & cache"
+  },
+  {
+    "id": "harmonyos.playlist_refresh_before_remove",
+    "en": "Refresh the playlist from the top-right menu to sync with the server before removing songs.",
+    "group": "Playlists & queue"
+  },
+  {
+    "id": "harmonyos.playlist_index_missing",
+    "en": "Song positions are missing. Refresh the playlist to sync with the server.",
+    "group": "Playlists & queue"
+  },
+  {
+    "id": "harmonyos.search_clear_history_question",
+    "en": "Clear search history?",
+    "group": "Library & metadata"
+  },
+  {
+    "id": "harmonyos.songs_online_sort_sync",
+    "en": "Custom sorting is unavailable online until you sync metadata.\n\nSync to sort by title, album, year and more. Only metadata is stored, so it takes little space. Sync now?",
+    "group": "Library & metadata"
+  },
+  {
+    "id": "harmonyos.songs_online_list_sync",
+    "en": "Could not load all songs online. The server may not support empty OpenSubsonic searches.\n\nSync metadata to browse the list. Audio files are not stored. Sync now?",
+    "group": "Library & metadata"
+  },
+  {
+    "id": "harmonyos.songs_online_sort_hint",
+    "en": "Sync metadata to sort songs. Tap to sync.",
+    "group": "Library & metadata"
+  },
+  {
+    "id": "harmonyos.full_sync_stopped",
+    "en": "Full sync canceled",
+    "group": "Connections & sync"
+  },
+  {
+    "id": "harmonyos.partial_sync_stopped",
+    "en": "Incremental sync canceled",
+    "group": "Connections & sync"
+  },
+  {
+    "id": "harmonyos.metadata_sync_stopped",
+    "en": "Metadata sync canceled",
+    "group": "Library & metadata"
+  },
+  {
+    "id": "harmonyos.metadata_sync_retry",
+    "en": "Metadata sync failed. Try again later.",
+    "group": "Library & metadata"
+  },
+  {
+    "id": "harmonyos.partial_sync_retry",
+    "en": "Incremental sync failed. Try again later or run a full sync.",
+    "group": "Connections & sync"
+  },
+  {
+    "id": "harmonyos.full_sync_books_kept",
+    "en": "Full sync canceled. Books saved · %s. You can resume later.",
+    "group": "Audiobooks & podcasts"
+  },
+  {
+    "id": "harmonyos.partial_sync_books_kept",
+    "en": "Incremental sync canceled. Books cached · %s.",
+    "group": "Audiobooks & podcasts"
+  },
+  {
+    "id": "harmonyos.delete_song_permission",
+    "en": "Could not delete. Check your account permissions.",
+    "group": "Library & metadata"
+  },
+  {
+    "id": "harmonyos.song_removed_from_server",
+    "en": "Deleted from server",
+    "group": "Library & metadata"
+  },
+  {
+    "id": "harmonyos.song_removal_failed",
+    "en": "Could not delete",
+    "group": "Library & metadata"
+  },
+  {
+    "id": "harmonyos.song_removal_done",
+    "en": "Deleted",
+    "group": "Library & metadata"
+  },
+  {
+    "id": "harmonyos.song_removal_file_error",
+    "en": "Could not delete. The file may have moved or be read-only.",
+    "group": "Library & metadata"
+  },
+  {
+    "id": "harmonyos.emby_source_delete_confirm",
+    "en": "Delete “%s” from the Emby server? This permanently deletes the original file and cannot be undone.",
+    "group": "Connections & sync"
+  },
+  {
+    "id": "harmonyos.stop_before_song_delete",
+    "en": "Stop playback before deleting this song.",
+    "group": "Library & metadata"
+  },
+  {
+    "id": "harmonyos.stop_before_song_edit",
+    "en": "Stop playback before editing this song.",
+    "group": "Library & metadata"
+  },
+  {
+    "id": "harmonyos.songs_loading_more",
+    "en": "Loading…",
+    "group": "Library & metadata"
+  },
+  {
+    "id": "harmonyos.hw_drive_authorized_days",
+    "en": "HUAWEI Drive authorized. Days remaining · %s",
+    "group": "Connections & sync"
+  },
+  {
+    "id": "harmonyos.hw_drive_whole_library",
+    "en": "Use the whole drive as your library",
+    "group": "Library & metadata"
+  },
+  {
+    "id": "harmonyos.hw_drive_backup_question",
+    "en": "“%s” contains app backups such as recordings and chat history. It may also contain your own files. Include it in the scan?\n\nFor a faster scan, go back and select just your music folder.",
+    "group": "Connections & sync"
+  },
+  {
+    "id": "harmonyos.hw_drive_skip_backup",
+    "en": "Skip this folder",
+    "group": "Connections & sync"
+  },
+  {
+    "id": "harmonyos.hw_drive_scan_all",
+    "en": "Scan everything",
+    "group": "Library & metadata"
+  },
+  {
+    "id": "harmonyos.hw_drive_backup_directory",
+    "en": "App backups are stored here",
+    "group": "Connections & sync"
+  },
+  {
+    "id": "harmonyos.hw_drive_loading",
+    "en": "Loading drive…",
+    "group": "General"
+  },
+  {
+    "id": "harmonyos.hw_drive_no_subfolders",
+    "en": "No subfolders here",
+    "group": "Library & metadata"
+  },
+  {
+    "id": "harmonyos.hw_drive_use_folder",
+    "en": "Use this folder as your library",
+    "group": "Library & metadata"
   }
 ]

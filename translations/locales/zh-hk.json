@@ -5,6 +5,126 @@
   "kind": "full",
   "entries": [
     {
+      "id": "flutter.desktopCard",
+      "en": "Desktop music card",
+      "group": "Desktop music card",
+      "revision": "f7165d87b9bf3423",
+      "text": "桌面音樂卡片",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.desktopCardShow",
+      "en": "Show card",
+      "group": "Desktop music card",
+      "revision": "c6e72cb6e6ca9e0f",
+      "text": "顯示卡片",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.desktopCardHide",
+      "en": "Hide card",
+      "group": "Desktop music card",
+      "revision": "d7252877975b2dea",
+      "text": "隱藏卡片",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.desktopCardKeep",
+      "en": "Keep the desktop card after quitting",
+      "group": "Desktop music card",
+      "revision": "460f42b93f70d270",
+      "text": "退出後保留桌面卡片",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.desktopCardKeepHint",
+      "en": "Quitting stops playback and leaves the last track and artwork on the card. Click Play to resume in the background or click the cover or title to open the player.",
+      "group": "Desktop music card",
+      "revision": "d2c907fe0d62155a",
+      "text": "退出後停止播放，保留最後一首歌和封面。按播放可在背景續播，按封面或歌名開啟播放頁。",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.desktopCardClose",
+      "en": "Close card",
+      "group": "Desktop music card",
+      "revision": "f828187c55b08228",
+      "text": "關閉卡片",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.desktopCardHint",
+      "en": "Click the cover or title to open the player. Drag the card to move it. Click or drag a horizontal progress bar to seek. Right-click to change the style or keep the card on top.",
+      "group": "Desktop music card",
+      "revision": "29f08429c1ec9495",
+      "text": "按封面或歌名開啟播放頁，拖曳卡片調整位置。按下或拖曳直線進度列可跳轉。按右鍵切換樣式或置頂。",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cardStyle",
+      "en": "Card style",
+      "group": "Desktop music card",
+      "revision": "727e7ddd40414146",
+      "text": "卡片樣式",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cardMini",
+      "en": "Mini",
+      "group": "Desktop music card",
+      "revision": "5a5b6a7482063081",
+      "text": "迷你膠囊",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cardBar",
+      "en": "Player bar",
+      "group": "Desktop music card",
+      "revision": "e2083caeea167071",
+      "text": "橫向播放列",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cardSquare",
+      "en": "Square",
+      "group": "Desktop music card",
+      "revision": "382b4f1c6527c008",
+      "text": "方形唱片",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cardVinyl",
+      "en": "Vinyl",
+      "group": "Desktop music card",
+      "revision": "28534999211a9ff2",
+      "text": "黑膠唱片",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cardPin",
+      "en": "Always on top",
+      "group": "Desktop music card",
+      "revision": "c5316de2e0d6d919",
+      "text": "永遠置頂",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cardLock",
+      "en": "Lock position",
+      "group": "Desktop music card",
+      "revision": "c15eca26f93a0885",
+      "text": "鎖定位置",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cardOpacity",
+      "en": "Opacity",
+      "group": "Desktop music card",
+      "revision": "59721fd6b7486f03",
+      "text": "不透明度",
+      "state": "existing"
+    },
+    {
       "id": "flutter.downloadSettings",
       "en": "Download settings",
       "group": "Downloads & cache",
@@ -20163,6 +20283,98 @@
       "group": "General",
       "revision": "d9c15358f06005b7",
       "text": "退格",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.installer.AppDisplayName",
+      "en": "SonaWave",
+      "group": "Windows installer",
+      "revision": "16c3894e1d312d75",
+      "text": "聽瀾盒",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.installer.AssocAudio",
+      "en": "Add SonaWave to \"Open with\" for audio files",
+      "group": "Windows installer",
+      "revision": "653b8e1c9e9a29cd",
+      "text": "在「開啟檔案」裡加入聽瀾盒（音訊檔案）",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.installer.AppRunning",
+      "en": "SonaWave is running.%n%nClick OK to close it and continue, or Cancel to quit.",
+      "group": "Windows installer",
+      "hint": "Keep %n for line breaks and preserve numbered parameters.",
+      "revision": "d3cf9a91e44efc5d",
+      "text": "聽瀾盒正在執行。%n%n按「確定」關閉聽瀾盒並繼續，按「取消」退出。",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.installer.AppStillRunning",
+      "en": "SonaWave could not be closed automatically (it may be running as administrator).%n%nRight-click its tray icon, choose Exit, then click Retry.",
+      "group": "Windows installer",
+      "hint": "Keep %n for line breaks and preserve numbered parameters.",
+      "revision": "98bd8d96819febf1",
+      "text": "未能自動關閉聽瀾盒（可能是以系統管理員身分執行）。%n%n請在工作列通知區域圖示上按右鍵選「結束」，再按「重試」。",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.installer.AppRunningAbort",
+      "en": "SonaWave is still running. Cancelled.",
+      "group": "Windows installer",
+      "revision": "74480a6b8d121f63",
+      "text": "聽瀾盒仍在執行，已取消。",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.installer.VCRuntimeTitle",
+      "en": "Install or update Microsoft Visual C++ Runtime (x64)",
+      "group": "Windows installer",
+      "revision": "9b813cfd9ea08d09",
+      "text": "需要安裝或更新微軟 VC++ 執行階段（x64）",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.installer.VCRuntimeMissing",
+      "en": "The required VC++ x64 runtime is missing or outdated (version %1 or later is required).%n%nClick Download x64 runtime to download the official Microsoft vc_redist.x64.exe. No version or architecture selection is needed. Run the downloaded file to install or update the runtime; if it is already installed, choose Repair. Then return here and click Check again to continue installing SonaWave.%n%nOfficial download: %2",
+      "group": "Windows installer",
+      "hint": "Keep %n for line breaks and preserve numbered parameters.",
+      "revision": "92b6ed174c282243",
+      "text": "電腦缺少聽瀾盒所需的 VC++ x64 執行階段，或版本過舊（需要 %1 或更新版本）。%n%n按「一鍵下載 x64 執行階段」即可下載微軟官方 vc_redist.x64.exe，無需選擇版本或架構。下載後執行該檔案，完成安裝或更新；若提示已安裝，請選擇「修復」。然後返回這裡按「重試檢測」，即可繼續安裝聽瀾盒。%n%n官方下載：%2",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.installer.VCRuntimeDownload",
+      "en": "Download x64 runtime",
+      "group": "Windows installer",
+      "revision": "ede465d8b6e34eda",
+      "text": "一鍵下載 x64 執行階段",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.installer.VCRuntimeRetry",
+      "en": "Check again",
+      "group": "Windows installer",
+      "revision": "24dd45533fc8ffb1",
+      "text": "重試檢測",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.installer.VCRuntimeCancel",
+      "en": "Return to setup",
+      "group": "Windows installer",
+      "revision": "70a165d40205db13",
+      "text": "返回安裝精靈",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.installer.VCRuntimeBrowserError",
+      "en": "Could not start the download. Copy this official download URL into your browser:%n%n%1",
+      "group": "Windows installer",
+      "hint": "Keep %n for line breaks and preserve numbered parameters.",
+      "revision": "e67ef5fc8ecaf881",
+      "text": "無法開始下載，請複製下方官方下載連結到瀏覽器中開啟：%n%n%1",
       "state": "existing"
     },
     {
@@ -47638,6 +47850,422 @@
       "group": "General",
       "revision": "7d249b76a9e55ab9",
       "text": "操作過於頻繁，請稍後再試。",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.subsonic_signin_help",
+      "en": "Enter your password or Subsonic API token. For music-tag-web, find your Subsonic password in User Settings on the web. You can browse online. Sync metadata from Home for faster browsing, smart playlists and accurate library counts.",
+      "group": "General",
+      "revision": "8f39c3dcf060748c",
+      "text": "密碼欄可填登入密碼或伺服器的 Subsonic API Token。使用 music-tag-web 時，請到網頁版「使用者設定」查看 Subsonic 密碼。可直接線上瀏覽，建議先在首頁同步中繼資料，讓瀏覽更快、啟用智慧歌單並顯示準確的曲庫總數。",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.emby_signin_help",
+      "en": "Enter your password or an Emby API key from Advanced → API Keys in the dashboard. Administrators can also delete songs and edit metadata. Emby does not support ratings or sharing.",
+      "group": "Connections & sync",
+      "revision": "5b77f598a9e9ec33",
+      "text": "密碼欄可填登入密碼或 Emby API 金鑰（管理後台「進階 → API 金鑰」產生）。管理員還可刪除歌曲及修改中繼資料。Emby 不支援評分及分享。",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.switch_to_subsonic_hint",
+      "en": "This is not a Navidrome server. Switch to Subsonic and try again.",
+      "group": "General",
+      "revision": "81b7d158783dc8c1",
+      "text": "這不是 Navidrome 伺服器，請將伺服器類型改為 Subsonic 後重試",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.share_link_unavailable",
+      "en": "This server does not support share links.",
+      "group": "General",
+      "revision": "cabc918da5e94c34",
+      "text": "目前伺服器不支援建立分享連結",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.playlist_import_matching",
+      "en": "Matching songs · %s",
+      "group": "Playlists & queue",
+      "revision": "49b2584b60d59040",
+      "text": "正在比對歌曲 %s",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.playlist_import_eta",
+      "en": "Elapsed %s · About %s left",
+      "group": "Playlists & queue",
+      "revision": "e595c60ac7c5b80a",
+      "text": "已用 %s · 預計剩餘 %s",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.playlist_import_totals",
+      "en": "Exact matches %s · Partial matches %s · Failed %s",
+      "group": "Playlists & queue",
+      "revision": "de6dadeb66795e7d",
+      "text": "完全相符 %s · 部分相符 %s · 失敗 %s",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.playlist_import_limit_notice",
+      "en": "The playlist has %s songs. Only the first %s were kept.",
+      "group": "Playlists & queue",
+      "revision": "b19e42604bc95baa",
+      "text": "歌單共 %s 首，已截取前 %s 首",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.playlist_import_limit_uncached",
+      "en": "Caching is off. The playlist has %s songs. Only the first %s were kept.",
+      "group": "Downloads & cache",
+      "revision": "ad977516e81d09f9",
+      "text": "未啟用快取。歌單共 %s 首，已截取前 %s 首",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.metadata_sync_background_title",
+      "en": "Syncing metadata in the background",
+      "group": "Library & metadata",
+      "revision": "ef034342f0115932",
+      "text": "正在背景同步中繼資料",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.metadata_sync_streaming_busy",
+      "en": "Streaming is unavailable during sync because it could slow down or interrupt the process.\n\nYou can play cached or downloaded songs until sync finishes.",
+      "group": "Library & metadata",
+      "revision": "d2ec5e288da2739c",
+      "text": "同步期間暫停線上播放，以免佔用頻寬，導致同步變慢或中斷。\n\n可先播放已快取或下載的歌曲，待同步完成再線上播放。",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.playback_error_with_code",
+      "en": "Playback failed (%s) %s",
+      "group": "Playback & audio",
+      "revision": "222bfe917183e462",
+      "text": "播放失敗（%s）%s",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.metadata_sync_cancel_question",
+      "en": "Cancel metadata sync? Cached data will be kept. You will need to sync again later.",
+      "group": "Library & metadata",
+      "revision": "452f5a3822edb830",
+      "text": "確定要取消此次中繼資料同步嗎？已寫入的快取會保留，稍後需要重新同步。",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.metadata_sync_completed",
+      "en": "Metadata sync complete",
+      "group": "Library & metadata",
+      "revision": "f7bff44fa2824a9e",
+      "text": "中繼資料同步完成",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.quick_sync_books_done",
+      "en": "Incremental sync complete. Books updated · %s. Removed · %s.",
+      "group": "Audiobooks & podcasts",
+      "revision": "8b3749c90a85df71",
+      "text": "增量同步完成。已更新 %s 本，移除 %s 本",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.quick_sync_mismatch_hint",
+      "en": "Song or album counts differ from the server. Some items may have been removed or changed.\n\nIncremental sync only adds items. Run a full sync to remove deleted items.",
+      "group": "Connections & sync",
+      "revision": "d098a69866edc272",
+      "text": "伺服器與本機的歌曲或專輯總數不同，可能有內容被刪除或變更。\n\n增量同步只能新增內容，無法移除已刪除的項目。建議執行完整同步。",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.metadata_sync_wait",
+      "en": "Syncing metadata. Please wait…",
+      "group": "Library & metadata",
+      "revision": "0749d50d326c46af",
+      "text": "正在同步中繼資料，請稍候…",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.recommendations_wait",
+      "en": "Generating recommendations. Please wait…",
+      "group": "General",
+      "revision": "6416b7bdba9e90d6",
+      "text": "正在產生推薦，請稍候…",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.refresh_network_error",
+      "en": "Refresh failed. Check your connection and try again.",
+      "group": "General",
+      "revision": "f31a1128447fd361",
+      "text": "重新整理失敗，請檢查網絡後重試",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.history_list_empty",
+      "en": "No history yet",
+      "group": "General",
+      "revision": "b9ae9e9ae8039f61",
+      "text": "暫無歷史清單",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.checking_playlist_cache",
+      "en": "Checking playlist cache %s/%s",
+      "group": "Downloads & cache",
+      "revision": "42ee82fb59671914",
+      "text": "正在檢查歌單快取 %s/%s",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.playlist_refresh_before_remove",
+      "en": "Refresh the playlist from the top-right menu to sync with the server before removing songs.",
+      "group": "Playlists & queue",
+      "revision": "30db05c79d196423",
+      "text": "請先從右上角選單重新整理歌單，同步伺服器資料後再移除歌曲",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.playlist_index_missing",
+      "en": "Song positions are missing. Refresh the playlist to sync with the server.",
+      "group": "Playlists & queue",
+      "revision": "80a36298025c61d0",
+      "text": "缺少歌曲索引，請重新整理歌單以同步伺服器資料",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.search_clear_history_question",
+      "en": "Clear search history?",
+      "group": "Library & metadata",
+      "revision": "c8da376d7133af23",
+      "text": "確定要清除搜尋記錄嗎？",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.songs_online_sort_sync",
+      "en": "Custom sorting is unavailable online until you sync metadata.\n\nSync to sort by title, album, year and more. Only metadata is stored, so it takes little space. Sync now?",
+      "group": "Library & metadata",
+      "revision": "ba5aa526111461e4",
+      "text": "未同步中繼資料時，線上瀏覽暫不支援自訂排序。\n\n同步後即可按標題、專輯、年份等排序。只同步中繼資料，不含音訊檔案，佔用空間很少。要立即同步嗎？",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.songs_online_list_sync",
+      "en": "Could not load all songs online. The server may not support empty OpenSubsonic searches.\n\nSync metadata to browse the list. Audio files are not stored. Sync now?",
+      "group": "Library & metadata",
+      "revision": "3a014eda80a357ca",
+      "text": "無法線上取得全部歌曲。伺服器可能不支援 OpenSubsonic 空白查詢。\n\n同步中繼資料後即可瀏覽，只儲存中繼資料，不含音訊檔案，佔用空間很少。要立即同步嗎？",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.songs_online_sort_hint",
+      "en": "Sync metadata to sort songs. Tap to sync.",
+      "group": "Library & metadata",
+      "revision": "e9cb1135e859dda9",
+      "text": "同步中繼資料後即可排序，點此同步",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.full_sync_stopped",
+      "en": "Full sync canceled",
+      "group": "Connections & sync",
+      "revision": "ea97ff9024ea4c4c",
+      "text": "已取消完整同步",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.partial_sync_stopped",
+      "en": "Incremental sync canceled",
+      "group": "Connections & sync",
+      "revision": "97042643ee311cb0",
+      "text": "已取消增量同步",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.metadata_sync_stopped",
+      "en": "Metadata sync canceled",
+      "group": "Library & metadata",
+      "revision": "f9600de83e9c3a8b",
+      "text": "已取消中繼資料同步",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.metadata_sync_retry",
+      "en": "Metadata sync failed. Try again later.",
+      "group": "Library & metadata",
+      "revision": "75a17f392e4fa3a7",
+      "text": "中繼資料同步失敗，請稍後重試",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.partial_sync_retry",
+      "en": "Incremental sync failed. Try again later or run a full sync.",
+      "group": "Connections & sync",
+      "revision": "4a6f89e7da4d74c0",
+      "text": "增量同步失敗，請稍後重試或改用完整同步",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.full_sync_books_kept",
+      "en": "Full sync canceled. Books saved · %s. You can resume later.",
+      "group": "Audiobooks & podcasts",
+      "revision": "f7b6be01b0074105",
+      "text": "已取消完整同步，已儲存 %s 本，再次同步可繼續",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.partial_sync_books_kept",
+      "en": "Incremental sync canceled. Books cached · %s.",
+      "group": "Audiobooks & podcasts",
+      "revision": "aaaeca376f03b0f9",
+      "text": "已取消增量同步，已將 %s 本寫入快取",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.delete_song_permission",
+      "en": "Could not delete. Check your account permissions.",
+      "group": "Library & metadata",
+      "revision": "144edbac54c13091",
+      "text": "刪除失敗，請確認帳號有刪除權限",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.song_removed_from_server",
+      "en": "Deleted from server",
+      "group": "Library & metadata",
+      "revision": "0be7976542528061",
+      "text": "已從伺服器刪除",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.song_removal_failed",
+      "en": "Could not delete",
+      "group": "Library & metadata",
+      "revision": "85c6e997b574912b",
+      "text": "刪除失敗",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.song_removal_done",
+      "en": "Deleted",
+      "group": "Library & metadata",
+      "revision": "2082bf29f5d40ec3",
+      "text": "已刪除",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.song_removal_file_error",
+      "en": "Could not delete. The file may have moved or be read-only.",
+      "group": "Library & metadata",
+      "revision": "1d4ec48c0e554147",
+      "text": "刪除失敗，檔案可能已移動或無法寫入",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.emby_source_delete_confirm",
+      "en": "Delete “%s” from the Emby server? This permanently deletes the original file and cannot be undone.",
+      "group": "Connections & sync",
+      "revision": "d1ebaed401cc4af1",
+      "text": "確定從 Emby 伺服器刪除「%s」？此操作會永久刪除伺服器上的原始檔案，無法復原。",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.stop_before_song_delete",
+      "en": "Stop playback before deleting this song.",
+      "group": "Library & metadata",
+      "revision": "29059b5d26d1f889",
+      "text": "正在播放，無法刪除！",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.stop_before_song_edit",
+      "en": "Stop playback before editing this song.",
+      "group": "Library & metadata",
+      "revision": "db89893c0c43981d",
+      "text": "正在播放，無法編輯！",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.songs_loading_more",
+      "en": "Loading…",
+      "group": "Library & metadata",
+      "revision": "02d03d86764374c0",
+      "text": "載入中…",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.hw_drive_authorized_days",
+      "en": "HUAWEI Drive authorized. Days remaining · %s",
+      "group": "Connections & sync",
+      "revision": "190eb848a45ce7e2",
+      "text": "華為雲端硬碟已授權，有效期 %s 天",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.hw_drive_whole_library",
+      "en": "Use the whole drive as your library",
+      "group": "Library & metadata",
+      "revision": "2d317cb273a91843",
+      "text": "使用整個雲端硬碟作為曲庫",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.hw_drive_backup_question",
+      "en": "“%s” contains app backups such as recordings and chat history. It may also contain your own files. Include it in the scan?\n\nFor a faster scan, go back and select just your music folder.",
+      "group": "Connections & sync",
+      "revision": "14099a1a29f6dafb",
+      "text": "「%s」包含各應用程式的備份（錄音、聊天記錄等），也可能包含你自己的檔案。要一起掃描嗎？\n\n如果音樂都在同一資料夾，建議返回並只選該資料夾，掃描會更快。",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.hw_drive_skip_backup",
+      "en": "Skip this folder",
+      "group": "Connections & sync",
+      "revision": "3d240259c65e3172",
+      "text": "略過此資料夾",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.hw_drive_scan_all",
+      "en": "Scan everything",
+      "group": "Library & metadata",
+      "revision": "02dc42b7fd5ed1c9",
+      "text": "全部掃描",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.hw_drive_backup_directory",
+      "en": "App backups are stored here",
+      "group": "Connections & sync",
+      "revision": "24895ce620e36b42",
+      "text": "應用程式的備份資料存放於此",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.hw_drive_loading",
+      "en": "Loading drive…",
+      "group": "General",
+      "revision": "f439698886269913",
+      "text": "正在讀取雲端硬碟…",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.hw_drive_no_subfolders",
+      "en": "No subfolders here",
+      "group": "Library & metadata",
+      "revision": "4808472d0bcfe921",
+      "text": "此目錄沒有子資料夾",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.hw_drive_use_folder",
+      "en": "Use this folder as your library",
+      "group": "Library & metadata",
+      "revision": "a48bd4af8b5453e7",
+      "text": "使用此目錄作為曲庫",
       "state": "existing"
     }
   ]

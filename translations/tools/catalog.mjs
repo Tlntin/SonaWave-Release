@@ -2,7 +2,8 @@ import {readFileSync, writeFileSync, mkdirSync, copyFileSync, existsSync} from '
 import {resolve, join} from 'node:path'
 import {fileURLToPath} from 'node:url'
 import {createHash} from 'node:crypto'
-import {languages, merge, packet, problem, sourceProblem} from './model.mjs'
+import {execFileSync} from 'node:child_process'
+import {languages, merge, packet, problem, sourceProblem, installerPrefix} from './model.mjs'
 
 const root = fileURLToPath(new URL('../',import.meta.url))
 const read = path => JSON.parse(readFileSync(path,'utf8').replace(/^\uFEFF/,''))
@@ -60,15 +61,47 @@ const hints = {
   debugLogClear:'Clear diagnostic logs', devicesUnbind:'Unlink a device', shelfRemoveSelected:'Remove from the bookshelf',
   next_page:'Go to the next page', step_next:'Continue to the next step', tray_play:'Start playback from the tray'
 }
-function seedChinese(flutter,harmony) {
-  for (const [locale,arb,dir] of [['zh-cn','zh','zh_CN'],['zh-hk','zh_HK','zh_HK']]) {
+function installerMessages(flutter) {
+  const source = readFileSync(join(flutter,'tools/installer/sonawave.iss'),'utf8')
+  const section = source.split(/^\[CustomMessages\]\s*$/im)[1]?.split(/^\[/m)[0]
+  if (!section) throw Error('Missing Inno Setup [CustomMessages]')
+  const messages = new Map()
+  for (const line of section.split(/\r?\n/)) {
+    if (!line.trim() || line.trimStart().startsWith(';')) continue
+    const match = /^([\w-]+)\.(\w+)=(.+)$/.exec(line)
+    if (!match || messages.has(match[1]+'.'+match[2])) throw Error('Invalid or duplicate installer message: '+line)
+    messages.set(match[1]+'.'+match[2],match[3])
+  }
+  if (![...messages.keys()].some(k=>k.startsWith('en.'))) throw Error('Missing English installer messages')
+  for (const key of messages.keys()) {
+    if (!messages.has('en.'+key.split('.')[1])) throw Error('Missing English installer message for '+key)
+  }
+  return messages
+}
+function installerLanguage(locale) {
+  return ({'zh-cn':'zh','zh-hk':'zhhant'})[locale] ?? locale.replaceAll('-','')
+}
+function clientCode(locale) {
+  return locale==='zh-cn' ? 'zh' : Intl.getCanonicalLocales(locale)[0].replaceAll('-','_')
+}
+function seedClients(flutter,harmony,all) {
+  const messages = installerMessages(flutter)
+  for (const locale of all ? Object.keys(languages) : ['zh-cn','zh-hk']) {
+    const arb = clientCode(locale)
+    const arbPath = join(flutter,'lib/l10n/app_'+arb+'.arb')
+    const stringsPath = join(harmony,'entry/src/main/resources',locale==='zh-cn'?'zh_CN':arb,'element/string.json')
+    const prefix = installerLanguage(locale)+'.'
+    if (!existsSync(arbPath) && !existsSync(stringsPath) &&
+        ![...messages.keys()].some(k=>k.startsWith(prefix))) continue
     const data = load(locale)
-    const f = read(join(flutter,'lib/l10n/app_'+arb+'.arb'))
-    const h = Object.fromEntries(read(join(harmony,'entry/src/main/resources',dir,'element/string.json')).string.map(s=>[s.name,s.value]))
+    const f = existsSync(arbPath) ? read(arbPath) : {}
+    const h = existsSync(stringsPath) ? Object.fromEntries(read(stringsPath).string.map(s=>[s.name,s.value])) : {}
     for (const r of rows) {
       const [platform,key] = r.id.split('.')
-      const text = platform==='flutter' ? f[key] : h[key]
-      if (r.harmonyKey && h[r.harmonyKey] !== text) throw Error('Split diverging pair: '+key)
+      const text = r.id.startsWith(installerPrefix)
+        ? messages.get(prefix+r.id.slice(installerPrefix.length))
+        : platform==='flutter' ? f[key] ?? (r.harmonyKey && h[r.harmonyKey]) : h[key]
+      if (r.harmonyKey && h[r.harmonyKey] != null && h[r.harmonyKey] !== text) throw Error('Split diverging pair: '+key)
       if (r.en && text?.trim() && (!data[r.id] || data[r.id].state==='existing')) data[r.id]={text,state:'existing'}
     }
     validate(data,locale)
@@ -93,12 +126,22 @@ function extract(flutter,harmony) {
   function add(platform,key,en,harmonyKey) {
     if (typeof en !== 'string') throw Error('Invalid resource: '+key)
     const id = platform+'.'+key
-    const group = Object.keys(modules).find(m=>modules[m].test(key)) ?? 'General'
+    const group = platform==='flutter' && /^(desktopCard|card(Style|Mini|Bar|Square|Vinyl|Pin|Lock|Opacity)$)/.test(key)
+      ? 'Desktop music card' : Object.keys(modules).find(m=>modules[m].test(key)) ?? 'General'
     const issue = sourceProblem({id,en},platform==='flutter' ? zh[key] : base.get(key))
     if (issue) throw Error(id+' '+issue)
     next.push({id,en,group,harmonyKey,hint:hints[key]})
   }
   for (const [key,en] of Object.entries(arb)) if (!key.startsWith('@')) add('flutter',key,en,pairs[key])
+  for (const [key,en] of installerMessages(flutter)) {
+    if (!key.startsWith('en.')) continue
+    const id = installerPrefix+key.slice(3)
+    const row = {id,en,group:'Windows installer'}
+    if (en.includes('%')) row.hint = 'Keep %n for line breaks and preserve numbered parameters.'
+    const error = problem(row,en)
+    if (error) throw Error(id+' '+error)
+    next.push(row)
+  }
   for (const [key,en] of h) add('harmonyos',key,en)
   const updated = []
   for (const locale of Object.keys(languages)) {
@@ -131,14 +174,18 @@ function validate(data,locale) {
 
 function native(locale,folder,data,draft) {
   validate(data,locale)
-  const code = locale==='zh-cn' ? 'zh' : Intl.getCanonicalLocales(locale)[0].replaceAll('-','_')
-  const arb = {'@@locale':code}, string = []
+  const code = clientCode(locale)
+  const arb = {'@@locale':code}, string = [], installer = []
   let fallback = 0
   for (const r of rows) {
     const v = data[r.id]
     const use = v && (v.state === 'reviewed' || v.state === 'existing' || (draft && v.state !== 'stale'))
     if (!use && r.en) fallback++
     const value = use ? v.text : r.en
+    if (r.id.startsWith(installerPrefix)) {
+      installer.push(installerLanguage(locale)+'.'+r.id.slice(installerPrefix.length)+'='+value)
+      continue
+    }
     const [platform,key] = r.id.split('.')
     if (platform === 'flutter') arb[key] = value
     if (platform === 'harmonyos' || r.harmonyKey) string.push({name:r.harmonyKey ?? key,value})
@@ -146,11 +193,18 @@ function native(locale,folder,data,draft) {
   mkdirSync(folder,{recursive:true})
   write(join(folder,'app_'+arb['@@locale']+'.arb'),arb)
   write(join(folder,'string.json'),{string})
-  console.log('English fallbacks:',fallback,'Flutter:',Object.keys(arb).length-1,'HarmonyOS:',string.length)
+  writeFileSync(join(folder,'windows-installer.iss'),installer.join('\r\n')+'\r\n','utf8')
+  console.log('English fallbacks:',fallback,'Flutter:',Object.keys(arb).length-1,'HarmonyOS:',string.length,'Installer:',installer.length)
 }
 
-if (cmd === 'extract' && arg && dir) extract(resolve(arg),resolve(dir))
-else if (cmd === 'seed-zh' && arg && dir && rows.length) seedChinese(resolve(arg),resolve(dir))
+if (cmd === 'sync' && arg && dir) {
+  // Each stage reads the freshly written catalog and translation revisions.
+  const run = (...args) => execFileSync(process.execPath,[process.argv[1],...args],{stdio:'inherit'})
+  run('extract',arg,dir)
+  run('seed-clients',arg,dir)
+  if (process.argv[5]) run('site',process.argv[5])
+} else if (cmd === 'extract' && arg && dir) extract(resolve(arg),resolve(dir))
+else if (['seed-zh','seed-clients'].includes(cmd) && arg && dir && rows.length) seedClients(resolve(arg),resolve(dir),cmd==='seed-clients')
 else if (cmd === 'site' && arg && rows.length) {
   const folder = resolve(arg,'translate')
   const locales = {}
@@ -178,4 +232,4 @@ else if (cmd === 'site' && arg && rows.length) {
     validate(base,arg)
     console.log(arg,Object.keys(base).length,'translations validated')
   } else throw Error('Invalid command or missing output path')
-} else throw Error('Use extract <flutter> <harmony> | seed-zh <flutter> <harmony> | check <locale> | native <locale> <output> [--draft] | merge <locale> <file> [--apply] | site <website>')
+} else throw Error('Use sync <flutter> <harmony> [website] | extract <flutter> <harmony> | seed-clients <flutter> <harmony> | seed-zh <flutter> <harmony> | check <locale> | native <locale> <output> [--draft] | merge <locale> <file> [--apply] | site <website>')

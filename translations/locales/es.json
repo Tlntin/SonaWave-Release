@@ -5,6 +5,126 @@
   "kind": "full",
   "entries": [
     {
+      "id": "flutter.desktopCard",
+      "en": "Desktop music card",
+      "group": "Desktop music card",
+      "revision": "aa5750b34add18ae",
+      "text": "Tarjeta de música de escritorio",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.desktopCardShow",
+      "en": "Show card",
+      "group": "Desktop music card",
+      "revision": "a0c0c1e353580e76",
+      "text": "Mostrar tarjeta",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.desktopCardHide",
+      "en": "Hide card",
+      "group": "Desktop music card",
+      "revision": "81794b24ff06a589",
+      "text": "Ocultar tarjeta",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.desktopCardKeep",
+      "en": "Keep the desktop card after quitting",
+      "group": "Desktop music card",
+      "revision": "1a0859c52c7d852b",
+      "text": "Mantener la tarjeta al salir",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.desktopCardKeepHint",
+      "en": "Quitting stops playback and leaves the last track and artwork on the card. Click Play to resume in the background or click the cover or title to open the player.",
+      "group": "Desktop music card",
+      "revision": "94223caee6f59dea",
+      "text": "Al salir, la reproducción se detiene y la tarjeta conserva la última pista y su portada. Pulsa Reproducir para continuar en segundo plano o haz clic en la portada o el título para abrir el reproductor.",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.desktopCardClose",
+      "en": "Close card",
+      "group": "Desktop music card",
+      "revision": "3bf91a8553ec0ef4",
+      "text": "Cerrar tarjeta",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.desktopCardHint",
+      "en": "Click the cover or title to open the player. Drag the card to move it. Click or drag a horizontal progress bar to seek. Right-click to change the style or keep the card on top.",
+      "group": "Desktop music card",
+      "revision": "c4a880cf36bc2a37",
+      "text": "Haz clic en la portada o el título para abrir el reproductor. Arrastra la tarjeta para moverla. Haz clic o arrastra en la barra horizontal para cambiar de posición. Con el botón derecho puedes cambiar el estilo o mantener la tarjeta siempre visible.",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cardStyle",
+      "en": "Card style",
+      "group": "Desktop music card",
+      "revision": "4942ae8984e5f052",
+      "text": "Estilo de tarjeta",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cardMini",
+      "en": "Mini",
+      "group": "Desktop music card",
+      "revision": "b8ec1ce96975be7c",
+      "text": "Mini",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cardBar",
+      "en": "Player bar",
+      "group": "Desktop music card",
+      "revision": "cb8650e90d3f539b",
+      "text": "Barra de reproducción",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cardSquare",
+      "en": "Square",
+      "group": "Desktop music card",
+      "revision": "cc95222d6eec5f16",
+      "text": "Cuadrado",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cardVinyl",
+      "en": "Vinyl",
+      "group": "Desktop music card",
+      "revision": "79dd65f2c757c67b",
+      "text": "Vinilo",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cardPin",
+      "en": "Always on top",
+      "group": "Desktop music card",
+      "revision": "2ca50f5aa147d1e8",
+      "text": "Siempre visible",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cardLock",
+      "en": "Lock position",
+      "group": "Desktop music card",
+      "revision": "8ec69f00acf80835",
+      "text": "Bloquear posición",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cardOpacity",
+      "en": "Opacity",
+      "group": "Desktop music card",
+      "revision": "b0200b5fe302d41c",
+      "text": "Opacidad",
+      "state": "existing"
+    },
+    {
       "id": "flutter.downloadSettings",
       "en": "Download settings",
       "group": "Downloads & cache",
@@ -20164,6 +20284,98 @@
       "revision": "eb01ff3920689e10",
       "text": "Tecla de retroceso",
       "state": "ai"
+    },
+    {
+      "id": "flutter.installer.AppDisplayName",
+      "en": "SonaWave",
+      "group": "Windows installer",
+      "revision": "4cff3f3404a33a7b",
+      "text": "SonaWave",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.installer.AssocAudio",
+      "en": "Add SonaWave to \"Open with\" for audio files",
+      "group": "Windows installer",
+      "revision": "fb5bdd1afe5c38cd",
+      "text": "Añadir SonaWave al menú «Abrir con» de los archivos de audio",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.installer.AppRunning",
+      "en": "SonaWave is running.%n%nClick OK to close it and continue, or Cancel to quit.",
+      "group": "Windows installer",
+      "hint": "Keep %n for line breaks and preserve numbered parameters.",
+      "revision": "e4bf3e55a51b8f62",
+      "text": "SonaWave está en ejecución.%n%nHaga clic en «Aceptar» para cerrar SonaWave y continuar o en «Cancelar» para salir.",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.installer.AppStillRunning",
+      "en": "SonaWave could not be closed automatically (it may be running as administrator).%n%nRight-click its tray icon, choose Exit, then click Retry.",
+      "group": "Windows installer",
+      "hint": "Keep %n for line breaks and preserve numbered parameters.",
+      "revision": "6176707076e11c9f",
+      "text": "No se pudo cerrar SonaWave automáticamente. Es posible que se esté ejecutando como administrador.%n%nHaga clic con el botón derecho en el icono de SonaWave del área de notificación, seleccione «Salir» y haga clic en «Reintentar».",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.installer.AppRunningAbort",
+      "en": "SonaWave is still running. Cancelled.",
+      "group": "Windows installer",
+      "revision": "be9054a66e3ccf58",
+      "text": "SonaWave sigue en ejecución. Se ha cancelado la operación.",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.installer.VCRuntimeTitle",
+      "en": "Install or update Microsoft Visual C++ Runtime (x64)",
+      "group": "Windows installer",
+      "revision": "4e0200488be359ab",
+      "text": "Instalar o actualizar Microsoft Visual C++ Redistributable (x64)",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.installer.VCRuntimeMissing",
+      "en": "The required VC++ x64 runtime is missing or outdated (version %1 or later is required).%n%nClick Download x64 runtime to download the official Microsoft vc_redist.x64.exe. No version or architecture selection is needed. Run the downloaded file to install or update the runtime; if it is already installed, choose Repair. Then return here and click Check again to continue installing SonaWave.%n%nOfficial download: %2",
+      "group": "Windows installer",
+      "hint": "Keep %n for line breaks and preserve numbered parameters.",
+      "revision": "755876dc13a145a1",
+      "text": "Microsoft Visual C++ Redistributable (x64) no está instalado o está desactualizado. Se requiere la versión %1 o posterior.%n%nHaga clic en «Descargar VC++ (x64)» para obtener el archivo oficial vc_redist.x64.exe de Microsoft. No es necesario elegir la versión ni la arquitectura. Ejecute el archivo para instalar o actualizar el paquete. Si ya está instalado, seleccione «Reparar». Vuelva aquí y haga clic en «Volver a comprobar» para continuar con la instalación de SonaWave.%n%nDescarga oficial: %2",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.installer.VCRuntimeDownload",
+      "en": "Download x64 runtime",
+      "group": "Windows installer",
+      "revision": "780f120d2b19b250",
+      "text": "Descargar VC++ (x64)",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.installer.VCRuntimeRetry",
+      "en": "Check again",
+      "group": "Windows installer",
+      "revision": "f3c5989e00017b0c",
+      "text": "Volver a comprobar",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.installer.VCRuntimeCancel",
+      "en": "Return to setup",
+      "group": "Windows installer",
+      "revision": "180aec178ddc784c",
+      "text": "Volver al asistente de instalación",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.installer.VCRuntimeBrowserError",
+      "en": "Could not start the download. Copy this official download URL into your browser:%n%n%1",
+      "group": "Windows installer",
+      "hint": "Keep %n for line breaks and preserve numbered parameters.",
+      "revision": "9ae8e57d727504c8",
+      "text": "No se pudo iniciar la descarga. Copie este enlace oficial y péguelo en el navegador:%n%n%1",
+      "state": "existing"
     },
     {
       "id": "harmonyos.music_widget_name",
@@ -47639,6 +47851,422 @@
       "revision": "2e028f81c8caad53",
       "text": "Demasiados intentos. Vuelve a intentarlo más tarde.",
       "state": "edited"
+    },
+    {
+      "id": "harmonyos.subsonic_signin_help",
+      "en": "Enter your password or Subsonic API token. For music-tag-web, find your Subsonic password in User Settings on the web. You can browse online. Sync metadata from Home for faster browsing, smart playlists and accurate library counts.",
+      "group": "General",
+      "revision": "997bbf882bb5b6b2",
+      "text": "Introduce tu contraseña o el token de la API de Subsonic. En music-tag-web, consulta la contraseña de Subsonic en los ajustes de usuario de la web. Puedes explorar la biblioteca en línea. Sincroniza los metadatos desde Inicio para navegar más rápido, usar listas inteligentes y ver los totales exactos.",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.emby_signin_help",
+      "en": "Enter your password or an Emby API key from Advanced → API Keys in the dashboard. Administrators can also delete songs and edit metadata. Emby does not support ratings or sharing.",
+      "group": "Connections & sync",
+      "revision": "acf2d8fd165fbb8c",
+      "text": "Introduce tu contraseña o una clave de API de Emby. Puedes generarla en el panel de administración, en Avanzado → Claves de API. Los administradores también pueden eliminar canciones y editar metadatos. Emby no admite valoraciones ni permite compartir contenido.",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.switch_to_subsonic_hint",
+      "en": "This is not a Navidrome server. Switch to Subsonic and try again.",
+      "group": "General",
+      "revision": "a7fd7c9bdbfc5f49",
+      "text": "Este servidor no es de Navidrome. Cambia el tipo de servidor a Subsonic y vuelve a intentarlo.",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.share_link_unavailable",
+      "en": "This server does not support share links.",
+      "group": "General",
+      "revision": "c442134af9b3e59b",
+      "text": "Este servidor no permite crear enlaces para compartir.",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.playlist_import_matching",
+      "en": "Matching songs · %s",
+      "group": "Playlists & queue",
+      "revision": "8f2706172e717110",
+      "text": "Buscando coincidencias · %s",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.playlist_import_eta",
+      "en": "Elapsed %s · About %s left",
+      "group": "Playlists & queue",
+      "revision": "130214d25c7450f5",
+      "text": "Tiempo transcurrido %s · Tiempo restante estimado %s",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.playlist_import_totals",
+      "en": "Exact matches %s · Partial matches %s · Failed %s",
+      "group": "Playlists & queue",
+      "revision": "8acaabe24a1fd145",
+      "text": "Coincidencias exactas %s · Parciales %s · Errores %s",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.playlist_import_limit_notice",
+      "en": "The playlist has %s songs. Only the first %s were kept.",
+      "group": "Playlists & queue",
+      "revision": "592ccfc46a57fb26",
+      "text": "La lista contiene %s canciones. Solo se conservaron las primeras %s.",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.playlist_import_limit_uncached",
+      "en": "Caching is off. The playlist has %s songs. Only the first %s were kept.",
+      "group": "Downloads & cache",
+      "revision": "af5002c05cb90759",
+      "text": "La caché está desactivada. La lista contiene %s canciones. Solo se conservaron las primeras %s.",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.metadata_sync_background_title",
+      "en": "Syncing metadata in the background",
+      "group": "Library & metadata",
+      "revision": "4479906d3675d890",
+      "text": "Sincronizando metadatos en segundo plano",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.metadata_sync_streaming_busy",
+      "en": "Streaming is unavailable during sync because it could slow down or interrupt the process.\n\nYou can play cached or downloaded songs until sync finishes.",
+      "group": "Library & metadata",
+      "revision": "b015f449e91aa2d3",
+      "text": "La reproducción en línea podría ralentizar o interrumpir la sincronización.\n\nMientras termina, puedes escuchar canciones descargadas o guardadas en caché.",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.playback_error_with_code",
+      "en": "Playback failed (%s) %s",
+      "group": "Playback & audio",
+      "revision": "9760ef098ef7504d",
+      "text": "Error de reproducción (%s) %s",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.metadata_sync_cancel_question",
+      "en": "Cancel metadata sync? Cached data will be kept. You will need to sync again later.",
+      "group": "Library & metadata",
+      "revision": "666feebd3e777323",
+      "text": "¿Cancelar la sincronización de metadatos? Se conservarán los datos en caché. Tendrás que volver a sincronizar más tarde.",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.metadata_sync_completed",
+      "en": "Metadata sync complete",
+      "group": "Library & metadata",
+      "revision": "8431a60d918851fc",
+      "text": "Sincronización de metadatos completada",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.quick_sync_books_done",
+      "en": "Incremental sync complete. Books updated · %s. Removed · %s.",
+      "group": "Audiobooks & podcasts",
+      "revision": "d700002f5ce3de6e",
+      "text": "Sincronización incremental completada. Libros actualizados · %s. Eliminados · %s.",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.quick_sync_mismatch_hint",
+      "en": "Song or album counts differ from the server. Some items may have been removed or changed.\n\nIncremental sync only adds items. Run a full sync to remove deleted items.",
+      "group": "Connections & sync",
+      "revision": "f60ddcc8bb9181c6",
+      "text": "El número de canciones o álbumes no coincide con el del servidor. Es posible que se hayan eliminado o modificado elementos.\n\nLa sincronización incremental solo añade elementos. Haz una sincronización completa para quitar los que se hayan eliminado.",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.metadata_sync_wait",
+      "en": "Syncing metadata. Please wait…",
+      "group": "Library & metadata",
+      "revision": "c2bf2815b634bf78",
+      "text": "Sincronizando metadatos. Espera un momento…",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.recommendations_wait",
+      "en": "Generating recommendations. Please wait…",
+      "group": "General",
+      "revision": "37f8629bbe3f737c",
+      "text": "Generando recomendaciones. Espera un momento…",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.refresh_network_error",
+      "en": "Refresh failed. Check your connection and try again.",
+      "group": "General",
+      "revision": "c9e4ba01eb0e17b6",
+      "text": "No se pudo actualizar. Comprueba tu conexión y vuelve a intentarlo.",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.history_list_empty",
+      "en": "No history yet",
+      "group": "General",
+      "revision": "1350c870da7bbee4",
+      "text": "Aún no hay historial",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.checking_playlist_cache",
+      "en": "Checking playlist cache %s/%s",
+      "group": "Downloads & cache",
+      "revision": "3985ddcb588134db",
+      "text": "Comprobando la caché de listas de reproducción %s/%s",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.playlist_refresh_before_remove",
+      "en": "Refresh the playlist from the top-right menu to sync with the server before removing songs.",
+      "group": "Playlists & queue",
+      "revision": "bc3d13b269bb7cb1",
+      "text": "Antes de quitar canciones, actualiza la lista desde el menú superior derecho para sincronizarla con el servidor.",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.playlist_index_missing",
+      "en": "Song positions are missing. Refresh the playlist to sync with the server.",
+      "group": "Playlists & queue",
+      "revision": "7d9fb86be7397802",
+      "text": "Faltan las posiciones de las canciones. Actualiza la lista para sincronizarla con el servidor.",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.search_clear_history_question",
+      "en": "Clear search history?",
+      "group": "Library & metadata",
+      "revision": "102b94f7b2918721",
+      "text": "¿Borrar el historial de búsqueda?",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.songs_online_sort_sync",
+      "en": "Custom sorting is unavailable online until you sync metadata.\n\nSync to sort by title, album, year and more. Only metadata is stored, so it takes little space. Sync now?",
+      "group": "Library & metadata",
+      "revision": "b2e344b2467cd5a3",
+      "text": "Para ordenar por título, álbum, año u otros criterios, sincroniza los metadatos.\n\nSolo se guardan los metadatos, sin archivos de audio, por lo que ocupan poco espacio. ¿Sincronizar ahora?",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.songs_online_list_sync",
+      "en": "Could not load all songs online. The server may not support empty OpenSubsonic searches.\n\nSync metadata to browse the list. Audio files are not stored. Sync now?",
+      "group": "Library & metadata",
+      "revision": "66975a8f86017a24",
+      "text": "No se pudieron obtener todas las canciones. Es posible que el servidor no admita búsquedas vacías de OpenSubsonic.\n\nSincroniza los metadatos para ver la lista. No se guardarán archivos de audio. ¿Sincronizar ahora?",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.songs_online_sort_hint",
+      "en": "Sync metadata to sort songs. Tap to sync.",
+      "group": "Library & metadata",
+      "revision": "7f10de3843a541f6",
+      "text": "Toca aquí para sincronizar los metadatos y poder ordenar las canciones.",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.full_sync_stopped",
+      "en": "Full sync canceled",
+      "group": "Connections & sync",
+      "revision": "8cf62568ab4f7bf9",
+      "text": "Sincronización completa cancelada",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.partial_sync_stopped",
+      "en": "Incremental sync canceled",
+      "group": "Connections & sync",
+      "revision": "b53bdac8ac2a16e2",
+      "text": "Sincronización incremental cancelada",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.metadata_sync_stopped",
+      "en": "Metadata sync canceled",
+      "group": "Library & metadata",
+      "revision": "7d93b2a038614f71",
+      "text": "Sincronización de metadatos cancelada",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.metadata_sync_retry",
+      "en": "Metadata sync failed. Try again later.",
+      "group": "Library & metadata",
+      "revision": "e12af1908288563b",
+      "text": "No se pudieron sincronizar los metadatos. Vuelve a intentarlo más tarde.",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.partial_sync_retry",
+      "en": "Incremental sync failed. Try again later or run a full sync.",
+      "group": "Connections & sync",
+      "revision": "bc3ef9f230e13a55",
+      "text": "No se pudo completar la sincronización incremental. Inténtalo más tarde o haz una sincronización completa.",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.full_sync_books_kept",
+      "en": "Full sync canceled. Books saved · %s. You can resume later.",
+      "group": "Audiobooks & podcasts",
+      "revision": "c8454b4fc6206b03",
+      "text": "Sincronización completa cancelada. Libros guardados · %s. Puedes reanudarla más tarde.",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.partial_sync_books_kept",
+      "en": "Incremental sync canceled. Books cached · %s.",
+      "group": "Audiobooks & podcasts",
+      "revision": "a7b25f1d97b85968",
+      "text": "Sincronización incremental cancelada. Libros guardados en caché · %s.",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.delete_song_permission",
+      "en": "Could not delete. Check your account permissions.",
+      "group": "Library & metadata",
+      "revision": "5b00e40412d37432",
+      "text": "No se pudo eliminar. Comprueba los permisos de tu cuenta.",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.song_removed_from_server",
+      "en": "Deleted from server",
+      "group": "Library & metadata",
+      "revision": "98950b2cf0da886f",
+      "text": "Se eliminó del servidor",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.song_removal_failed",
+      "en": "Could not delete",
+      "group": "Library & metadata",
+      "revision": "cf238b39aa2718a9",
+      "text": "No se pudo eliminar",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.song_removal_done",
+      "en": "Deleted",
+      "group": "Library & metadata",
+      "revision": "316ff4e98b83741c",
+      "text": "Se ha eliminado",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.song_removal_file_error",
+      "en": "Could not delete. The file may have moved or be read-only.",
+      "group": "Library & metadata",
+      "revision": "fc998f14152950bc",
+      "text": "No se pudo eliminar. Es posible que el archivo se haya movido o sea de solo lectura.",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.emby_source_delete_confirm",
+      "en": "Delete “%s” from the Emby server? This permanently deletes the original file and cannot be undone.",
+      "group": "Connections & sync",
+      "revision": "6c9be12ba5ede9f2",
+      "text": "¿Eliminar «%s» del servidor Emby? El archivo original se eliminará de forma permanente. Esta acción no se puede deshacer.",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.stop_before_song_delete",
+      "en": "Stop playback before deleting this song.",
+      "group": "Library & metadata",
+      "revision": "99aa0acccd3682b8",
+      "text": "Detén la reproducción antes de eliminar la canción.",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.stop_before_song_edit",
+      "en": "Stop playback before editing this song.",
+      "group": "Library & metadata",
+      "revision": "837094e6245fcd41",
+      "text": "Detén la reproducción antes de editar la canción.",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.songs_loading_more",
+      "en": "Loading…",
+      "group": "Library & metadata",
+      "revision": "d3d282201c9d84ee",
+      "text": "Cargando…",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.hw_drive_authorized_days",
+      "en": "HUAWEI Drive authorized. Days remaining · %s",
+      "group": "Connections & sync",
+      "revision": "e0f32d0feb22baa7",
+      "text": "Acceso a HUAWEI Drive autorizado. Días restantes · %s",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.hw_drive_whole_library",
+      "en": "Use the whole drive as your library",
+      "group": "Library & metadata",
+      "revision": "2ae305d984611193",
+      "text": "Usar toda la unidad como biblioteca",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.hw_drive_backup_question",
+      "en": "“%s” contains app backups such as recordings and chat history. It may also contain your own files. Include it in the scan?\n\nFor a faster scan, go back and select just your music folder.",
+      "group": "Connections & sync",
+      "revision": "70405254abd8fef6",
+      "text": "«%s» contiene copias de seguridad de aplicaciones, como grabaciones e historiales de chat. También puede contener archivos tuyos. ¿Quieres incluirla en el análisis?\n\nPara agilizar el análisis, vuelve atrás y selecciona solo la carpeta de música.",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.hw_drive_skip_backup",
+      "en": "Skip this folder",
+      "group": "Connections & sync",
+      "revision": "d955c9f121abfa22",
+      "text": "Omitir esta carpeta",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.hw_drive_scan_all",
+      "en": "Scan everything",
+      "group": "Library & metadata",
+      "revision": "8eb10705dd6da555",
+      "text": "Analizar todo",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.hw_drive_backup_directory",
+      "en": "App backups are stored here",
+      "group": "Connections & sync",
+      "revision": "47efe17196b4f1be",
+      "text": "Aquí se guardan las copias de seguridad de las aplicaciones",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.hw_drive_loading",
+      "en": "Loading drive…",
+      "group": "General",
+      "revision": "cceec1679ac7315c",
+      "text": "Cargando la unidad…",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.hw_drive_no_subfolders",
+      "en": "No subfolders here",
+      "group": "Library & metadata",
+      "revision": "798aa4a70ee572fc",
+      "text": "Esta carpeta no contiene subcarpetas",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.hw_drive_use_folder",
+      "en": "Use this folder as your library",
+      "group": "Library & metadata",
+      "revision": "dd18fe9824022c1a",
+      "text": "Usar esta carpeta como biblioteca",
+      "state": "existing"
     }
   ]
 }

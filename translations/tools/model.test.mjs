@@ -1,6 +1,9 @@
 import {test} from 'node:test'
 import assert from 'node:assert/strict'
-import {readFileSync} from 'node:fs'
+import {copyFileSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync} from 'node:fs'
+import {execFileSync} from 'node:child_process'
+import {tmpdir} from 'node:os'
+import {join} from 'node:path'
 import {fileName,inScope,merge,packet,problem,same,sourceProblem} from './model.mjs'
 
 const rows = [
@@ -41,6 +44,38 @@ test('protect named, ordered and indexed variables and ICU branches',()=>{
   assert.ok(!valid(count,'{n, plural, =1{1}}','zh-cn'))
   assert.ok(valid(count,'{n} 首','zh-cn'))
   assert.ok(!valid(count,'{other} 首','zh-hk'))
+})
+
+test('Windows installer translations stay in Flutter scope and keep Inno parameters',()=>{
+  const row={id:'flutter.installer.Example',en:'Version %1%n%nDownload %2'}
+  assert.ok(inScope(row,'flutter',false))
+  assert.ok(!inScope(row,'harmonyos'))
+  assert.equal(problem(row,'Lien %2%n%nVersion %1','fr'),'')
+  for (const bad of ['%1%n%n%1','%1%n%2','%1%n%n%20','%1%n%n%2\n[Run]','%1%n%n%2 {#name}']) {
+    assert.ok(problem(row,bad,'fr'),bad)
+  }
+})
+
+test('a first contribution can translate just the Windows installer',t=>{
+  const root=mkdtempSync(join(tmpdir(),'sonawave-translation-'))
+  t.after(()=>rmSync(root,{recursive:true,force:true}))
+  const cli=join(root,'tools','catalog.mjs')
+  const run=(...args)=>execFileSync(process.execPath,[cli,...args])
+  const source=[...rows,{id:'flutter.installer.Link',en:'Download %1',group:'Windows installer'}]
+  writeFileSync(join(root,'en.json'),JSON.stringify(source))
+  mkdirSync(join(root,'tools'))
+  for (const name of ['catalog.mjs','model.mjs']) {
+    copyFileSync(new URL(name,import.meta.url),join(root,'tools',name))
+  }
+  const file=join(root,'fr.flutter.changes.json')
+  const changes={'flutter.installer.Link':{text:'Télécharger %1',state:'reviewed'}}
+  writeFileSync(file,JSON.stringify(packet('fr',source,{},changes,false,'flutter')))
+  run('merge','fr',file,'--apply')
+  run('native','fr',root)
+  assert.equal(readFileSync(join(root,'windows-installer.iss'),'utf8').trim(),'fr.Link=Télécharger %1')
+  const arb=JSON.parse(readFileSync(join(root,'app_fr.arb'),'utf8'))
+  assert.deepEqual(Object.keys(arb),['@@locale','play','queue'])
+  assert.equal(JSON.parse(readFileSync(join(root,'string.json'),'utf8')).string.length,2)
 })
 test('reject invalid and conflicting edits without mutating the original',()=>{
   const original=packet('es',rows,base,edits)

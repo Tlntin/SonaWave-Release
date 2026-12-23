@@ -26,6 +26,12 @@ This browser remembers your last target language, local drafts, approvals and th
 
 To back up all your work, choose all platforms, **All changes including imports** and **Include review status**. On another device, select the same target language, choose **Import**, then **To review**. If the file contains only text, changed translations return as edits waiting for review. Importing unchanged text preserves existing approvals. A changes-only export without status skips approvals that did not change the text.
 
+## Translate the Windows installer
+
+Choose **Flutter** and **Windows installer**. Keep each message on one line. Use `%n` for a line break and preserve numbered parameters such as `%1` and `%2`. The **Desktop music card** section contains the controls inside the app. You can submit either section on its own with **My changes only**.
+
+For a language missing from the target menu, open a [translation issue](https://github.com/Tlntin/SonaWave-Release/issues/new?template=3-translation.yml) with its name and language tag. You can contribute installer strings before either app supports the language. Maintainers also need a matching Inno Setup language file for the standard wizard screens.
+
 ## Files
 
 | Example | What it contains |
