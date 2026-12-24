@@ -2141,6 +2141,94 @@
       "state": "existing"
     },
     {
+      "id": "flutter.srcHttpDir",
+      "en": "HTTP directory",
+      "group": "General",
+      "revision": "dbedaf0ae64cb199",
+      "text": "HTTP 目錄",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudReadOnly",
+      "en": "Read-only mode",
+      "group": "Connections & sync",
+      "revision": "36cc056237bbeec3",
+      "text": "唯讀模式",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudReadOnlyHint",
+      "en": "Block uploads, renaming, moving, deletion and writeback.",
+      "group": "Connections & sync",
+      "revision": "b464550c32e17036",
+      "text": "禁止上傳、重新命名、移動、刪除及回傳。",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudWriteback",
+      "en": "Allow writeback",
+      "group": "Connections & sync",
+      "revision": "c31b57629a7d0507",
+      "text": "允許回傳",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudWritebackHint",
+      "en": "Save favorites, artwork, lyrics, playlists, metadata and backups to the drive.",
+      "group": "Connections & sync",
+      "revision": "6be026890c09669c",
+      "text": "將收藏、封面、歌詞、歌單、元資料和備份寫入雲端硬碟。",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.srcHttpDirDesc",
+      "en": "Read-only Nginx directory index",
+      "group": "General",
+      "revision": "6515cab9b7233fa6",
+      "text": "Nginx 目錄索引（唯讀）",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.srcHttpDirLong",
+      "en": "Paste an Nginx HTML or JSON directory link. Sign in anonymously or use Basic authentication over HTTPS. All addresses should point to the same library. Favorites and playlists stay on this device.",
+      "group": "General",
+      "revision": "f5039a830d5d047a",
+      "text": "貼上 Nginx 的 HTML 或 JSON 目錄連結。支援匿名和 Basic 登入，使用帳戶時建議用 HTTPS。多個地址應指向同一曲庫，收藏和歌單儲存在本機。",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.httpDirInvalid",
+      "en": "This address did not return a valid Nginx directory listing. Enter the full directory URL, for example http://server/music/.",
+      "group": "General",
+      "revision": "44cdb69e2dd48d88",
+      "text": "此地址未傳回有效的 Nginx 目錄清單，請填寫完整的目錄地址，例如 http://伺服器地址/music/。",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.httpDirRootHint",
+      "en": "The server home page does not list folders. Enter a known folder path.",
+      "group": "General",
+      "revision": "68d40586bfec8782",
+      "text": "伺服器首頁沒有提供目錄清單。請輸入已知的資料夾路徑。",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.httpDirAudioFiles",
+      "en": "{n, plural, =1{1 audio file in this folder} other{{n} audio files in this folder}}",
+      "group": "Playback & audio",
+      "revision": "60e8f2d9d990032e",
+      "text": "目前目錄有 {n} 個音訊檔案",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.httpDirUser",
+      "en": "Basic authentication requires a username without colons",
+      "group": "General",
+      "revision": "1c8e0410ca31d74d",
+      "text": "Basic 登入需要用戶名稱，且不能含冒號",
+      "state": "existing"
+    },
+    {
       "id": "flutter.srcWebdav",
       "en": "WebDAV",
       "group": "Connections & sync",
@@ -7330,6 +7418,14 @@
       "group": "Connections & sync",
       "revision": "e91657f8a709c086",
       "text": "新增地址",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.addMoreAddresses",
+      "en": "Add more addresses",
+      "group": "Connections & sync",
+      "revision": "7bd1291a2e2d6d9d",
+      "text": "新增更多地址",
       "state": "existing"
     },
     {
@@ -36061,10 +36157,10 @@
     },
     {
       "id": "harmonyos.ob_multi_addr_add",
-      "en": "Add an address",
+      "en": "Add more addresses",
       "group": "Connections & sync",
-      "revision": "21d7d43b1be848cb",
-      "text": "加入連線位址",
+      "revision": "48bcb8c97222c775",
+      "text": "加入更多位址",
       "state": "existing"
     },
     {
@@ -36937,6 +37033,150 @@
       "group": "General",
       "revision": "95e45633e9e3fc76",
       "text": "推薦",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.cloud_read_only",
+      "en": "Read-only mode",
+      "group": "Connections & sync",
+      "revision": "abfaf17f25c99cc6",
+      "text": "唯讀模式",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.cloud_writeback",
+      "en": "Allow cloud writeback",
+      "group": "Connections & sync",
+      "revision": "3196899e73f699e8",
+      "text": "允許回傳至雲端",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.cloud_http_read_only",
+      "en": "HTTP directories are read-only. Favorites, playlists and listening progress stay on this device.",
+      "group": "Connections & sync",
+      "revision": "4e26a310d9c15973",
+      "text": "HTTP 目錄僅支援讀取。收藏、播放清單和聽書進度儲存在本機。",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.cloud_read_only_hint",
+      "en": "Read-only mode blocks writeback, uploads, renaming, moving and deleting cloud files.",
+      "group": "Connections & sync",
+      "revision": "34a11db1c883cda7",
+      "text": "唯讀模式已開啟。無法回傳、上傳、重新命名、移動或刪除雲端檔案。",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.cloud_writeback_hint",
+      "en": "Save favorites, covers, lyrics, playlists, metadata and backups to the drive. You can still manage files manually when this is off.",
+      "group": "Connections & sync",
+      "revision": "135677e2dc4d1cf2",
+      "text": "將收藏、封面、歌詞、播放清單、中繼資料和備份寫入網路磁碟。關閉後仍可手動管理雲端檔案。",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.cloud_read_only_blocked",
+      "en": "Read-only mode prevents changes to cloud files.",
+      "group": "Connections & sync",
+      "revision": "cbd4897e13207e16",
+      "text": "目前為唯讀模式，無法修改雲端檔案",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.cloud_write_failed",
+      "en": "Operation failed. Check your connection and server write permissions.",
+      "group": "Connections & sync",
+      "revision": "36d53c219850a37d",
+      "text": "操作失敗，請檢查網路連線和伺服器寫入權限",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.cloud_writeback_blocked",
+      "en": "Cloud writeback is off. Changes cannot be saved to the drive.",
+      "group": "Connections & sync",
+      "revision": "37df86798f2c6677",
+      "text": "已關閉回傳，無法儲存至雲端",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.cloud_backup_failed",
+      "en": "Saved on this device. Cloud backup failed. Check your connection and write permissions.",
+      "group": "Connections & sync",
+      "revision": "dafb0306ffb33805",
+      "text": "已儲存至本機，雲端備份失敗。請檢查網路和寫入權限。",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.ob_src_httpdir_title",
+      "en": "HTTP Directory",
+      "group": "Connections & sync",
+      "revision": "385a3aa72d62c1bb",
+      "text": "HTTP 目錄",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.ob_src_httpdir_tag",
+      "en": "Nginx directory · Read only",
+      "group": "Connections & sync",
+      "revision": "fd1fe4a1726eab4a",
+      "text": "Nginx 靜態目錄 · 唯讀",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.ob_src_httpdir_desc",
+      "en": "Browse an Nginx directory index anonymously or with a username and password.",
+      "group": "Connections & sync",
+      "revision": "8295e9dcb216bd19",
+      "text": "透過 Nginx 目錄索引瀏覽音樂，支援匿名存取及帳號密碼。",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.httpdir_audio_count",
+      "en": "Audio files in this folder: %1$d",
+      "group": "Playback & audio",
+      "revision": "fe1b93202d09d21e",
+      "text": "目前目錄有 %1$d 個音訊檔案",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.httpdir_root_hint",
+      "en": "The server home page has no directory listing. Enter a known folder path.",
+      "group": "General",
+      "revision": "ceba5bfd087a572f",
+      "text": "伺服器首頁沒有提供目錄列表。請輸入已知的資料夾路徑。",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.httpdir_open_folder",
+      "en": "Open folder",
+      "group": "Library & metadata",
+      "revision": "62a2b74768d1e681",
+      "text": "開啟資料夾",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.httpdir_path_hint",
+      "en": "Starts at / by default. Scans the selected directory and all subdirectories.",
+      "group": "General",
+      "revision": "f7540fce5ae398d8",
+      "text": "預設從 / 開始，自動掃描所選目錄及其子目錄。",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.ob_hint_httpdir",
+      "en": "Paste the full directory URL. Alternate URLs can use different paths to the same library. Use HTTPS with passwords.",
+      "group": "Connections & sync",
+      "revision": "341630973e59e034",
+      "text": "貼上完整目錄連結。備用位址可使用不同路徑，但應指向同一曲庫。使用密碼時建議選擇 HTTPS。",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.httpdir_sync_failed",
+      "en": "Cannot read the HTTP directory. Check the directory index and sign-in details.",
+      "group": "Connections & sync",
+      "revision": "97a1c809c3a8fb5e",
+      "text": "無法讀取 HTTP 目錄，請檢查目錄索引和登入資料。",
       "state": "existing"
     },
     {

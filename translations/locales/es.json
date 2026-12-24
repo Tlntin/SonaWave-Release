@@ -2141,6 +2141,94 @@
       "state": "ai"
     },
     {
+      "id": "flutter.srcHttpDir",
+      "en": "HTTP directory",
+      "group": "General",
+      "revision": "3218ba545009ded9",
+      "text": "Directorio HTTP",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudReadOnly",
+      "en": "Read-only mode",
+      "group": "Connections & sync",
+      "revision": "18e7407d2c91a8b4",
+      "text": "Modo de solo lectura",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudReadOnlyHint",
+      "en": "Block uploads, renaming, moving, deletion and writeback.",
+      "group": "Connections & sync",
+      "revision": "7345eb61834eb8b3",
+      "text": "Bloquea las subidas, los cambios de nombre, los movimientos, la eliminación y la escritura de datos.",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudWriteback",
+      "en": "Allow writeback",
+      "group": "Connections & sync",
+      "revision": "539c3349bcd127b3",
+      "text": "Permitir guardar datos en la nube",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudWritebackHint",
+      "en": "Save favorites, artwork, lyrics, playlists, metadata and backups to the drive.",
+      "group": "Connections & sync",
+      "revision": "50b45f715c980ff5",
+      "text": "Guarda favoritos, portadas, letras, listas, metadatos y copias de seguridad en la unidad.",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.srcHttpDirDesc",
+      "en": "Read-only Nginx directory index",
+      "group": "General",
+      "revision": "8a46694a8c3e722a",
+      "text": "Índice de Nginx de solo lectura",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.srcHttpDirLong",
+      "en": "Paste an Nginx HTML or JSON directory link. Sign in anonymously or use Basic authentication over HTTPS. All addresses should point to the same library. Favorites and playlists stay on this device.",
+      "group": "General",
+      "revision": "338a73b6c873e08e",
+      "text": "Pega un enlace a un directorio HTML o JSON de Nginx. Accede de forma anónima o usa autenticación básica con HTTPS. Todas las direcciones deben apuntar a la misma biblioteca. Los favoritos y las listas se guardan en este dispositivo.",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.httpDirInvalid",
+      "en": "This address did not return a valid Nginx directory listing. Enter the full directory URL, for example http://server/music/.",
+      "group": "General",
+      "revision": "3e0e090cce6c89a5",
+      "text": "Esta dirección no devuelve un listado de directorio de Nginx válido. Introduce la URL completa del directorio, por ejemplo http://server/music/.",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.httpDirRootHint",
+      "en": "The server home page does not list folders. Enter a known folder path.",
+      "group": "General",
+      "revision": "919a7b0470f6699d",
+      "text": "La página de inicio del servidor no muestra las carpetas. Introduce una ruta de carpeta conocida.",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.httpDirAudioFiles",
+      "en": "{n, plural, =1{1 audio file in this folder} other{{n} audio files in this folder}}",
+      "group": "Playback & audio",
+      "revision": "2fddbf9ff9f62c3f",
+      "text": "{n, plural, =1{1 archivo de audio en esta carpeta} other{{n} archivos de audio en esta carpeta}}",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.httpDirUser",
+      "en": "Basic authentication requires a username without colons",
+      "group": "General",
+      "revision": "cf21f91e28e05aa4",
+      "text": "La autenticación básica requiere un nombre de usuario sin dos puntos",
+      "state": "existing"
+    },
+    {
       "id": "flutter.srcWebdav",
       "en": "WebDAV",
       "group": "Connections & sync",
@@ -4929,7 +5017,7 @@
       "id": "flutter.sleepFinishSong",
       "en": "Finish the current song before stopping",
       "group": "Playback & audio",
-      "revision": "951e0499f0a45106",
+      "revision": "1bc250c4a758c531",
       "text": "Terminar la canción actual antes de detener la reproducción",
       "state": "edited"
     },
@@ -5426,7 +5514,7 @@
       "id": "flutter.syncing",
       "en": "Syncing… {n} songs",
       "group": "Connections & sync",
-      "revision": "fc5e9a20a327aa17",
+      "revision": "cb6e12a1c4f6351d",
       "text": "Sincronizando… Canciones: {n}",
       "state": "edited"
     },
@@ -5434,7 +5522,7 @@
       "id": "flutter.syncDone",
       "en": "Synced {n} songs",
       "group": "Connections & sync",
-      "revision": "206f79746dfeef10",
+      "revision": "4b516a0db3356f07",
       "text": "Canciones sincronizadas: {n}",
       "state": "edited"
     },
@@ -5498,7 +5586,7 @@
       "id": "flutter.syncedSongs",
       "en": "{n} songs · {time}",
       "group": "Library & metadata",
-      "revision": "6a82f0699aa8b377",
+      "revision": "cd6f85a55023d6e3",
       "text": "Canciones: {n} · {time}",
       "state": "edited"
     },
@@ -7331,6 +7419,14 @@
       "revision": "5ebf5e8606424ec8",
       "text": "Añadir dirección",
       "state": "ai"
+    },
+    {
+      "id": "flutter.addMoreAddresses",
+      "en": "Add more addresses",
+      "group": "Connections & sync",
+      "revision": "11b28123ca440b09",
+      "text": "Añadir más direcciones",
+      "state": "existing"
     },
     {
       "id": "flutter.addressDuplicate",
@@ -9919,7 +10015,7 @@
       "id": "flutter.obScanFound",
       "en": "Found {count} audio files",
       "group": "Library & metadata",
-      "revision": "9354d4eaf385fa00",
+      "revision": "fd163d3f36ca2051",
       "text": "Archivos de audio encontrados: {count}",
       "state": "edited"
     },
@@ -10492,7 +10588,7 @@
       "id": "flutter.queueCount",
       "en": "{n} songs",
       "group": "Playlists & queue",
-      "revision": "55094239ede4eb38",
+      "revision": "4c80567404792088",
       "text": "Canciones: {n}",
       "state": "edited"
     },
@@ -36061,11 +36157,11 @@
     },
     {
       "id": "harmonyos.ob_multi_addr_add",
-      "en": "Add an address",
+      "en": "Add more addresses",
       "group": "Connections & sync",
-      "revision": "5c1e4042603afb42",
-      "text": "Añadir una dirección",
-      "state": "ai"
+      "revision": "e4b785167f00d7f2",
+      "text": "Añadir más direcciones",
+      "state": "existing"
     },
     {
       "id": "harmonyos.ob_multi_addr_url_label",
@@ -36391,7 +36487,7 @@
       "id": "harmonyos.ob_scan_found_title",
       "en": "Found %d audio files",
       "group": "Library & metadata",
-      "revision": "0fe5951fc72c5a0b",
+      "revision": "e0f62005327283c6",
       "text": "Archivos de audio encontrados: %d",
       "state": "edited"
     },
@@ -36938,6 +37034,150 @@
       "revision": "219556f5abc2522f",
       "text": "Recomendado",
       "state": "ai"
+    },
+    {
+      "id": "harmonyos.cloud_read_only",
+      "en": "Read-only mode",
+      "group": "Connections & sync",
+      "revision": "a5507703bec4b937",
+      "text": "Modo de solo lectura",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.cloud_writeback",
+      "en": "Allow cloud writeback",
+      "group": "Connections & sync",
+      "revision": "d1cfa8ab9d064567",
+      "text": "Permitir escritura en la nube",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.cloud_http_read_only",
+      "en": "HTTP directories are read-only. Favorites, playlists and listening progress stay on this device.",
+      "group": "Connections & sync",
+      "revision": "f38512de0503620e",
+      "text": "Los directorios HTTP son de solo lectura. Los favoritos, las listas y el progreso se guardan en el dispositivo.",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.cloud_read_only_hint",
+      "en": "Read-only mode blocks writeback, uploads, renaming, moving and deleting cloud files.",
+      "group": "Connections & sync",
+      "revision": "72012a6e51fcc9fb",
+      "text": "El modo de solo lectura impide guardar, subir, renombrar, mover o eliminar archivos en la nube.",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.cloud_writeback_hint",
+      "en": "Save favorites, covers, lyrics, playlists, metadata and backups to the drive. You can still manage files manually when this is off.",
+      "group": "Connections & sync",
+      "revision": "c85475df41e5066e",
+      "text": "Guarda favoritos, portadas, letras, listas, metadatos y copias de seguridad en la nube. Si lo desactivas, aún puedes gestionar los archivos manualmente.",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.cloud_read_only_blocked",
+      "en": "Read-only mode prevents changes to cloud files.",
+      "group": "Connections & sync",
+      "revision": "aa511c13c4fa9699",
+      "text": "El modo de solo lectura impide modificar los archivos en la nube.",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.cloud_write_failed",
+      "en": "Operation failed. Check your connection and server write permissions.",
+      "group": "Connections & sync",
+      "revision": "5282e0656403ed46",
+      "text": "Error en la operación. Comprueba la conexión y los permisos de escritura.",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.cloud_writeback_blocked",
+      "en": "Cloud writeback is off. Changes cannot be saved to the drive.",
+      "group": "Connections & sync",
+      "revision": "e4d41d07fadc3310",
+      "text": "La escritura en la nube está desactivada.",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.cloud_backup_failed",
+      "en": "Saved on this device. Cloud backup failed. Check your connection and write permissions.",
+      "group": "Connections & sync",
+      "revision": "606be392f1a167f8",
+      "text": "Guardado en el dispositivo. Error al crear la copia en la nube. Comprueba la conexión y los permisos de escritura.",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.ob_src_httpdir_title",
+      "en": "HTTP Directory",
+      "group": "Connections & sync",
+      "revision": "563331675515952f",
+      "text": "Directorio HTTP",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.ob_src_httpdir_tag",
+      "en": "Nginx directory · Read only",
+      "group": "Connections & sync",
+      "revision": "7d720ca754a40900",
+      "text": "Directorio Nginx · Solo lectura",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.ob_src_httpdir_desc",
+      "en": "Browse an Nginx directory index anonymously or with a username and password.",
+      "group": "Connections & sync",
+      "revision": "41e59f1ceb658a4f",
+      "text": "Explora un índice de Nginx de forma anónima o con usuario y contraseña.",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.httpdir_audio_count",
+      "en": "Audio files in this folder: %1$d",
+      "group": "Playback & audio",
+      "revision": "53e5fb076b97553a",
+      "text": "Archivos de audio en esta carpeta: %1$d",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.httpdir_root_hint",
+      "en": "The server home page has no directory listing. Enter a known folder path.",
+      "group": "General",
+      "revision": "b4cae580e6917435",
+      "text": "La página de inicio no ofrece un listado. Introduce la ruta de una carpeta conocida.",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.httpdir_open_folder",
+      "en": "Open folder",
+      "group": "Library & metadata",
+      "revision": "2c0286e6f1b6d9ce",
+      "text": "Abrir carpeta",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.httpdir_path_hint",
+      "en": "Starts at / by default. Scans the selected directory and all subdirectories.",
+      "group": "General",
+      "revision": "da0dcd180334ef6c",
+      "text": "Empieza en / por defecto. Se escanean el directorio seleccionado y sus subdirectorios.",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.ob_hint_httpdir",
+      "en": "Paste the full directory URL. Alternate URLs can use different paths to the same library. Use HTTPS with passwords.",
+      "group": "Connections & sync",
+      "revision": "9ea439fb8b2c3f6e",
+      "text": "Pega la URL completa. Las direcciones alternativas pueden tener rutas distintas a la misma biblioteca. Usa HTTPS con contraseña.",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.httpdir_sync_failed",
+      "en": "Cannot read the HTTP directory. Check the directory index and sign-in details.",
+      "group": "Connections & sync",
+      "revision": "bd3ec0d9e99a833d",
+      "text": "No se pudo leer el directorio HTTP. Comprueba el índice y las credenciales.",
+      "state": "existing"
     },
     {
       "id": "harmonyos.ob_src_webdav_title",
