@@ -28190,41 +28190,41 @@
       "id": "harmonyos.config_file_selected",
       "en": "Selected: %s",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "1a54071ff3332e70",
+      "text": "已選擇：%s",
+      "state": "existing"
     },
     {
       "id": "harmonyos.decrypt_and_import",
       "en": "Decrypt & Import",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "3a03e15d08d29826",
+      "text": "解密並導入",
+      "state": "existing"
     },
     {
       "id": "harmonyos.reselect_config_file",
       "en": "Reselect Config File",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "0b82f7adf03f4472",
+      "text": "重新選擇配置文件",
+      "state": "existing"
     },
     {
       "id": "harmonyos.decrypt_failed_retry",
       "en": "Decryption failed, please check your key",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "c6c7a24433d38eb8",
+      "text": "解密失敗，請檢查密鑰是否正確",
+      "state": "existing"
     },
     {
       "id": "harmonyos.no_config_file_selected",
       "en": "Please select a config file first",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "8231101d2449a28d",
+      "text": "請先選擇配置文件",
+      "state": "existing"
     },
     {
       "id": "harmonyos.artist_number",
@@ -30158,161 +30158,161 @@
       "id": "harmonyos.move_to_download",
       "en": "Move to Downloads",
       "group": "Downloads & cache",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "26588f7602e64777",
+      "text": "移至下載",
+      "state": "existing"
     },
     {
       "id": "harmonyos.batch_move_to_download",
       "en": "Batch Move to Downloads",
       "group": "Downloads & cache",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "5b59f3ea8240a412",
+      "text": "批量移至下載",
+      "state": "existing"
     },
     {
       "id": "harmonyos.confirm_move_to_download",
       "en": "Move this cached song to downloads? The cache will be cleared.",
       "group": "Downloads & cache",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "5e58642194b5ba59",
+      "text": "要將這首已緩存的歌曲移至下載嗎？移動後會清除這首歌的緩存。",
+      "state": "existing"
     },
     {
       "id": "harmonyos.confirm_batch_move_to_download",
       "en": "Move %d cached songs to downloads? The cache will be cleared.",
       "group": "Downloads & cache",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "f9d9746876d3884c",
+      "text": "要將這 %d 首已緩存的歌曲移至下載嗎？移動後會清除這些歌曲的緩存。",
+      "state": "existing"
     },
     {
       "id": "harmonyos.move_to_download_success",
       "en": "Moved to downloads",
       "group": "Downloads & cache",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "a212ddbf84c26216",
+      "text": "已移至下載",
+      "state": "existing"
     },
     {
       "id": "harmonyos.move_to_download_skipped",
       "en": "Skipped because this song already has a download record",
       "group": "Downloads & cache",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "649e243ef8bc3267",
+      "text": "這首歌已有下載記錄，已跳過",
+      "state": "existing"
     },
     {
       "id": "harmonyos.move_to_download_failed",
       "en": "Move failed",
       "group": "Downloads & cache",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "f9ee55b706383aaa",
+      "text": "移動失敗",
+      "state": "existing"
     },
     {
       "id": "harmonyos.move_to_download_incomplete",
       "en": "Cache incomplete, cannot move",
       "group": "Downloads & cache",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "fad62e579abbc638",
+      "text": "緩存不完整，無法移動",
+      "state": "existing"
     },
     {
       "id": "harmonyos.move_to_download_cache_missing",
       "en": "Cache file not found, removed from cache list",
       "group": "Downloads & cache",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "9b51c8acc6e2513e",
+      "text": "找不到緩存檔案，已從緩存列表移除",
+      "state": "existing"
     },
     {
       "id": "harmonyos.batch_move_to_download_result",
       "en": "Move complete: %d moved, %d skipped, %d failed",
       "group": "Downloads & cache",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "2b768a380b04df2f",
+      "text": "移動完成，成功 %d 首，跳過 %d 首，失敗 %d 首",
+      "state": "existing"
     },
     {
       "id": "harmonyos.batch_move_result_moved_skipped",
       "en": "Move complete: %d moved, %d skipped",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "2c9b7f5ed2c47cb0",
+      "text": "移動完成，成功 %d 首，跳過 %d 首",
+      "state": "existing"
     },
     {
       "id": "harmonyos.batch_move_result_moved_failed",
       "en": "Move complete: %d moved, %d failed",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "5d587e5bdf258079",
+      "text": "移動完成，成功 %d 首，失敗 %d 首",
+      "state": "existing"
     },
     {
       "id": "harmonyos.batch_move_result_moved",
       "en": "Move complete: %d moved",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "1a10a1f632d9a7f1",
+      "text": "成功移動 %d 首",
+      "state": "existing"
     },
     {
       "id": "harmonyos.batch_move_result_skipped_failed",
       "en": "Move complete: %d skipped, %d failed",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "a56057e29f4cefa0",
+      "text": "移動完成，跳過 %d 首，失敗 %d 首",
+      "state": "existing"
     },
     {
       "id": "harmonyos.batch_move_result_skipped",
       "en": "Move complete: %d skipped",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "a3a91e207c4a25bd",
+      "text": "已跳過 %d 首",
+      "state": "existing"
     },
     {
       "id": "harmonyos.batch_move_result_failed",
       "en": "Move complete: %d failed",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "66a31017b89aae47",
+      "text": "有 %d 首移動失敗",
+      "state": "existing"
     },
     {
       "id": "harmonyos.batch_move_progress",
       "en": "Moving %d / %d (%d%%), please wait…",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "a46c41df4a182f55",
+      "text": "正在移動 %d / %d（%d%%），請稍候…",
+      "state": "existing"
     },
     {
       "id": "harmonyos.batch_move_cache_missing_count",
       "en": "%d cache files not found, removed from cache list",
       "group": "Downloads & cache",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "3f9cd20d83ed510f",
+      "text": "找不到 %d 首歌曲的緩存檔案，已從緩存列表移除",
+      "state": "existing"
     },
     {
       "id": "harmonyos.batch_move_foreign_skipped",
       "en": "Skipped %d file(s) from other servers",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "6abd6a9e6f56c822",
+      "text": "已跳過來自其他伺服器的 %d 首歌曲",
+      "state": "existing"
     },
     {
       "id": "harmonyos.batch_move_all_foreign_skipped",
       "en": "Skipped %d file(s) from other servers; nothing to move",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "edcb8654a8f76bef",
+      "text": "已跳過來自其他伺服器的 %d 首歌曲，沒有可移動的歌曲",
+      "state": "existing"
     },
     {
       "id": "harmonyos.import_local_music",
@@ -38881,6 +38881,14 @@
       "group": "Playback & audio",
       "revision": "f6c375f54f10f9d8",
       "text": "連續 %s 首都放不出來，先停一下",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.radio_stream_save_confirm",
+      "en": "This station may not play correctly. Continue anyway?",
+      "group": "General",
+      "revision": "e91f083e73603f97",
+      "text": "這個電台可能無法正常播放，是否繼續？",
       "state": "existing"
     },
     {

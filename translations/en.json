@@ -24409,6 +24409,11 @@
     "group": "Playback & audio"
   },
   {
+    "id": "harmonyos.radio_stream_save_confirm",
+    "en": "This station may not play correctly. Continue anyway?",
+    "group": "General"
+  },
+  {
     "id": "harmonyos.radio_stream_validate_failed",
     "en": "This station is off the air right now. Try again later.",
     "group": "General"

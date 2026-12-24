@@ -38884,6 +38884,14 @@
       "state": "existing"
     },
     {
+      "id": "harmonyos.radio_stream_save_confirm",
+      "en": "This station may not play correctly. Continue anyway?",
+      "group": "General",
+      "revision": "8f5f79e27bd2f6f2",
+      "text": "该电台可能无法正常播放，是否继续？",
+      "state": "existing"
+    },
+    {
       "id": "harmonyos.radio_stream_validate_failed",
       "en": "This station is off the air right now. Try again later.",
       "group": "General",
