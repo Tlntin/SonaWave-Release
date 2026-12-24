@@ -123,6 +123,10 @@ HarmonyOS supports all 12 sources. Android, Windows and Linux support 11, exclud
 
 ## Translations
 
+SonaWave and the Windows installer support **English, Simplified Chinese, Traditional Chinese (Hong Kong) and Spanish**.
+
+**Help add a language.** We're looking for translations into Arabic, French, German, Indonesian, Italian, Japanese, Korean, Portuguese (Brazil), Russian and Turkish. Choose a language under **New languages** and select **Untranslated**. Even one button label helps.
+
 Found a phrase that sounds off? [Suggest a correction](https://github.com/Tlntin/SonaWave-Release/issues/new?template=3-translation.yml) with the language, platform, English text and your wording.
 
 To review more strings, choose a language in the [Translation Center](https://music.http5.cn/translate/?lang=en), export **My changes only** and attach the JSON to your issue. [Translation guide](docs/guide.md#translate-sonawave-or-suggest-a-correction)

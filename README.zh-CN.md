@@ -123,6 +123,10 @@ Google Play 版和站外 APK 签名不同，安卓更新请沿用原下载渠道
 
 ## 贡献翻译与纠错
 
+听澜盒各端及 Windows 安装程序均支持 **简体中文、繁体中文（香港）、英语和西班牙语**。
+
+**欢迎帮忙翻译新语言。** 目前开放法语、德语、意大利语、葡萄牙语（巴西）、日语、韩语、俄语、印尼语、土耳其语和阿拉伯语。在翻译中心的「待新增语言」中选一种，再点「未翻译」即可开始。
+
 只改一句也欢迎。[提交翻译反馈](https://github.com/Tlntin/SonaWave-Release/issues/new?template=3-translation.yml)时，请写明语言、平台、英文原文和建议译文。
 
 批量校对可在[翻译中心](https://music.http5.cn/translate/?lang=zh-CN)选择目标语言，完成后选择 **导出 JSON → 仅我的修改**，将文件附在反馈中。[查看翻译指南](docs/guide.zh-CN.md#贡献翻译与纠错)

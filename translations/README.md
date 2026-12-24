@@ -4,6 +4,12 @@
 
 English is the source language. Help with one button, one screen or a whole language. The [initial Spanish draft](REVIEW-es.md) has received a native-speaker review. Further suggestions from using the app are welcome.
 
+## App languages
+
+SonaWave and the Windows installer support **English, Simplified Chinese, Traditional Chinese (Hong Kong) and Spanish**. English is the source. Choose **In the app** to review Spanish or either Chinese translation.
+
+Under **New languages**, you can contribute Arabic, French, German, Indonesian, Italian, Japanese, Korean, Portuguese (Brazil), Russian and Turkish. Select **Untranslated** to find strings that still need a translation.
+
 ## Contributors
 
 - [Ezequiel (@ezearis)](https://github.com/ezearis) reviewed neutral Spanish across Flutter and HarmonyOS and contributed [1,038 corrections](https://github.com/Tlntin/SonaWave-Release/issues/15#issuecomment-7974297931).
