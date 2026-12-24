@@ -16,7 +16,13 @@ Under **New languages**, you can contribute Arabic, French, German, Indonesian, 
 
 ## Interface language
 
-Use the language menu beside the globe to choose English, Español, 简体中文 or 繁體中文. **Automatic** follows your SonaWave website preference, then your browser language. Changing this menu keeps the target language, draft, current page and filters intact. The source always stays in English.
+Use the language menu beside the globe to choose English, Español, 简体中文 or 繁體中文. **Automatic** follows your SonaWave website preference, then your browser language. Changing this menu keeps the target language, draft, current page and filters intact.
+
+## Reference language
+
+Choose English, Simplified Chinese, Traditional Chinese (Hong Kong) or Spanish on the **left**, then select the language you are translating into on the **right**. The editor remembers your reference language. If it matches your target, the editor temporarily shows English.
+
+Search matches the reference and the English original as well as the translation and key. **Copy reference** puts the displayed text in an empty translation field. Expand **English original** to check placeholders and plural forms. If a reference is missing or out of date, the editor shows English for that string. Validation and exported files always use the English source.
 
 ## Review a translation
 

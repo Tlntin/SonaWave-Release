@@ -277,8 +277,8 @@ Thank you to everyone who joined the closed test. Testers who joined and stayed 
 
 **One correction is enough.** [Open a translation issue](https://github.com/Tlntin/SonaWave-Release/issues/new?template=3-translation.yml) with the language, platform, English phrase or key, and your suggested wording. No code or JSON is required.
 
-1. Open the [Translation Center](https://music.http5.cn/translate/?lang=en) and choose your target language. For Android or Windows, select **Flutter**. Shared strings are included by default.
-2. Search for a phrase or select **To review**. Compare the translation with the English source, keep placeholders such as `{name}` and `%d`, and select **Approve** when the wording is right. You can approve a good draft without editing it.
+1. Open the [Translation Center](https://music.http5.cn/translate/?lang=en) and choose a reference language on the left (English, Simplified Chinese, Traditional Chinese or Spanish) and your target language on the right. For Android or Windows, select **Flutter**. Shared strings are included by default.
+2. Search for a phrase or select **To review**. Expand **English original** to compare wording, keep placeholders such as `{name}` and `%d`, and select **Approve** when the wording is right. You can approve a good draft without editing it.
 3. Choose **Export JSON → My changes only** and attach the file to a [translation issue](https://github.com/Tlntin/SonaWave-Release/issues/new?template=3-translation.yml). If needed, zip the file first. The editor saves your progress locally and never submits it automatically.
 
 To continue on another device, export **All changes including imports** across all platforms with **Include review status** checked. Choose the same language on the other device and select **Import**. See the [file and contribution guide](../translations/) for offline editing and pull requests.
