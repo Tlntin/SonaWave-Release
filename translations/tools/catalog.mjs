@@ -89,13 +89,16 @@ function seedClients(flutter,harmony,all) {
   for (const locale of all ? Object.keys(languages) : ['zh-cn','zh-hk']) {
     const arb = clientCode(locale)
     const arbPath = join(flutter,'lib/l10n/app_'+arb+'.arb')
-    const stringsPath = join(harmony,'entry/src/main/resources',locale==='zh-cn'?'zh_CN':arb,'element/string.json')
+    const stringsPath = folder => join(harmony,'entry/src/main/resources',folder,'element/string.json')
+    // SonaWave's base resources are Simplified Chinese. Never seed other languages from them.
+    const folders = locale==='zh-cn' ? ['base','zh_CN'] : [arb]
+    const sources = folders.map(stringsPath).filter(file=>existsSync(file))
     const prefix = installerLanguage(locale)+'.'
-    if (!existsSync(arbPath) && !existsSync(stringsPath) &&
+    if (!existsSync(arbPath) && !sources.length &&
         ![...messages.keys()].some(k=>k.startsWith(prefix))) continue
     const data = load(locale)
     const f = existsSync(arbPath) ? read(arbPath) : {}
-    const h = existsSync(stringsPath) ? Object.fromEntries(read(stringsPath).string.map(s=>[s.name,s.value])) : {}
+    const h = Object.fromEntries(sources.flatMap(file=>read(file).string).map(s=>[s.name,s.value]))
     for (const r of rows) {
       const [platform,key] = r.id.split('.')
       const text = r.id.startsWith(installerPrefix)

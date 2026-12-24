@@ -21221,209 +21221,209 @@
       "id": "harmonyos.cover_display_settings",
       "en": "Song artwork settings",
       "group": "Playback & audio",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "f11b482aaf00b292",
+      "text": "歌曲封面设置",
+      "state": "existing"
     },
     {
       "id": "harmonyos.cover_display_settings_hint",
       "en": "Control small artwork on Home and in each track list",
       "group": "Playback & audio",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "71ca6caf03aeb1de",
+      "text": "分别设置首页及各处歌曲列表的小封面",
+      "state": "existing"
     },
     {
       "id": "harmonyos.song_cover_enabled_count",
       "en": "%d / %d enabled",
       "group": "Library & metadata",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "06ad6fc1ebdb61b1",
+      "text": "已开启 %d / %d 项",
+      "state": "existing"
     },
     {
       "id": "harmonyos.song_cover_restore_defaults",
       "en": "Reset defaults",
       "group": "Library & metadata",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "f76e435d119cee48",
+      "text": "恢复默认",
+      "state": "existing"
     },
     {
       "id": "harmonyos.song_cover_home",
       "en": "Home track artwork",
       "group": "Library & metadata",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "6b44c5ba2f11093a",
+      "text": "首页歌曲封面",
+      "state": "existing"
     },
     {
       "id": "harmonyos.ugreen_direct_quality",
       "en": "Direct connection quality",
       "group": "Connections & sync",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "b270162ff90e6c3d",
+      "text": "直连音质",
+      "state": "existing"
     },
     {
       "id": "harmonyos.ugreen_relay_quality",
       "en": "Relay connection quality",
       "group": "Connections & sync",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "3a6f5ab4ae71a175",
+      "text": "中转音质",
+      "state": "existing"
     },
     {
       "id": "harmonyos.song_cover_settings",
       "en": "Song list artwork",
       "group": "Library & metadata",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "bed44d6d83a83009",
+      "text": "歌曲列表封面",
+      "state": "existing"
     },
     {
       "id": "harmonyos.song_cover_settings_hint",
       "en": "Control small track-list artwork for each page. Disable it to reduce image loading while scrolling.",
       "group": "Library & metadata",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "2665b4d9d51e7ac1",
+      "text": "按页面单独控制歌曲列表的小封面。关闭后可减少滚动时的图片加载。",
+      "state": "existing"
     },
     {
       "id": "harmonyos.immersive_background",
       "en": "Immersive background",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "b971bb219c7e1568",
+      "text": "沉浸式背景",
+      "state": "existing"
     },
     {
       "id": "harmonyos.immersive_background_hint",
       "en": "Use artwork colors in immersive details; disable for a solid background.",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "f8d68f1c8205d1b6",
+      "text": "沉浸式详情使用封面取色；关闭后使用纯色背景。",
+      "state": "existing"
     },
     {
       "id": "harmonyos.song_covers_all_on",
       "en": "Enable all",
       "group": "Library & metadata",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "c55792b682eba670",
+      "text": "全部开启",
+      "state": "existing"
     },
     {
       "id": "harmonyos.song_covers_all_off",
       "en": "Disable all",
       "group": "Library & metadata",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "510fd413f45d2d0e",
+      "text": "全部关闭",
+      "state": "existing"
     },
     {
       "id": "harmonyos.ugreen_split_hint",
       "en": "Choose original audio, standard AAC or high quality AAC separately for direct and relay connections.",
       "group": "Connections & sync",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "7c0f41e1468c6144",
+      "text": "直连与中转分别选择不转码、标准 AAC 或高品质 AAC，按当前连接线路生效。",
+      "state": "existing"
     },
     {
       "id": "harmonyos.song_cover_playlist",
       "en": "Playlist tracks",
       "group": "Playlists & queue",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "d83f6b459bd95268",
+      "text": "歌单歌曲封面",
+      "state": "existing"
     },
     {
       "id": "harmonyos.song_cover_favorites",
       "en": "Favorite tracks",
       "group": "Library & metadata",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "d26f007fd2ecabaf",
+      "text": "收藏歌曲封面",
+      "state": "existing"
     },
     {
       "id": "harmonyos.song_cover_album",
       "en": "Album tracks",
       "group": "Library & metadata",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "9aa11faec4464637",
+      "text": "专辑歌曲封面",
+      "state": "existing"
     },
     {
       "id": "harmonyos.song_cover_songs",
       "en": "All tracks",
       "group": "Library & metadata",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "04bc2e797d4c44bb",
+      "text": "全部歌曲封面",
+      "state": "existing"
     },
     {
       "id": "harmonyos.song_cover_artist",
       "en": "Artist tracks",
       "group": "Library & metadata",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "4dce813a0fee5524",
+      "text": "歌手歌曲封面",
+      "state": "existing"
     },
     {
       "id": "harmonyos.song_cover_search",
       "en": "Search results",
       "group": "Library & metadata",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "295b1a368b8812cb",
+      "text": "搜索结果封面",
+      "state": "existing"
     },
     {
       "id": "harmonyos.song_cover_recommend",
       "en": "Recommendations",
       "group": "Library & metadata",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "e028d45dc03377e6",
+      "text": "推荐歌曲封面",
+      "state": "existing"
     },
     {
       "id": "harmonyos.song_cover_queue",
       "en": "Playback queue",
       "group": "Playlists & queue",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "64357929884d7aa0",
+      "text": "播放队列封面",
+      "state": "existing"
     },
     {
       "id": "harmonyos.song_cover_folder",
       "en": "Folder tracks",
       "group": "Library & metadata",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "a4ca87fc47ef1f9e",
+      "text": "文件夹歌曲封面",
+      "state": "existing"
     },
     {
       "id": "harmonyos.song_cover_local",
       "en": "Local and downloaded tracks",
       "group": "Library & metadata",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "5de0431f19cb4ed9",
+      "text": "本地与下载封面",
+      "state": "existing"
     },
     {
       "id": "harmonyos.song_cover_imports",
       "en": "Imported playlists",
       "group": "Library & metadata",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "951bae36e849b9c5",
+      "text": "导入歌单歌曲封面",
+      "state": "existing"
     },
     {
       "id": "harmonyos.song_cover_radio",
       "en": "Radio list",
       "group": "Library & metadata",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "88ca44a87ab62cbc",
+      "text": "电台列表封面",
+      "state": "existing"
     },
     {
       "id": "harmonyos.ugreen_music_paths_failed",
@@ -27518,73 +27518,73 @@
       "id": "harmonyos.playlist_write_forbidden",
       "en": "Remove failed: this playlist may belong to another user, and you don't have permission to change it",
       "group": "Playlists & queue",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "d646d92fa8bdd85e",
+      "text": "移除失败：这个歌单可能是别人创建的，你没有修改权限",
+      "state": "existing"
     },
     {
       "id": "harmonyos.playlist_edit_forbidden",
       "en": "Edit failed: this playlist may belong to another user, and you don't have permission to change it",
       "group": "Playlists & queue",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "af24b94723b4ff63",
+      "text": "修改失败：这个歌单可能是别人创建的，你没有修改权限",
+      "state": "existing"
     },
     {
       "id": "harmonyos.playlist_overview_needs_admin",
       "en": "Name saved; changing the description requires an admin account",
       "group": "Playlists & queue",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "838d3399e5d52bf1",
+      "text": "名称已保存；简介需要管理员权限才能修改",
+      "state": "existing"
     },
     {
       "id": "harmonyos.playlist_delete_forbidden",
       "en": "Delete failed: this playlist may belong to another user, and you don't have permission to delete it",
       "group": "Playlists & queue",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "7f5000a6915b5a62",
+      "text": "删除失败：这个歌单可能是别人创建的，你没有删除权限",
+      "state": "existing"
     },
     {
       "id": "harmonyos.add_clause_success",
       "en": "added to %d playlists",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "a19e9d9ed1c67556",
+      "text": "%d 个歌单添加成功",
+      "state": "existing"
     },
     {
       "id": "harmonyos.add_clause_exists",
       "en": "%d playlists already had it, skipped",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "2924f746870cdfda",
+      "text": "%d 个歌单已存在该歌曲，已跳过",
+      "state": "existing"
     },
     {
       "id": "harmonyos.add_clause_forbidden",
       "en": "no permission for %d playlists, they may belong to another user",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "29523e304d328fc8",
+      "text": "%d 个歌单没有修改权限，可能是别人创建的",
+      "state": "existing"
     },
     {
       "id": "harmonyos.add_clause_failed",
       "en": "failed on %d playlists",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "8fe3fb021371829e",
+      "text": "%d 个歌单添加失败",
+      "state": "existing"
     },
     {
       "id": "harmonyos.add_clause_sep",
       "en": "; ",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "af7dc9ffe59134be",
+      "text": "；",
+      "state": "existing"
     },
     {
       "id": "harmonyos.album_prefix",

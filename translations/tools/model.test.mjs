@@ -56,17 +56,41 @@ test('Windows installer translations stay in Flutter scope and keep Inno paramet
   }
 })
 
-test('a first contribution can translate just the Windows installer',t=>{
+function catalogFixture(t,source) {
   const root=mkdtempSync(join(tmpdir(),'sonawave-translation-'))
   t.after(()=>rmSync(root,{recursive:true,force:true}))
   const cli=join(root,'tools','catalog.mjs')
   const run=(...args)=>execFileSync(process.execPath,[cli,...args])
-  const source=[...rows,{id:'flutter.installer.Link',en:'Download %1',group:'Windows installer'}]
   writeFileSync(join(root,'en.json'),JSON.stringify(source))
   mkdirSync(join(root,'tools'))
   for (const name of ['catalog.mjs','model.mjs']) {
     copyFileSync(new URL(name,import.meta.url),join(root,'tools',name))
   }
+  return {root,run}
+}
+
+test('only Simplified Chinese inherits HarmonyOS base strings and explicit translations win',t=>{
+  const {root,run}=catalogFixture(t,rows)
+  mkdirSync(join(root,'locales'))
+  mkdirSync(join(root,'tools/installer'))
+  writeFileSync(join(root,'tools/installer/sonawave.iss'),'[CustomMessages]\nen.Link=Download')
+  function strings(locale,string) {
+    const dir=join(root,'entry/src/main/resources',locale,'element')
+    mkdirSync(dir,{recursive:true})
+    writeFileSync(join(dir,'string.json'),JSON.stringify({string}))
+  }
+  strings('base',[{name:'play',value:'播放'},{name:'track',value:'曲目 %d'}])
+  strings('zh_CN',[{name:'play',value:'开始播放'}])
+  strings('zh_HK',[{name:'play',value:'開始播放'}])
+  run('seed-zh',root,root)
+  const texts=locale=>JSON.parse(readFileSync(join(root,'locales',locale+'.json'),'utf8')).entries.map(e=>e.text)
+  assert.deepEqual(texts('zh-cn'),['开始播放','','曲目 %d'])
+  assert.deepEqual(texts('zh-hk'),['開始播放','',''])
+})
+
+test('a first contribution can translate just the Windows installer',t=>{
+  const source=[...rows,{id:'flutter.installer.Link',en:'Download %1',group:'Windows installer'}]
+  const {root,run}=catalogFixture(t,source)
   const file=join(root,'fr.flutter.changes.json')
   const changes={'flutter.installer.Link':{text:'Télécharger %1',state:'reviewed'}}
   writeFileSync(file,JSON.stringify(packet('fr',source,{},changes,false,'flutter')))
