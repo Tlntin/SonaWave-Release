@@ -1116,6 +1116,14 @@
       "state": "existing"
     },
     {
+      "id": "flutter.radioPlaybackFailed",
+      "en": "Couldn’t play this station. Check your connection and the stream URL, or try another station.",
+      "group": "Playback & audio",
+      "revision": "b444715e8bae9338",
+      "text": "电台播放失败，请检查网络和电台地址，或尝试其他电台。",
+      "state": "existing"
+    },
+    {
       "id": "flutter.noAlbums",
       "en": "No albums on this server",
       "group": "Library & metadata",
@@ -5540,6 +5548,14 @@
       "group": "Library & metadata",
       "revision": "d3228b35d49e9c16",
       "text": "服务器返回的歌曲列表暂不稳定，可能正在更新曲库。请稍后再试。",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.localFolderUnavailable",
+      "en": "Can't read the music folder. Check storage permissions or select the folder again.",
+      "group": "Library & metadata",
+      "revision": "38239d3068edc9d4",
+      "text": "无法读取音乐文件夹，请检查存储权限或重新选择文件夹。",
       "state": "existing"
     },
     {

@@ -1116,6 +1116,14 @@
       "state": "edited"
     },
     {
+      "id": "flutter.radioPlaybackFailed",
+      "en": "Couldn’t play this station. Check your connection and the stream URL, or try another station.",
+      "group": "Playback & audio",
+      "revision": "d1a1dc6634c3d1d3",
+      "text": "No se pudo reproducir la emisora. Verifica la conexión y la URL de transmisión o prueba otra emisora.",
+      "state": "existing"
+    },
+    {
       "id": "flutter.noAlbums",
       "en": "No albums on this server",
       "group": "Library & metadata",
@@ -5541,6 +5549,14 @@
       "revision": "9f6a2175814489c2",
       "text": "El servidor está devolviendo listas de canciones inconsistentes. Puede estar actualizando tu biblioteca musical. Vuelve a intentarlo más tarde.",
       "state": "edited"
+    },
+    {
+      "id": "flutter.localFolderUnavailable",
+      "en": "Can't read the music folder. Check storage permissions or select the folder again.",
+      "group": "Library & metadata",
+      "revision": "b53b6bb01a557e64",
+      "text": "No se puede leer la carpeta de música. Comprueba los permisos de almacenamiento o vuelve a seleccionar la carpeta.",
+      "state": "existing"
     },
     {
       "id": "flutter.metadataSync",

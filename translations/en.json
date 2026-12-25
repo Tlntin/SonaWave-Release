@@ -703,6 +703,11 @@
     "group": "Playback & audio"
   },
   {
+    "id": "flutter.radioPlaybackFailed",
+    "en": "Couldn’t play this station. Check your connection and the stream URL, or try another station.",
+    "group": "Playback & audio"
+  },
+  {
     "id": "flutter.noAlbums",
     "en": "No albums on this server",
     "group": "Library & metadata"
@@ -3480,6 +3485,11 @@
   {
     "id": "flutter.syncSongListUnstable",
     "en": "The server is returning inconsistent song lists. It may be updating its music library. Please try again later.",
+    "group": "Library & metadata"
+  },
+  {
+    "id": "flutter.localFolderUnavailable",
+    "en": "Can't read the music folder. Check storage permissions or select the folder again.",
     "group": "Library & metadata"
   },
   {
