@@ -5,6 +5,982 @@
   "kind": "full",
   "entries": [
     {
+      "id": "flutter.cloudAutoServers",
+      "en": "Automatic server backups",
+      "group": "Connections & sync",
+      "revision": "2a59ffbe0ef2a111",
+      "text": "伺服器設定自動備份",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudAutoServersHint",
+      "en": "Backs up now and after adding, editing or deleting a server, even if automatic sync is off. Keeps 3 per device without passwords.",
+      "group": "Connections & sync",
+      "revision": "c7245b99a13c05de",
+      "text": "開啟時備份一次，新增、修改或刪除後再備份。獨立於自動同步，每部裝置保留 3 份，不含登入密碼。",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudServerHint",
+      "en": "Keeps 3 copies per device without passwords. Deleting a server leaves other devices unchanged.",
+      "group": "Connections & sync",
+      "revision": "19023b8d70899744",
+      "text": "每部裝置保留 3 份，不含登入密碼。刪除伺服器不會移除其他裝置上的連線。",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudServerPreview",
+      "en": "Choose servers to add or update. Updates require identical addresses and username. Local passwords are kept.",
+      "group": "Connections & sync",
+      "revision": "7d7b7d5f8eec78ba",
+      "text": "選擇要還原的伺服器。只加入缺少的連線或更新位址與使用者名稱完全相同的設定，保留本機登入密碼。",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudVersionDelete",
+      "en": "Delete this version",
+      "group": "Connections & sync",
+      "revision": "ed0988ee50cd3d55",
+      "text": "刪除此版本",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudVersionDeleteWarn",
+      "en": "Permanently delete this backup? Local data, live sync data and other versions will be kept.",
+      "group": "Connections & sync",
+      "revision": "9c2fcbb86f2da3b5",
+      "text": "永久刪除這份歷史備份？本機資料、目前同步資料和其他版本都會保留。",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudVersionDeleted",
+      "en": "Backup deleted",
+      "group": "Connections & sync",
+      "revision": "2e6a192791e0cce8",
+      "text": "已刪除此歷史版本",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudEraseAll",
+      "en": "Delete sync data and backups",
+      "group": "Connections & sync",
+      "revision": "45a520c0a32ae979",
+      "text": "刪除同步資料及歷史備份",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudEraseWarn",
+      "en": "This permanently deletes sync data and backups for all devices here and stops sync on this device. Stop sync on other devices first. Your local library stays intact. Delete?",
+      "group": "Connections & sync",
+      "revision": "f787d42fed514149",
+      "text": "將永久刪除此位置所有裝置的同步資料和歷史備份，並關閉本機同步。請先停用其他裝置的同步。本機曲庫會保留。確定刪除嗎？",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudEraseFailed",
+      "en": "Could not verify deletion. Check your network and account, then retry.",
+      "group": "Connections & sync",
+      "revision": "99c066d380b92cc0",
+      "text": "未能確認雲端已清空，請檢查網絡和帳號後重試。",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudAccountCheck",
+      "en": "Could not check SonaWave sync data. Account deletion stopped. Try again later.",
+      "group": "Playback & audio",
+      "revision": "4b2f2f4d667624d6",
+      "text": "無法確認聽瀾盒伺服器上的同步資料，已停止註銷。請稍後再試。",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudAccountRequired",
+      "en": "SonaWave still holds sync data or backups for this account. Delete them before closing your account. Deletion is permanent even if you cancel account closure.",
+      "group": "Playback & audio",
+      "revision": "d745761a58d1d6e4",
+      "text": "聽瀾盒伺服器仍有此帳號的同步資料或歷史備份。註銷前必須先刪除。即使取消後續註銷，已刪除的雲端資料也無法還原。",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudExternalReminder",
+      "en": "WebDAV or HUAWEI Cloud may still have copies. Account deletion leaves them intact. You can clean them up in Settings → Cloud sync first.",
+      "group": "Connections & sync",
+      "revision": "482fe8276489cb91",
+      "text": "WebDAV 或華為雲可能仍有同步資料和備份，註銷不會刪除這些檔案。可先返回「設定 → 雲端同步」清理，或繼續註銷。",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudProceed",
+      "en": "Continue account deletion",
+      "group": "Connections & sync",
+      "revision": "9737f709f4e25f19",
+      "text": "繼續註銷",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudBackupUnavailable",
+      "en": "No servers to restore from this version",
+      "group": "Connections & sync",
+      "revision": "ae086de0e1ae201a",
+      "text": "此版本沒有可還原的伺服器",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudVersionSave",
+      "en": "Back up this item",
+      "group": "Connections & sync",
+      "revision": "6967b3018f8c33d2",
+      "text": "備份本機此項",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudVersionHint",
+      "en": "Keeps the last 5 copies per item on each device. Uses cloud storage without merging.",
+      "group": "Connections & sync",
+      "revision": "39905a0a6e311e3c",
+      "text": "每部裝置每項保留最近 5 份，佔用雲端空間。只備份，不合併。",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudVersions",
+      "en": "Previous versions",
+      "group": "Connections & sync",
+      "revision": "245a86227ebda07f",
+      "text": "歷史版本",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudVersionSaveDone",
+      "en": "Backup saved",
+      "group": "Connections & sync",
+      "revision": "0e38847b7435ee2d",
+      "text": "已備份至雲端",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudVersionEmpty",
+      "en": "No backups for this item",
+      "group": "Connections & sync",
+      "revision": "ce94e52a15ec1ca2",
+      "text": "此項暫無備份",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudVersionRestore",
+      "en": "Restore on this device",
+      "group": "Accounts & membership",
+      "revision": "b295b540bc1acb8d",
+      "text": "還原至本機",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudVersionWarn",
+      "en": "Replaces this item locally and pauses automatic sync. Live cloud data stays unchanged. To share the restored version, choose “Replace cloud with local” afterwards.",
+      "group": "Connections & sync",
+      "revision": "7c6c66505764be07",
+      "text": "將覆蓋本機此項資料並暫停自動同步。雲端目前資料保持不變。如需讓其他裝置使用此版本，請在還原後選擇「本機覆蓋雲端」。",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudVersionRestored",
+      "en": "Restored locally. Automatic sync paused.",
+      "group": "Accounts & membership",
+      "revision": "21e2fc4420d98c50",
+      "text": "已還原至本機，自動同步已暫停",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudConflictItems",
+      "en": "Changed on both sides. Merge paused. Back up first, then choose a direction.",
+      "group": "Connections & sync",
+      "revision": "8f38106bcd6d3b98",
+      "text": "兩端都已修改，已暫停合併。請先備份，再選擇覆蓋方向。",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudVersionStale",
+      "en": "Version changed. Refresh previous versions.",
+      "group": "Connections & sync",
+      "revision": "0d2ba916ec71fd1e",
+      "text": "版本已變更，請重新整理歷史版本。",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudVersionSize",
+      "en": "Storage or size limit exceeded. Reduce the data range.",
+      "group": "Connections & sync",
+      "revision": "8737152a45e485b2",
+      "text": "超出雲端空間或單份大小限制。請縮小資料範圍。",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudVersionScope",
+      "en": "This item is unavailable in the current library.",
+      "group": "Connections & sync",
+      "revision": "e5aceae2696b7a78",
+      "text": "目前曲庫沒有此項資料",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudSyncLibrary",
+      "en": "Library and listening history",
+      "group": "Library & metadata",
+      "revision": "a46498a7cea81da4",
+      "text": "曲庫和聽歌歷史",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudSyncLibraryHint",
+      "en": "File libraries include playlists, favorites, radio and progress. Deletions sync too.",
+      "group": "Library & metadata",
+      "revision": "483f854fdd92bd3c",
+      "text": "檔案曲庫的歌單、收藏、電台和聽書進度，包含刪除操作。",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudSyncServers",
+      "en": "Server settings",
+      "group": "Connections & sync",
+      "revision": "048976c9304765ff",
+      "text": "伺服器設定",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudConfigHint",
+      "en": "Excludes login passwords",
+      "group": "Connections & sync",
+      "revision": "41d3f6fa9d897fd3",
+      "text": "不含登入密碼",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudQueueMatched",
+      "en": "Matched",
+      "group": "Playlists & queue",
+      "revision": "21c0d7a6cd33a32a",
+      "text": "已配對",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudRestoreTitle",
+      "en": "Restore from cloud",
+      "group": "Accounts & membership",
+      "revision": "7480c0e0f96e8df7",
+      "text": "從雲端還原",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudRestoreFound",
+      "en": "Cloud data found",
+      "group": "Accounts & membership",
+      "revision": "890203cc30f382c7",
+      "text": "找到雲端同步資料",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudRestoreDesc",
+      "en": "Restore server settings and preferences, or connect to WebDAV",
+      "group": "Accounts & membership",
+      "revision": "0297b4bad3d37323",
+      "text": "還原伺服器設定和偏好設定，或連接 WebDAV",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudRestorePrompt",
+      "en": "Restoring will enable automatic sync. Continue?",
+      "group": "Accounts & membership",
+      "revision": "3bfb0ff5446a5abe",
+      "text": "還原後將啟用自動同步。是否繼續？",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudRestoreLater",
+      "en": "Not now",
+      "group": "Accounts & membership",
+      "revision": "854ada024fc100c3",
+      "text": "暫不還原",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudRestoreAction",
+      "en": "Restore and enable sync",
+      "group": "Accounts & membership",
+      "revision": "3eade92bc4408aa9",
+      "text": "還原並啟用同步",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudRestoreKey",
+      "en": "Enter the original sync password. If you used an automatic key, import it from the old device via QR or an encrypted profile.",
+      "group": "Accounts & membership",
+      "revision": "71462b2b8e675c54",
+      "text": "請輸入原同步加密密碼。若未自訂密碼，請從舊裝置掃碼或匯入含密鑰的加密設定。",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudRestoreEmpty",
+      "en": "No cloud copies found. Check the location.",
+      "group": "Accounts & membership",
+      "revision": "1bbaef0dd190b0b0",
+      "text": "未找到雲端副本，請檢查同步位置。",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudRestoreServers",
+      "en": "Sync restored. Select a server to add.",
+      "group": "Accounts & membership",
+      "revision": "2ea89a924b823883",
+      "text": "已還原同步。請選擇要加入的伺服器。",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudEditLogin",
+      "en": "Complete current server login",
+      "group": "Accounts & membership",
+      "revision": "087c896abc1258a5",
+      "text": "補充目前伺服器的帳號和密碼",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudRestoreService",
+      "en": "SonaWave server",
+      "group": "Accounts & membership",
+      "revision": "3b0f08aa9e733c94",
+      "text": "聽瀾盒伺服器",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudToday",
+      "en": "Today",
+      "group": "Connections & sync",
+      "revision": "cdc9cb239773a372",
+      "text": "今天",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudYesterday",
+      "en": "Yesterday",
+      "group": "Connections & sync",
+      "revision": "1990dd9a453e8c9f",
+      "text": "昨天",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudSyncServersHint",
+      "en": "Tap to add. Enter passwords locally.",
+      "group": "Connections & sync",
+      "revision": "781b472069c7350c",
+      "text": "點選加入，密碼需重新填寫。",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudSyncQueue",
+      "en": "Share play queue",
+      "group": "Playlists & queue",
+      "revision": "603e16a309025146",
+      "text": "共享播放佇列",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudSyncPlay",
+      "en": "Continue playback",
+      "group": "Playback & audio",
+      "revision": "88ae0024a4c7f9da",
+      "text": "跨裝置接續播放",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudSyncPreferences",
+      "en": "Appearance, lyrics and playback",
+      "group": "Connections & sync",
+      "revision": "f0fe0fcf52b560b5",
+      "text": "外觀、歌詞和播放偏好",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudSyncPasswords",
+      "en": "Server passwords",
+      "group": "Connections & sync",
+      "revision": "ad06fc601a56cafc",
+      "text": "伺服器密碼",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudSyncPlaylists",
+      "en": "File playlists and order",
+      "group": "Playlists & queue",
+      "revision": "fdbfcce20e5e481d",
+      "text": "檔案歌單和排序",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudSyncFavorites",
+      "en": "Song, album and artist favorites",
+      "group": "Library & metadata",
+      "revision": "99b159b82031ed7a",
+      "text": "歌曲、專輯和歌手收藏",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudSyncRadio",
+      "en": "Radio and subscriptions",
+      "group": "Connections & sync",
+      "revision": "41ece9a3d6b7509d",
+      "text": "電台和訂閱",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudSyncListen",
+      "en": "Audiobook progress and shelf",
+      "group": "Connections & sync",
+      "revision": "3021038b39a6358e",
+      "text": "聽書進度和書架",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudSyncPodcast",
+      "en": "Podcast progress",
+      "group": "Audiobooks & podcasts",
+      "revision": "60f05f92d3828c5b",
+      "text": "Podcast 進度",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudSyncAutomatic",
+      "en": "Automatic sync",
+      "group": "Connections & sync",
+      "revision": "ea86c1164941b27f",
+      "text": "自動同步",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudSyncOptionalPassword",
+      "en": "Sync password (optional)",
+      "group": "Connections & sync",
+      "revision": "f830f46402cbdca4",
+      "text": "同步加密密碼（選填）",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudSyncInterval",
+      "en": "Auto-sync interval",
+      "group": "Connections & sync",
+      "revision": "600c89dda5fb2902",
+      "text": "自動同步間隔",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudHistoryToggle",
+      "en": "Sync listening history",
+      "group": "Connections & sync",
+      "revision": "321b54bb92f7c423",
+      "text": "同步聽歌記錄",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudHistoryCount",
+      "en": "Latest {count} plays",
+      "group": "Connections & sync",
+      "revision": "e31d58e82de569ee",
+      "text": "最近 {count} 筆",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudHistoryHint",
+      "en": "Only plays from the current library in the past year are uploaded, newest first. A smaller range keeps your local history intact.",
+      "group": "Connections & sync",
+      "revision": "ef70dbd970fc7467",
+      "text": "只上傳目前曲庫近一年內的聽歌記錄，從最新一筆開始選取。縮小範圍不會刪除本機記錄。",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudHistoryManual",
+      "en": "Manual sync",
+      "group": "Connections & sync",
+      "revision": "14d31a3cb4de8db4",
+      "text": "手動同步",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudHistoryBatch",
+      "en": "New plays are uploaded in batches at the selected interval.",
+      "group": "Connections & sync",
+      "revision": "2028d06dbed06223",
+      "text": "有新記錄時，按所選間隔分批上傳。",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudHistoryAutoOff",
+      "en": "Auto-sync is off. Manual sync still uses the selected range.",
+      "group": "Connections & sync",
+      "revision": "2b25a66e9b5532f9",
+      "text": "已關閉自動同步，手動同步時仍按所選範圍上傳。",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudSyncMinutes",
+      "en": "{minutes} min",
+      "group": "Connections & sync",
+      "revision": "692eac4a28539ccc",
+      "text": "{minutes} 分鐘",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudSyncWindow",
+      "en": "Upload range",
+      "group": "Connections & sync",
+      "revision": "273c643597adf8f0",
+      "text": "上傳範圍",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudSyncYear",
+      "en": "Entire last year",
+      "group": "Connections & sync",
+      "revision": "3a897498db5cfcec",
+      "text": "近一年全部",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudBackupOff",
+      "en": "Enable cloud sync to use backups",
+      "group": "Connections & sync",
+      "revision": "e3621e7c21ac2b86",
+      "text": "開啟雲端同步後可用",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudBackupTitle",
+      "en": "Backup history",
+      "group": "Connections & sync",
+      "revision": "2ba69fb884d19a3e",
+      "text": "歷史備份",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudBackupSetup",
+      "en": "Enable cloud sync on this device to view or create backups.",
+      "group": "Connections & sync",
+      "revision": "a1cdb51b1d796ad5",
+      "text": "請先在本機開啟雲端同步，再查看或建立歷史備份。",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudBackupChoose",
+      "en": "Select a sync item to back up first.",
+      "group": "Connections & sync",
+      "revision": "975be21a2cdd32f9",
+      "text": "請先選擇要備份的同步項目。",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudBackupManual",
+      "en": "Back up now",
+      "group": "Connections & sync",
+      "revision": "26c874c3154a93a3",
+      "text": "手動備份",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudBackupSummary",
+      "en": "{count} backups · Latest {time}",
+      "group": "Connections & sync",
+      "revision": "a41ed937b28ec683",
+      "text": "{count} 份 · 最近備份 {time}",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudBackupView",
+      "en": "View and manage backups",
+      "group": "Connections & sync",
+      "revision": "d2aa6dace1f11cd8",
+      "text": "查看及管理備份",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudBackupScope",
+      "en": "Shows backups of selected items. Library items are limited to the current library.",
+      "group": "Connections & sync",
+      "revision": "dac1fc52d296d250",
+      "text": "只顯示已選項目及目前曲庫的備份。",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudBackupEmpty",
+      "en": "No backups yet",
+      "group": "Connections & sync",
+      "revision": "5b575aed4fc288d4",
+      "text": "暫無歷史備份",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudSyncReplace",
+      "en": "Conflicts and overwrite options",
+      "group": "Connections & sync",
+      "revision": "d283ac426171d21a",
+      "text": "衝突處理與覆蓋",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudSyncPush",
+      "en": "Replace cloud with local",
+      "group": "Connections & sync",
+      "revision": "9727ee6c11e7b613",
+      "text": "本機覆蓋雲端",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudSyncPull",
+      "en": "Replace local with cloud",
+      "group": "Connections & sync",
+      "revision": "ddd5fd60087c6b89",
+      "text": "雲端覆蓋本機",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudSyncWarnReplace",
+      "en": "Only the selected module will be replaced. Data unique to the destination may be lost. Back up first. Continue?",
+      "group": "Connections & sync",
+      "revision": "d883827717c8b27f",
+      "text": "僅替換所選項目。目標端獨有的內容可能遺失，請先備份。繼續嗎？",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudSyncWarnHistory",
+      "en": "Replace the selected history window in this library with the latest single snapshot, even if empty. Back up first. Continue?",
+      "group": "Connections & sync",
+      "revision": "1b254826fd74fba5",
+      "text": "按目前曲庫和所選範圍覆蓋，使用單一最新版本，不合併。空記錄也會覆蓋，建議先備份。繼續嗎？",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudSyncConflict",
+      "en": "History was replaced elsewhere. Merging paused. Choose a direction.",
+      "group": "Connections & sync",
+      "revision": "0e0101b659fd0a26",
+      "text": "其他裝置覆蓋了歷史。已暫停合併，請選擇覆蓋方向。",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudSyncSpace",
+      "en": "Cloud storage and device copies",
+      "group": "Connections & sync",
+      "revision": "e8b50f3f23e3cb7e",
+      "text": "雲端空間與裝置副本",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudSyncThis",
+      "en": "This device",
+      "group": "Connections & sync",
+      "revision": "3ede3464c776b960",
+      "text": "本機",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudSyncDrop",
+      "en": "Delete device copy",
+      "group": "Connections & sync",
+      "revision": "d323f6d2a969cfb5",
+      "text": "刪除裝置副本",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudSyncDropWarn",
+      "en": "Permanently delete this device’s cloud copy and its backups? Other copies and local data will be kept.",
+      "group": "Connections & sync",
+      "revision": "1c5454f0a519456c",
+      "text": "永久刪除此裝置的雲端副本及其歷史備份？其他裝置的副本和本機資料會保留。",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudSyncHistory",
+      "en": "Listening history",
+      "group": "Connections & sync",
+      "revision": "42b611d6469c9b04",
+      "text": "聽歌記錄",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudSyncWarn",
+      "en": "Syncing server passwords is not recommended. Anyone with the sync password and data can read them. Continue?",
+      "group": "Connections & sync",
+      "revision": "55dbf9b910e2b6a2",
+      "text": "不建議同步伺服器密碼。持有同步加密密碼和同步資料的人可以讀取伺服器密碼。是否繼續？",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudSyncSelectServers",
+      "en": "Turn on “Server settings” first.",
+      "group": "Connections & sync",
+      "revision": "94c925dced7efbfe",
+      "text": "請先開啟「伺服器設定」。",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudSyncSetPassword",
+      "en": "To sync server passwords, set your own sync password when enabling cloud sync. An automatic key cannot be used for this.",
+      "group": "Connections & sync",
+      "revision": "50ef2a88d4d5ddff",
+      "text": "請先設定同步加密密碼。自動產生的密鑰無法用於同步伺服器密碼。",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudSyncPasswordLoss",
+      "en": "Your sync password stays on this device and is never uploaded. If you forget it and no device or backup has the key, you cannot decrypt the existing cloud data or continue this sync.",
+      "group": "Connections & sync",
+      "revision": "96c08e8a4c151ba9",
+      "text": "同步加密密碼僅儲存在本機，不會上傳。若忘記密碼且沒有裝置或備份保留密鑰，將無法解密雲端資料或繼續同步。",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudSyncRequire",
+      "en": "Select servers and set a custom sync password first",
+      "group": "Connections & sync",
+      "revision": "fff602f623cebe6e",
+      "text": "需先選取伺服器並設定獨立同步加密密碼",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudSyncUseKey",
+      "en": "Use key from profile or QR transfer",
+      "group": "Connections & sync",
+      "revision": "eafd34457888c4d1",
+      "text": "使用從設定或掃碼匯入的密鑰",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudSyncTransfer",
+      "en": "Include the local sync key in this encrypted transfer? The recipient can use it to decrypt cloud data.",
+      "group": "Connections & sync",
+      "revision": "49642c5f6df94e46",
+      "text": "這次加密傳輸是否包含本機同步密鑰？接收方可以用它解密雲端同步資料。",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudSyncHint",
+      "en": "Only selected items sync. File library deletions sync too. Cloud preferences win on first connection.",
+      "group": "Connections & sync",
+      "revision": "915056a875e54e69",
+      "text": "僅同步勾選的項目。檔案曲庫的刪除操作也會同步。首次連線優先採用雲端偏好。",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudSyncAuto",
+      "en": "Leaving this blank still encrypts your data. A key is created on this device. Transfer it to other devices by QR code or an encrypted profile that includes the key.\n\nTo set your own password, use 12–64 printable ASCII characters without spaces. Enter the same password on each device.\n\nSyncing server passwords requires a custom password. Keep it safe. It cannot be recovered from the cloud.",
+      "group": "Connections & sync",
+      "revision": "7a13b03f35592b55",
+      "text": "留空也會加密。首次啟用時，本機會產生密鑰。其他裝置需掃碼或匯入包含密鑰的加密設定。\n\n也可以自訂密碼，各裝置填寫相同密碼。請使用 12–64 位英文字母、數字或半形符號，不含空格。\n\n同步伺服器密碼需要自訂加密密碼。請妥善保管，雲端無法找回。",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudSyncKey",
+      "en": "Sync encryption password",
+      "group": "Connections & sync",
+      "revision": "0583ee158965b44c",
+      "text": "同步加密密碼",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudSyncNo",
+      "en": "Exclude",
+      "group": "Connections & sync",
+      "revision": "7b18096a70744ecc",
+      "text": "不包含",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudSyncYes",
+      "en": "Include key",
+      "group": "Connections & sync",
+      "revision": "72c00c354b1d4e98",
+      "text": "包含密鑰",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudSyncUpdate",
+      "en": "Update password",
+      "group": "Connections & sync",
+      "revision": "ae73f5d73588df17",
+      "text": "更新密碼",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudSyncTitle",
+      "en": "Cloud sync",
+      "group": "Connections & sync",
+      "revision": "c69d8f73c69da6d8",
+      "text": "雲端同步",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudSyncHelp",
+      "en": "Sync theme, lyrics, player and shelf preferences automatically. Cloud values win on first connection. Use the same separate sync password on all devices. It cannot be recovered.",
+      "group": "Connections & sync",
+      "revision": "d73b6ab793dee05f",
+      "text": "自動同步主題、歌詞樣式、播放頁與書架偏好。首次連線優先使用雲端設定。各裝置請使用相同的獨立同步密碼，遺失後無法找回。",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudSyncSona",
+      "en": "SonaWave · VIP",
+      "group": "Connections & sync",
+      "revision": "c4fc4e3a88173d5c",
+      "text": "聽瀾盒 · VIP",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudSyncUrl",
+      "en": "WebDAV folder URL",
+      "group": "Connections & sync",
+      "revision": "ed49b044e89bc1b0",
+      "text": "WebDAV 目錄位址",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudSyncBadUrl",
+      "en": "Enter an existing HTTPS folder or use a private IPv4 address for HTTP.",
+      "group": "Connections & sync",
+      "revision": "1c433621bbb5f5eb",
+      "text": "請填入現有目錄的 HTTPS 位址，或使用區域網絡 IPv4 位址連接 HTTP。",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudSyncLan",
+      "en": "Allow HTTP on your LAN?",
+      "group": "Connections & sync",
+      "revision": "25816d878030fec9",
+      "text": "允許區域網絡 HTTP？",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudSyncLanWarn",
+      "en": "Sync data stays encrypted, but HTTP exposes your WebDAV credentials. Use only a trusted network and a dedicated account with limited access. Automatic sync will use this address too.",
+      "group": "Connections & sync",
+      "revision": "81ef847e26dc6eb7",
+      "text": "同步內容仍會加密，但 WebDAV 帳號與密碼會以明文傳送。僅限可信網絡，建議使用獨立低權限帳號。自動同步亦會使用此位址。",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudSyncReset",
+      "en": "Clear cloud data / Forgot sync password",
+      "group": "Connections & sync",
+      "revision": "f07bfc9c481c370b",
+      "text": "清空雲端資料 / 忘記同步密碼",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudSyncResetHint",
+      "en": "Turn off sync on this device before clearing cloud data or resetting the sync password.",
+      "group": "Connections & sync",
+      "revision": "0b3f0dbf9eee8787",
+      "text": "如需清空雲端或重設同步密碼，請先關閉本機同步。",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudSyncResetWarn",
+      "en": "Turn off sync on other devices first. This permanently deletes all SonaWave sync copies and their backups here. Local data and other files stay intact. For a lost password, try transferring the key by QR or encrypted profile first. Enable sync again after clearing.",
+      "group": "Connections & sync",
+      "revision": "4ef96c9586a6cce2",
+      "text": "請先在其他裝置關閉同步。將永久刪除此位置所有裝置的聽瀾盒同步副本及歷史備份，保留本機資料及其他檔案。忘記密碼可先嘗試從舊裝置掃碼或匯入加密設定找回密鑰。清空後需重新開啟同步。",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudSyncErase",
+      "en": "Permanently delete sync copies",
+      "group": "Connections & sync",
+      "revision": "08e193ecf7284d73",
+      "text": "永久刪除同步副本",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudSyncCleared",
+      "en": "Sync copies cleared. You can set a new sync password.",
+      "group": "Connections & sync",
+      "revision": "af712e359bad8e78",
+      "text": "同步副本已清空，可重新設定同步密碼。",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudSyncResetFail",
+      "en": "Could not verify deletion. Some copies may have been removed. Check the target and permissions, then retry.",
+      "group": "Connections & sync",
+      "revision": "1be6ae2560447d18",
+      "text": "未能確認清空完成，可能已刪除部分副本。請核對目標和權限後重試。",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudSyncUser",
+      "en": "WebDAV username",
+      "group": "Connections & sync",
+      "revision": "e6b0427e1db7d569",
+      "text": "WebDAV 使用者名稱",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudSyncPass",
+      "en": "WebDAV password",
+      "group": "Connections & sync",
+      "revision": "e81676fb4473d1b8",
+      "text": "WebDAV 密碼",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudSyncSecret",
+      "en": "Sync password (12–64 printable ASCII characters, no spaces)",
+      "group": "Connections & sync",
+      "revision": "7e7849d521dcf44a",
+      "text": "同步密碼（12–64 位可見 ASCII 字元，無空格）",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudSyncEnable",
+      "en": "Enable and sync",
+      "group": "Connections & sync",
+      "revision": "0234f5ca89311e89",
+      "text": "啟用並同步",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudSyncNow",
+      "en": "Sync now",
+      "group": "Connections & sync",
+      "revision": "6bf99a4b55c90a81",
+      "text": "立即同步",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudSyncStop",
+      "en": "Disable on this device",
+      "group": "Connections & sync",
+      "revision": "dad9af120f958fd0",
+      "text": "關閉本機同步",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudSyncFail",
+      "en": "Sync failed. Check your connection, authorization and sync password.",
+      "group": "Connections & sync",
+      "revision": "9c65aefa7b112fdd",
+      "text": "同步失敗，請檢查網絡、授權與同步密碼。",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudSyncVip",
+      "en": "Sign in with the same SonaWave VIP account.",
+      "group": "Accounts & membership",
+      "revision": "b6135e5e0b29f7ea",
+      "text": "請登入同一聽瀾盒會員帳號",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudSyncLast",
+      "en": "Last synced",
+      "group": "Connections & sync",
+      "revision": "8c213823f091f89d",
+      "text": "上次同步",
+      "state": "existing"
+    },
+    {
       "id": "flutter.desktopCard",
       "en": "Desktop music card",
       "group": "Desktop music card",
@@ -1073,6 +2049,86 @@
       "group": "General",
       "revision": "cfe3d023fa6f1435",
       "text": "載入失敗：{error}",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.autoMetadataPaused",
+      "en": "Paused in online mode. Complete a manual full sync to resume this schedule.",
+      "group": "Library & metadata",
+      "revision": "fc3a64808295e346",
+      "text": "已暫停（線上模式）。手動完整同步成功後，將按所選頻率恢復。",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.metadataCache",
+      "en": "Metadata cache",
+      "group": "Downloads & cache",
+      "revision": "065cddaae94afc62",
+      "text": "元數據快取",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.switchOnline",
+      "en": "Switch to online mode",
+      "group": "General",
+      "revision": "4678099d204336ac",
+      "text": "切換至線上模式",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.switchOnlineHint",
+      "en": "Clear cached metadata for this server and browse its library online.",
+      "group": "General",
+      "revision": "94187524dd9f632e",
+      "text": "清除此伺服器在本機的元數據快取，改為從伺服器讀取曲庫。",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.switchOnlineConfirm",
+      "en": "This clears local indexes and sync progress for all music libraries on this server. Downloads, cached audio, favorites and playback history are kept. Browsing requires a connection. Automatic sync pauses until you manually complete a full sync.",
+      "group": "General",
+      "revision": "b0e6c372102edae1",
+      "text": "將清除此伺服器所有音樂庫在本機的索引和同步進度。下載、音訊快取、收藏和播放記錄會保留。瀏覽曲庫需要連線，並會暫停自動同步，直至你手動完成一次完整同步。",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.switchOnlineDone",
+      "en": "Online mode is on. Select a song from the library again.",
+      "group": "General",
+      "revision": "1e892a8514638555",
+      "text": "已切換至線上模式，請從曲庫重新選歌。",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.switchOnlineFailed",
+      "en": "Could not clear cached metadata. Please try again.",
+      "group": "General",
+      "revision": "25943cc19cc5551c",
+      "text": "無法清除元數據快取，請重試。",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.songIdOnlineChoice",
+      "en": "The song ID is no longer valid. Run a full sync to update your library or switch to online mode.",
+      "group": "Library & metadata",
+      "revision": "e5ba12890260bba6",
+      "text": "伺服器上的歌曲 ID 已失效。可以完整同步更新本機曲庫，或切換至線上模式。",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.onlinePlaybackFailed",
+      "en": "Playback failed. Check your connection or search for the song again.",
+      "group": "Playback & audio",
+      "revision": "211d1655640abfbb",
+      "text": "播放失敗，請檢查連線或重新搜尋這首歌。",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.clearMetadataCache",
+      "en": "Clear metadata cache",
+      "group": "Downloads & cache",
+      "revision": "c3deb5c5b9f9ff47",
+      "text": "清除元數據快取",
       "state": "existing"
     },
     {
@@ -4491,6 +5547,190 @@
       "state": "existing"
     },
     {
+      "id": "flutter.radioLogoLocal",
+      "en": "Logo URLs stay on this device and do not sync to the radio server. Uninstalling removes them. Export M3U, JSON or CSV to keep a copy.",
+      "group": "General",
+      "revision": "22512f76b4dcfc22",
+      "text": "台標連結僅儲存在本機，不會同步至電台伺服器。解除安裝後會遺失，可匯出 M3U、JSON 或 CSV 備份。",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.radioLogo",
+      "en": "Logo URL (optional)",
+      "group": "General",
+      "revision": "8812d1ec91293ac4",
+      "text": "台標網址（可選）",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.radioSearch",
+      "en": "Search stations, groups or URLs",
+      "group": "Library & metadata",
+      "revision": "d5a03523f683216c",
+      "text": "搜尋電台、群組或網址",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.radioDeleteDead",
+      "en": "Delete unreachable stations",
+      "group": "General",
+      "revision": "510a4856472c1147",
+      "text": "刪除已失效電台",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.radioDeleteRemote",
+      "en": "This also removes server stations for other users.",
+      "group": "General",
+      "revision": "44e9c7a8bd6771c9",
+      "text": "當中包括伺服器電台，刪除後會影響其他用戶。",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.radioAddGroup",
+      "en": "Add to groups",
+      "group": "General",
+      "revision": "c4bb3eb8283762eb",
+      "text": "加入群組",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.radioRemoveGroup",
+      "en": "Remove from this group",
+      "group": "General",
+      "revision": "58a89a33b4c5ecb2",
+      "text": "從目前群組移除",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.radioManage",
+      "en": "Manage groups",
+      "group": "General",
+      "revision": "4ed56c5448cde462",
+      "text": "管理群組",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.radioGroupFile",
+      "en": "Keep playlist groups",
+      "group": "General",
+      "revision": "47cc297771e01bcf",
+      "text": "保留清單群組",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.radioGroupNone",
+      "en": "No group",
+      "group": "General",
+      "revision": "d832e78e15547be6",
+      "text": "不分組",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.radioGroupFilename",
+      "en": "Use file name",
+      "group": "General",
+      "revision": "1f3a36e14652af34",
+      "text": "以檔案名稱分組",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.radioSubscriptions",
+      "en": "Radio subscriptions",
+      "group": "General",
+      "revision": "93292759c80385ca",
+      "text": "電台訂閱",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.radioSubscribe",
+      "en": "Save subscription",
+      "group": "Accounts & membership",
+      "revision": "a242f33893a763e6",
+      "text": "儲存為訂閱",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.radioAuto",
+      "en": "Refresh when opening Radio, at most once a day",
+      "group": "General",
+      "revision": "6c147a50ee17c649",
+      "text": "開啟電台時自動更新，每天最多一次",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.radioForget",
+      "en": "Remove this subscription? Imported stations will be kept.",
+      "group": "General",
+      "revision": "941c95d6d644dd89",
+      "text": "刪除訂閱？已匯入的電台會保留。",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.radioListError",
+      "en": "Could not read a station list. Check the file or URL.",
+      "group": "General",
+      "revision": "694b4c89c0afc08b",
+      "text": "未能讀取有效的電台清單，請檢查檔案或連結。",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.radioBadUrl",
+      "en": "Enter a valid HTTP or HTTPS URL",
+      "group": "General",
+      "revision": "b55efc91c4aed912",
+      "text": "請輸入有效的 HTTP 或 HTTPS 網址",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.radioQueued",
+      "en": "Stations added to queue · {n}",
+      "group": "Playlists & queue",
+      "revision": "5473f2a9649590f9",
+      "text": "已加入佇列 {n} 個電台",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.radioLogos",
+      "en": "Logos found · {n}",
+      "group": "General",
+      "revision": "f8954e8efa5be0ff",
+      "text": "含台標 {n} 個",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.radioLastAdded",
+      "en": "Added last time · {n}",
+      "group": "General",
+      "revision": "c1809b4a6e72f4c5",
+      "text": "上次新增 {n} 個",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.radioSelected",
+      "en": "Selected stations · {n}",
+      "group": "General",
+      "revision": "dbdbb5647d057542",
+      "text": "已選 {n} 個電台",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.radioMoveUp",
+      "en": "Move up",
+      "group": "General",
+      "revision": "79eeae401ccc919f",
+      "text": "上移",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.radioMoveDown",
+      "en": "Move down",
+      "group": "General",
+      "revision": "7430739cc2b9e849",
+      "text": "下移",
+      "state": "existing"
+    },
+    {
       "id": "flutter.radioAll",
       "en": "All",
       "group": "General",
@@ -4691,11 +5931,27 @@
       "state": "existing"
     },
     {
-      "id": "flutter.radioServerSavedLocal",
-      "en": "No permission to change the server station; saved on this device instead",
+      "id": "flutter.radioServerCreateHint",
+      "en": "New stations are added to this server. If it does not support adding stations or denies permission, they are saved on this device for this account only.",
       "group": "Connections & sync",
-      "revision": "2a902939c15c9e11",
-      "text": "沒有權限修改伺服器電台，已儲存到本機",
+      "revision": "f20bd6319ae52128",
+      "text": "新增電台會寫入目前的伺服器。伺服器不支援或沒有寫入權限時，僅儲存到目前帳戶的本機電台列表。",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.radioWriteFailed",
+      "en": "Failed to save to server · {n}",
+      "group": "General",
+      "revision": "1b942d77419603a6",
+      "text": "伺服器寫入失敗 {n} 個",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.radioServerSavedLocal",
+      "en": "Server writing unavailable or denied. Saved on this device for this account.",
+      "group": "Connections & sync",
+      "revision": "311edc7a29c3f32c",
+      "text": "伺服器不支援或沒有寫入權限，已儲存到目前帳戶的本機電台列表",
       "state": "existing"
     },
     {
@@ -20490,6 +21746,38 @@
       "state": "existing"
     },
     {
+      "id": "harmonyos.radio_logo_save_failed",
+      "en": "Could not save the logo. Please try again.",
+      "group": "General",
+      "revision": "b9fc1542b628c3ad",
+      "text": "台標儲存失敗，請重試",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.radio_logo_url",
+      "en": "Logo URL (optional)",
+      "group": "General",
+      "revision": "e4c25b424bff72f3",
+      "text": "台標網址（可選）",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.radio_logo_local",
+      "en": "Logo URLs stay on this device and do not sync to the radio server. Uninstalling removes them. Export M3U, JSON or CSV to keep a copy.",
+      "group": "General",
+      "revision": "f3c8cf9dbde8405c",
+      "text": "台標連結僅儲存在本機，不會同步至電台伺服器。解除安裝後會遺失，可匯出 M3U、JSON 或 CSV 備份。",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.radio_logo_invalid",
+      "en": "Enter a valid HTTP or HTTPS URL",
+      "group": "General",
+      "revision": "138cbad168c0d905",
+      "text": "請輸入有效的 HTTP 或 HTTPS 網址",
+      "state": "existing"
+    },
+    {
       "id": "harmonyos.music_widget_name",
       "en": "Now playing",
       "group": "Appearance & settings",
@@ -22731,10 +24019,10 @@
     },
     {
       "id": "harmonyos.distribute_data_sync",
-      "en": "Cross-device data sync",
+      "en": "Cloud sync",
       "group": "Connections & sync",
-      "revision": "a7b63de3b492c3c7",
-      "text": "跨裝置資料同步",
+      "revision": "4ad5ce2b0647b32c",
+      "text": "雲端同步",
       "state": "existing"
     },
     {
@@ -22747,10 +24035,10 @@
     },
     {
       "id": "harmonyos.device_sync_enable",
-      "en": "Enable cross-device data sync",
+      "en": "Nearby device sync",
       "group": "Connections & sync",
-      "revision": "dca3f21cc161bb11",
-      "text": "開啟跨裝置資料同步",
+      "revision": "d5d7b04df82cfd9f",
+      "text": "附近裝置同步",
       "state": "existing"
     },
     {
@@ -28390,8 +29678,8 @@
       "id": "harmonyos.export_config_success",
       "en": "Export successful, saved to \"/Download/SonaWave/%s\"",
       "group": "General",
-      "revision": "7bd492773ea15391",
-      "text": "導出成功，保存位置為\"/Dwonload(下載)/音澜盒/%s\"",
+      "revision": "81fc55040b66cabc",
+      "text": "導出成功，保存位置為\"/Download/聽瀾盒/%s\"",
       "state": "existing"
     },
     {
@@ -28694,8 +29982,8 @@
       "id": "harmonyos.export_success_location",
       "en": "Export successful, saved to \"/Download/SonaWave/%s\"",
       "group": "General",
-      "revision": "10c1a30517bc6adf",
-      "text": "匯出成功，保存位置為\"/Dwonload(下載)/音瀾盒/%s\"",
+      "revision": "51b2579b70cb4078",
+      "text": "匯出成功，保存位置為\"/Download/聽瀾盒/%s\"",
       "state": "existing"
     },
     {
@@ -29496,6 +30784,62 @@
       "group": "Downloads & cache",
       "revision": "8afd6b4c7cc82275",
       "text": "已同步到本地的曲庫快照（歌曲/專輯/歌手/收藏/歌單）",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.auto_metadata_paused",
+      "en": "Paused in online mode. Complete a manual full sync to resume this schedule.",
+      "group": "Library & metadata",
+      "revision": "fab4dfde9612cf57",
+      "text": "已暫停（線上模式）。手動完整同步成功後，將按所選頻率恢復。",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.metadata_switch_online",
+      "en": "Switch to online mode",
+      "group": "Library & metadata",
+      "revision": "60fc5ce2ff02be55",
+      "text": "切換至線上模式",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.metadata_switch_hint",
+      "en": "Clear cached metadata for this server and browse its library online.",
+      "group": "Library & metadata",
+      "revision": "d458083c3e07f139",
+      "text": "清除此伺服器在本機的元數據快取，改為從伺服器讀取曲庫。",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.metadata_switch_confirm",
+      "en": "This clears local indexes and sync progress for all music libraries on this server. Downloads, cached audio, favorites and playback history are kept. Browsing requires a connection. Automatic sync pauses until you manually complete a full sync.",
+      "group": "Library & metadata",
+      "revision": "3d7a728e0299b3e2",
+      "text": "將清除此伺服器所有音樂庫在本機的索引和同步進度。下載、音訊快取、收藏和播放記錄會保留。瀏覽曲庫需要連線，並會暫停自動同步，直至你手動完成一次完整同步。",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.metadata_switch_done",
+      "en": "Online mode is on. Select a song from the library again.",
+      "group": "Library & metadata",
+      "revision": "78d8e04eb866ad1c",
+      "text": "已切換至線上模式，請從曲庫重新選歌。",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.metadata_switch_failed",
+      "en": "Could not clear cached metadata. Please try again.",
+      "group": "Library & metadata",
+      "revision": "1148b1eb07892aa3",
+      "text": "無法清除元數據快取，請重試。",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.metadata_song_online_choice",
+      "en": "The song ID is no longer valid. Run a full sync to update your library or switch to online mode.",
+      "group": "Library & metadata",
+      "revision": "4b03c6e8cd0b76de",
+      "text": "伺服器上的歌曲 ID 已失效。可以完整同步更新本機曲庫，或切換至線上模式。",
       "state": "existing"
     },
     {
@@ -33780,26 +35124,26 @@
     },
     {
       "id": "harmonyos.continue_sync_local_off",
-      "en": "Sync is off on this device. Turn it on in Settings → Cross-device data sync and try again.",
+      "en": "Sync is off on this device. Turn it on in Settings → Cloud sync → Nearby device sync and try again.",
       "group": "Connections & sync",
-      "revision": "e44479863e994bcc",
-      "text": "此裝置未開啟跨裝置同步。請在「設定 → 跨裝置資料同步」開啟後再試。",
+      "revision": "a797c787738e8973",
+      "text": "此裝置未開啟跨裝置同步。請在「設定 → 雲端同步 → 附近裝置同步」開啟後再試。",
       "state": "existing"
     },
     {
       "id": "harmonyos.continue_sync_sender_off",
-      "en": "Sync is off on the sending device. Turn it on there in Settings → Cross-device data sync and try again.",
+      "en": "Sync is off on the sending device. Turn it on there in Settings → Cloud sync → Nearby device sync and try again.",
       "group": "Connections & sync",
-      "revision": "2272857e5f1fc37e",
-      "text": "傳送裝置未開啟跨裝置同步。請在傳送裝置的「設定 → 跨裝置資料同步」開啟後再試。",
+      "revision": "c5351091f21c27db",
+      "text": "傳送裝置未開啟跨裝置同步。請在傳送裝置的「設定 → 雲端同步 → 附近裝置同步」開啟後再試。",
       "state": "existing"
     },
     {
       "id": "harmonyos.continue_sync_both_off",
-      "en": "Sync is off on both devices. Turn it on in Settings → Cross-device data sync on each device and try again.",
+      "en": "Sync is off on both devices. Turn it on in Settings → Cloud sync → Nearby device sync on each device and try again.",
       "group": "Connections & sync",
-      "revision": "5e742c7c6444dc97",
-      "text": "兩部裝置都未開啟跨裝置同步。請在兩部裝置的「設定 → 跨裝置資料同步」開啟後再試。",
+      "revision": "2b804f7b17e86362",
+      "text": "兩部裝置都未開啟跨裝置同步。請在兩部裝置的「設定 → 雲端同步 → 附近裝置同步」開啟後再試。",
       "state": "existing"
     },
     {
@@ -33840,6 +35184,14 @@
       "group": "Accounts & membership",
       "revision": "972ddd29be7e7337",
       "text": "文本歌單導入為會員功能（M3U 導入免費）",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.vip_feature_cloud_sync",
+      "en": "Syncing via the SonaWave server requires VIP. You can also use WebDAV.",
+      "group": "Accounts & membership",
+      "revision": "2646ab2fe9dcef80",
+      "text": "使用聽瀾盒伺服器同步需要會員資格。也可選用 WebDAV。",
       "state": "existing"
     },
     {
@@ -38237,10 +39589,10 @@
     },
     {
       "id": "harmonyos.radio_export_format_hint",
-      "en": "TXT can't store homepage URLs; choose JSON to keep groups (CSV has no groups)",
+      "en": "M3U, CSV and JSON keep logo and homepage URLs. Choose JSON to keep groups.",
       "group": "General",
-      "revision": "cadcbb35eeaecbe3",
-      "text": "TXT 存不下主頁網址；要連分組一起匯出請選 JSON（CSV 不含分組）",
+      "revision": "f44965aeccf00af8",
+      "text": "M3U、CSV 和 JSON 可保留台標連結和主頁，群組請用 JSON。",
       "state": "existing"
     },
     {
