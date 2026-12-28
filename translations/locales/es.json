@@ -542,10 +542,18 @@
     },
     {
       "id": "flutter.cloudBackupOff",
-      "en": "Enable cloud sync to use backups",
+      "en": "Browse without enabling sync",
       "group": "Connections & sync",
-      "revision": "6671cade5184da1b",
-      "text": "Activa la sincronización para usar las copias",
+      "revision": "6dec2fa4652cc3aa",
+      "text": "Consultar sin activar la sincronización",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudBackupAccess",
+      "en": "Sign in to view backup history. Syncing and restoring require VIP.",
+      "group": "Connections & sync",
+      "revision": "7bcd25d0eff4c9be",
+      "text": "Inicia sesión para ver el historial de copias. Sincronizar y restaurar requiere una suscripción VIP.",
       "state": "existing"
     },
     {
@@ -558,10 +566,42 @@
     },
     {
       "id": "flutter.cloudBackupSetup",
-      "en": "Enable cloud sync on this device to view or create backups.",
+      "en": "The account or location changed. Reopen backup history.",
       "group": "Connections & sync",
-      "revision": "8c71f5bc6c302044",
-      "text": "Activa la sincronización en la nube en este dispositivo para ver o crear copias.",
+      "revision": "d2aeda8e80a94d60",
+      "text": "La cuenta o ubicación ha cambiado. Vuelve a abrir el historial.",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudBackupBrowse",
+      "en": "Viewing the directory does not enable sync. Restoring requires sync and the original key.",
+      "group": "Connections & sync",
+      "revision": "8d4b6ff2d4fdc25f",
+      "text": "Consultar el historial no activa la sincronización. Para restaurar necesitas sincronización y la clave original.",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudBackupLocked",
+      "en": "Some older copies have no directory. Back up again on the old device or go back and enter the original password or import the key by QR or profile. Clearing removes all devices’ sync data and backups here.",
+      "group": "Connections & sync",
+      "revision": "2c0e416f475bde75",
+      "text": "Algunas copias antiguas no tienen índice. Haz otra copia en el dispositivo anterior o vuelve e introduce la contraseña original o importa la clave por QR o perfil. Borrar elimina los datos y las copias de todos los dispositivos aquí.",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudBackupCopies",
+      "en": "Device copies",
+      "group": "Connections & sync",
+      "revision": "dd3f2287949c33f6",
+      "text": "Copias de dispositivos",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudBackupCount",
+      "en": "Server configurations: {count}",
+      "group": "Connections & sync",
+      "revision": "1d2fcae2a2bae415",
+      "text": "Configuraciones de servidor: {count}",
       "state": "existing"
     },
     {
@@ -582,10 +622,10 @@
     },
     {
       "id": "flutter.cloudBackupSummary",
-      "en": "{count} backups · Latest {time}",
+      "en": "{count, plural, =1{1 backup} other{{count} backups}} · Latest {time}",
       "group": "Connections & sync",
-      "revision": "cc99339bc46561f2",
-      "text": "{count} copias · Última {time}",
+      "revision": "8f23035f9b3b1e3c",
+      "text": "{count, plural, =1{1 copia} other{{count} copias}} · Última {time}",
       "state": "existing"
     },
     {
@@ -10664,27 +10704,35 @@
     },
     {
       "id": "flutter.privacyPointServers",
-      "en": "No account needed to listen. Playback and your library only talk to your own music servers; we never see your songs or server passwords.",
+      "en": "No account is needed to listen. Your device sends credentials and playback requests directly to your chosen music source.",
       "group": "Accounts & membership",
-      "revision": "37b5c42c23d3b356",
-      "text": "No se necesita cuenta para escuchar. La reproducción y tu biblioteca solo se comunican con tus propios servidores de música. Nunca vemos tus canciones ni las contraseñas de tus servidores.",
-      "state": "edited"
+      "revision": "b4762c2c63da628c",
+      "text": "Puedes escuchar sin iniciar sesión. Tu dispositivo envía las credenciales y las solicitudes de reproducción directamente a la fuente elegida.",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.privacyPointCloud",
+      "en": "Cloud sync is off by default. WebDAV connects directly. We store encrypted copies and directory details only if you choose the SonaWave server and upload. Server passwords are excluded by default.",
+      "group": "Accounts & membership",
+      "revision": "116c7f2655cc8ad3",
+      "text": "La sincronización está desactivada por defecto. WebDAV se conecta directamente. Solo guardamos copias cifradas y datos del índice si eliges el servidor de SonaWave y subes datos. Las contraseñas de servidores se excluyen por defecto.",
+      "state": "existing"
     },
     {
       "id": "flutter.privacyPointAccount",
-      "en": "Only when you sign in, use QR sign-in, buy a membership or send feedback do we use your email and a hashed device ID (for your account and membership device seats).",
+      "en": "Sign-in, QR, membership and support services may use your email, account details and hashed device ID to verify you, manage devices or handle requests.",
       "group": "Accounts & membership",
-      "revision": "86aaccc14e786897",
-      "text": "Solo usamos tu correo y un identificador de dispositivo procesado mediante una función hash cuando inicias sesión, ingresas con un código QR, compras una membresía o envías comentarios. Estos datos sirven para gestionar tu cuenta y el cupo de dispositivos de tu membresía.",
-      "state": "ai"
+      "revision": "40a2d7390352ec7d",
+      "text": "El inicio de sesión, los códigos QR, la suscripción y el soporte pueden usar tu correo, los datos de tu cuenta y el hash del ID del dispositivo para verificar tu identidad, gestionar dispositivos o atender solicitudes.",
+      "state": "existing"
     },
     {
       "id": "flutter.privacyPointNoTracking",
-      "en": "No ads, analytics or crash reporting. The camera is used only when you scan a sign-in QR code.",
+      "en": "No ads, general analytics or automatic crash reports. The camera only scans QR codes on your device.",
       "group": "Accounts & membership",
-      "revision": "0235e8a24cc79ce4",
-      "text": "Sin anuncios, analíticas ni reportes de fallos. La cámara solo se usa cuando escaneas un código QR de inicio de sesión.",
-      "state": "edited"
+      "revision": "ed43581db95d2050",
+      "text": "Sin anuncios, analítica general ni informes automáticos de fallos. La cámara solo lee códigos QR en tu dispositivo.",
+      "state": "existing"
     },
     {
       "id": "flutter.privacyPointThirdParty",
@@ -35188,10 +35236,10 @@
     },
     {
       "id": "harmonyos.vip_feature_cloud_sync",
-      "en": "Syncing via the SonaWave server requires VIP. You can also use WebDAV.",
+      "en": "Sign in to view backup history. Syncing and restoring require VIP.",
       "group": "Accounts & membership",
-      "revision": "7869cf1f8856e363",
-      "text": "El servidor de SonaWave requiere una suscripción VIP. También puedes usar WebDAV.",
+      "revision": "32351547c5b4728d",
+      "text": "Inicia sesión para ver el historial de copias. Sincronizar y restaurar requiere una suscripción VIP.",
       "state": "existing"
     },
     {

@@ -542,10 +542,18 @@
     },
     {
       "id": "flutter.cloudBackupOff",
-      "en": "Enable cloud sync to use backups",
+      "en": "Browse without enabling sync",
       "group": "Connections & sync",
-      "revision": "d9e982d483701b8e",
-      "text": "开启云同步后可用",
+      "revision": "39ec6f8551af70fb",
+      "text": "无需开启同步即可查看",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudBackupAccess",
+      "en": "Sign in to view backup history. Syncing and restoring require VIP.",
+      "group": "Connections & sync",
+      "revision": "17f691d56d65c74d",
+      "text": "登录后可查看历史备份，同步和恢复需要 VIP。",
       "state": "existing"
     },
     {
@@ -558,10 +566,42 @@
     },
     {
       "id": "flutter.cloudBackupSetup",
-      "en": "Enable cloud sync on this device to view or create backups.",
+      "en": "The account or location changed. Reopen backup history.",
       "group": "Connections & sync",
-      "revision": "4f4da32fb43c9dd0",
-      "text": "请先在本机开启云同步，再查看或创建历史备份。",
+      "revision": "6f9322c146ef3a50",
+      "text": "同步位置或账号已更改，请重新查看。",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudBackupBrowse",
+      "en": "Viewing the directory does not enable sync. Restoring requires sync and the original key.",
+      "group": "Connections & sync",
+      "revision": "01d167786a1d4767",
+      "text": "仅查看版本目录，不会开启同步。恢复时需开启同步并使用原密钥。",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudBackupLocked",
+      "en": "Some older copies have no directory. Back up again on the old device or go back and enter the original password or import the key by QR or profile. Clearing removes all devices’ sync data and backups here.",
+      "group": "Connections & sync",
+      "revision": "eff776bfe9942f2c",
+      "text": "部分旧副本没有版本目录。请在旧设备重新备份，或返回输入原同步加密密码、扫码或导入密钥后再查看。清空会删除此位置所有设备的同步数据和备份。",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudBackupCopies",
+      "en": "Device copies",
+      "group": "Connections & sync",
+      "revision": "27401bdd12421295",
+      "text": "设备副本",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudBackupCount",
+      "en": "Server configurations: {count}",
+      "group": "Connections & sync",
+      "revision": "228d12162840be71",
+      "text": "{count} 个服务器配置",
       "state": "existing"
     },
     {
@@ -582,7 +622,7 @@
     },
     {
       "id": "flutter.cloudBackupSummary",
-      "en": "{count} backups · Latest {time}",
+      "en": "{count, plural, =1{1 backup} other{{count} backups}} · Latest {time}",
       "group": "Connections & sync",
       "revision": "7a916784abec8bf8",
       "text": "{count} 份 · 最近备份 {time}",
@@ -10664,26 +10704,34 @@
     },
     {
       "id": "flutter.privacyPointServers",
-      "en": "No account needed to listen. Playback and your library only talk to your own music servers; we never see your songs or server passwords.",
+      "en": "No account is needed to listen. Your device sends credentials and playback requests directly to your chosen music source.",
       "group": "Accounts & membership",
-      "revision": "26dfc9d8669d6f5f",
-      "text": "不登录也能听歌：播放和曲库只连你自己的音乐服务器，我们看不到你的歌，也拿不到服务器密码。",
+      "revision": "8389a875fddc2643",
+      "text": "无需登录即可播放。连接音源时，设备直接向你选择的服务器发送登录凭据和播放请求。",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.privacyPointCloud",
+      "en": "Cloud sync is off by default. WebDAV connects directly. We store encrypted copies and directory details only if you choose the SonaWave server and upload. Server passwords are excluded by default.",
+      "group": "Accounts & membership",
+      "revision": "55cd07074feb7060",
+      "text": "云同步默认关闭。WebDAV 由设备直连。只有选用听澜盒服务器并上传时，我们才保存加密副本及目录。服务器登录密码默认不同步。",
       "state": "existing"
     },
     {
       "id": "flutter.privacyPointAccount",
-      "en": "Only when you sign in, use QR sign-in, buy a membership or send feedback do we use your email and a hashed device ID (for your account and membership device seats).",
+      "en": "Sign-in, QR, membership and support services may use your email, account details and hashed device ID to verify you, manage devices or handle requests.",
       "group": "Accounts & membership",
-      "revision": "ad4c5def178314c0",
-      "text": "只有登录、扫码登录、购买会员或提交反馈时，才会用到你的邮箱和设备标识（只上传哈希值），用于账号和会员设备名额。",
+      "revision": "c29db0e30ca3faf6",
+      "text": "登录、扫码、会员服务或反馈可能用到邮箱、账号信息和设备标识哈希，用于验证身份、管理设备或处理请求。",
       "state": "existing"
     },
     {
       "id": "flutter.privacyPointNoTracking",
-      "en": "No ads, analytics or crash reporting. The camera is used only when you scan a sign-in QR code.",
+      "en": "No ads, general analytics or automatic crash reports. The camera only scans QR codes on your device.",
       "group": "Accounts & membership",
-      "revision": "43e1da4a7f58a2e8",
-      "text": "没有广告、统计和崩溃上报；只在扫码登录时使用相机。",
+      "revision": "1296f151f472c8d8",
+      "text": "无广告，不集成通用统计或自动崩溃上报。相机仅用于扫码，画面在本机识别。",
       "state": "existing"
     },
     {
@@ -35188,10 +35236,10 @@
     },
     {
       "id": "harmonyos.vip_feature_cloud_sync",
-      "en": "Syncing via the SonaWave server requires VIP. You can also use WebDAV.",
+      "en": "Sign in to view backup history. Syncing and restoring require VIP.",
       "group": "Accounts & membership",
-      "revision": "8677bab6ffe2eea5",
-      "text": "使用听澜盒服务器同步需要会员资格。你也可以选择 WebDAV。",
+      "revision": "e3dcf03a7f4dc7db",
+      "text": "登录后可查看历史备份，同步和恢复需要 VIP。",
       "state": "existing"
     },
     {
