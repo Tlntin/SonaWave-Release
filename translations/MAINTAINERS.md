@@ -12,6 +12,7 @@ node tools/catalog.mjs sync /path/to/sona_wave_flutter /path/to/SonaWave /path/t
 - `extract` 读取 Flutter 英文 ARB、鸿蒙 entry 英文 string.json 和 Flutter 项目 `tools/installer/sonawave.iss` 的 `[CustomMessages]`。安装器键使用 `flutter.installer.` 前缀，归入 Flutter 的 Windows installer 分组。标准向导文案随 Inno Setup 的语言文件提供。
 - `common.json` 明确列出已确认共用的键对。新增键默认各自独立。保持相同键名和含义才能共用。跨端原文不再一致时，先人工拆分映射，再执行提取。
 - 英文变化时保留原译文并标为 stale。删除的键会在控制台提示，请查看 Git 差异。seed-clients 从已有客户端资源填入缺失项并更新 existing，保留社区编辑、已审核及待复核内容。seed-zh 仅同步两种中文。鸿蒙简中先读取 base，再用 zh_CN 中的同名词条覆盖。港繁及其他语言只读对应语言目录，避免将简中回退文案计为已翻译。
+- 客户端试用的七种 β 语言（de、fr、it、pt-br、ru、ja、ko）带有英文回退和各平台单独筛选的 AI 译稿。seed-clients 跳过这些语言，避免将回退文案写成 existing。请在翻译中心编辑并合并贡献。语言完成审核后再从跳过列表移除，先确认两端共用词条一致。巴西葡语导出为 app_pt_BR.arb，Flutter 目前使用 app_pt.arb 和 pt 资源标识，用户选择值为 pt_BR。
 - 鸿蒙 song_unit 原文为空，原样回写，网页不展示。传入数字的计数词条使用 %d，按原文校验。中文复数允许省略英语的单复数分支。
 
 ## 2. 接收贡献

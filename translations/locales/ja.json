@@ -24,8 +24,8 @@
       "id": "flutter.cloudServerHint",
       "en": "Keeps 3 copies per device without passwords. Deleting a server leaves other devices unchanged.",
       "group": "Connections & sync",
-      "revision": "c48f52244a067366",
-      "text": "パスワードなしで各デバイスあたり3枚のコピーを保持します。サーバーを削除すると、他のデバイスは変更されません。",
+      "revision": "444b4042e6998cc1",
+      "text": "端末ごとにログインパスワードを含まないコピーを3件保持します。サーバーを削除しても、ほかの端末の接続設定は削除されません。",
       "state": "ai"
     },
     {
@@ -48,9 +48,9 @@
       "id": "flutter.cloudSaveAll",
       "en": "Back up selected items with data? Each device keeps 3 server backups without passwords and 5 per other item and library. Sync data will stay unchanged.",
       "group": "Connections & sync",
-      "revision": "1c2532b5f734f5de",
-      "text": "選択したアイテムをデータでバックアップしますか?各デバイスは、パスワードなしでサーバーのバックアップを3つ、他のアイテムとライブラリごとに5つ保持します。",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "flutter.cloudCurrentCopies",
@@ -88,8 +88,8 @@
       "id": "flutter.cloudVerifyHint",
       "en": "This device will use the key only if it opens every copy. Nothing will be uploaded or merged.",
       "group": "Connections & sync",
-      "revision": "2e512785dc88f2e0",
-      "text": "このデバイスは、すべてのコピーを開く場合にのみキーを使用します。",
+      "revision": "014abbb6511abe0d",
+      "text": "すべてのコピーを開けることを確認してから、この端末で鍵を使用します。確認中にデータをアップロードしたり統合したりすることはありません。",
       "state": "ai"
     },
     {
@@ -136,17 +136,17 @@
       "id": "flutter.cloudVersionDeleteWarn",
       "en": "Permanently delete this backup? Local data, live sync data and other versions will be kept.",
       "group": "Connections & sync",
-      "revision": "0d830a09b9bead62",
-      "text": "このバックアップを完全に削除しますか？ローカルデータ、現在の同期データ、他のバージョンは保持されます。",
+      "revision": "9ab7d23d1da33e3c",
+      "text": "このバックアップを完全に削除しますか？端末のデータ、現在の同期データ、ほかのバージョンは保持されます。",
       "state": "ai"
     },
     {
       "id": "flutter.cloudVersionDeleted",
       "en": "Backup deleted",
       "group": "Connections & sync",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "abb2f86b5179db53",
+      "text": "バックアップのバージョンを削除しました",
+      "state": "ai"
     },
     {
       "id": "flutter.cloudEraseAll",
@@ -160,9 +160,9 @@
       "id": "flutter.cloudEraseWarn",
       "en": "This permanently deletes sync data and backups for all devices here and stops sync on this device. Stop sync on other devices first. Your local library stays intact. Delete?",
       "group": "Connections & sync",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "9157e0a82d64617e",
+      "text": "この保存先にある全端末の同期データとバックアップを完全に削除し、この端末の同期をオフにします。先にほかの端末の同期をオフにしてください。端末内のライブラリは保持されます。削除しますか？",
+      "state": "ai"
     },
     {
       "id": "flutter.cloudEraseFailed",
@@ -176,16 +176,16 @@
       "id": "flutter.cloudAccountCheck",
       "en": "Could not check SonaWave sync data. Account deletion stopped. Try again later.",
       "group": "Playback & audio",
-      "revision": "6a737ede7da08c91",
-      "text": "SonaWave データの同期を確認できませんでした アカウントの削除が停止しました。",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "flutter.cloudAccountRequired",
       "en": "SonaWave still holds sync data or backups for this account. Delete them before closing your account. Deletion is permanent even if you cancel account closure.",
       "group": "Playback & audio",
-      "revision": "8a383c5ef1f5a9b7",
-      "text": "SonaWave は、このアカウントの同期データまたはバックアップを保持しています。アカウンドを閉じる前に削除します。",
+      "revision": "5d1a8c86045e5097",
+      "text": "SonaWave にこのアカウントの同期データまたはバックアップが残っています。アカウントを削除する前に、これらを削除してください。その後アカウント削除をキャンセルしても、削除したデータは復元できません。",
       "state": "ai"
     },
     {
@@ -240,8 +240,8 @@
       "id": "flutter.cloudVersionSaveDone",
       "en": "Backup saved",
       "group": "Connections & sync",
-      "revision": "2d678ec30e227876",
-      "text": "バックアップ 保存",
+      "revision": "b0de97fc965db479",
+      "text": "クラウドにバックアップしました",
       "state": "ai"
     },
     {
@@ -256,17 +256,17 @@
       "id": "flutter.cloudVersionRestore",
       "en": "Restore on this device",
       "group": "Accounts & membership",
-      "revision": "5085fd9c787f467a",
-      "text": "このデバイスで復元する",
+      "revision": "4894f0fd74001bfa",
+      "text": "このデバイスに復元",
       "state": "ai"
     },
     {
       "id": "flutter.cloudVersionWarn",
       "en": "Replaces this item locally and pauses automatic sync. Live cloud data stays unchanged. To share the restored version, choose “Replace cloud with local” afterwards.",
       "group": "Connections & sync",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "f3089b11750b1f04",
+      "text": "端末上のこの項目を上書きし、自動同期を一時停止します。クラウド上の現在のデータは変更されません。復元したバージョンを共有するには、復元後に「端末のデータでクラウドを上書き」を選択してください。",
+      "state": "ai"
     },
     {
       "id": "flutter.cloudVersionRestored",
@@ -336,8 +336,8 @@
       "id": "flutter.cloudConfigHint",
       "en": "Excludes login passwords",
       "group": "Connections & sync",
-      "revision": "9fc1522b7d6167b5",
-      "text": "ログインパスワードを除く",
+      "revision": "3b82befcf6bc2710",
+      "text": "ログインパスワードは含みません",
       "state": "ai"
     },
     {
@@ -384,8 +384,8 @@
       "id": "flutter.cloudRestoreLater",
       "en": "Not now",
       "group": "Accounts & membership",
-      "revision": "69a3b05e0ef56827",
-      "text": "後で",
+      "revision": "10be94d237f3c9e0",
+      "text": "今は復元しない",
       "state": "ai"
     },
     {
@@ -408,8 +408,8 @@
       "id": "flutter.cloudRestoreEmpty",
       "en": "No cloud copies found. Check the location.",
       "group": "Accounts & membership",
-      "revision": "da4484b5063b0ab0",
-      "text": "雲のコピーが見つかりませんでした 場所を確認しました。",
+      "revision": "f363fcd634015efd",
+      "text": "クラウドにコピーが見つかりません。同期先を確認してください。",
       "state": "ai"
     },
     {
@@ -528,32 +528,32 @@
       "id": "flutter.cloudSyncPodcast",
       "en": "Podcast progress",
       "group": "Audiobooks & podcasts",
-      "revision": "034fdb65329be058",
-      "text": "Podcastの進捗状況",
+      "revision": "bd9f8e94e5251ae8",
+      "text": "ポッドキャストの再生位置",
       "state": "ai"
     },
     {
       "id": "flutter.cloudSyncAutomatic",
       "en": "Automatic sync",
       "group": "Connections & sync",
-      "revision": "13a13862bb2edb86",
-      "text": "自動シンク",
+      "revision": "26d16a9e25448c2c",
+      "text": "自動同期",
       "state": "ai"
     },
     {
       "id": "flutter.cloudSyncOptionalPassword",
       "en": "Sync password (optional)",
       "group": "Connections & sync",
-      "revision": "5db9c66c77af1d1b",
-      "text": "同期パスワード（任意）",
+      "revision": "619989bd60eae7eb",
+      "text": "同期用暗号化パスワード（任意）",
       "state": "ai"
     },
     {
       "id": "flutter.cloudSyncInterval",
       "en": "Auto-sync interval",
       "group": "Connections & sync",
-      "revision": "6b48bb5f18c503f4",
-      "text": "自動シンクインターバル",
+      "revision": "b80f8095f9ceb682",
+      "text": "自動同期の間隔",
       "state": "ai"
     },
     {
@@ -576,9 +576,9 @@
       "id": "flutter.cloudHistoryHint",
       "en": "Each library uploads its most recent plays from the past year up to the selected limit. Lowering it keeps local history intact.",
       "group": "Connections & sync",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "f5e5f560e1966ca4",
+      "text": "各ライブラリの過去12か月の再生履歴を、新しい順に指定した上限までアップロードします。上限を減らしても端末の履歴は削除されません。",
+      "state": "ai"
     },
     {
       "id": "flutter.cloudHistoryManual",
@@ -608,24 +608,24 @@
       "id": "flutter.cloudSyncMinutes",
       "en": "{minutes} min",
       "group": "Connections & sync",
-      "revision": "13f22a786aa055fd",
-      "text": "{minutes} 時間",
+      "revision": "5530aa4086604103",
+      "text": "{minutes}分",
       "state": "ai"
     },
     {
       "id": "flutter.cloudSyncWindow",
       "en": "Upload range",
       "group": "Connections & sync",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "24e0cfaaa3a6e1ad",
+      "text": "アップロード範囲",
+      "state": "ai"
     },
     {
       "id": "flutter.cloudSyncYear",
       "en": "Entire last year",
       "group": "Connections & sync",
-      "revision": "0dd365a230d254ed",
-      "text": "去年の全体",
+      "revision": "60d523f2a0eaf978",
+      "text": "直近1年間すべて",
       "state": "ai"
     },
     {
@@ -648,8 +648,8 @@
       "id": "flutter.cloudBackupTitle",
       "en": "Backup history",
       "group": "Connections & sync",
-      "revision": "9132f2659092fae1",
-      "text": "バックアップ歴史",
+      "revision": "81a09e328674c0c7",
+      "text": "バックアップ履歴",
       "state": "ai"
     },
     {
@@ -664,9 +664,9 @@
       "id": "flutter.cloudBackupBrowse",
       "en": "Viewing the directory does not enable sync. Restoring requires sync and the original key.",
       "group": "Connections & sync",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "734c9345d8bfbc33",
+      "text": "バージョン一覧を表示するだけでは同期は有効になりません。復元には同期を有効にし、元の鍵を使用する必要があります。",
+      "state": "ai"
     },
     {
       "id": "flutter.cloudBackupLocked",
@@ -688,8 +688,8 @@
       "id": "flutter.cloudBackupCount",
       "en": "Server configurations: {count}",
       "group": "Connections & sync",
-      "revision": "a7f6d4f8ddbe8361",
-      "text": "サーバー構成: {count}",
+      "revision": "be242f2e93f81350",
+      "text": "サーバー設定：{count}件",
       "state": "ai"
     },
     {
@@ -704,16 +704,16 @@
       "id": "flutter.cloudBackupManual",
       "en": "Back up now",
       "group": "Connections & sync",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "0fceafcc05da9541",
+      "text": "今すぐバックアップ",
+      "state": "ai"
     },
     {
       "id": "flutter.cloudBackupSummary",
       "en": "{count, plural, =1{1 backup} other{{count} backups}} · Latest {time}",
       "group": "Connections & sync",
-      "revision": "fe4513304898c4e3",
-      "text": "{count, plural, =1{1 応援} other{{count} バックアップ}} 最新情報 {time}",
+      "revision": "a64933172c431e81",
+      "text": "{count, plural, =1{バックアップ1件} other{バックアップ{count}件}} · 最終バックアップ {time}",
       "state": "ai"
     },
     {
@@ -736,8 +736,8 @@
       "id": "flutter.cloudBackupEmpty",
       "en": "No backups yet",
       "group": "Connections & sync",
-      "revision": "d393bea93048c4c3",
-      "text": "まだバックアップなし",
+      "revision": "ada7e2f8e741ae84",
+      "text": "バックアップはまだありません",
       "state": "ai"
     },
     {
@@ -752,17 +752,17 @@
       "id": "flutter.cloudSyncPush",
       "en": "Replace cloud with local",
       "group": "Connections & sync",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "a906c566cd4259c2",
+      "text": "端末のデータでクラウドを上書き",
+      "state": "ai"
     },
     {
       "id": "flutter.cloudSyncPull",
       "en": "Replace local with cloud",
       "group": "Connections & sync",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "de0084daa3d8c19f",
+      "text": "クラウドのデータで端末を上書き",
+      "state": "ai"
     },
     {
       "id": "flutter.cloudSyncWarnReplace",
@@ -784,8 +784,8 @@
       "id": "flutter.cloudSyncConflict",
       "en": "History was replaced elsewhere. Merging paused. Choose a direction.",
       "group": "Connections & sync",
-      "revision": "8566dd1df9c13205",
-      "text": "歴史は別の場所に置き換えられました. 合併は休止しました. 方向を選択します。",
+      "revision": "74769285eeb8e2b1",
+      "text": "ほかの端末で履歴が上書きされました。統合を一時停止しました。上書きする方向を選択してください。",
       "state": "ai"
     },
     {
@@ -816,8 +816,8 @@
       "id": "flutter.cloudSyncDropWarn",
       "en": "Permanently delete this device’s cloud copy and its backups? Other copies and local data will be kept.",
       "group": "Connections & sync",
-      "revision": "702868817facbe5c",
-      "text": "このデバイスのクラウドコピーとそのバックアップを永久に削除しますか? その他のコピーとローカルデータは保存されます。",
+      "revision": "2e44fd89d0b211e9",
+      "text": "この端末のクラウド上のコピーとそのバックアップを完全に削除しますか？ほかのコピーと端末内のデータは保持されます。",
       "state": "ai"
     },
     {
@@ -856,8 +856,8 @@
       "id": "flutter.cloudSyncPasswordLoss",
       "en": "Your sync password stays on this device and is never uploaded. If you forget it and no device or backup has the key, you cannot decrypt the existing cloud data or continue this sync.",
       "group": "Connections & sync",
-      "revision": "cbfd2e1810286485",
-      "text": "同期パスワードはこのデバイスに残っており、一度もアップロードされません。それを忘れて、デバイスやバックアップがキーを持っていない場合は、既存のクラウドデータを解読したり、この同期を続けることはできません。",
+      "revision": "28966660877ec72d",
+      "text": "同期用パスワードはこの端末にのみ保存され、アップロードされません。パスワードを忘れ、どの端末にもバックアップにも鍵が残っていない場合、クラウド上のデータを復号できず、同期も続けられません。",
       "state": "ai"
     },
     {
@@ -904,8 +904,8 @@
       "id": "flutter.cloudSyncKey",
       "en": "Sync encryption password",
       "group": "Connections & sync",
-      "revision": "cd7b21a33a210074",
-      "text": "Sync 暗号化パスワード",
+      "revision": "c14965e45d1d7564",
+      "text": "同期用暗号化パスワード",
       "state": "ai"
     },
     {
@@ -984,9 +984,9 @@
       "id": "flutter.cloudSyncLanWarn",
       "en": "Sync data stays encrypted, but HTTP exposes your WebDAV credentials. Use only a trusted network and a dedicated account with limited access. Automatic sync will use this address too.",
       "group": "Connections & sync",
-      "revision": "8c5e9cb1cecc7a34",
-      "text": "同期データは暗号化され続けますが、HTTPはWebDAVの認証情報を明らかにします。信頼できるネットワークと限られたアクセスを持つ専用アカウントのみを使用します。",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "flutter.cloudSyncReset",
@@ -1008,17 +1008,17 @@
       "id": "flutter.cloudSyncResetWarn",
       "en": "Turn off sync on other devices first. This permanently deletes all SonaWave sync copies and their backups here. Local data and other files stay intact. For a lost password, try transferring the key by QR or encrypted profile first. Enable sync again after clearing.",
       "group": "Connections & sync",
-      "revision": "1325cc908d16c819",
-      "text": "他のデバイスでの同期を最初にオフにします。これにより、SonaWaveの同期コピーとそのバックアップがすべて永久に削除されます。ローカルデータとその他のファイルは無効にします。パスワードを失う場合は、QRまたは暗号化されたプロフィールでキーを最初に転送してみてください。クリア後に再び同期を有効にしてください。",
+      "revision": "55280529a14989a5",
+      "text": "先にほかの端末の同期をオフにしてください。この保存先にあるすべての SonaWave 同期用コピーとそのバックアップを完全に削除します。端末内のデータとほかのファイルは保持されます。パスワードを忘れた場合は、まず QR コードまたは暗号化した設定から鍵の移行をお試しください。削除後は同期を再度オンにしてください。",
       "state": "ai"
     },
     {
       "id": "flutter.cloudSyncErase",
       "en": "Permanently delete sync copies",
       "group": "Connections & sync",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "26e9be057b863618",
+      "text": "同期用コピーを完全に削除",
+      "state": "ai"
     },
     {
       "id": "flutter.cloudSyncCleared",
@@ -1144,9 +1144,9 @@
       "id": "flutter.desktopCardKeepHint",
       "en": "Quitting stops playback and leaves the last track and artwork on the card. Click Play to resume in the background or click the cover or title to open the player.",
       "group": "Desktop music card",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "c4335b7ecbc01b30",
+      "text": "終了すると再生が停止し、最後の曲とジャケットがカードに残ります。再生ボタンでバックグラウンド再生を再開し、ジャケットまたは曲名をクリックするとプレーヤーが開きます。",
+      "state": "ai"
     },
     {
       "id": "flutter.desktopCardClose",
@@ -1241,8 +1241,8 @@
       "en": "Playlist auto-downloads",
       "harmonyKey": "auto_download_settings",
       "group": "Downloads & cache",
-      "revision": "ca9ce1b3db4c48e2",
-      "text": "プレイリスト AUTO-DOWNLOAD",
+      "revision": "ce8b38ad0f72d3a1",
+      "text": "プレイリストの自動ダウンロード",
       "state": "ai"
     },
     {
@@ -1268,8 +1268,8 @@
       "en": "Auto-download · Off",
       "harmonyKey": "auto_download_disabled_label",
       "group": "Downloads & cache",
-      "revision": "ac0679cef92a6777",
-      "text": "自動ダウンロード オフ",
+      "revision": "d6773f7c9ddb199e",
+      "text": "自動ダウンロード・オフ",
       "state": "ai"
     },
     {
@@ -1340,8 +1340,8 @@
       "en": "Auto",
       "harmonyKey": "auto_download_follow",
       "group": "Downloads & cache",
-      "revision": "a334fe8086f7a2e1",
-      "text": "車",
+      "revision": "67897f72e654e67f",
+      "text": "自動",
       "state": "ai"
     },
     {
@@ -1376,9 +1376,9 @@
       "en": "Download quality for this playlist",
       "harmonyKey": "auto_download_quality",
       "group": "Downloads & cache",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "cb4e0fab6c002a61",
+      "text": "このプレイリストのダウンロード音質",
+      "state": "ai"
     },
     {
       "id": "flutter.autoDownloadOriginalOnly",
@@ -1654,8 +1654,8 @@
       "id": "flutter.listenCatalogValidityHint",
       "en": "When the cache expires, Store and supported catalogs refresh when opened. Your shelf and listening progress are kept.",
       "group": "Audiobooks & podcasts",
-      "revision": "fd703c13e22414bb",
-      "text": "キャッシュが終了すると、ストアとサポートされたカタログは開いたときに更新されます。",
+      "revision": "e1668b3dd198f243",
+      "text": "キャッシュの期限が切れると、ブックストアと対応カタログは次に開いたときに更新されます。本棚と再生位置は保持されます。",
       "state": "ai"
     },
     {
@@ -1694,17 +1694,17 @@
       "id": "flutter.browseReadHint",
       "en": "Choose whether to use available saved data, request fresh data first, or show saved data while refreshing. If the request fails, the app keeps available data.",
       "group": "General",
-      "revision": "f48ba36b7dd08674",
-      "text": "利用可能な保存されたデータを使用するか、新規データを最初に要求するか、更新中に保存されたデータを表示するかを選択します。",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "flutter.browseValidityRules",
       "en": "Applies to online browsing before a complete metadata sync. After a successful connection check, expired lists are reloaded. To refresh now, tap Refresh at the top right of Me.",
       "group": "General",
-      "revision": "86e5e3d7bae88bfb",
-      "text": "完全なメタデータ同期の前にオンラインで閲覧する場合に適用されます。接続チェックが成功した後、終了したリストが再ロードされます。",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "flutter.libraryRefreshMetadataRules",
@@ -1879,16 +1879,16 @@
       "id": "flutter.releaseHistoryNewer",
       "en": "Newer releases",
       "group": "General",
-      "revision": "4261e07181564e97",
-      "text": "Newer リリース",
+      "revision": "7a105097d7555c41",
+      "text": "新しいバージョン",
       "state": "ai"
     },
     {
       "id": "flutter.releaseHistoryOlder",
       "en": "Older releases",
       "group": "General",
-      "revision": "06452fe9e478d12b",
-      "text": "Older リリース",
+      "revision": "1c2fe039d186e962",
+      "text": "以前のバージョン",
       "state": "ai"
     },
     {
@@ -2191,8 +2191,8 @@
       "id": "flutter.metadataCache",
       "en": "Metadata cache",
       "group": "Downloads & cache",
-      "revision": "6578d01487806655",
-      "text": "メタデータキャッシュ",
+      "revision": "63e22a23227e0e82",
+      "text": "メタデータのキャッシュ",
       "state": "ai"
     },
     {
@@ -2255,8 +2255,8 @@
       "id": "flutter.clearMetadataCache",
       "en": "Clear metadata cache",
       "group": "Downloads & cache",
-      "revision": "151b0f92a3f1903c",
-      "text": "クリーンメタデータキャッシュ",
+      "revision": "9ab0aebd34c8a503",
+      "text": "メタデータのキャッシュを消去",
       "state": "ai"
     },
     {
@@ -2287,8 +2287,8 @@
       "id": "flutter.startupQueueChanged",
       "en": "The queue changed. Select a song to play.",
       "group": "Playlists & queue",
-      "revision": "a368cdec6d1767b5",
-      "text": "順番が変わりました. 演奏する曲を選択します。",
+      "revision": "4f6afd22a3344224",
+      "text": "再生キューが変更されました。曲を選び直してください。",
       "state": "ai"
     },
     {
@@ -2335,16 +2335,16 @@
       "id": "flutter.songCount",
       "en": "{n, plural, =1{1 song} other{{n} songs}}",
       "group": "Library & metadata",
-      "revision": "bced3c130e59fae5",
-      "text": "{n, plural, =1{1 歌} other{{n}曲}}",
+      "revision": "4f707d6cf4439f65",
+      "text": "{n, plural, =1{1曲} other{{n}曲}}",
       "state": "ai"
     },
     {
       "id": "flutter.searchHint",
       "en": "Search songs",
       "group": "Library & metadata",
-      "revision": "8ca16848489bd867",
-      "text": "検索曲",
+      "revision": "999e95f384800d7e",
+      "text": "曲を検索",
       "state": "ai"
     },
     {
@@ -2508,8 +2508,8 @@
       "id": "flutter.connectFailed",
       "en": "Failed: {message}",
       "group": "Connections & sync",
-      "revision": "f6252961187cf16e",
-      "text": "タイトル : {message}",
+      "revision": "e6c4439e42644377",
+      "text": "失敗しました：{message}",
       "state": "ai"
     },
     {
@@ -2565,9 +2565,9 @@
       "id": "flutter.radioNoSeek",
       "en": "Radio streams can't be seeked",
       "group": "Playback & audio",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "38451b0c6bd81962",
+      "text": "ラジオはシークできません",
+      "state": "ai"
     },
     {
       "id": "flutter.shuffle",
@@ -2613,9 +2613,9 @@
       "id": "flutter.queueEmpty",
       "en": "Queue is empty",
       "group": "Playlists & queue",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "81cd940a3b272169",
+      "text": "再生キューは空です",
+      "state": "ai"
     },
     {
       "id": "flutter.presetFlat",
@@ -2798,8 +2798,8 @@
       "id": "flutter.androidAAudioShared",
       "en": "AAudio (shared)",
       "group": "Playback & audio",
-      "revision": "c03d8640a18d8c7f",
-      "text": "AAUDIO(共有)",
+      "revision": "48ec4359198ae9d0",
+      "text": "AAudio（共有）",
       "state": "ai"
     },
     {
@@ -2999,8 +2999,8 @@
       "id": "flutter.homeRandom",
       "en": "Random picks",
       "group": "General",
-      "revision": "63446e3bcae08be4",
-      "text": "ランダムピック",
+      "revision": "f9d48942216d4b5f",
+      "text": "ランダムなおすすめ",
       "state": "ai"
     },
     {
@@ -3047,8 +3047,8 @@
       "id": "flutter.albumCount",
       "en": "{n, plural, =1{1 album} other{{n} albums}}",
       "group": "Library & metadata",
-      "revision": "f3cf8da70ad423ec",
-      "text": "{n, plural, =1{1 アルバム} other{{n} アルバム}}",
+      "revision": "79472d431906e340",
+      "text": "{n, plural, =1{アルバム1枚} other{アルバム{n}枚}}",
       "state": "ai"
     },
     {
@@ -3087,8 +3087,8 @@
       "id": "flutter.star",
       "en": "Favorite",
       "group": "General",
-      "revision": "a6ec55d5e679bdcb",
-      "text": "好きな",
+      "revision": "cb0273fe4313a53c",
+      "text": "お気に入りに追加",
       "state": "ai"
     },
     {
@@ -3103,8 +3103,8 @@
       "id": "flutter.multiSelect",
       "en": "Select",
       "group": "General",
-      "revision": "79234039fad4fa23",
-      "text": "選択",
+      "revision": "764b983bffdeabcd",
+      "text": "複数選択",
       "state": "ai"
     },
     {
@@ -3120,8 +3120,8 @@
       "en": "Clear",
       "group": "General",
       "hint": "Deselect all items",
-      "revision": "8c437c0ba1c49595",
-      "text": "クリア",
+      "revision": "a0f5a7da27736b0b",
+      "text": "すべての選択を解除",
       "state": "ai"
     },
     {
@@ -3168,8 +3168,8 @@
       "id": "flutter.noPlaylists",
       "en": "No playlists yet",
       "group": "Playlists & queue",
-      "revision": "fd5c8fbdf170ab91",
-      "text": "まだプレイリストなし",
+      "revision": "a7711238fa52424a",
+      "text": "プレイリストはまだありません",
       "state": "ai"
     },
     {
@@ -3272,9 +3272,9 @@
       "id": "flutter.srcNavidromeLong",
       "en": "Enter your Navidrome address and account. Albums, artists, playlists and favorites come from the server.",
       "group": "Connections & sync",
-      "revision": "ca8dbce54cabe92b",
-      "text": "あなたの入り口 Navidrome アルバム、アーティスト、プレイリスト、そしてお気に入りは、サーバーから来ています。",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "flutter.srcSubsonic",
@@ -3360,8 +3360,8 @@
       "id": "flutter.cloudWriteback",
       "en": "Allow writeback",
       "group": "Connections & sync",
-      "revision": "da058cb4fea05095",
-      "text": "Let's WriteBack について",
+      "revision": "8129d0b65475d27a",
+      "text": "書き戻しを許可",
       "state": "ai"
     },
     {
@@ -3408,9 +3408,9 @@
       "id": "flutter.httpDirAudioFiles",
       "en": "{n, plural, =1{1 audio file in this folder} other{{n} audio files in this folder}}",
       "group": "Playback & audio",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "0bb67ed22ac543a7",
+      "text": "{n, plural, =1{このフォルダーの音声ファイル：1件} other{このフォルダーの音声ファイル：{n}件}}",
+      "state": "ai"
     },
     {
       "id": "flutter.httpDirUser",
@@ -3481,8 +3481,8 @@
       "id": "flutter.previous",
       "en": "Back",
       "group": "General",
-      "revision": "4d6bffe0b7f69410",
-      "text": "戻る",
+      "revision": "5d987c11d24dcfc9",
+      "text": "前へ",
       "state": "ai"
     },
     {
@@ -3642,8 +3642,8 @@
       "id": "flutter.infoBitrate",
       "en": "Bitrate",
       "group": "General",
-      "revision": "0817b35c41642a6c",
-      "text": "ビットレット",
+      "revision": "6424a7b507d763a1",
+      "text": "ビットレート",
       "state": "ai"
     },
     {
@@ -3658,8 +3658,8 @@
       "id": "flutter.infoDuration",
       "en": "Duration",
       "group": "General",
-      "revision": "46d15feafb97f232",
-      "text": "長期",
+      "revision": "cab772b6ea1e0010",
+      "text": "再生時間",
       "state": "ai"
     },
     {
@@ -3832,17 +3832,17 @@
       "id": "flutter.tvHubTitle",
       "en": "What to play",
       "group": "General",
-      "revision": "7220dfc074d17995",
-      "text": "何を遊ぶか",
+      "revision": "4dfbb5afacacd7fa",
+      "text": "何を聴きますか？",
       "state": "ai"
     },
     {
       "id": "flutter.tvRandomRoam",
       "en": "Shuffle roam",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "7afe07e00c31cd82",
+      "text": "ランダム探索",
+      "state": "ai"
     },
     {
       "id": "flutter.playing",
@@ -3856,9 +3856,9 @@
       "id": "flutter.paused",
       "en": "Paused",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "e6aa18b1eee6c279",
+      "text": "一時停止中",
+      "state": "ai"
     },
     {
       "id": "flutter.tvAddSource",
@@ -4077,16 +4077,16 @@
       "id": "flutter.operationFailed",
       "en": "Failed: {error}",
       "group": "General",
-      "revision": "0a46c829d22ed761",
-      "text": "タイトル : {error}",
+      "revision": "978fb9f248f6e8df",
+      "text": "失敗しました：{error}",
       "state": "ai"
     },
     {
       "id": "flutter.colTitle",
       "en": "Title",
       "group": "General",
-      "revision": "e8bc6f0e75c84625",
-      "text": "タイトル",
+      "revision": "8aed4c92a45b9970",
+      "text": "曲名",
       "state": "ai"
     },
     {
@@ -4109,8 +4109,8 @@
       "id": "flutter.colDuration",
       "en": "Duration",
       "group": "General",
-      "revision": "53bb545e91833583",
-      "text": "長期",
+      "revision": "d1eb627e2abcfb9b",
+      "text": "再生時間",
       "state": "ai"
     },
     {
@@ -4222,16 +4222,16 @@
       "id": "flutter.trayHideDesktopLyrics",
       "en": "Hide desktop lyrics",
       "group": "Lyrics & subtitles",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "4704539165ec7f71",
+      "text": "デスクトップ歌詞を隠す",
+      "state": "ai"
     },
     {
       "id": "flutter.trayNothing",
       "en": "Not playing",
       "group": "General",
-      "revision": "9fa27dbe6bf8ea14",
-      "text": "停止中",
+      "revision": "5dabd573e7f061b5",
+      "text": "再生していません",
       "state": "ai"
     },
     {
@@ -4570,8 +4570,8 @@
       "id": "flutter.mixWithOthers",
       "en": "Play simultaneously with others",
       "group": "General",
-      "revision": "e5fbe8b0e45ee58a",
-      "text": "ほかの人と同時に遊ぶ",
+      "revision": "ed8e8d019362db8a",
+      "text": "ほかのアプリと同時に再生",
       "state": "ai"
     },
     {
@@ -4618,8 +4618,8 @@
       "id": "flutter.rgTrack",
       "en": "Track",
       "group": "General",
-      "revision": "41b9548b47aa506d",
-      "text": "トラック",
+      "revision": "d6e0a59a29eeb2cd",
+      "text": "曲ごと",
       "state": "ai"
     },
     {
@@ -4642,9 +4642,9 @@
       "id": "flutter.fadeHint",
       "en": "Fade volume on play, pause and track change",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "59900c62c39b1ac4",
+      "text": "再生、一時停止、曲の切り替え時に音量を徐々に変える",
+      "state": "ai"
     },
     {
       "id": "flutter.lyricsSettings",
@@ -4682,18 +4682,18 @@
       "id": "flutter.keepScreenOnPlayer",
       "en": "Keep screen on for player",
       "group": "Playback & audio",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "181ce86bf4ca60e7",
+      "text": "再生画面でスリープしない",
+      "state": "ai"
     },
     {
       "id": "flutter.keepScreenOnLyrics",
       "en": "Keep screen on for lyrics",
       "harmonyKey": "keep_screen_on_lyrics",
       "group": "Lyrics & subtitles",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "8e6920d5167889b7",
+      "text": "歌詞画面でスリープしない",
+      "state": "ai"
     },
     {
       "id": "flutter.desktopLyrics",
@@ -4723,9 +4723,9 @@
       "id": "flutter.desktopLyricsSettings",
       "en": "Desktop lyrics settings",
       "group": "Lyrics & subtitles",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "691ee3b0148c0a7f",
+      "text": "デスクトップ歌詞の設定",
+      "state": "ai"
     },
     {
       "id": "flutter.desktopLyricsColor",
@@ -4819,16 +4819,16 @@
       "id": "flutter.lyricsDelay",
       "en": "Lyrics 0.5s later",
       "group": "Lyrics & subtitles",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "ae6433b85b531d19",
+      "text": "歌詞を0.5秒遅らせる",
+      "state": "ai"
     },
     {
       "id": "flutter.lyricsAdvance",
       "en": "Lyrics 0.5s earlier",
       "group": "Lyrics & subtitles",
-      "revision": "17bc516c2fa9796e",
-      "text": "Lyrics 0.5s 以前",
+      "revision": "c96ca1d846339f6a",
+      "text": "歌詞を0.5秒早める",
       "state": "ai"
     },
     {
@@ -4908,8 +4908,8 @@
       "en": "Player cover style",
       "harmonyKey": "play_cover_style",
       "group": "Playback & audio",
-      "revision": "90d576f895524185",
-      "text": "プレーヤーのカバースタイル",
+      "revision": "b07d22a3926f7a47",
+      "text": "再生画面のジャケットのスタイル",
       "state": "ai"
     },
     {
@@ -5116,8 +5116,8 @@
       "id": "flutter.songCache",
       "en": "Song cache",
       "group": "Downloads & cache",
-      "revision": "d3202e4e7743604a",
-      "text": "楽曲キャッシュ",
+      "revision": "429fc2b60ace6d44",
+      "text": "曲のキャッシュ",
       "state": "ai"
     },
     {
@@ -5141,8 +5141,8 @@
       "id": "flutter.clearCacheConfirm",
       "en": "Clear this cache?",
       "group": "Downloads & cache",
-      "revision": "11ce291270a73847",
-      "text": "このキャッシュをクリアする?",
+      "revision": "6dfd75161b25ce12",
+      "text": "このキャッシュを消去しますか？",
       "state": "ai"
     },
     {
@@ -5461,8 +5461,8 @@
       "id": "flutter.tpHealthMute",
       "en": "Don't remind me again",
       "group": "General",
-      "revision": "034a0a131cf1b686",
-      "text": "もう一度思い出さないで",
+      "revision": "a730df691a44c4fe",
+      "text": "今後通知しない",
       "state": "ai"
     },
     {
@@ -5485,9 +5485,9 @@
       "id": "flutter.tpErrTimeout",
       "en": "Connection timed out",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "56ca587cc8eb29eb",
+      "text": "接続がタイムアウトしました",
+      "state": "ai"
     },
     {
       "id": "flutter.tpErrNetwork",
@@ -5597,9 +5597,9 @@
       "id": "flutter.debugLogEnable",
       "en": "Record debug logs",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "8e52a113b41d8b8f",
+      "text": "デバッグログを記録",
+      "state": "ai"
     },
     {
       "id": "flutter.debugLogCopy",
@@ -5742,9 +5742,9 @@
       "id": "flutter.radioDeleteDead",
       "en": "Delete unreachable stations",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "1a2043df7d738a5f",
+      "text": "接続できない局を削除",
+      "state": "ai"
     },
     {
       "id": "flutter.radioDeleteRemote",
@@ -6166,8 +6166,8 @@
       "id": "flutter.copyLink",
       "en": "Copy link",
       "group": "General",
-      "revision": "c00a3227a37ad62b",
-      "text": "コピーリンク",
+      "revision": "b63a84847d56603e",
+      "text": "リンクをコピー",
       "state": "ai"
     },
     {
@@ -6198,16 +6198,16 @@
       "id": "flutter.localDownloaded",
       "en": "Downloaded",
       "group": "Downloads & cache",
-      "revision": "4866873f67a690d4",
-      "text": "ダウンロード",
+      "revision": "6c1940421895163e",
+      "text": "ダウンロード済み",
       "state": "ai"
     },
     {
       "id": "flutter.localDownloading",
       "en": "Downloading",
       "group": "Downloads & cache",
-      "revision": "026e44492f46fcdf",
-      "text": "ダウンロード",
+      "revision": "8e526b6b49051269",
+      "text": "ダウンロード中",
       "state": "ai"
     },
     {
@@ -6257,8 +6257,8 @@
       "en": "Prefer Opus downloads",
       "harmonyKey": "download_prefer_opus",
       "group": "Downloads & cache",
-      "revision": "f80472dd669307dd",
-      "text": "オプスダウンロードより",
+      "revision": "a8c569fe74f897e9",
+      "text": "Opus 形式でのダウンロードを優先",
       "state": "ai"
     },
     {
@@ -6385,8 +6385,8 @@
       "id": "flutter.aboutDesc",
       "en": "A player for your own music library: Navidrome, Subsonic, Emby, Jellyfin, fnOS, Audiobookshelf, WebDAV, SMB and local files.",
       "group": "General",
-      "revision": "7de7bb4855223946",
-      "text": "独自の音楽ライブラリのプレーヤー: Navidrome, Subsonic, Emby, Jellyfin, fnOS, Audiobookshelf, WebDAV, SMBおよびローカルファイル。",
+      "revision": "223bd4721786e199",
+      "text": "自分の音楽ライブラリを楽しむプレーヤーです。Navidrome、Subsonic、Emby、Jellyfin、fnOS、Audiobookshelf、WebDAV、SMB、端末内のファイルに対応しています。",
       "state": "ai"
     },
     {
@@ -6425,8 +6425,8 @@
       "id": "flutter.sleepMinutes",
       "en": "{n} min",
       "group": "Playback & audio",
-      "revision": "84e0256b4dcfec7d",
-      "text": "{n} 時間",
+      "revision": "eaa6f43eb26d8949",
+      "text": "{n}分",
       "state": "ai"
     },
     {
@@ -6634,9 +6634,9 @@
       "id": "flutter.anonymousLogin",
       "en": "Sign in anonymously",
       "group": "Accounts & membership",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "fe4effc9e08c2cc4",
+      "text": "匿名でログイン",
+      "state": "ai"
     },
     {
       "id": "flutter.scanLan",
@@ -6690,8 +6690,8 @@
       "id": "flutter.recNewestForYou",
       "en": "Newly Added for You",
       "group": "General",
-      "revision": "9fc80b5d8a45344f",
-      "text": "あなたのために新しく追加された",
+      "revision": "91e942f7cc6db4c5",
+      "text": "おすすめの新着曲",
       "state": "ai"
     },
     {
@@ -6754,8 +6754,8 @@
       "id": "flutter.recYearCold",
       "en": "{decade} Picks",
       "group": "General",
-      "revision": "1e50a43fbfa57753",
-      "text": "{decade} ピックアップ",
+      "revision": "bbaf3f18af3f027b",
+      "text": "{decade}のおすすめ",
       "state": "ai"
     },
     {
@@ -6890,9 +6890,9 @@
       "id": "flutter.refreshNever",
       "en": "Never",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "168dc5e1e639783f",
+      "text": "自動更新しない",
+      "state": "ai"
     },
     {
       "id": "flutter.refreshDaily",
@@ -6954,16 +6954,16 @@
       "id": "flutter.syncDone",
       "en": "Synced {n} songs",
       "group": "Connections & sync",
-      "revision": "2742c47f615f30ea",
-      "text": "{n} 曲を歌う",
+      "revision": "a9110ba7bcd0e9c6",
+      "text": "{n}曲を同期しました",
       "state": "ai"
     },
     {
       "id": "flutter.syncFailed",
       "en": "Sync failed: {error}",
       "group": "Connections & sync",
-      "revision": "daeab79849a1e5f5",
-      "text": "シンクシンク失敗:{error}",
+      "revision": "2143abbcc1d05afe",
+      "text": "同期に失敗しました：{error}",
       "state": "ai"
     },
     {
@@ -7114,8 +7114,8 @@
       "id": "flutter.statsSeconds",
       "en": "{seconds} sec",
       "group": "General",
-      "revision": "0028600684ad8140",
-      "text": "{seconds}セク",
+      "revision": "735657bb8a4763ac",
+      "text": "{seconds}秒",
       "state": "ai"
     },
     {
@@ -7138,8 +7138,8 @@
       "id": "flutter.dupHint",
       "en": "Songs with the same title and artist. Keep the best-quality copy.",
       "group": "General",
-      "revision": "322de5f8331f833c",
-      "text": "同じタイトルとアーティストの曲で、最高の品質のコピーを保持します。",
+      "revision": "878ff26627713988",
+      "text": "曲名とアーティストが同じ曲のうち、最も音質の良いものを残します。",
       "state": "ai"
     },
     {
@@ -7242,9 +7242,9 @@
       "id": "flutter.transcode",
       "en": "Streaming quality",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "7f865cfdfd7c4324",
+      "text": "ストリーミング音質",
+      "state": "ai"
     },
     {
       "id": "flutter.transcodeOriginal",
@@ -7450,8 +7450,8 @@
       "id": "flutter.translateTestOk",
       "en": "Works: {text}",
       "group": "General",
-      "revision": "125116434b46fb22",
-      "text": "作品数 : {text}",
+      "revision": "0af5963e8089c3ec",
+      "text": "利用可能：{text}",
       "state": "ai"
     },
     {
@@ -7787,8 +7787,8 @@
       "en": "Follow theme",
       "harmonyKey": "accent_follow_theme",
       "group": "Appearance & settings",
-      "revision": "b61d42d7e5cd4719",
-      "text": "フォローテーマ",
+      "revision": "687653491be9c685",
+      "text": "テーマに合わせる",
       "state": "ai"
     },
     {
@@ -7940,8 +7940,8 @@
       "id": "flutter.metaTrack",
       "en": "Track",
       "group": "Library & metadata",
-      "revision": "44667e1e7a8bbc51",
-      "text": "トラック",
+      "revision": "129c4a4ca466f9ee",
+      "text": "トラック番号",
       "state": "ai"
     },
     {
@@ -8133,8 +8133,8 @@
       "id": "flutter.metaLines",
       "en": "{count} lines",
       "group": "Library & metadata",
-      "revision": "955905bf207ea3b1",
-      "text": "{count}ページ",
+      "revision": "2300e98aa1166c48",
+      "text": "{count}行",
       "state": "ai"
     },
     {
@@ -8406,9 +8406,9 @@
       "id": "flutter.accountSignInAgain",
       "en": "Sign in again",
       "group": "Accounts & membership",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "db60088558bf0296",
+      "text": "再ログイン",
+      "state": "ai"
     },
     {
       "id": "flutter.accountMerged",
@@ -8502,8 +8502,8 @@
       "id": "flutter.serverIconsCount",
       "en": "{n} customized",
       "group": "Connections & sync",
-      "revision": "4158875d4c66170a",
-      "text": "{n} トップページ",
+      "revision": "8c0780ccfc005fc7",
+      "text": "{n}件を変更済み",
       "state": "ai"
     },
     {
@@ -8638,8 +8638,8 @@
       "id": "flutter.preCacheSongs",
       "en": "{n, plural, =1{1 song} other{{n} songs}}",
       "group": "Downloads & cache",
-      "revision": "9d670551054aacab",
-      "text": "{n, plural, =1{1 歌} other{{n}曲}}",
+      "revision": "57158fe4e7ce8f10",
+      "text": "{n, plural, =1{1曲} other{{n}曲}}",
       "state": "ai"
     },
     {
@@ -8736,8 +8736,8 @@
       "id": "flutter.addrFnIdTab",
       "en": "FN ID",
       "group": "General",
-      "revision": "bd35fff5c523c64a",
-      "text": "国連ID",
+      "revision": "7ae63f7ad9b89e0a",
+      "text": "FN ID",
       "state": "ai"
     },
     {
@@ -8912,8 +8912,8 @@
       "id": "flutter.addrSkipSslShort",
       "en": "No cert check",
       "group": "General",
-      "revision": "3775ab7ac88e2265",
-      "text": "チェックなし",
+      "revision": "38fc60b5b6ea154a",
+      "text": "証明書の検証をスキップ",
       "state": "ai"
     },
     {
@@ -8992,8 +8992,8 @@
       "id": "flutter.addrAudioBitrate",
       "en": "Bitrate",
       "group": "Playback & audio",
-      "revision": "93c845ba7906d8d7",
-      "text": "ビットレット",
+      "revision": "099ac778e61b5eb6",
+      "text": "ビットレート",
       "state": "ai"
     },
     {
@@ -9272,8 +9272,8 @@
       "id": "flutter.qrLoginDone",
       "en": "Signed in",
       "group": "Accounts & membership",
-      "revision": "cae377380b01bf97",
-      "text": "署名 in",
+      "revision": "e4672165f335bc55",
+      "text": "ログイン済み",
       "state": "ai"
     },
     {
@@ -9472,8 +9472,8 @@
       "id": "flutter.qrCfgSealFailed",
       "en": "Couldn't pack the settings. Please try again.",
       "group": "General",
-      "revision": "2fdf9d749c0ea1e9",
-      "text": "設定ができませんでしたので、もう一度お試しください。",
+      "revision": "6e69617ff83f0166",
+      "text": "設定をまとめられませんでした。もう一度お試しください。",
       "state": "ai"
     },
     {
@@ -9520,16 +9520,16 @@
       "id": "flutter.qrRestoreApplying",
       "en": "Restoring settings…",
       "group": "Accounts & membership",
-      "revision": "d6a889220112c11d",
-      "text": "設定の復元...",
+      "revision": "835c9af5690bde53",
+      "text": "設定を復元中…",
       "state": "ai"
     },
     {
       "id": "flutter.qrRestoreMissingProfile",
       "en": "No settings were received. Refresh the code and try again.",
       "group": "Accounts & membership",
-      "revision": "f60869157532635d",
-      "text": "コードを更新し、再度お試しください。",
+      "revision": "9bbd39a393f2f4a1",
+      "text": "設定を受信できませんでした。QR コードを更新してもう一度お試しください。",
       "state": "ai"
     },
     {
@@ -9624,8 +9624,8 @@
       "id": "flutter.accountSignOutConfirm",
       "en": "Sign out of this device?",
       "group": "Accounts & membership",
-      "revision": "afa94ac5595165cc",
-      "text": "この端末からログアウトしますか？",
+      "revision": "1af56cef5822d068",
+      "text": "この端末でログアウトしますか？",
       "state": "ai"
     },
     {
@@ -9673,8 +9673,8 @@
       "id": "flutter.vipLifetime",
       "en": "Lifetime membership",
       "group": "Accounts & membership",
-      "revision": "cab51b25d0fc82f8",
-      "text": "永久会員プラン",
+      "revision": "5ceb367e9e4669d9",
+      "text": "永久会員",
       "state": "ai"
     },
     {
@@ -9977,8 +9977,8 @@
       "id": "flutter.feedbackTicket",
       "en": "Ticket number: {ticket}\nMention it when you contact us so we can find this submission.",
       "group": "General",
-      "revision": "be53ca3282311723",
-      "text": "チケット番号:{ticket}\nあなたが私たちに連絡するときにそれを言及して、私たちはこの提出を見つけることができます。",
+      "revision": "5c46ca7b1cd2a54c",
+      "text": "お問い合わせ番号：{ticket}\nこの番号をお知らせいただくと、お問い合わせ内容を確認できます。",
       "state": "ai"
     },
     {
@@ -10185,8 +10185,8 @@
       "id": "flutter.payWaiting",
       "en": "Waiting for payment…",
       "group": "General",
-      "revision": "0349bd2c343698ab",
-      "text": "支払いを待つ...",
+      "revision": "56fa3bb3f7efbf7f",
+      "text": "お支払い待ち…",
       "state": "ai"
     },
     {
@@ -10337,8 +10337,8 @@
       "id": "flutter.playPurchaseCanceled",
       "en": "Purchase canceled.",
       "group": "Playback & audio",
-      "revision": "4127296de1a15007",
-      "text": "購入キャンセル",
+      "revision": "669b4ed9c96b7674",
+      "text": "購入がキャンセルされました。",
       "state": "ai"
     },
     {
@@ -10377,8 +10377,8 @@
       "id": "flutter.playClaimTitle",
       "en": "Claim lifetime VIP",
       "group": "Playback & audio",
-      "revision": "1214ce86dd41f9e7",
-      "text": "VIP年 生涯申告",
+      "revision": "80b95592b3db6be1",
+      "text": "永久VIPを受け取る",
       "state": "ai"
     },
     {
@@ -10425,8 +10425,8 @@
       "id": "flutter.playClaimSuccess",
       "en": "Your lifetime membership is active.",
       "group": "Playback & audio",
-      "revision": "c27c76cd634a0c42",
-      "text": "永久会員資格は有効です。",
+      "revision": "3b5a57caffc49647",
+      "text": "永久会員になりました。",
       "state": "ai"
     },
     {
@@ -10490,8 +10490,8 @@
       "en": "Remove",
       "group": "General",
       "hint": "Unlink a device",
-      "revision": "1facd97d9d9a0ce7",
-      "text": "取り除く",
+      "revision": "d71d69db0ce2cfd6",
+      "text": "連携を解除",
       "state": "ai"
     },
     {
@@ -10770,24 +10770,24 @@
       "id": "flutter.privacySection",
       "en": "Privacy & agreements",
       "group": "Accounts & membership",
-      "revision": "eec72f78ae6ab010",
-      "text": "プライバシー & 協定",
+      "revision": "4f53bb86343d3d8d",
+      "text": "プライバシーと規約",
       "state": "ai"
     },
     {
       "id": "flutter.privacyWithdraw",
       "en": "Withdraw privacy consent",
       "group": "Accounts & membership",
-      "revision": "e4704201d0801c2e",
-      "text": "プライバシーの同意を取り消す",
+      "revision": "ed5e8b6cf0e0bc51",
+      "text": "プライバシーポリシーへの同意を撤回",
       "state": "ai"
     },
     {
       "id": "flutter.privacyWithdrawBody",
       "en": "SonaWave will close right away, and you'll need to agree again next time you open it. Servers, playlists and other data on this device are kept. To delete your account, use \"Delete account\" instead.",
       "group": "Accounts & membership",
-      "revision": "56fee6057d5a151b",
-      "text": "SonaWave はすぐに閉じられ、次回開くときに再度同意する必要があります。このデバイスのサーバー、再生リスト、その他のデータは保持されます。アカウントを削除するには、代わりに「アカウトを削除」を使用してください。",
+      "revision": "67a3bc7dc35babea",
+      "text": "SonaWave はすぐに終了し、次回起動時に再度同意が必要です。この端末のサーバー設定やプレイリストなどのデータは保持されます。アカウントを削除する場合は「アカウントを削除」を選択してください。",
       "state": "ai"
     },
     {
@@ -10858,9 +10858,9 @@
       "id": "flutter.privacyPointNoTracking",
       "en": "No ads, general analytics or automatic crash reports. The camera only scans QR codes on your device.",
       "group": "Accounts & membership",
-      "revision": "e4b2f7b509a5192d",
-      "text": "広告、一般的な分析、または自動事故レポートはありません カメラはあなたのデバイスのQRコードだけをスキャンします。",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "flutter.privacyPointThirdParty",
@@ -10898,8 +10898,8 @@
       "id": "flutter.privacyDisagreeBody",
       "en": "SonaWave can't be used without agreeing to the Privacy Policy, and will close. You can take another look at the documents first.",
       "group": "Accounts & membership",
-      "revision": "d721fa7a74e156c1",
-      "text": "SonaWave は、プライバシーポリシーに同意することなく使用することはできませんし、閉じます。",
+      "revision": "3a6f5c72f748a972",
+      "text": "プライバシーポリシーに同意しない場合、SonaWave はご利用いただけず、アプリは終了します。決める前にもう一度文書を確認できます。",
       "state": "ai"
     },
     {
@@ -10930,8 +10930,8 @@
       "id": "flutter.accountDeleteHint",
       "en": "Permanently deletes your account and membership",
       "group": "Accounts & membership",
-      "revision": "87ca152c38f858eb",
-      "text": "永久にアカウントとメンバーシップを削除",
+      "revision": "e1c272f91cd49cfd",
+      "text": "アカウントと会員特典が完全に削除されます。",
       "state": "ai"
     },
     {
@@ -11034,8 +11034,8 @@
       "id": "flutter.baiduAuthTitle",
       "en": "Authorize Baidu Netdisk",
       "group": "Connections & sync",
-      "revision": "704abb2ce201b854",
-      "text": "トップ > Baidu Netdisk",
+      "revision": "102de7f03b7e3df0",
+      "text": "Baidu Netdisk へのアクセスを許可",
       "state": "ai"
     },
     {
@@ -11122,8 +11122,8 @@
       "id": "flutter.baiduAuthHint",
       "en": "Authorization only covers the \"我的应用数据/听澜盒\" folder. You can revoke it any time in your Baidu account settings.",
       "group": "Connections & sync",
-      "revision": "62b2fd4a8ab757c5",
-      "text": "許可は「我的应用数据/听澜盒」フォルダのみをカバーします。あなたはいつでもあなたのBaiduアカウント設定でそれを取り消すことができます。",
+      "revision": "9c67260498bd6a84",
+      "text": "アクセスできるのは「我的应用数据/听澜盒」フォルダだけです。Baidu アカウントの設定からいつでも許可を取り消せます。",
       "state": "ai"
     },
     {
@@ -11138,8 +11138,8 @@
       "id": "flutter.baiduFolderHint",
       "en": "Baidu only lets third-party apps read their own app folder. In Baidu Netdisk, move your music folder into \"我的应用数据/听澜盒\" (instant, nothing is re-uploaded), then sync once here.",
       "group": "Library & metadata",
-      "revision": "1d4719a4a14d64a9",
-      "text": "Baidu Netdisk では、音楽のフォルダを「我的应用数据/听澜盒」に移動します(即座に、何もアップロードされません)、それから一度ここで同期します。",
+      "revision": "6b0c7b6a93e786d5",
+      "text": "Baidu では外部アプリは自分のフォルダしか読み取れません。Baidu Netdisk で音楽フォルダを「我的应用数据/听澜盒」に移動してください。再アップロードは不要で、すぐに移動できます。その後ここで一度同期してください。",
       "state": "ai"
     },
     {
@@ -11162,8 +11162,8 @@
       "id": "flutter.baiduAuthorizedAs",
       "en": "Authorized: {name}",
       "group": "Connections & sync",
-      "revision": "cd3b5a0f1fdba546",
-      "text": "タイトル : {name}",
+      "revision": "d0884c2be9253a5b",
+      "text": "認証済み：{name}",
       "state": "ai"
     },
     {
@@ -11371,8 +11371,8 @@
       "en": "Scan",
       "harmonyKey": "ob_step_scan",
       "group": "Library & metadata",
-      "revision": "66b4c899df4cef9b",
-      "text": "スキャン",
+      "revision": "78d6f65428d10351",
+      "text": "曲をスキャン",
       "state": "ai"
     },
     {
@@ -11503,9 +11503,9 @@
       "id": "flutter.obTitleAdvanced",
       "en": "Tune playback",
       "group": "Connections & sync",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "71e96dc758f13743",
+      "text": "再生設定を調整",
+      "state": "ai"
     },
     {
       "id": "flutter.obSubAdvanced",
@@ -11739,56 +11739,56 @@
       "id": "flutter.miniBarCollapse",
       "en": "Collapse player",
       "group": "General",
-      "revision": "de3b598cf1e6ac22",
-      "text": "崩壊の選手",
+      "revision": "7850c94e9cdfb111",
+      "text": "再生コントロールを折りたたむ",
       "state": "ai"
     },
     {
       "id": "flutter.checkUpdate",
       "en": "Check for updates",
       "group": "General",
-      "revision": "4a8cd5bcb26b576f",
-      "text": "Update チェック",
+      "revision": "a1e505d9ea00a2c3",
+      "text": "アップデートを確認",
       "state": "ai"
     },
     {
       "id": "flutter.updateSource",
       "en": "Update source",
       "group": "Connections & sync",
-      "revision": "10ceb8c817c78b10",
-      "text": "情報源 更新",
+      "revision": "324e86eb2aba9921",
+      "text": "アップデートの取得先",
       "state": "ai"
     },
     {
       "id": "flutter.updateSourceAuto",
       "en": "Auto",
       "group": "Connections & sync",
-      "revision": "84524718b2b30284",
-      "text": "車",
+      "revision": "49a98ad03b5f7bd5",
+      "text": "自動",
       "state": "ai"
     },
     {
       "id": "flutter.updateSourceAutoHint",
       "en": "Simplified Chinese uses the China mirror, other languages use GitHub",
       "group": "Connections & sync",
-      "revision": "d07696d27682dae0",
-      "text": "シンプルな中国語は中国の鏡を使用し、他の言語はGitHubを使用します。",
+      "revision": "e325d6c1b3abb525",
+      "text": "簡体字中国語では中国国内のサーバーを、それ以外の言語では GitHub を使用します。",
       "state": "ai"
     },
     {
       "id": "flutter.updateSourceGitcode",
       "en": "China mirror (GitCode)",
       "group": "Connections & sync",
-      "revision": "526522d1a7b1936e",
-      "text": "中国の鏡(GitCode)",
+      "revision": "285a391bb7e9d268",
+      "text": "中国国内（GitCode）",
       "state": "ai"
     },
     {
       "id": "flutter.updateSourceGithub",
       "en": "Global (GitHub)",
       "group": "Connections & sync",
-      "revision": "7ffb7012d04f5d4d",
-      "text": "グローバル(GitHub)",
+      "revision": "d30e4f436d1ea36c",
+      "text": "グローバル（GitHub）",
       "state": "ai"
     },
     {
@@ -11803,24 +11803,24 @@
       "id": "flutter.updateChecking",
       "en": "Checking for updates…",
       "group": "General",
-      "revision": "2db605d848811802",
-      "text": "アップデートのチェック...",
+      "revision": "6542f1f2ab10a741",
+      "text": "アップデートを確認中…",
       "state": "ai"
     },
     {
       "id": "flutter.updateLatest",
       "en": "You're on the latest version",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "4f4a935f36fc5b76",
+      "text": "最新バージョンです。",
+      "state": "ai"
     },
     {
       "id": "flutter.updateFailed",
       "en": "Couldn't check for updates. Try switching the update source.",
       "group": "General",
-      "revision": "836b3656aee68d09",
-      "text": "アップデートを確認できませんでした. 更新源を切り替えてみてください。",
+      "revision": "bd2bc796f5f59449",
+      "text": "アップデートを確認できませんでした。取得先を変更してもう一度お試しください。",
       "state": "ai"
     },
     {
@@ -11835,8 +11835,8 @@
       "id": "flutter.updateCurrentVersion",
       "en": "Current version: {version}",
       "group": "General",
-      "revision": "cebc759870631621",
-      "text": "現在のバージョン: {version}",
+      "revision": "6ead4f7088676609",
+      "text": "現在のバージョン：{version}",
       "state": "ai"
     },
     {
@@ -11859,40 +11859,40 @@
       "id": "flutter.updateSkip",
       "en": "Skip this version",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "eb6d002e103fd394",
+      "text": "このバージョンをスキップ",
+      "state": "ai"
     },
     {
       "id": "flutter.updateDownloading",
       "en": "Downloading… {percent}%",
       "group": "Downloads & cache",
-      "revision": "d29dc41f0b6bd104",
-      "text": "ダウンロード... {percent}%",
+      "revision": "3c990179c09717f9",
+      "text": "ダウンロード中… {percent}%",
       "state": "ai"
     },
     {
       "id": "flutter.updateInstallerStarted",
       "en": "The installer has started. SonaWave will now close.",
       "group": "General",
-      "revision": "7865285cae7ffcac",
-      "text": "インストーラーが起動しました. SonaWave は現在終了します。",
+      "revision": "8c668e5cfa72f0f0",
+      "text": "インストーラーが起動しました。SonaWave を終了します。",
       "state": "ai"
     },
     {
       "id": "flutter.updateOpenManually",
       "en": "Open this link in a browser to download:",
       "group": "General",
-      "revision": "9dfa9bf99b75d9d3",
-      "text": "このリンクをダウンロードするブラウザで開いてください:",
+      "revision": "f31a90ae9cc146d3",
+      "text": "ダウンロードするには、次のリンクをブラウザで開いてください。",
       "state": "ai"
     },
     {
       "id": "flutter.updateNeverRemind",
       "en": "Don't remind me",
       "group": "General",
-      "revision": "6763a62b83bdc3c2",
-      "text": "思い出さないで",
+      "revision": "b1fd584fd4052dfa",
+      "text": "今後通知しない",
       "state": "ai"
     },
     {
@@ -11908,9 +11908,9 @@
       "id": "flutter.hideVideoPlaylistsDesc",
       "en": "SonaWave plays audio only, while Emby/Jellyfin playlists may also contain videos. When enabled, playlists without any audio are hidden (empty playlists are kept)",
       "group": "Playlists & queue",
-      "revision": "2092dcebf04787d1",
-      "text": "SonaWave はオーディオのみを再生し、Emby/Jellyfin プレイリストにはビデオも含まれることがあります。",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "flutter.uiMode",
@@ -12052,9 +12052,9 @@
       "id": "flutter.queueClearConfirm",
       "en": "Clear the play queue? Playback stops.",
       "group": "Playlists & queue",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "938e722fccb70584",
+      "text": "再生キューを空にしますか？再生が停止します。",
+      "state": "ai"
     },
     {
       "id": "flutter.queueLocate",
@@ -12068,8 +12068,8 @@
       "id": "flutter.queueRemove",
       "en": "Remove from queue",
       "group": "Playlists & queue",
-      "revision": "cf04eced26681b0d",
-      "text": "再生キューから削除",
+      "revision": "c30c28b61d1553c2",
+      "text": "再生キューから外す",
       "state": "ai"
     },
     {
@@ -12732,8 +12732,8 @@
       "id": "flutter.plRemoveFromPlaylist",
       "en": "Remove from playlist",
       "group": "Playlists & queue",
-      "revision": "3a02c7e85fa9e83d",
-      "text": "プレイリストから削除",
+      "revision": "fcc2c29a00036dcd",
+      "text": "プレイリストから外す",
       "state": "ai"
     },
     {
@@ -12748,8 +12748,8 @@
       "id": "flutter.plRemoveDone",
       "en": "Removed {n} songs",
       "group": "Playlists & queue",
-      "revision": "1895af8e81e30c4e",
-      "text": "{n} 曲を削除する",
+      "revision": "34030882b3bf3fc8",
+      "text": "{n}曲をリストから外しました",
       "state": "ai"
     },
     {
@@ -13150,9 +13150,9 @@
       "id": "flutter.vipFeatCustomCover",
       "en": "Custom default cover",
       "group": "Library & metadata",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "9a3d3c42ab6132bc",
+      "text": "既定のジャケットをカスタマイズ",
+      "state": "ai"
     },
     {
       "id": "flutter.defaultCoverDiscVinyl",
@@ -13194,16 +13194,16 @@
       "id": "flutter.defaultCoverRadioWave",
       "en": "Radio 1",
       "group": "Library & metadata",
-      "revision": "c94c070b7ca0a7d1",
-      "text": "ラジオ1",
+      "revision": "49b5949c834bac77",
+      "text": "ラジオ 1",
       "state": "ai"
     },
     {
       "id": "flutter.defaultCoverRadio",
       "en": "Radio 2",
       "group": "Library & metadata",
-      "revision": "21eaf7bca4a76780",
-      "text": "ラジオ2",
+      "revision": "3b8803efd6dd7f39",
+      "text": "ラジオ 2",
       "state": "ai"
     },
     {
@@ -13439,8 +13439,8 @@
       "id": "flutter.fileopMoveDone",
       "en": "Moved {n} songs",
       "group": "General",
-      "revision": "49db80ec75733869",
-      "text": "{n} 曲を歌う",
+      "revision": "080b2286b44afea2",
+      "text": "{n}曲を移動しました",
       "state": "ai"
     },
     {
@@ -13471,8 +13471,8 @@
       "id": "flutter.fileopDeleteNasFolderConfirm",
       "en": "Permanently delete the folder “{name}” and all files inside it from the NAS?",
       "group": "Library & metadata",
-      "revision": "ba7ce45b440a23fd",
-      "text": "「{name}」のフォルダとその内のすべてのファイルをNASから永久に削除しますか?",
+      "revision": "8af728bae9fc2fdb",
+      "text": "NAS からフォルダ「{name}」とその中のすべてのファイルを完全に削除しますか？",
       "state": "ai"
     },
     {
@@ -13503,9 +13503,9 @@
       "id": "flutter.fileopDeleteResult",
       "en": "Deleted {ok}, failed {failed}",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "7d075ceefd5c8a32",
+      "text": "削除成功：{ok}曲、失敗：{failed}曲",
+      "state": "ai"
     },
     {
       "id": "flutter.fileopFolderDeleted",
@@ -13631,9 +13631,9 @@
       "id": "flutter.bdUploadPartialNeedDownload",
       "en": "{n} songs aren't on this device yet (they need downloading first, twice the data). Add them to the download queue; the other {m} songs on this device will upload now.",
       "group": "Downloads & cache",
-      "revision": "0a588e190ee16cda",
-      "text": "{n} 曲はまだこのデバイスにありません (彼らは最初にデータをダウンロードする必要があります) ダウンロード列にそれらを追加し、このデバイスの他の {m} 曲は今アップロードされます。",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "flutter.bdUploadQueueDownload",
@@ -13647,8 +13647,8 @@
       "id": "flutter.smbDiscStop",
       "en": "Stop",
       "group": "Connections & sync",
-      "revision": "e65ff787f5dfcb93",
-      "text": "停止",
+      "revision": "012d2a5f87d08df9",
+      "text": "スキャンを停止",
       "state": "ai"
     },
     {
@@ -13663,9 +13663,9 @@
       "id": "flutter.smbDiscEmpty",
       "en": "Nothing found. Make sure you're on the same network as the NAS, or enter the IP manually",
       "group": "Connections & sync",
-      "revision": "9633e98175590cb9",
-      "text": "NAS と同じネットワークにいるか、または手動で IP を入力してください。",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "flutter.smbDiscHint",
@@ -13754,9 +13754,9 @@
       "id": "flutter.ugreenFullDesc",
       "en": "Reload songs, favorites, playlists, and folders from UGREEN Music to rebuild the local index. Only enabled folders are included.",
       "group": "Connections & sync",
-      "revision": "046cd0c69c9b7371",
-      "text": "UGREEN Music から曲、お気に入り、再生リスト、フォルダを再生して、ローカル インデックスを再構築します。",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "flutter.ugreenQuickDone",
@@ -14108,9 +14108,9 @@
       "en": "Scan for gaps",
       "harmonyKey": "metafill_scan",
       "group": "Library & metadata",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "2f3d2d7ae1c9ca46",
+      "text": "不足項目を検索",
+      "state": "ai"
     },
     {
       "id": "flutter.metaFillStopScan",
@@ -14197,8 +14197,8 @@
       "en": "Scanning",
       "harmonyKey": "metafill_phase_scanning",
       "group": "Library & metadata",
-      "revision": "d5c5c4f87140deca",
-      "text": "スキャン",
+      "revision": "cf9681d49b6eba6e",
+      "text": "スキャン中",
       "state": "ai"
     },
     {
@@ -14215,9 +14215,9 @@
       "en": "Paused",
       "harmonyKey": "metafill_phase_paused",
       "group": "Library & metadata",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "3b0cf8f25dcde96b",
+      "text": "一時停止中",
+      "state": "ai"
     },
     {
       "id": "flutter.metaFillPhaseFinished",
@@ -14241,8 +14241,8 @@
       "id": "flutter.metaFillElapsed",
       "en": "Elapsed {time}",
       "group": "Library & metadata",
-      "revision": "361820f6e59558e4",
-      "text": "トップ > {time}",
+      "revision": "0159b9b7659966c8",
+      "text": "経過時間：{time}",
       "state": "ai"
     },
     {
@@ -14281,8 +14281,8 @@
       "id": "flutter.metaFillStatFilled",
       "en": "{n} filled",
       "group": "Library & metadata",
-      "revision": "b917c61121ef8ecd",
-      "text": "{n} ハイライト",
+      "revision": "6e253dadf6bf76fc",
+      "text": "{n}件を補完済み",
       "state": "ai"
     },
     {
@@ -14575,9 +14575,9 @@
       "id": "flutter.dlPermTitle",
       "en": "Allow floating lyrics",
       "group": "Downloads & cache",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "723f7f2ca3832ff2",
+      "text": "他のアプリの上に歌詞を表示することを許可",
+      "state": "ai"
     },
     {
       "id": "flutter.dlPermBody",
@@ -14703,9 +14703,9 @@
       "id": "flutter.carLyricsTitleRow",
       "en": "Title row",
       "group": "Lyrics & subtitles",
-      "revision": "a84a4bf1ef6527d0",
-      "text": "タイトル: ROW",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "flutter.carLyricsArtistRow",
@@ -14719,8 +14719,8 @@
       "id": "flutter.carLyricsSampleTitle",
       "en": "Song",
       "group": "Lyrics & subtitles",
-      "revision": "a47dc7debcbef888",
-      "text": "曲",
+      "revision": "da77455238bddc83",
+      "text": "曲名",
       "state": "ai"
     },
     {
@@ -15249,8 +15249,8 @@
       "id": "flutter.lyricCalWriteLrc",
       "en": "Write to .lrc",
       "group": "Lyrics & subtitles",
-      "revision": "8edb53fa75f43d3e",
-      "text": ".lrc に書き込む",
+      "revision": "a9b13896a1803582",
+      "text": ".lrc ファイルに書き込む",
       "state": "ai"
     },
     {
@@ -15289,16 +15289,16 @@
       "id": "flutter.lyricCalWriteOk",
       "en": "Saved to the .lrc file next to the song",
       "group": "Lyrics & subtitles",
-      "revision": "95e544f7dd6240ac",
-      "text": "曲の隣の .lrc ファイルに保存",
+      "revision": "2210c33a1654745a",
+      "text": "曲と同じフォルダにある同名の .lrc ファイルに保存しました。",
       "state": "ai"
     },
     {
       "id": "flutter.lyricCalWriteFailed",
       "en": "Couldn't write the file. The calibration is still saved on this device.",
       "group": "Lyrics & subtitles",
-      "revision": "5c1de37a662c9b40",
-      "text": "ファイルを書き込むことができず、このデバイスにカリブレーションが保存されています。",
+      "revision": "154fc5797da031c1",
+      "text": "ファイルに書き込めませんでした。歌詞のタイミング調整はこの端末に保存されています。",
       "state": "ai"
     },
     {
@@ -15313,9 +15313,9 @@
       "id": "flutter.exclusiveHintAndroid",
       "en": "Android 7.0+. After permission, the DAC handles output and volume, automatically trying DoP / Native DSD.",
       "group": "General",
-      "revision": "66d486b2a5838640",
-      "text": "Android 7.0+ 許可後、DAC は出力とボリュームを処理し、自動的に DoP/Native DSD を試みます。",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "flutter.usbNeedAndroid14",
@@ -15329,8 +15329,8 @@
       "id": "flutter.usbNoDac",
       "en": "No USB DAC detected",
       "group": "Playback & audio",
-      "revision": "8b23e3d66cab8d30",
-      "text": "USB DAC 発見",
+      "revision": "0cf4e3bbc8544955",
+      "text": "USB DAC が検出されませんでした",
       "state": "ai"
     },
     {
@@ -15370,8 +15370,8 @@
       "id": "flutter.shelfStoreTab",
       "en": "Store",
       "group": "Audiobooks & podcasts",
-      "revision": "f3c5201ad4adf12f",
-      "text": "ストア",
+      "revision": "fc022b8811771c76",
+      "text": "ブックストア",
       "state": "ai"
     },
     {
@@ -15513,9 +15513,9 @@
       "id": "flutter.shelfPlayDirectHint",
       "en": "Tap the cover or play area to play",
       "group": "Audiobooks & podcasts",
-      "revision": "c697587fc551307f",
-      "text": "カバーまたはプレイエリアをタップして遊ぶ",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "flutter.shelfOpenDirectoryHint",
@@ -15786,8 +15786,8 @@
       "id": "flutter.historyUnselectAll",
       "en": "Deselect all",
       "group": "General",
-      "revision": "84c36d2b17cf986c",
-      "text": "すべて選択解除",
+      "revision": "b3d820695dc4a459",
+      "text": "すべての選択を解除",
       "state": "ai"
     },
     {
@@ -15811,8 +15811,8 @@
       "en": "Resume",
       "harmonyKey": "history_resume",
       "group": "General",
-      "revision": "e0171f7711180ce3",
-      "text": "再開",
+      "revision": "8a5c58bc4fbcc201",
+      "text": "続きを聴く",
       "state": "ai"
     },
     {
@@ -15854,8 +15854,8 @@
       "id": "flutter.bookListBookCount",
       "en": "{n, plural, =1{1 book} other{{n} books}}",
       "group": "Audiobooks & podcasts",
-      "revision": "1835125bc36d8d2f",
-      "text": "{n, plural, =1{1 本} other{{n} 書籍}}",
+      "revision": "1e3e69c8a75d4aec",
+      "text": "{n, plural, =1{1冊} other{{n}冊}}",
       "state": "ai"
     },
     {
@@ -15976,8 +15976,8 @@
       "id": "flutter.bookListResume",
       "en": "Resume",
       "group": "Audiobooks & podcasts",
-      "revision": "0eef37aee840ef65",
-      "text": "再開",
+      "revision": "97da3e8f849b6a9e",
+      "text": "続きを聴く",
       "state": "ai"
     },
     {
@@ -16196,8 +16196,8 @@
       "id": "flutter.storeTitle",
       "en": "Store",
       "group": "General",
-      "revision": "7b9b4954a8a3d07f",
-      "text": "ストア",
+      "revision": "616139c5a3d18de7",
+      "text": "ブックストア",
       "state": "ai"
     },
     {
@@ -16244,9 +16244,9 @@
       "id": "flutter.storeEmpty",
       "en": "No books yet. The library may still be syncing, or this source has no audiobooks — tap refresh at the top right to try again.",
       "group": "General",
-      "revision": "ac5d8e817e431390",
-      "text": "ライブラリはまだ同期している可能性があります、またはこのソースにはオーディオブックがありません — 右上部のリフレッシュをタップして再度試してみてください。",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "flutter.bookPageTitle",
@@ -16300,9 +16300,9 @@
       "id": "flutter.bookPageOrderResetDone",
       "en": "Default chapter order restored",
       "group": "Audiobooks & podcasts",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "0315c5b2380e1f5b",
+      "text": "章の並び順を既定に戻しました",
+      "state": "ai"
     },
     {
       "id": "flutter.bookPageAddToList",
@@ -16348,16 +16348,16 @@
       "id": "flutter.bookLblChapterCount",
       "en": "{n, plural, =1{1 chapter} other{{n} chapters}}",
       "group": "Audiobooks & podcasts",
-      "revision": "e423ebaabc38ed3a",
-      "text": "{n, plural, =1{1章} other{{n}ページ}}",
+      "revision": "41e8e257a42adb00",
+      "text": "{n, plural, =1{1章} other{{n}章}}",
       "state": "ai"
     },
     {
       "id": "flutter.bookLblBookCount",
       "en": "{n, plural, =1{1 book} other{{n} books}}",
       "group": "Audiobooks & podcasts",
-      "revision": "b28f0d63a46e309f",
-      "text": "{n, plural, =1{1 本} other{{n} 書籍}}",
+      "revision": "8f6f1c237f5ee14d",
+      "text": "{n, plural, =1{1冊} other{{n}冊}}",
       "state": "ai"
     },
     {
@@ -16396,16 +16396,16 @@
       "id": "flutter.bookLblBookWith",
       "en": "Book: {name}",
       "group": "Audiobooks & podcasts",
-      "revision": "ce9efcbde07503b1",
-      "text": "タイトル : {name}",
+      "revision": "79920616e5efd569",
+      "text": "書籍：{name}",
       "state": "ai"
     },
     {
       "id": "flutter.bookLblAuthorWith",
       "en": "Author: {name}",
       "group": "Audiobooks & podcasts",
-      "revision": "0ac4abb062895e49",
-      "text": "投稿者 : {name}",
+      "revision": "d132c1a230da325e",
+      "text": "著者：{name}",
       "state": "ai"
     },
     {
@@ -16660,8 +16660,8 @@
       "id": "flutter.mediaScanQueued",
       "en": "Queued",
       "group": "Playlists & queue",
-      "revision": "f6d5eeb80adec215",
-      "text": "キューに追加済み",
+      "revision": "44879191ae45c1d2",
+      "text": "スキャン待ち",
       "state": "ai"
     },
     {
@@ -16852,9 +16852,9 @@
       "id": "flutter.folderCardSongsDirs",
       "en": "{songs, plural, =1{1 song} other{{songs} songs}} · {dirs, plural, =1{1 folder} other{{dirs} folders}}",
       "group": "Library & metadata",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "dcdc4f39cd4cff87",
+      "text": "{songs, plural, =1{1曲} other{{songs}曲}} · {dirs, plural, =1{フォルダー1個} other{フォルダー{dirs}個}}",
+      "state": "ai"
     },
     {
       "id": "flutter.clearRating",
@@ -16900,24 +16900,24 @@
       "id": "flutter.castReceiverHint",
       "en": "Let phones on the same Wi-Fi cast songs to this device (DLNA)",
       "group": "General",
-      "revision": "d3a493b8cdccf331",
-      "text": "同じ Wi-Fi 曲をこのデバイスに配信する携帯電話を許可する(DLNA)",
+      "revision": "31f19c20acbb090d",
+      "text": "同じ Wi-Fi 上のスマートフォンから、この端末に曲をキャストできます（DLNA）。",
       "state": "ai"
     },
     {
       "id": "flutter.castReceiverSwitch",
       "en": "Allow casting to this device",
       "group": "General",
-      "revision": "8be770e88aaed1bc",
-      "text": "キャスティングをこのデバイスに許可",
+      "revision": "4624d50aaf0b9104",
+      "text": "この端末へのキャストを許可",
       "state": "ai"
     },
     {
       "id": "flutter.castReceiverSwitchHint",
       "en": "When enabled, DLNA-compatible players on the same local network can find this device and cast to it.",
       "group": "General",
-      "revision": "9d3b333cb27e8977",
-      "text": "アクティブにすると、同じローカルネットワーク上の DLNA 対応のプレーヤーは、このデバイスを検索し、それに投げ込むことができます。",
+      "revision": "34f103d563e08b7b",
+      "text": "オンにすると、同じローカルネットワーク上の DLNA 対応プレーヤーから、この端末を検出してキャストできます。",
       "state": "ai"
     },
     {
@@ -16964,9 +16964,9 @@
       "id": "flutter.castStatusOn",
       "en": "Waiting for casts · {addr}",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "ce60b5bcb1a65ee8",
+      "text": "キャスト待機中 · {addr}",
+      "state": "ai"
     },
     {
       "id": "flutter.castStatusNoNetwork",
@@ -17060,9 +17060,9 @@
       "id": "flutter.castNoDevices",
       "en": "No SonaWave found. On the other device, turn on Cast receiver and connect to the same Wi-Fi.",
       "group": "General",
-      "revision": "112d0db2a29c765a",
-      "text": "いいえ SonaWave 別のデバイスで Cast 受信機をオンにし、同じ Wi-Fi.",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "flutter.castSearchAgain",
@@ -17100,16 +17100,16 @@
       "id": "flutter.castSendFailed",
       "en": "Cast failed: {error}",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "7bc1e0cd14896e9a",
+      "text": "キャストに失敗しました：{error}",
+      "state": "ai"
     },
     {
       "id": "flutter.castNothingToSend",
       "en": "Nothing in this list can be cast (CUE tracks can't be cast yet)",
       "group": "General",
-      "revision": "8f1b9cf786a324b6",
-      "text": "このリストのいかなるものも投げることができない(CUE トラックはまだ投げることができません)",
+      "revision": "f455beb85dddf165",
+      "text": "このリストにキャストできる曲はありません（CUE の分割トラックは未対応です）。",
       "state": "ai"
     },
     {
@@ -17140,8 +17140,8 @@
       "id": "flutter.castNowTo",
       "en": "Casting to {name}",
       "group": "General",
-      "revision": "2089f576e60583eb",
-      "text": "トップ > {name}",
+      "revision": "7a41de0dc6039b98",
+      "text": "{name} にキャスト中",
       "state": "ai"
     },
     {
@@ -17156,32 +17156,32 @@
       "id": "flutter.castDisconnected",
       "en": "Stopped casting; you can continue here",
       "group": "Connections & sync",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "9351040c7507d528",
+      "text": "キャストを終了しました。この端末で続きを聴けます。",
+      "state": "ai"
     },
     {
       "id": "flutter.castEndedTaken",
       "en": "{name} switched to something else; casting stopped",
       "group": "General",
-      "revision": "938a1d4ef59f30ee",
-      "text": "{name} 別のものに切り替わった; キャスティング 停止",
+      "revision": "5f67686102a4625b",
+      "text": "{name} が別の再生に切り替わったため、キャストを終了しました。",
       "state": "ai"
     },
     {
       "id": "flutter.castEndedLost",
       "en": "Lost connection to {name}; casting stopped",
       "group": "General",
-      "revision": "e4c9856075482e7e",
-      "text": "{name} への接続が失われ、キャスティングが停止しました。",
+      "revision": "5dfa3896a5930a16",
+      "text": "{name} との接続が切れたため、キャストを終了しました。",
       "state": "ai"
     },
     {
       "id": "flutter.castBadgeTo",
       "en": "Casting to {name}",
       "group": "General",
-      "revision": "386e3d2b738a950a",
-      "text": "トップ > {name}",
+      "revision": "7b84c0a8c7756da6",
+      "text": "{name} にキャスト中",
       "state": "ai"
     },
     {
@@ -17617,8 +17617,8 @@
       "id": "flutter.credentialStorageUnavailable",
       "en": "The system password store is unavailable. Existing credentials are kept; new login or server changes are only held for this session. Unlock the password store and retry.",
       "group": "General",
-      "revision": "cc200d45f1803d01",
-      "text": "システムパスワードストアは利用できません。既存の認証情報は保存され、新しいログインまたはサーバーの変更はこのセッションのためのみ行われます。パスワードのストアを解除し、リリースします。",
+      "revision": "af6f0bc5bf289140",
+      "text": "システムのパスワード保管庫を利用できません。既存の認証情報は保持されます。新しいログインやサーバーの変更は今回のセッションでのみ有効です。保管庫のロックを解除してもう一度お試しください。",
       "state": "ai"
     },
     {
@@ -17761,9 +17761,9 @@
       "id": "flutter.syncStageStarred",
       "en": "Syncing favorites",
       "group": "Connections & sync",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "7e77cd30b4ebf0c1",
+      "text": "お気に入りを同期中",
+      "state": "ai"
     },
     {
       "id": "flutter.syncStagePlaylists",
@@ -17801,8 +17801,8 @@
       "id": "flutter.syncElapsed",
       "en": "Elapsed {time}",
       "group": "Connections & sync",
-      "revision": "8c42585297e7e7b5",
-      "text": "トップ > {time}",
+      "revision": "30b738bc2b14b87b",
+      "text": "経過時間：{time}",
       "state": "ai"
     },
     {
@@ -18426,16 +18426,16 @@
       "id": "flutter.usbRateTitle",
       "en": "Sample rate",
       "group": "Playback & audio",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "239a43569bec377a",
+      "text": "サンプリング周波数",
+      "state": "ai"
     },
     {
       "id": "flutter.usbBitsTitle",
       "en": "Bit depth",
       "group": "Playback & audio",
-      "revision": "9c7880d4f0445830",
-      "text": "少し深さ",
+      "revision": "bc08b5d869279bbb",
+      "text": "ビット深度",
       "state": "ai"
     },
     {
@@ -18603,8 +18603,8 @@
       "id": "flutter.usbDsdMute",
       "en": "Mute DSD",
       "group": "Playback & audio",
-      "revision": "e800d7aefd0035fd",
-      "text": "モチベーション DSD",
+      "revision": "1877b25e7f83a199",
+      "text": "DSD をミュート",
       "state": "ai"
     },
     {
@@ -18795,9 +18795,9 @@
       "id": "flutter.usbForceSoftwareVolumeHint",
       "en": "Usually leave this off. Use it if hardware volume does not change the sound; DSD then uses PCM so volume remains adjustable.",
       "group": "Playback & audio",
-      "revision": "338884353277f7e8",
-      "text": "ハードウェア・ボリュームが音を変えない場合に使用し、DSDはPCMを使用して音量を調整できるようにします。",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "flutter.usbSafeVolumeHint",
@@ -18883,9 +18883,9 @@
       "id": "flutter.usbFallbackSoftwareSelected",
       "en": "Forced software volume is enabled, so DSD uses PCM. Turn it off to automatically check DAC hardware volume and retry bitstream output.",
       "group": "Playback & audio",
-      "revision": "dfef808ccef49bcc",
-      "text": "強制的なソフトウェアボリュームが有効であるため、 DSD 使い方 PCMオフにし、自動的にチェックする DAC ハードウェア・ボリュームとリトリ・ビットストリーム・出力",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "flutter.usbFallbackHardwareVolume",
@@ -18907,9 +18907,9 @@
       "id": "flutter.usbRememberHint",
       "en": "If USB access is already granted automatically, no extra setup is needed. Choose “Always use” or “Open by default” in Android’s USB dialog to let Android remember this DAC. A one-time Allow expires when unplugged.",
       "group": "Playback & audio",
-      "revision": "d345643f1208d0fb",
-      "text": "USB へのアクセスが既に自動的に許可されている場合、追加のセットアップは必要ありません。Android の USB ダイアログで「常に使用」または「デフォルトで開く」を選択して、Android がこの DAC を覚えさせます。",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "flutter.usbRememberCaptureHint",
@@ -18979,9 +18979,9 @@
       "id": "flutter.gaplessHint",
       "en": "Pre-open the next track for automatic sequential playback. Off by default.",
       "group": "Playback & audio",
-      "revision": "371a5a74cb60a86e",
-      "text": "自動連続再生のための次のトラックをプレーオープンします。",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "flutter.gaplessDetails",
@@ -19395,8 +19395,8 @@
       "id": "flutter.playCoverSize",
       "en": "Player cover size",
       "group": "Playback & audio",
-      "revision": "b5694b3d12f72633",
-      "text": "プレーヤーカバーサイズ",
+      "revision": "e9b36bad2937cb3f",
+      "text": "再生画面のジャケットのサイズ",
       "state": "ai"
     },
     {
@@ -19459,16 +19459,16 @@
       "id": "flutter.vinylRotateMiniCover",
       "en": "Rotate mini player artwork",
       "group": "Library & metadata",
-      "revision": "67b9230d0118e45f",
-      "text": "ロタートミニプレーヤーアートワーク",
+      "revision": "4157afd8cc578b74",
+      "text": "ミニプレーヤーのジャケットを回転",
       "state": "ai"
     },
     {
       "id": "flutter.vinylRotateMiniCoverHint",
       "en": "Keep mini player artwork rotating in sync with the player. Turn off to restore the previous behavior.",
       "group": "Library & metadata",
-      "revision": "6255e8bc9409c15e",
-      "text": "ミニプレーヤーのアートワークをプレイヤーと同期して回転させるようにしてください。",
+      "revision": "b0cf82b8f1dd4adc",
+      "text": "ミニプレーヤーのジャケットを再生画面と同期して回転させます。オフにすると以前の動作に戻ります。",
       "state": "ai"
     },
     {
@@ -19579,8 +19579,8 @@
       "id": "flutter.coverSceneQueue",
       "en": "Playback queue",
       "group": "Playlists & queue",
-      "revision": "c3b233ff1cd3fa1b",
-      "text": "再生キュー",
+      "revision": "cb5c3d75004ee5bf",
+      "text": "再生キューのジャケット",
       "state": "ai"
     },
     {
@@ -19956,8 +19956,8 @@
       "id": "flutter.serverSwitchRefreshing",
       "en": "Refreshing home…",
       "group": "Connections & sync",
-      "revision": "b20fc9ef0a6e2012",
-      "text": "ホーム リフレッシュ...",
+      "revision": "7b9af6d3496ce24c",
+      "text": "ホームを更新中…",
       "state": "ai"
     },
     {
@@ -20205,9 +20205,9 @@
       "id": "flutter.ugreenDirectoriesSyncHint",
       "en": "Directories are managed in UGREEN Music on the NAS. Sync after changes; library synchronization also reads the latest directories.",
       "group": "Connections & sync",
-      "revision": "9136702a35ec2ce8",
-      "text": "ディレクトリは UGREEN Music で管理されます NAS 変更後の同期; ライブラリ同期も最新のディレクトリーを読み取ります。",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "flutter.ugreenConnectTitle",
@@ -20381,17 +20381,17 @@
       "id": "flutter.downloadSaveFailureNotice",
       "en": "Download save failure reminders",
       "group": "Downloads & cache",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "0203eaf4c95b5392",
+      "text": "ダウンロードの保存失敗を通知",
+      "state": "ai"
     },
     {
       "id": "flutter.downloadSaveFailureNoticeHint",
       "en": "When saving fails, keep the song in Cached and show a reminder.",
       "group": "Downloads & cache",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "8c81dd48057bd477",
+      "text": "保存に失敗した場合は曲をキャッシュに残し、通知を表示します。",
+      "state": "ai"
     },
     {
       "id": "flutter.downloadClearRetainedCacheConfirm",
@@ -20525,9 +20525,9 @@
       "id": "flutter.absAutoShelfHint",
       "en": "Books are added when listening time on this device and the server reaches the threshold. Your progress, history, and manually added books are kept when this is off.",
       "group": "Audiobooks & podcasts",
-      "revision": "2989185f4cc49c09",
-      "text": "本はこのデバイスで聴く時間に追加され、サーバーが限界に達すると、あなたの進捗状況、履歴、手動で追加された本は、このオフのときに保持されます。",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "flutter.absShelfThreshold",
@@ -20541,8 +20541,8 @@
       "id": "flutter.absShelfMinutes",
       "en": "{minutes} min",
       "group": "Audiobooks & podcasts",
-      "revision": "8b2859abde14c117",
-      "text": "{minutes} 時間",
+      "revision": "64fa5400dee623f3",
+      "text": "{minutes}分",
       "state": "ai"
     },
     {
@@ -20737,9 +20737,9 @@
       "id": "flutter.genreFileHint",
       "en": "Only genres from tags already read are shown. Remote file tags appear as files are preloaded or downloaded.",
       "group": "Library & metadata",
-      "revision": "8319c15ae12db511",
-      "text": "既に読んだタグのジャンルのみが表示されます リモートファイルタグは、ファイルがプレロードまたはダウンロードされているときに表示されます。",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "flutter.albumViewOptions",
@@ -20854,9 +20854,9 @@
       "en": "Hide progress and playback controls after 5 seconds of idle playback to make more room for lyrics. Tap empty space to show or hide them, or use the TV remote to reveal them. Turn a switch off to keep controls visible.",
       "harmonyKey": "player_auto_hide_hint",
       "group": "Playback & audio",
-      "revision": "fc663cc95ba04c47",
-      "text": "テキストのためのスペースを増やすために、5秒間の無休の再生の後、進行および再生コントロールを隠す。 空きスペースをタップして表示または隠すか、テレビのリモートを使用してそれらを明らかにします。",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "flutter.playerAutoHidePortraitLyrics",
@@ -20907,9 +20907,9 @@
       "id": "flutter.searchSourceTitle",
       "en": "Advanced search settings",
       "group": "Library & metadata",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "370b6fcf8ed5dcf6",
+      "text": "検索の詳細設定",
+      "state": "ai"
     },
     {
       "id": "flutter.searchSourceEntryHint",
@@ -21063,8 +21063,8 @@
       "id": "flutter.podcastEpisodeTotal",
       "en": "{n, plural, one{1 episode} other{{n} episodes}}",
       "group": "Audiobooks & podcasts",
-      "revision": "11707db569f70eb2",
-      "text": "{n, plural, one{1 エピソード} other{{n} エピソード}}",
+      "revision": "902d838b7a19b94c",
+      "text": "{n, plural, one{全1エピソード} other{全{n}エピソード}}",
       "state": "ai"
     },
     {
@@ -21079,9 +21079,9 @@
       "id": "flutter.libraryBrowseCacheValidityHint",
       "en": "Refresh cached song, album and artist lists after the next successful online check. Offline browsing keeps the existing cache.",
       "group": "Downloads & cache",
-      "revision": "fb203f70a5ec76f8",
-      "text": "次の成功したオンラインチェックの後、キャッシュされた曲、アルバム、アーティストリストを更新します。",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "flutter.libraryBrowseCacheLaunch",
@@ -21487,8 +21487,8 @@
       "en": "Remove",
       "group": "Audiobooks & podcasts",
       "hint": "Remove from the bookshelf",
-      "revision": "80c455a4c9848fbd",
-      "text": "取り除く",
+      "revision": "aa0a17314eab79cc",
+      "text": "本棚から外す",
       "state": "ai"
     },
     {
@@ -21721,9 +21721,9 @@
       "id": "flutter.lockImportRecovery",
       "en": "This device will use the PIN from the profile. Save this new recovery code for this device only. Cancel to skip the import.",
       "group": "Library & metadata",
-      "revision": "d7df0cd941c53704",
-      "text": "このデバイスは、プロフィールのPINを使用します。この新しい回復コードをこのデバイスだけに保存します。",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "flutter.profileCancelled",
@@ -21801,9 +21801,9 @@
       "id": "flutter.lockDuration",
       "en": "Stay unlocked",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "988ea785fa2ee4cf",
+      "text": "ロック解除の有効期間",
+      "state": "ai"
     },
     {
       "id": "flutter.lockOnce",
@@ -22325,9 +22325,9 @@
       "id": "harmonyos.library_browse_cache_validity_hint",
       "en": "Applies to music libraries that haven't been fully synced. After the cache expires, a successful online check refreshes the song, album and artist lists. The existing cache is kept if the check fails.",
       "group": "Downloads & cache",
-      "revision": "0d2d8ce85bf9887e",
-      "text": "完全に同期されていない音楽ライブラリに適用されます。キャッシュが終了した後、オンラインチェックが成功すると、曲、アルバム、アーティストリストが更新されます。",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "harmonyos.listen_browse_cache_validity_hint",
@@ -22869,8 +22869,8 @@
       "id": "harmonyos.song_cover_queue",
       "en": "Playback queue",
       "group": "Playlists & queue",
-      "revision": "838ef6a0a59f1570",
-      "text": "再生キュー",
+      "revision": "429e0339bc82638d",
+      "text": "再生キューのジャケット",
       "state": "ai"
     },
     {
@@ -22997,8 +22997,8 @@
       "id": "harmonyos.ugreen_music_paths_hint",
       "en": "Read folders and track metadata directly from UGREEN Music. Select at least one music library.",
       "group": "Connections & sync",
-      "revision": "acab9c1af008ebc2",
-      "text": "UGREEN Music から直接フォルダを読み、メタデータを追跡します。",
+      "revision": "9fa75bdbd189c007",
+      "text": "UGREEN Music からフォルダと曲のメタデータを直接読み取ります。音楽ライブラリを1つ以上選択してください。",
       "state": "ai"
     },
     {
@@ -23021,8 +23021,8 @@
       "id": "harmonyos.ugreen_delete_failed",
       "en": "Deletion failed. Check the NAS account’s write and delete permissions.",
       "group": "Connections & sync",
-      "revision": "88188e9a9eb6d5ec",
-      "text": "NAS アカウントの書き込みおよび削除権限を確認します。",
+      "revision": "f36467d695e9036d",
+      "text": "削除できませんでした。NAS アカウントに書き込みと削除の権限があるか確認してください。",
       "state": "ai"
     },
     {
@@ -23885,8 +23885,8 @@
       "id": "harmonyos.smart_recent_title",
       "en": "Newly Added for You",
       "group": "General",
-      "revision": "e325ee9d5b0c3cb4",
-      "text": "あなたのために新しく追加された",
+      "revision": "102683289e7aca26",
+      "text": "おすすめの新着曲",
       "state": "ai"
     },
     {
@@ -25109,8 +25109,8 @@
       "id": "harmonyos.play_simultaneously_with_others",
       "en": "Play simultaneously with others",
       "group": "Playback & audio",
-      "revision": "b94a7815ae78881b",
-      "text": "ほかの人と同時に遊ぶ",
+      "revision": "e161dc099dc30e1a",
+      "text": "ほかのアプリと同時に再生",
       "state": "ai"
     },
     {
@@ -25149,8 +25149,8 @@
       "id": "harmonyos.interrupt_mix_title",
       "en": "Play Alongside Other Apps?",
       "group": "General",
-      "revision": "ac935329bde77cf4",
-      "text": "他のアプリと一緒に遊ぶ?",
+      "revision": "5ad4e66572107d4b",
+      "text": "ほかのアプリと同時に再生しますか？",
       "state": "ai"
     },
     {
@@ -25365,8 +25365,8 @@
       "id": "harmonyos.interrupt_wait_minutes",
       "en": "%d min",
       "group": "General",
-      "revision": "57a8e602c6d24c36",
-      "text": "%d 時間",
+      "revision": "0d8543e18ed396a0",
+      "text": "%d分",
       "state": "ai"
     },
     {
@@ -25581,9 +25581,9 @@
       "id": "harmonyos.keep_screen_on_play",
       "en": "Keep screen on for player",
       "group": "Playback & audio",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "8b928fedbe497013",
+      "text": "再生画面でスリープしない",
+      "state": "ai"
     },
     {
       "id": "harmonyos.desktop_lyric",
@@ -25629,9 +25629,9 @@
       "id": "harmonyos.desktop_lyric_need_newer_system",
       "en": "Desktop lyrics are provided by the system and need API 23 or later. This system version is too old to enable it.",
       "group": "Lyrics & subtitles",
-      "revision": "66d0d456a258540b",
-      "text": "デスクトップの歌詞は、システムによって提供され、API 23またはそれ以降が必要です。",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "harmonyos.desktop_lyric_device_unsupported",
@@ -25973,8 +25973,8 @@
       "id": "harmonyos.car_bluetooth_lyrics_preview_song",
       "en": "Song",
       "group": "Lyrics & subtitles",
-      "revision": "8a1febb34058565a",
-      "text": "曲",
+      "revision": "2a5aa80bb04de99c",
+      "text": "曲名",
       "state": "ai"
     },
     {
@@ -26149,16 +26149,16 @@
       "id": "harmonyos.verify_and_save",
       "en": "Save",
       "group": "General",
-      "revision": "6a99b1a3073e89d1",
-      "text": "保存",
+      "revision": "d485934f9249772b",
+      "text": "確認して保存",
       "state": "ai"
     },
     {
       "id": "harmonyos.delete_config",
       "en": "Delete",
       "group": "General",
-      "revision": "db9c6672d818f7b4",
-      "text": "削除",
+      "revision": "e0f83394bcb5c350",
+      "text": "設定を削除",
       "state": "ai"
     },
     {
@@ -26317,9 +26317,9 @@
       "id": "harmonyos.clear_lyrics_config_confirm",
       "en": "About to clear third-party lyrics configuration, confirm?",
       "group": "Lyrics & subtitles",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "1600ac53f422c137",
+      "text": "外部の歌詞ソースの設定を消去しますか？",
+      "state": "ai"
     },
     {
       "id": "harmonyos.clear_cover_config_confirm",
@@ -26509,8 +26509,8 @@
       "id": "harmonyos.bitrate",
       "en": "Bitrate",
       "group": "General",
-      "revision": "d0d0afaf9193d705",
-      "text": "ビットレット",
+      "revision": "366b1dbab06da4ee",
+      "text": "ビットレート",
       "state": "ai"
     },
     {
@@ -26957,8 +26957,8 @@
       "id": "harmonyos.duration_label",
       "en": "Duration",
       "group": "General",
-      "revision": "d138b6316285ba40",
-      "text": "長期",
+      "revision": "e7c2a3eb679b0409",
+      "text": "再生時間",
       "state": "ai"
     },
     {
@@ -27181,9 +27181,9 @@
       "id": "harmonyos.friend_shared_song",
       "en": "A friend shared a song titled “%s” by %s. Come and listen!",
       "group": "Library & metadata",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "23d0b25231a881ed",
+      "text": "友だちが%sの曲「%s」をシェアしました。聴いてみましょう！",
+      "state": "ai"
     },
     {
       "id": "harmonyos.share_success",
@@ -27877,9 +27877,9 @@
       "id": "harmonyos.unfavorite",
       "en": "Unfavorite",
       "group": "Library & metadata",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "bfc5d170c3297032",
+      "text": "お気に入りから削除",
+      "state": "ai"
     },
     {
       "id": "harmonyos.batch_operation",
@@ -27925,8 +27925,8 @@
       "id": "harmonyos.duration",
       "en": "Duration",
       "group": "General",
-      "revision": "92f0394a75544dfb",
-      "text": "長期",
+      "revision": "a8eea2c3a8f757f7",
+      "text": "再生時間",
       "state": "ai"
     },
     {
@@ -27989,8 +27989,8 @@
       "id": "harmonyos.close_player",
       "en": "Close Player",
       "group": "Playback & audio",
-      "revision": "34e3eec2ea2b95ea",
-      "text": "近くのプレイヤー",
+      "revision": "87d2309afc19cc9d",
+      "text": "プレーヤーを閉じる",
       "state": "ai"
     },
     {
@@ -28886,8 +28886,8 @@
       "en": "Next",
       "group": "General",
       "hint": "Go to the next page",
-      "revision": "da3f266664f024d4",
-      "text": "次へ",
+      "revision": "555f7f4338fd27f9",
+      "text": "次のページ",
       "state": "ai"
     },
     {
@@ -29430,9 +29430,9 @@
       "id": "harmonyos.delete_confirmation",
       "en": "About to delete playlist, continue?",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "58052848dcaf6743",
+      "text": "プレイリストを削除しますか？",
+      "state": "ai"
     },
     {
       "id": "harmonyos.delete_playlist_success",
@@ -29782,8 +29782,8 @@
       "id": "harmonyos.bitrate_label",
       "en": "Bitrate",
       "group": "General",
-      "revision": "4991aac1688835fd",
-      "text": "ビットレット",
+      "revision": "f0dea50f15991b63",
+      "text": "ビットレート",
       "state": "ai"
     },
     {
@@ -30718,9 +30718,9 @@
       "id": "harmonyos.eq_status_inactive",
       "en": "This track plays on the system player — equalizer has no effect",
       "group": "Playback & audio",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "65493caa2a90f2f5",
+      "text": "この曲はシステムプレーヤーで再生中のため、イコライザーは適用されません。",
+      "state": "ai"
     },
     {
       "id": "harmonyos.eq_status_active",
@@ -31078,8 +31078,8 @@
       "id": "harmonyos.downloading",
       "en": "Downloading",
       "group": "Downloads & cache",
-      "revision": "b294745fe7324d2b",
-      "text": "ダウンロード",
+      "revision": "71c980467565fc57",
+      "text": "ダウンロード中",
       "state": "ai"
     },
     {
@@ -31094,8 +31094,8 @@
       "id": "harmonyos.downloaded",
       "en": "Downloaded",
       "group": "Downloads & cache",
-      "revision": "c87d080b8adbd5cf",
-      "text": "ダウンロード",
+      "revision": "0e2691af5a563fea",
+      "text": "ダウンロード済み",
       "state": "ai"
     },
     {
@@ -31222,8 +31222,8 @@
       "id": "harmonyos.sort_duration",
       "en": "Duration",
       "group": "Library & metadata",
-      "revision": "c25585ad4c265f62",
-      "text": "長期",
+      "revision": "4e1562257eb21f81",
+      "text": "再生時間",
       "state": "ai"
     },
     {
@@ -31270,8 +31270,8 @@
       "id": "harmonyos.confirm_batch_delete_downloaded",
       "en": "Remove %d downloads? Files still used by other entries are kept.",
       "group": "Downloads & cache",
-      "revision": "f04645a76d145724",
-      "text": "%d ダウンロードを削除しますか? 他のエントリでまだ使用されているファイルは保存されます。",
+      "revision": "3b056cb7c87040d8",
+      "text": "ダウンロードを%d件削除しますか？ほかの項目が使用しているファイルは保持されます。",
       "state": "ai"
     },
     {
@@ -31438,8 +31438,8 @@
       "id": "harmonyos.download_tab_downloading",
       "en": "Downloading",
       "group": "Downloads & cache",
-      "revision": "580799d8072d4963",
-      "text": "ダウンロード",
+      "revision": "3c9e7d233a93281f",
+      "text": "ダウンロード中",
       "state": "ai"
     },
     {
@@ -31526,16 +31526,16 @@
       "id": "harmonyos.download_status_downloading",
       "en": "Downloading",
       "group": "Downloads & cache",
-      "revision": "2d1d0b63e632a509",
-      "text": "ダウンロード",
+      "revision": "1045f3ac0e5b35f8",
+      "text": "ダウンロード中",
       "state": "ai"
     },
     {
       "id": "harmonyos.download_status_downloaded",
       "en": "Downloaded",
       "group": "Downloads & cache",
-      "revision": "c5a2ff3a54046010",
-      "text": "ダウンロード",
+      "revision": "75a5bba979a0ec5e",
+      "text": "ダウンロード済み",
       "state": "ai"
     },
     {
@@ -31550,9 +31550,9 @@
       "id": "harmonyos.download_status_paused",
       "en": "Paused",
       "group": "Downloads & cache",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "bc8bded322b9cde6",
+      "text": "一時停止中",
+      "state": "ai"
     },
     {
       "id": "harmonyos.download_pause_all",
@@ -31590,16 +31590,16 @@
       "id": "harmonyos.download_same_tune_same",
       "en": "This song (same artist, title, duration) is already downloaded, at the same size. Download anyway?",
       "group": "Downloads & cache",
-      "revision": "aca5da50e3fec0eb",
-      "text": "この曲(同じアーティスト、タイトル、期間)は既にダウンロードされ、同じサイズでダウンロードされています。",
+      "revision": "1dfba76d26bff9ce",
+      "text": "アーティスト、曲名、再生時間、ファイルサイズが同じ曲をすでにダウンロードしています。それでもダウンロードしますか？",
       "state": "ai"
     },
     {
       "id": "harmonyos.download_same_tune_smaller",
       "en": "This song (same artist, title, duration) is already downloaded, and larger. The new one is smaller. Download anyway?",
       "group": "Downloads & cache",
-      "revision": "1e8d97e2272a0338",
-      "text": "この曲(同じアーティスト、タイトル、期間)はすでにダウンロードされ、より大きい。",
+      "revision": "05a15b2f00f0d302",
+      "text": "アーティスト、曲名、再生時間が同じ曲をすでにダウンロードしています。新しいファイルの方が小さいですが、ダウンロードしますか？",
       "state": "ai"
     },
     {
@@ -31630,8 +31630,8 @@
       "id": "harmonyos.batch_download_same_tune",
       "en": "Some selected songs (same artist, title, duration) are already downloaded. How should the conflicts be handled?",
       "group": "Downloads & cache",
-      "revision": "ffa0d677525f0878",
-      "text": "いくつかの選択された曲(同じアーティスト、タイトル、期間)は既にダウンロードされています。",
+      "revision": "706a969833c6d428",
+      "text": "選択した曲の一部はアーティスト、曲名、再生時間が同じ曲をダウンロード済みです。重複をどう処理しますか？",
       "state": "ai"
     },
     {
@@ -31654,8 +31654,8 @@
       "id": "harmonyos.downloaded_size_label",
       "en": "Downloaded",
       "group": "Downloads & cache",
-      "revision": "3f0c398986792be0",
-      "text": "ダウンロード",
+      "revision": "45596293b1b46bb6",
+      "text": "ダウンロード済み",
       "state": "ai"
     },
     {
@@ -31678,8 +31678,8 @@
       "id": "harmonyos.confirm_delete_downloaded_music",
       "en": "Remove this download? The file is kept if other entries still use it.",
       "group": "Downloads & cache",
-      "revision": "bc8e2e5b410f84ba",
-      "text": "このダウンロードを削除しますか? 他のエントリがまだ使用している場合、ファイルは保存されます。",
+      "revision": "e8cc2d3bcd1dbaff",
+      "text": "このダウンロードを削除しますか？ほかの項目が使用しているファイルは保持されます。",
       "state": "ai"
     },
     {
@@ -31710,9 +31710,9 @@
       "id": "harmonyos.confirm_move_to_download",
       "en": "Move this cached song to downloads? The cache will be cleared.",
       "group": "Downloads & cache",
-      "revision": "100098a3f96d7cea",
-      "text": "このキャッシュされた曲をダウンロードに移動しますか?キャッシュは削除されます。",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "harmonyos.confirm_batch_move_to_download",
@@ -32230,8 +32230,8 @@
       "id": "harmonyos.debug_log_export_success",
       "en": "Saved to: %s",
       "group": "General",
-      "revision": "3f961644e63452ec",
-      "text": "タイトル : %s",
+      "revision": "52818c472c4abdf3",
+      "text": "保存先：%s",
       "state": "ai"
     },
     {
@@ -33006,8 +33006,8 @@
       "id": "harmonyos.dup_stat",
       "en": "%d duplicate groups found, %d songs deletable, %s reclaimable",
       "group": "General",
-      "revision": "9cde643c714cacba",
-      "text": "%d 複製のグループが見つかり、%d 曲削除可能、%s 回収可能",
+      "revision": "9b907fc95f668a21",
+      "text": "重複グループ%d件、削除可能な曲%d曲、解放可能な容量%s",
       "state": "ai"
     },
     {
@@ -33278,8 +33278,8 @@
       "id": "harmonyos.fn_id_placeholder",
       "en": "FN ID",
       "group": "General",
-      "revision": "b05e88d5fe91710d",
-      "text": "国連ID",
+      "revision": "62bf4dfe16a41c3e",
+      "text": "FN ID",
       "state": "ai"
     },
     {
@@ -33806,8 +33806,8 @@
       "id": "harmonyos.dup_remove_from_playlist",
       "en": "Remove from playlist",
       "group": "Playlists & queue",
-      "revision": "5870e01b789b34b7",
-      "text": "プレイリストから削除",
+      "revision": "f640118fa5cdc5f1",
+      "text": "プレイリストから外す",
       "state": "ai"
     },
     {
@@ -33830,9 +33830,9 @@
       "id": "harmonyos.dup_star_remove_confirm",
       "en": "About to unfavorite %d duplicate songs (files are not deleted). Continue?",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "d7cb3c71b27d9169",
+      "text": "重複する%d曲をお気に入りから外します。ファイルは削除されません。続行しますか？",
+      "state": "ai"
     },
     {
       "id": "harmonyos.dup_pl_remove_done",
@@ -33958,9 +33958,9 @@
       "id": "harmonyos.xsi_desc",
       "en": "Import favorites and playlists from another saved server into the current one. Matching prefers file name + size (path prefixes may differ), falling back to artist + title. The current server must have finished metadata sync.",
       "group": "General",
-      "revision": "c16284dc22ddc6e8",
-      "text": "別の保存されたサーバーからお気に入りや再生リストを現在のサーバーにインポートします。 マッチングはファイル名 + サイズを好みます(path プレフィックスは異なる場合があります)、アーティスト + タイトルに戻ります。",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "harmonyos.xsi_source_server",
@@ -34206,8 +34206,8 @@
       "id": "harmonyos.xsi_failed_export_ok",
       "en": "Exported: %s",
       "group": "General",
-      "revision": "b0eb0cdc4e268828",
-      "text": "出品数: %s",
+      "revision": "f1b0e605f3302b44",
+      "text": "エクスポート完了：%s",
       "state": "ai"
     },
     {
@@ -34230,8 +34230,8 @@
       "id": "harmonyos.xsi_export_time",
       "en": "Exported at: %s",
       "group": "General",
-      "revision": "4bdbe57b8a390bd0",
-      "text": "出荷件数:%s",
+      "revision": "f7b45b3066160bd8",
+      "text": "エクスポート日時：%s",
       "state": "ai"
     },
     {
@@ -34286,8 +34286,8 @@
       "id": "harmonyos.xsi_back",
       "en": "Back",
       "group": "General",
-      "revision": "d0d22f192a20b591",
-      "text": "戻る",
+      "revision": "78c648c8db38841b",
+      "text": "前へ",
       "state": "ai"
     },
     {
@@ -34814,8 +34814,8 @@
       "id": "harmonyos.vip_badge_lifetime",
       "en": "Lifetime VIP",
       "group": "Accounts & membership",
-      "revision": "c4a2f4612fc4e8e5",
-      "text": "永久 VIP",
+      "revision": "59c1432356c72d02",
+      "text": "永久 VIP 会員",
       "state": "ai"
     },
     {
@@ -34926,9 +34926,9 @@
       "id": "harmonyos.vip_benefit_stream",
       "en": "Play while caching and pre-cache",
       "group": "Accounts & membership",
-      "revision": "789a346eac1f4ab0",
-      "text": "キャッシュとプレキャッシュの間で遊ぶ",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "harmonyos.vip_benefit_sync",
@@ -35038,8 +35038,8 @@
       "id": "harmonyos.vip_legacy_restore_desc",
       "en": "If you bought this app when it was a paid download, restore lifetime membership for free with your order's transaction number.",
       "group": "Accounts & membership",
-      "revision": "905bbd1eb678d772",
-      "text": "あなたがこのアプリを購入した場合、それは有料のダウンロードだった場合は、あなたの注文の取引番号で無料で生涯メンバーシップを復元します。",
+      "revision": "09ebe5acdf851aba",
+      "text": "アプリが有料だった時期に購入した方は、注文の取引番号を使って永久会員資格を無料で復元できます。",
       "state": "ai"
     },
     {
@@ -35118,8 +35118,8 @@
       "id": "harmonyos.vip_manage_subscription",
       "en": "Manage subscription",
       "group": "Accounts & membership",
-      "revision": "5937c55d61e5b4a3",
-      "text": "サブスクリプション管理",
+      "revision": "49156bee49201f08",
+      "text": "サブスクリプションの管理",
       "state": "ai"
     },
     {
@@ -35166,16 +35166,16 @@
       "id": "harmonyos.vip_double_charge_title",
       "en": "Lifetime access is active, but your subscription is still renewing",
       "group": "Accounts & membership",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "0290c925be3552d6",
+      "text": "永久会員になりましたが、サブスクリプションの自動更新が有効なままです",
+      "state": "ai"
     },
     {
       "id": "harmonyos.vip_double_charge_desc",
       "en": "You already own lifetime access and no longer need a subscription. Huawei does not let apps cancel on your behalf, so please turn off auto-renewal in subscription management. The period you already paid for is unaffected.",
       "group": "Accounts & membership",
-      "revision": "b3997e5521bcca6f",
-      "text": "あなたはすでにライフタイムのアクセスを所有しており、サブスクリプションを必要としません。Huaweiはあなたの代わりにアプリをキャンセルすることを許可しませんので、サブースクリプション管理の自動更新を無効にしてください。",
+      "revision": "64c0144faf3bb020",
+      "text": "すでに永久会員のため、サブスクリプションは不要です。Huawei ではアプリによる代理解約が認められていません。サブスクリプション管理で自動更新をオフにしてください。お支払い済みの期間には影響しません。",
       "state": "ai"
     },
     {
@@ -35230,8 +35230,8 @@
       "id": "harmonyos.vip_required_title",
       "en": "VIP feature",
       "group": "Accounts & membership",
-      "revision": "94769e132c00de29",
-      "text": "VIP キャラクター",
+      "revision": "d3a468804ce4329a",
+      "text": "VIP 会員限定機能",
       "state": "ai"
     },
     {
@@ -35702,8 +35702,8 @@
       "id": "harmonyos.local_dirs_subtitle",
       "en": "%d folders",
       "group": "Lyrics & subtitles",
-      "revision": "73eba1f666db727b",
-      "text": "%d ハイライト",
+      "revision": "bfb8af209182dcc1",
+      "text": "フォルダ%d個",
       "state": "ai"
     },
     {
@@ -35822,8 +35822,8 @@
       "id": "harmonyos.local_import_done",
       "en": "Imported %d songs",
       "group": "General",
-      "revision": "67127cbfa4b2da2b",
-      "text": "%d 曲の収録",
+      "revision": "6ad978685fa342ae",
+      "text": "%d曲をインポートしました",
       "state": "ai"
     },
     {
@@ -35990,8 +35990,8 @@
       "id": "harmonyos.meta_lyrics_lines",
       "en": "%d lines",
       "group": "Lyrics & subtitles",
-      "revision": "0b74f99dfa728916",
-      "text": "%dページ",
+      "revision": "f0f4ab24032d6c6d",
+      "text": "%d行",
       "state": "ai"
     },
     {
@@ -36718,8 +36718,8 @@
       "id": "harmonyos.metafill_stat_filled",
       "en": "%d filled",
       "group": "Library & metadata",
-      "revision": "af306285506169ba",
-      "text": "%d ハイライト",
+      "revision": "3b64c687f9b7793f",
+      "text": "%d件を補完済み",
       "state": "ai"
     },
     {
@@ -37030,8 +37030,8 @@
       "id": "harmonyos.year_cold_start_title",
       "en": "%s Picks",
       "group": "General",
-      "revision": "64ae65ba3f8f7746",
-      "text": "%s ピックアップ",
+      "revision": "9dfbf012b6bd1325",
+      "text": "%sのおすすめ",
       "state": "ai"
     },
     {
@@ -37126,8 +37126,8 @@
       "id": "harmonyos.ob_prev",
       "en": "Back",
       "group": "Connections & sync",
-      "revision": "3360db25530b75ca",
-      "text": "戻る",
+      "revision": "c1ce72cc403fa47f",
+      "text": "前へ",
       "state": "ai"
     },
     {
@@ -37246,9 +37246,9 @@
       "id": "harmonyos.ob_src_local_desc",
       "en": "No server, no account. Drop audio files into the SonaWave music folder or pick a few from Files, and you are listening right away. Artwork, lyrics and album info are read automatically.",
       "group": "Connections & sync",
-      "revision": "24cabdb3853c9acd",
-      "text": "サーバーなし、アカウントなし. オーディオファイルを SonaWave ミュージック フォルダに投げ込むか、ファイルからいくつかを選択し、すぐに聴いている。",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "harmonyos.ob_src_navidrome_title",
@@ -37471,8 +37471,8 @@
       "id": "harmonyos.step_prev",
       "en": "Back",
       "group": "General",
-      "revision": "eae69a0ad22edde4",
-      "text": "戻る",
+      "revision": "17bbdb5e85abcea6",
+      "text": "前へ",
       "state": "ai"
     },
     {
@@ -37583,17 +37583,17 @@
       "id": "harmonyos.ob_sum_bitrate",
       "en": "Bitrate",
       "group": "Connections & sync",
-      "revision": "e46cc79a9baa4339",
-      "text": "ビットレット",
+      "revision": "b7bfed8192616bc1",
+      "text": "ビットレート",
       "state": "ai"
     },
     {
       "id": "harmonyos.ob_sum_download",
       "en": "Play while downloading",
       "group": "Downloads & cache",
-      "revision": "c6201228cd5891d7",
-      "text": "ダウンロードしながら遊ぶ",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "harmonyos.ob_sum_precache",
@@ -37943,8 +37943,8 @@
       "id": "harmonyos.ob_login_ok",
       "en": "Signed in",
       "group": "Accounts & membership",
-      "revision": "c6b680a1f5dbfd92",
-      "text": "署名 in",
+      "revision": "7d5ebf2841a6bcf4",
+      "text": "ログイン済み",
       "state": "ai"
     },
     {
@@ -38111,9 +38111,9 @@
       "id": "harmonyos.skip_ssl_short",
       "en": "Skip cert check",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "ca4f2de87147b469",
+      "text": "証明書の検証をスキップ",
+      "state": "ai"
     },
     {
       "id": "harmonyos.enable_folder_function",
@@ -38399,9 +38399,9 @@
       "id": "harmonyos.rec_refresh_never",
       "en": "Never",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "285da9ca9c31d85b",
+      "text": "自動更新しない",
+      "state": "ai"
     },
     {
       "id": "harmonyos.rec_refresh_daily",
@@ -38599,9 +38599,9 @@
       "id": "harmonyos.cloud_http_read_only",
       "en": "HTTP directories are read-only. Favorites, playlists and listening progress stay on this device.",
       "group": "Connections & sync",
-      "revision": "d6bdedbd97f1ac28",
-      "text": "HTTP ディレクトリは読み込みのみで、お気に入り、再生リスト、聴く進捗状況はこのデバイスに残ります。",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "harmonyos.cloud_read_only_hint",
@@ -38959,8 +38959,8 @@
       "id": "harmonyos.local_delete_skipped_n",
       "en": ", %d skipped",
       "group": "General",
-      "revision": "d1771a8480af2c4c",
-      "text": "%d スカイプ",
+      "revision": "a60c6af33d92bd4d",
+      "text": "、%d曲をスキップ",
       "state": "ai"
     },
     {
@@ -39151,8 +39151,8 @@
       "id": "harmonyos.local_move_result_ok",
       "en": "Moved %d songs",
       "group": "General",
-      "revision": "b035523b2b269e0d",
-      "text": "%d 曲を歌う",
+      "revision": "94ad1e62d2299e35",
+      "text": "%d曲を移動しました",
       "state": "ai"
     },
     {
@@ -39687,8 +39687,8 @@
       "id": "harmonyos.progress_elapsed",
       "en": "Elapsed %s",
       "group": "General",
-      "revision": "90697c5988ab9dbf",
-      "text": "トップ > %s",
+      "revision": "80614ed07acd17c2",
+      "text": "経過時間：%s",
       "state": "ai"
     },
     {
@@ -40663,8 +40663,8 @@
       "id": "harmonyos.report_copy_ticket",
       "en": "Copy ticket",
       "group": "General",
-      "revision": "8ff57e4fbb6d378f",
-      "text": "コピーチケット",
+      "revision": "394f4b4573510e06",
+      "text": "お問い合わせ番号をコピー",
       "state": "ai"
     },
     {
@@ -40871,8 +40871,8 @@
       "id": "harmonyos.smb_discover_stop",
       "en": "Stop",
       "group": "Library & metadata",
-      "revision": "092e6b0e8184c2fe",
-      "text": "停止",
+      "revision": "43188bdc6f3c325b",
+      "text": "スキャンを停止",
       "state": "ai"
     },
     {
@@ -40935,8 +40935,8 @@
       "id": "harmonyos.media_kind_mismatch_msg",
       "en": "The server found is %s, but you are adding a %s server. Logging in with this address will fail unless you also change the server type to %s. Fill in the address anyway?",
       "group": "General",
-      "revision": "9700d37e8505bc09",
-      "text": "サーバーは%sですが、%sサーバーを追加しています。このアドレスでログインすることは、サーバーの種類も%sに変更しない限り失敗します。",
+      "revision": "29d815b0c922006e",
+      "text": "検出したサーバーは %s ですが、追加中のサーバーの種類は %s です。種類を %s に変更しないとこのアドレスではログインできません。それでもアドレスを入力しますか？",
       "state": "ai"
     },
     {
@@ -40967,9 +40967,9 @@
       "id": "harmonyos.anonymous_login_desc_smb",
       "en": "Connect as guest with no credentials. The server must have guest / public sharing enabled - most NAS boxes ship with it off",
       "group": "Accounts & membership",
-      "revision": "51671b0304f7c911",
-      "text": "サーバーはゲスト / パブリック共有を有効にする必要があります - ほとんどの NAS ボックスはそれを持って出荷します",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "harmonyos.anonymous_login_desc_dav",
@@ -41071,8 +41071,8 @@
       "id": "harmonyos.lyric_calibrate",
       "en": "Calibrate",
       "group": "Lyrics & subtitles",
-      "revision": "32705f6cbefa2eba",
-      "text": "カリブレーション",
+      "revision": "1a29e752b0e9413e",
+      "text": "歌詞のタイミングを調整",
       "state": "ai"
     },
     {
@@ -41135,9 +41135,9 @@
       "id": "harmonyos.lyric_align_here",
       "en": "To playhead",
       "group": "Lyrics & subtitles",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "a5d3cc174214b1e4",
+      "text": "再生位置に合わせる",
+      "state": "ai"
     },
     {
       "id": "harmonyos.lyric_nudge_back",
@@ -41223,8 +41223,8 @@
       "id": "harmonyos.lyric_calibrate_front_stop",
       "en": "At previous line",
       "group": "Lyrics & subtitles",
-      "revision": "3981208b401f45ff",
-      "text": "前のラインで",
+      "revision": "eae12c0c8b619994",
+      "text": "前の行に達しました",
       "state": "ai"
     },
     {
@@ -41263,8 +41263,8 @@
       "id": "harmonyos.lyric_global_offset_desc",
       "en": "Shifts every song, to offset Bluetooth headphone latency. For a single song, long-press its lyrics on the player",
       "group": "Lyrics & subtitles",
-      "revision": "c56c87d80948335d",
-      "text": "各曲を変更し、Bluetoothヘッドフォンの遅延を補償します. 単一の曲の場合、プレーヤーにその歌詞を長く押します。",
+      "revision": "6b69df6c9e72379d",
+      "text": "Bluetooth イヤホンの遅延に合わせ、すべての曲の歌詞表示を早めたり遅らせたりします。1曲だけ調整するには、再生画面で歌詞を長押ししてください。",
       "state": "ai"
     },
     {
@@ -41279,9 +41279,9 @@
       "id": "harmonyos.lyric_freeze_ok",
       "en": "Written to the .lrc sidecar",
       "group": "Lyrics & subtitles",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "af5bc1e91e99aaeb",
+      "text": "対応する .lrc ファイルに保存しました",
+      "state": "ai"
     },
     {
       "id": "harmonyos.lyric_freeze_failed",
@@ -41703,8 +41703,8 @@
       "id": "harmonyos.bitrate_direct_label",
       "en": "Direct bitrate",
       "group": "General",
-      "revision": "57afe662355eb621",
-      "text": "直行ビットレート",
+      "revision": "4a06ac54617711f6",
+      "text": "直接接続時のビットレート",
       "state": "ai"
     },
     {
@@ -41943,8 +41943,8 @@
       "id": "harmonyos.usb_dev_none",
       "en": "No USB DAC detected",
       "group": "Playback & audio",
-      "revision": "0c7b925fc60e000f",
-      "text": "USB DAC 発見",
+      "revision": "cdfb8ed52633eaea",
+      "text": "USB DAC が検出されませんでした",
       "state": "ai"
     },
     {
@@ -42223,8 +42223,8 @@
       "id": "harmonyos.listen_meta_chapter_title",
       "en": "Chapter title",
       "group": "Audiobooks & podcasts",
-      "revision": "83e433e17809c8c1",
-      "text": "章 タイトル",
+      "revision": "2d8efc4b613f0622",
+      "text": "章のタイトル",
       "state": "ai"
     },
     {
@@ -42295,9 +42295,9 @@
       "id": "harmonyos.usb_out_bits",
       "en": "Output bit depth",
       "group": "Playback & audio",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "3686567c1444125e",
+      "text": "出力ビット深度",
+      "state": "ai"
     },
     {
       "id": "harmonyos.usb_out_rate",
@@ -42311,8 +42311,8 @@
       "id": "harmonyos.usb_auto",
       "en": "Auto",
       "group": "Playback & audio",
-      "revision": "4f63efb0e5171ae5",
-      "text": "車",
+      "revision": "27d4b8a5f418a67a",
+      "text": "自動",
       "state": "ai"
     },
     {
@@ -42359,8 +42359,8 @@
       "id": "harmonyos.usb_dsd_auto",
       "en": "Auto",
       "group": "Playback & audio",
-      "revision": "3345c02f3b47a0ea",
-      "text": "車",
+      "revision": "f9acdf7f6ec735c8",
+      "text": "自動",
       "state": "ai"
     },
     {
@@ -42487,8 +42487,8 @@
       "id": "harmonyos.usb_software_volume",
       "en": "Software volume",
       "group": "Playback & audio",
-      "revision": "7204c6897b939714",
-      "text": "ソフトウェア Volume",
+      "revision": "538b9e5d21f946c9",
+      "text": "ソフトウェア音量",
       "state": "ai"
     },
     {
@@ -42607,9 +42607,9 @@
       "id": "harmonyos.open_with_dialog_title",
       "en": "Play with SonaWave",
       "group": "General",
-      "revision": "b9c70b1d2823cf41",
-      "text": "SonaWave で遊ぶ",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "harmonyos.open_with_switch_message",
@@ -42623,9 +42623,9 @@
       "id": "harmonyos.open_with_switch_confirm",
       "en": "Switch and play",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "ed80171e75e0998e",
+      "text": "切り替えて再生",
+      "state": "ai"
     },
     {
       "id": "harmonyos.open_with_create_message",
@@ -42639,9 +42639,9 @@
       "id": "harmonyos.open_with_create_confirm",
       "en": "Create and play",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "7d19ec48ca52314c",
+      "text": "作成して再生",
+      "state": "ai"
     },
     {
       "id": "harmonyos.open_with_unsupported",
@@ -42959,9 +42959,9 @@
       "id": "harmonyos.upload_to_drive_queue_download",
       "en": "Queue downloads",
       "group": "Downloads & cache",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "38cbbb4a96b3099b",
+      "text": "ダウンロードキューに追加",
+      "state": "ai"
     },
     {
       "id": "harmonyos.vip_feature_upload_drive",
@@ -43063,8 +43063,8 @@
       "id": "harmonyos.radio_sub_never",
       "en": "Never",
       "group": "General",
-      "revision": "814208946ad14900",
-      "text": "決して",
+      "revision": "29173bd6b082e819",
+      "text": "一度もなし",
       "state": "ai"
     },
     {
@@ -43095,8 +43095,8 @@
       "id": "harmonyos.radio_sub_delete",
       "en": "Delete record",
       "group": "General",
-      "revision": "45692059392470e2",
-      "text": "レコード削除",
+      "revision": "031e3e9c170f72ed",
+      "text": "履歴を削除",
       "state": "ai"
     },
     {
@@ -43127,8 +43127,8 @@
       "id": "harmonyos.metafill_elapsed",
       "en": "Elapsed %s",
       "group": "Library & metadata",
-      "revision": "76ad6391bb4de86f",
-      "text": "トップ > %s",
+      "revision": "522a722891a74403",
+      "text": "経過時間：%s",
       "state": "ai"
     },
     {
@@ -43215,9 +43215,9 @@
       "id": "harmonyos.radio_import_tab_file",
       "en": "Local file",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "434289e50a69bbbc",
+      "text": "端末内のファイル",
+      "state": "ai"
     },
     {
       "id": "harmonyos.radio_import_tab_url",
@@ -43263,8 +43263,8 @@
       "id": "harmonyos.ob_drive_account_ok",
       "en": "Signed in",
       "group": "Accounts & membership",
-      "revision": "4805a19f9dfc0372",
-      "text": "署名 in",
+      "revision": "d63d90e46c248819",
+      "text": "ログイン済み",
       "state": "ai"
     },
     {
@@ -43415,16 +43415,16 @@
       "id": "harmonyos.baidupan_app_dir_display",
       "en": "我的应用数据/听澜盒 (My App Data)",
       "group": "Playback & audio",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "2510676796170e4c",
+      "text": "我的应用数据/听澜盒（マイアプリデータ）",
+      "state": "ai"
     },
     {
       "id": "harmonyos.baidupan_folder_hint",
       "en": "Baidu only lets third-party apps read their own app folder. In Baidu Netdisk, move your music folder into \"我的应用数据/听澜盒\". Moving within the netdisk is instant, nothing is re-uploaded.",
       "group": "Library & metadata",
-      "revision": "7a21e721a81cf320",
-      "text": "Baidu では、第三者アプリケーションのみが自分のアプリケーション フォルダを読み取ることができます。 Baidu Netdisk では、音楽 フォルダーを \"我的应用数据/听澜盒\" に移動します。",
+      "revision": "a0a729a48d8e25f6",
+      "text": "Baidu では外部アプリは自分のフォルダしか読み取れません。Baidu Netdisk で音楽フォルダを「我的应用数据/听澜盒」に移動してください。再アップロードは不要で、すぐに移動できます。",
       "state": "ai"
     },
     {
@@ -43519,9 +43519,9 @@
       "id": "harmonyos.remote_sync_resume_hint",
       "en": "“%s” has an unfinished metadata sync. Continue? Songs already scanned will be kept.",
       "group": "Connections & sync",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "d4568eed307b4adc",
+      "text": "「%s」のメタデータ同期が完了していません。再開しますか？スキャン済みの曲は保持されます。",
+      "state": "ai"
     },
     {
       "id": "harmonyos.remote_sync_resume_continue",
@@ -43687,16 +43687,16 @@
       "id": "harmonyos.baidupan_app_dir_empty",
       "en": "No songs in \"我的应用数据/听澜盒\" yet. Move your music there in Baidu Netdisk first.",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "ad7c4834b501f7c7",
+      "text": "「我的应用数据/听澜盒」に曲がありません。先に Baidu Netdisk でこのフォルダに音楽を移動してください。",
+      "state": "ai"
     },
     {
       "id": "harmonyos.baidupan_rescan_confirm",
       "en": "Rescan the \"我的应用数据/听澜盒\" folder in Baidu Netdisk to add new songs and remove deleted ones?",
       "group": "Library & metadata",
-      "revision": "9596086a35210b7f",
-      "text": "Baidu Netdisk で \"我的应用数据/听澜盒\" フォルダをリセットして、新しい曲を追加し、削除した曲を削除しますか?",
+      "revision": "25a18faafdfe7397",
+      "text": "Baidu Netdisk の「我的应用数据/听澜盒」を再スキャンして、新しい曲を追加し、削除済みの曲を一覧から外しますか？",
       "state": "ai"
     },
     {
@@ -43735,8 +43735,8 @@
       "id": "harmonyos.baidupan_auth_title",
       "en": "Authorize Baidu Netdisk",
       "group": "Connections & sync",
-      "revision": "610bfd589360941e",
-      "text": "トップ > Baidu Netdisk",
+      "revision": "3d5d7d9e761440d6",
+      "text": "Baidu Netdisk へのアクセスを許可",
       "state": "ai"
     },
     {
@@ -43839,8 +43839,8 @@
       "id": "harmonyos.ob_baidu_auth_hint",
       "en": "Authorization only covers the \"我的应用数据/听澜盒\" folder. You can revoke it any time in your Baidu account settings.",
       "group": "Connections & sync",
-      "revision": "012245194c84cca5",
-      "text": "許可は「我的应用数据/听澜盒」フォルダのみをカバーします。あなたはいつでもあなたのBaiduアカウント設定でそれを取り消すことができます。",
+      "revision": "9aacc9e996855160",
+      "text": "アクセスできるのは「我的应用数据/听澜盒」フォルダだけです。Baidu アカウントの設定からいつでも許可を取り消せます。",
       "state": "ai"
     },
     {
@@ -43951,8 +43951,8 @@
       "id": "harmonyos.radio_group_delete_confirm",
       "en": "Delete group \"%s\"? The stations in it will not be deleted.",
       "group": "General",
-      "revision": "5af50cea5604116b",
-      "text": "グループ「%s」を削除しますか? その内のステーションは削除されません。",
+      "revision": "15ef3909e178c6ab",
+      "text": "グループ「%s」を削除しますか？グループ内のラジオ局は削除されません。",
       "state": "ai"
     },
     {
@@ -43983,9 +43983,9 @@
       "id": "harmonyos.radio_group_empty_hint",
       "en": "No groups yet. Importing stations from a link creates a group for that link automatically, or create one here.",
       "group": "General",
-      "revision": "18fd2036c1d66837",
-      "text": "リンクからステーションをインポートすると、そのリンクのためのグループが自動的に作成されるか、ここでグループを作成します。",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "harmonyos.radio_group_drag_hint",
@@ -44111,8 +44111,8 @@
       "id": "harmonyos.share_song_file",
       "en": "Share File",
       "group": "Library & metadata",
-      "revision": "0ed2d873dcd23330",
-      "text": "ファイル共有",
+      "revision": "48cb6669c05066f2",
+      "text": "ファイルを共有",
       "state": "ai"
     },
     {
@@ -44343,8 +44343,8 @@
       "id": "harmonyos.shelf_play_direct",
       "en": "Play directly",
       "group": "Audiobooks & podcasts",
-      "revision": "02a78afb637ee200",
-      "text": "直接演奏",
+      "revision": "a803157466af4abd",
+      "text": "直接再生",
       "state": "ai"
     },
     {
@@ -44623,16 +44623,16 @@
       "id": "harmonyos.shelf_multi_select",
       "en": "Select",
       "group": "Audiobooks & podcasts",
-      "revision": "8b53bc24226626d7",
-      "text": "選択",
+      "revision": "a30b45822ed26a12",
+      "text": "複数選択",
       "state": "ai"
     },
     {
       "id": "harmonyos.store_tab",
       "en": "Store",
       "group": "General",
-      "revision": "aa631e7c43934900",
-      "text": "ストア",
+      "revision": "e1001dbac12f063f",
+      "text": "ブックストア",
       "state": "ai"
     },
     {
@@ -44719,9 +44719,9 @@
       "id": "harmonyos.store_empty",
       "en": "No books yet. The library may still be syncing, or this source has no audiobooks — tap refresh at the top right to try again.",
       "group": "General",
-      "revision": "fa9be76e700e1a39",
-      "text": "ライブラリはまだ同期している可能性があります、またはこのソースにはオーディオブックがありません — 右上部のリフレッシュをタップして再度試してみてください。",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "harmonyos.listen_chapters",
@@ -44847,16 +44847,16 @@
       "id": "harmonyos.listen_author_with_colon",
       "en": "Author: %s",
       "group": "Audiobooks & podcasts",
-      "revision": "5b6b177256e37948",
-      "text": "投稿者 : %s",
+      "revision": "fa60bd57317b1aec",
+      "text": "著者：%s",
       "state": "ai"
     },
     {
       "id": "harmonyos.listen_book_with_colon",
       "en": "Book: %s",
       "group": "Audiobooks & podcasts",
-      "revision": "13dd661a37151982",
-      "text": "タイトル : %s",
+      "revision": "13cb3a0d4cdaaeb3",
+      "text": "書籍：%s",
       "state": "ai"
     },
     {
@@ -44935,8 +44935,8 @@
       "id": "harmonyos.fn_relay_waited_sec",
       "en": "Waited %d s",
       "group": "General",
-      "revision": "a10940c0caebd312",
-      "text": "%d S 待ち時間",
+      "revision": "f831b47f35c91a31",
+      "text": "%d秒待機しました",
       "state": "ai"
     },
     {
@@ -44951,9 +44951,9 @@
       "id": "harmonyos.chapter_order_reset_done",
       "en": "Default chapter order restored",
       "group": "Audiobooks & podcasts",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "3c90f4235f120851",
+      "text": "章の並び順を既定に戻しました",
+      "state": "ai"
     },
     {
       "id": "harmonyos.selected_books_count",
@@ -45071,8 +45071,8 @@
       "id": "harmonyos.books_title_with_count",
       "en": "Books (%d/%d)",
       "group": "Audiobooks & podcasts",
-      "revision": "1331f03e6e786111",
-      "text": "タイトル(%d/%d)",
+      "revision": "75c3b50eb9bcb212",
+      "text": "書籍（%d/%d）",
       "state": "ai"
     },
     {
@@ -45231,8 +45231,8 @@
       "id": "harmonyos.book_meta_title",
       "en": "Title",
       "group": "Audiobooks & podcasts",
-      "revision": "d494ef37e56e52c3",
-      "text": "タイトル",
+      "revision": "dfdd6cb47e6d02aa",
+      "text": "書名",
       "state": "ai"
     },
     {
@@ -45599,16 +45599,16 @@
       "id": "harmonyos.qr_approve_sync_too_big",
       "en": "Your setup is too large to send. Signing in without it.",
       "group": "Connections & sync",
-      "revision": "e2f641c413fbc0a0",
-      "text": "あなたの設定は送信するにはあまりにも大きすぎます. Sign in without it.",
+      "revision": "f22a8b7852328891",
+      "text": "設定データが大きすぎて送信できません。設定を同期せずにログインします。",
       "state": "ai"
     },
     {
       "id": "harmonyos.qr_approve_sync_failed",
       "en": "Couldn't encrypt your setup. Signing in without it.",
       "group": "Connections & sync",
-      "revision": "fb07fbf9ee603138",
-      "text": "設定を暗号化できませんでした. それなしでサインインします。",
+      "revision": "d75a8ae060136fcb",
+      "text": "設定を暗号化できませんでした。設定を同期せずにログインします。",
       "state": "ai"
     },
     {
@@ -45647,8 +45647,8 @@
       "id": "harmonyos.qr_approve_failed",
       "en": "Failed: %s",
       "group": "General",
-      "revision": "ea0ae87e934e8438",
-      "text": "タイトル : %s",
+      "revision": "80f583a6a23e8da5",
+      "text": "失敗しました：%s",
       "state": "ai"
     },
     {
@@ -45991,8 +45991,8 @@
       "id": "harmonyos.ob_hw_logged_in",
       "en": "Signed in: %s",
       "group": "Connections & sync",
-      "revision": "7238f59fc6827e78",
-      "text": "出演者数:%s",
+      "revision": "fd4e76d0c7f07e0c",
+      "text": "ログイン済み：%s",
       "state": "ai"
     },
     {
@@ -46135,8 +46135,8 @@
       "id": "harmonyos.qr_restore_applying",
       "en": "Restoring settings…",
       "group": "Accounts & membership",
-      "revision": "4058d0abadfca1be",
-      "text": "設定の復元...",
+      "revision": "b66d07595460d2ad",
+      "text": "設定を復元中…",
       "state": "ai"
     },
     {
@@ -46335,8 +46335,8 @@
       "id": "harmonyos.listen_mode_caution_no_remind",
       "en": "Don't remind me again",
       "group": "Audiobooks & podcasts",
-      "revision": "a1520479a0312840",
-      "text": "もう一度思い出さないで",
+      "revision": "a84c640a39454fa1",
+      "text": "今後通知しない",
       "state": "ai"
     },
     {
@@ -46375,9 +46375,9 @@
       "id": "harmonyos.settings_metadata_sync_desc_local_note",
       "en": "Faster pages and richer Home picks (VIP). Also on the top-right of Home",
       "group": "Library & metadata",
-      "revision": "5cffbaf0ab40ad79",
-      "text": "より速いページとより豊かなホーム 選択(VIP)",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "harmonyos.qr_scan_no_camera",
@@ -46431,16 +46431,16 @@
       "id": "harmonyos.default_cover_radio",
       "en": "Radio 1",
       "group": "Library & metadata",
-      "revision": "405b66c058fc3086",
-      "text": "ラジオ1",
+      "revision": "712f3f5723280766",
+      "text": "ラジオ 1",
       "state": "ai"
     },
     {
       "id": "harmonyos.default_cover_radio_receiver",
       "en": "Radio 2",
       "group": "Library & metadata",
-      "revision": "b5a12df80c6c00aa",
-      "text": "ラジオ2",
+      "revision": "ef208f5ba0ae0c3c",
+      "text": "ラジオ 2",
       "state": "ai"
     },
     {
@@ -46479,9 +46479,9 @@
       "id": "harmonyos.vip_feature_custom_cover",
       "en": "Custom default cover",
       "group": "Library & metadata",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "0ff2cfa1c62556b7",
+      "text": "既定のジャケットをカスタマイズ",
+      "state": "ai"
     },
     {
       "id": "harmonyos.cover_crop_hint",
@@ -46511,9 +46511,9 @@
       "id": "harmonyos.cast_ui_mode_desc",
       "en": "Remembers the cast layout separately. TV layout requires a window aspect ratio of at least 3:2; it falls back below this ratio and returns when widened.",
       "group": "General",
-      "revision": "9a035277fac56905",
-      "text": "TV レイアウトには、少なくとも 3:2 のウィンドウアスペクト比が必要で、この比率の下に戻り、拡大すると戻ります。",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "harmonyos.ui_mode_title",
@@ -46535,8 +46535,8 @@
       "id": "harmonyos.open_player_page",
       "en": "Open player",
       "group": "Playback & audio",
-      "revision": "f7d18bd53492b910",
-      "text": "オープンプレイヤー",
+      "revision": "21e0bbfc8880a0f2",
+      "text": "プレーヤーを開く",
       "state": "ai"
     },
     {
@@ -46631,8 +46631,8 @@
       "id": "harmonyos.ui_mode_pc",
       "en": "Desktop",
       "group": "General",
-      "revision": "1343134f1688b1ac",
-      "text": "デスクトップ",
+      "revision": "3999bdb563773f11",
+      "text": "PC表示",
       "state": "ai"
     },
     {
@@ -46863,8 +46863,8 @@
       "id": "harmonyos.pc_col_song",
       "en": "Title",
       "group": "Library & metadata",
-      "revision": "78bbecfedc7f09f7",
-      "text": "タイトル",
+      "revision": "54b87b0e8c506d4a",
+      "text": "曲名",
       "state": "ai"
     },
     {
@@ -46887,24 +46887,24 @@
       "id": "harmonyos.pc_col_duration",
       "en": "Time",
       "group": "General",
-      "revision": "f1d6c9c753ffb300",
-      "text": "タイム",
+      "revision": "ff8b65d70caadbd3",
+      "text": "再生時間",
       "state": "ai"
     },
     {
       "id": "harmonyos.cast_play",
       "en": "Cast to Device",
       "group": "Playback & audio",
-      "revision": "1a459a0ebe355bb3",
-      "text": "Cast to Device(デバイス)",
+      "revision": "c2df460af3a390de",
+      "text": "デバイスにキャスト",
       "state": "ai"
     },
     {
       "id": "harmonyos.pc_queue_current",
       "en": "Now Playing",
       "group": "Playlists & queue",
-      "revision": "d44ed3fb73235cc0",
-      "text": "再生中",
+      "revision": "dec9e787aa12b67f",
+      "text": "現在の再生キュー",
       "state": "ai"
     },
     {
@@ -46967,8 +46967,8 @@
       "id": "harmonyos.pc_sleep_minutes",
       "en": "%d min",
       "group": "Playback & audio",
-      "revision": "659f1c5e852eb9b2",
-      "text": "%d 時間",
+      "revision": "2c3865cd21d983ce",
+      "text": "%d分",
       "state": "ai"
     },
     {
@@ -47015,8 +47015,8 @@
       "id": "harmonyos.pc_not_playing",
       "en": "Not playing",
       "group": "Playback & audio",
-      "revision": "3127169a1a554ece",
-      "text": "停止中",
+      "revision": "0aa96f8ff5eb164e",
+      "text": "再生していません",
       "state": "ai"
     },
     {
@@ -47064,24 +47064,24 @@
       "id": "harmonyos.tray_play_mode",
       "en": "Playback mode",
       "group": "Playback & audio",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "3d01e0b6d3d0795b",
+      "text": "再生モード",
+      "state": "ai"
     },
     {
       "id": "harmonyos.tray_hide_lyrics",
       "en": "Hide desktop lyrics",
       "group": "Lyrics & subtitles",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "f29eec937e3a7aec",
+      "text": "デスクトップ歌詞を隠す",
+      "state": "ai"
     },
     {
       "id": "harmonyos.tray_nothing",
       "en": "Not playing",
       "group": "General",
-      "revision": "51a41856532c604f",
-      "text": "停止中",
+      "revision": "e530a5c692ca9efd",
+      "text": "再生していません",
       "state": "ai"
     },
     {
@@ -47104,8 +47104,8 @@
       "id": "harmonyos.song_recovery_not_found",
       "en": "No matching track was found in the current library. The original record was kept.",
       "group": "Library & metadata",
-      "revision": "27dec4c7b503a63f",
-      "text": "現在のライブラリで合致したトラックが見つかりませんでした. 元のレコードは保存されました.",
+      "revision": "2fb217386c4dccc2",
+      "text": "現在のライブラリに一致する曲が見つかりませんでした。元の記録は保持されています。",
       "state": "ai"
     },
     {
@@ -47168,8 +47168,8 @@
       "id": "harmonyos.store_loading_try_again",
       "en": "Try again",
       "group": "General",
-      "revision": "cd90e9c74f3ba2d6",
-      "text": "再試し",
+      "revision": "fda1ac5bb982d97f",
+      "text": "もう一度試す",
       "state": "ai"
     },
     {
@@ -47336,8 +47336,8 @@
       "id": "harmonyos.music_libraries_refreshing",
       "en": "Updating music library selection…",
       "group": "General",
-      "revision": "957e75920514ea6f",
-      "text": "音楽ライブラリの選び方について、",
+      "revision": "43f5bad6393ea2f3",
+      "text": "選択した音楽ライブラリを更新中…",
       "state": "ai"
     },
     {
@@ -47424,9 +47424,9 @@
       "id": "harmonyos.tv_now_paused",
       "en": "Paused",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "3b29f0ebc63bd259",
+      "text": "一時停止中",
+      "state": "ai"
     },
     {
       "id": "harmonyos.folder_image_cover_title",
@@ -47496,9 +47496,9 @@
       "id": "harmonyos.ugreen_path_hint",
       "en": "Use Browse to choose a music folder, or enter its full path, such as /volume1/Music. Your account needs read access to this folder.",
       "group": "Connections & sync",
-      "revision": "87537e73e68bada2",
-      "text": "Browse を使用して音楽のフォルダを選択するか、 /volume1/Music などのその完全なパスを入力します。",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "harmonyos.ugreen_mode_address",
@@ -47800,9 +47800,9 @@
       "id": "harmonyos.ugreen_verify_credentials_hint",
       "en": "Your new username or password is saved after sign-in succeeds. Enter a security code if prompted.",
       "group": "Connections & sync",
-      "revision": "9dbb3801a5cc9ddb",
-      "text": "新しいユーザ名またはパスワードは、ログインが成功した後、保存されます。",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "harmonyos.ugreen_otp_reconnected",
@@ -48040,8 +48040,8 @@
       "id": "harmonyos.fnmusic_sort_year",
       "en": "Release year",
       "group": "Library & metadata",
-      "revision": "96b85264bd5a5e92",
-      "text": "解放年",
+      "revision": "c51e4f7c81186a8e",
+      "text": "リリース年",
       "state": "ai"
     },
     {
@@ -48088,8 +48088,8 @@
       "id": "harmonyos.fnmusic_locate_folder",
       "en": "View in folder",
       "group": "Library & metadata",
-      "revision": "44287bc382112b6d",
-      "text": "View in フォルダー",
+      "revision": "59ee2c2bf8dc2ee2",
+      "text": "フォルダで表示",
       "state": "ai"
     },
     {
@@ -48176,9 +48176,9 @@
       "id": "harmonyos.ugreen_ipv6_unknown_hint",
       "en": "Account permissions are checked after sign-in. Administrators who sign in with a UGREEN ID can discover public IPv6 addresses and try a direct connection.",
       "group": "Connections & sync",
-      "revision": "6269883652aa2fe6",
-      "text": "UGREEN ID でサインインした管理者は、公開の IPv6 アドレスを発見し、直接接続を試すことができます。",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "harmonyos.abs_audiobooks",
@@ -48496,8 +48496,8 @@
       "id": "harmonyos.abs_episode_count",
       "en": "Episodes: %d",
       "group": "Audiobooks & podcasts",
-      "revision": "af0d3fabc008e5cd",
-      "text": "エピソード: %d",
+      "revision": "cbcca964070a581b",
+      "text": "エピソード数：%d",
       "state": "ai"
     },
     {
@@ -48536,16 +48536,16 @@
       "id": "harmonyos.abs_no_books",
       "en": "No audiobooks",
       "group": "Audiobooks & podcasts",
-      "revision": "bd211665469e1172",
-      "text": "オーディオブックなし",
+      "revision": "09c2b3cb5b579311",
+      "text": "オーディオブックはありません",
       "state": "ai"
     },
     {
       "id": "harmonyos.abs_no_podcasts",
       "en": "No podcasts",
       "group": "Audiobooks & podcasts",
-      "revision": "e28307c280faa6ab",
-      "text": "Podcasts なし",
+      "revision": "ebe3e58f09f3fa49",
+      "text": "ポッドキャストはありません",
       "state": "ai"
     },
     {
@@ -48568,17 +48568,17 @@
       "id": "harmonyos.abs_auto_shelf",
       "en": "Automatically add listening items to bookshelf",
       "group": "Audiobooks & podcasts",
-      "revision": "2880d81fa7309d7d",
-      "text": "Bookshelf に聴くアイテムを自動的に追加する",
+      "revision": "5299423967a8aa32",
+      "text": "聴いたコンテンツを本棚に自動で追加",
       "state": "ai"
     },
     {
       "id": "harmonyos.abs_auto_shelf_desc",
       "en": "Items are added when listening time on this device and Audiobookshelf reaches the selected threshold. On first import, items with no listening time on the server use their saved playback position. Turning this off keeps your listening history, resume positions and manually added items.",
       "group": "Audiobooks & podcasts",
-      "revision": "6418c104d846536d",
-      "text": "アイテムは、このデバイスで聴く時間に追加され、Audiobookshelf が選択された値段に達します。 最初にインポートすると、サーバーに聴く時間がないアイテムが保存された再生位置を使用します。",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "harmonyos.abs_listening_history",
@@ -48792,8 +48792,8 @@
       "id": "harmonyos.abs_library_type_podcast",
       "en": "Type: Podcasts",
       "group": "Audiobooks & podcasts",
-      "revision": "ddd2e4253466d4c3",
-      "text": "タイプ:Podcast",
+      "revision": "86491079a119cedf",
+      "text": "種類：ポッドキャスト",
       "state": "ai"
     },
     {
@@ -48856,9 +48856,9 @@
       "id": "harmonyos.abs_auto_shelf_short_desc",
       "en": "Items are added when listening time on this device and Audiobookshelf reaches the selected threshold. On first import, items with no listening time on the server use their saved playback position. Turning this off keeps your listening history, resume positions and manually added items.",
       "group": "Audiobooks & podcasts",
-      "revision": "d6408ff215e03782",
-      "text": "アイテムは、このデバイスで聴く時間に追加され、Audiobookshelf が選択された値段に達します。 最初にインポートすると、サーバーに聴く時間がないアイテムが保存された再生位置を使用します。",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "harmonyos.abs_auto_shelf_threshold",
@@ -49024,8 +49024,8 @@
       "id": "harmonyos.player_enter_landscape",
       "en": "Landscape player",
       "group": "Playback & audio",
-      "revision": "6da7da85c2b010fc",
-      "text": "風景プレイヤー",
+      "revision": "95a4fb45176c93b8",
+      "text": "横画面で再生",
       "state": "ai"
     },
     {
@@ -49104,9 +49104,9 @@
       "id": "harmonyos.browse_refresh_cache_tab",
       "en": "Cache & Refresh",
       "group": "Downloads & cache",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "ae07369b43197652",
+      "text": "キャッシュと更新",
+      "state": "ai"
     },
     {
       "id": "harmonyos.browse_source_online",
@@ -49160,9 +49160,9 @@
       "id": "harmonyos.music_metadata_refresh_scope_hint",
       "en": "After a full metadata sync, automatic refresh checks for additions and removals on the selected schedule to see whether the synced cache is still current.\n\nIf you edit a song’s title, tags, or other metadata in another client or on the server’s web interface, run a full sync to update this app’s synced cache. When editing is supported, use this app to make those changes.",
       "group": "Library & metadata",
-      "revision": "9b6776335611f58f",
-      "text": "完全なメタデータ同期の後、自動更新は選択したスケジュールでの追加と削除を確認し、同期されたキャッシュがまだ現在にあるかどうかを確認します。\n\n別のクライアントまたはサーバーの Web インターフェイスで曲のタイトル、タグ、またはその他のメタデータを編集する場合は、このアプリの同期キャッシュを更新するための完全な同期を実行します。",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "harmonyos.online_browse_manual_refresh",
@@ -49496,9 +49496,9 @@
       "id": "harmonyos.cl_lockImportRecovery",
       "en": "This device will use the PIN from the profile. Save this new recovery code for this device only. Cancel to skip the import.",
       "group": "Library & metadata",
-      "revision": "e61769857e7f81b0",
-      "text": "このデバイスは、プロフィールのPINを使用します。この新しい回復コードをこのデバイスだけに保存します。",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "harmonyos.cl_profileCancelled",
@@ -49568,9 +49568,9 @@
       "id": "harmonyos.cl_lockDuration",
       "en": "Stay unlocked",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "9baa3797f162b64c",
+      "text": "ロック解除の有効期間",
+      "state": "ai"
     },
     {
       "id": "harmonyos.cl_lockOnce",
@@ -49968,8 +49968,8 @@
       "id": "harmonyos.emby_source_delete_confirm",
       "en": "Delete “%s” from the Emby server? This permanently deletes the original file and cannot be undone.",
       "group": "Connections & sync",
-      "revision": "0041a7b7795b3836",
-      "text": "Emby サーバーから「%s」を削除しますか? これは、元のファイルを永久に削除し、取り消すことはできません。",
+      "revision": "0d714aa8cba61735",
+      "text": "Emby サーバーから「%s」を削除しますか？サーバー上の元のファイルが完全に削除されます。この操作は取り消せません。",
       "state": "ai"
     },
     {
@@ -50024,9 +50024,9 @@
       "id": "harmonyos.hw_drive_skip_backup",
       "en": "Skip this folder",
       "group": "Connections & sync",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "3f089713f2aad735",
+      "text": "このフォルダをスキップ",
+      "state": "ai"
     },
     {
       "id": "harmonyos.hw_drive_scan_all",

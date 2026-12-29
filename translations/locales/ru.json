@@ -24,8 +24,8 @@
       "id": "flutter.cloudServerHint",
       "en": "Keeps 3 copies per device without passwords. Deleting a server leaves other devices unchanged.",
       "group": "Connections & sync",
-      "revision": "7596fbb73c111a83",
-      "text": "Удаляет 3 копии на устройство без паролей. Удаление сервера оставляет другие устройства без изменений.",
+      "revision": "a892ee559ab3f28d",
+      "text": "Для каждого устройства сохраняются 3 копии без паролей для входа. Удаление сервера не затрагивает подключения на других устройствах.",
       "state": "ai"
     },
     {
@@ -88,8 +88,8 @@
       "id": "flutter.cloudVerifyHint",
       "en": "This device will use the key only if it opens every copy. Nothing will be uploaded or merged.",
       "group": "Connections & sync",
-      "revision": "904e7a8fc361f55f",
-      "text": "Это устройство будет использовать ключ только в том случае, если оно откроет каждый экземпляр. Ничего не будет загружаться или сливаться.",
+      "revision": "bcdbc849d5732cea",
+      "text": "Устройство применит ключ, только если он открывает все копии. Во время проверки данные не отправляются и не объединяются.",
       "state": "ai"
     },
     {
@@ -136,16 +136,16 @@
       "id": "flutter.cloudVersionDeleteWarn",
       "en": "Permanently delete this backup? Local data, live sync data and other versions will be kept.",
       "group": "Connections & sync",
-      "revision": "8fd01f1411d576e5",
-      "text": "Удалить эту резервную копию навсегда? Локальные данные, текущие данные синхронизации и другие версии сохранятся.",
+      "revision": "3bc117f09ee2d4d2",
+      "text": "Навсегда удалить эту резервную копию? Локальные данные, текущие данные синхронизации и другие версии сохранятся.",
       "state": "ai"
     },
     {
       "id": "flutter.cloudVersionDeleted",
       "en": "Backup deleted",
       "group": "Connections & sync",
-      "revision": "d4c8b50d8fdeca67",
-      "text": "Удалено резервное копирование",
+      "revision": "a7fc997c50dbfb57",
+      "text": "Версия резервной копии удалена",
       "state": "ai"
     },
     {
@@ -160,8 +160,8 @@
       "id": "flutter.cloudEraseWarn",
       "en": "This permanently deletes sync data and backups for all devices here and stops sync on this device. Stop sync on other devices first. Your local library stays intact. Delete?",
       "group": "Connections & sync",
-      "revision": "096b501e2ec85cd2",
-      "text": "Это постоянно удаляет синхронизированные данные и резервное копирование для всех устройств здесь и останавливает синхронизацию на этом устройстве. Остановить синхронизацию на других устройствах сначала. Ваша местная библиотека остается нетронутой. Удалить?",
+      "revision": "a5304614fb9c5a14",
+      "text": "Все данные синхронизации и резервные копии всех устройств в этом месте будут удалены навсегда. Синхронизация на этом устройстве отключится. Сначала отключите её на других устройствах. Локальная медиатека сохранится. Удалить?",
       "state": "ai"
     },
     {
@@ -184,8 +184,8 @@
       "id": "flutter.cloudAccountRequired",
       "en": "SonaWave still holds sync data or backups for this account. Delete them before closing your account. Deletion is permanent even if you cancel account closure.",
       "group": "Playback & audio",
-      "revision": "3a59497ca8bcc5c3",
-      "text": "SonaWave все еще содержит синхронизированные данные или резервное копирование для этого счета. Удалять их перед закрытием вашего счета. Удаление является постоянным, даже если вы отменяете закрытие счета.",
+      "revision": "546e6dcb4ad82416",
+      "text": "В SonaWave ещё есть данные синхронизации или резервные копии этой учётной записи. Сначала удалите их. Данные будут удалены навсегда, даже если вы отмените удаление учётной записи.",
       "state": "ai"
     },
     {
@@ -240,8 +240,8 @@
       "id": "flutter.cloudVersionSaveDone",
       "en": "Backup saved",
       "group": "Connections & sync",
-      "revision": "a6a9694c31816da8",
-      "text": "Сохранить резервное копирование",
+      "revision": "77560a179f218463",
+      "text": "Копия сохранена в облаке",
       "state": "ai"
     },
     {
@@ -256,16 +256,16 @@
       "id": "flutter.cloudVersionRestore",
       "en": "Restore on this device",
       "group": "Accounts & membership",
-      "revision": "d98ede3d84e0bffc",
-      "text": "Восстановить это устройство",
+      "revision": "e943c3fd5d88febe",
+      "text": "Восстановить на этом устройстве",
       "state": "ai"
     },
     {
       "id": "flutter.cloudVersionWarn",
       "en": "Replaces this item locally and pauses automatic sync. Live cloud data stays unchanged. To share the restored version, choose “Replace cloud with local” afterwards.",
       "group": "Connections & sync",
-      "revision": "e0a8cf3614b0e31e",
-      "text": "Заменяет этот элемент на месте и делает паузу автоматическим синхронизированием. Данные о живом облаке остаются неизменными. Для обмена восстановленной версией, выберите облако . Заменить облако с локальным.",
+      "revision": "63936b66f4e367cd",
+      "text": "Этот элемент будет заменён на устройстве, а автоматическая синхронизация приостановится. Текущие данные в облаке не изменятся. Чтобы передать восстановленную версию другим устройствам, затем выберите «Заменить данные в облаке локальными».",
       "state": "ai"
     },
     {
@@ -384,8 +384,8 @@
       "id": "flutter.cloudRestoreLater",
       "en": "Not now",
       "group": "Accounts & membership",
-      "revision": "7b05492fd0def901",
-      "text": "Не сейчас",
+      "revision": "64577482f5313153",
+      "text": "Не восстанавливать сейчас",
       "state": "ai"
     },
     {
@@ -408,9 +408,9 @@
       "id": "flutter.cloudRestoreEmpty",
       "en": "No cloud copies found. Check the location.",
       "group": "Accounts & membership",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "83a1c857bb7c91d1",
+      "text": "Копии в облаке не найдены. Проверьте расположение.",
+      "state": "ai"
     },
     {
       "id": "flutter.cloudRestoreServers",
@@ -528,8 +528,8 @@
       "id": "flutter.cloudSyncPodcast",
       "en": "Podcast progress",
       "group": "Audiobooks & podcasts",
-      "revision": "5d3ae3ba35f4453a",
-      "text": "Подкастовый прогресс",
+      "revision": "2d003c43ed9e2b12",
+      "text": "Прогресс прослушивания подкастов",
       "state": "ai"
     },
     {
@@ -544,8 +544,8 @@
       "id": "flutter.cloudSyncOptionalPassword",
       "en": "Sync password (optional)",
       "group": "Connections & sync",
-      "revision": "00acf071d0d81608",
-      "text": "Пароль синхронизации (необязательно)",
+      "revision": "603305ad45f73675",
+      "text": "Пароль шифрования синхронизации (необязательно)",
       "state": "ai"
     },
     {
@@ -576,9 +576,9 @@
       "id": "flutter.cloudHistoryHint",
       "en": "Each library uploads its most recent plays from the past year up to the selected limit. Lowering it keeps local history intact.",
       "group": "Connections & sync",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "eeebca3598300407",
+      "text": "Для каждой медиатеки отправляются последние прослушивания за 12 месяцев в пределах выбранного лимита. Уменьшение лимита не удаляет локальную историю.",
+      "state": "ai"
     },
     {
       "id": "flutter.cloudHistoryManual",
@@ -616,16 +616,16 @@
       "id": "flutter.cloudSyncWindow",
       "en": "Upload range",
       "group": "Connections & sync",
-      "revision": "9b6ef2573c22f5ce",
-      "text": "Диапазон загрузки",
+      "revision": "1c2ebf8c535afbda",
+      "text": "Объём отправляемых данных",
       "state": "ai"
     },
     {
       "id": "flutter.cloudSyncYear",
       "en": "Entire last year",
       "group": "Connections & sync",
-      "revision": "853b83864043eda5",
-      "text": "Целый прошлый год",
+      "revision": "6c443cdc6b827797",
+      "text": "Последние 12 месяцев",
       "state": "ai"
     },
     {
@@ -648,8 +648,8 @@
       "id": "flutter.cloudBackupTitle",
       "en": "Backup history",
       "group": "Connections & sync",
-      "revision": "02b4267a30d6c119",
-      "text": "История резервирования",
+      "revision": "4905985441ceca4a",
+      "text": "История резервных копий",
       "state": "ai"
     },
     {
@@ -664,8 +664,8 @@
       "id": "flutter.cloudBackupBrowse",
       "en": "Viewing the directory does not enable sync. Restoring requires sync and the original key.",
       "group": "Connections & sync",
-      "revision": "0001b5eca239dc1f",
-      "text": "Просмотр каталога не позволяет синхронизировать. Восстановление требует синхронизации и оригинального ключа.",
+      "revision": "bac194ba5005e66c",
+      "text": "Просмотр списка версий не включает синхронизацию. Для восстановления включите синхронизацию и используйте исходный ключ.",
       "state": "ai"
     },
     {
@@ -688,8 +688,8 @@
       "id": "flutter.cloudBackupCount",
       "en": "Server configurations: {count}",
       "group": "Connections & sync",
-      "revision": "705e1dfb5c0397a1",
-      "text": "Конфигурация сервера: {count}",
+      "revision": "94b0b3778cd3e7a3",
+      "text": "Конфигураций сервера: {count}",
       "state": "ai"
     },
     {
@@ -704,24 +704,24 @@
       "id": "flutter.cloudBackupManual",
       "en": "Back up now",
       "group": "Connections & sync",
-      "revision": "6ea1676fd7c2e612",
-      "text": "Назад!",
+      "revision": "c4b936356860dd58",
+      "text": "Создать копию сейчас",
       "state": "ai"
     },
     {
       "id": "flutter.cloudBackupSummary",
       "en": "{count, plural, =1{1 backup} other{{count} backups}} · Latest {time}",
       "group": "Connections & sync",
-      "revision": "dca2ba3c82e838f9",
-      "text": "{count, plural, =1{1 резервное оборудование} other{{count} резервное копирование}} · Последние {time}",
+      "revision": "6410cdedec3eb7b2",
+      "text": "{count, plural, =1{Копий: 1} other{Копий: {count}}} · Последняя копия {time}",
       "state": "ai"
     },
     {
       "id": "flutter.cloudBackupView",
       "en": "View and manage backups",
       "group": "Connections & sync",
-      "revision": "745599e136ee2be7",
-      "text": "Просмотреть резервное копирование и управлять им",
+      "revision": "6d232e949d6fde6e",
+      "text": "Просмотр и управление копиями",
       "state": "ai"
     },
     {
@@ -736,8 +736,8 @@
       "id": "flutter.cloudBackupEmpty",
       "en": "No backups yet",
       "group": "Connections & sync",
-      "revision": "5df768144e9ae33a",
-      "text": "Никаких резервных копий пока нет.",
+      "revision": "790ad5cf55251138",
+      "text": "Резервных копий пока нет",
       "state": "ai"
     },
     {
@@ -752,16 +752,16 @@
       "id": "flutter.cloudSyncPush",
       "en": "Replace cloud with local",
       "group": "Connections & sync",
-      "revision": "d5719e4e29a8937d",
-      "text": "Заменить облако местным",
+      "revision": "2e0423e1c478e3aa",
+      "text": "Заменить данные в облаке локальными",
       "state": "ai"
     },
     {
       "id": "flutter.cloudSyncPull",
       "en": "Replace local with cloud",
       "group": "Connections & sync",
-      "revision": "22ff643a9de6ed71",
-      "text": "Заменить местную облачью",
+      "revision": "a55e303764976bbc",
+      "text": "Заменить локальные данные данными из облака",
       "state": "ai"
     },
     {
@@ -776,16 +776,16 @@
       "id": "flutter.cloudSyncWarnHistory",
       "en": "Replace the selected history window in this library with the latest single snapshot, even if empty. Back up first. Continue?",
       "group": "Connections & sync",
-      "revision": "842cf38ac7353657",
-      "text": "Заменить выбранное окно истории в этой библиотеке последним снимком, даже если оно пусто. Продолжить?",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "flutter.cloudSyncConflict",
       "en": "History was replaced elsewhere. Merging paused. Choose a direction.",
       "group": "Connections & sync",
-      "revision": "f80b7ffef42110eb",
-      "text": "История была заменена другой, слияние остановилось, выбери направление.",
+      "revision": "1e8a07d57c114606",
+      "text": "История перезаписана на другом устройстве. Объединение приостановлено. Выберите направление замены.",
       "state": "ai"
     },
     {
@@ -816,8 +816,8 @@
       "id": "flutter.cloudSyncDropWarn",
       "en": "Permanently delete this device’s cloud copy and its backups? Other copies and local data will be kept.",
       "group": "Connections & sync",
-      "revision": "9feb91c84e625ccc",
-      "text": "Непрерывно удалять эту облачную копию устройства? Другие копии и местные данные будут храниться.",
+      "revision": "d2f6244a7d6aacb6",
+      "text": "Навсегда удалить облачную копию этого устройства и её резервные копии? Другие копии и локальные данные сохранятся.",
       "state": "ai"
     },
     {
@@ -856,8 +856,8 @@
       "id": "flutter.cloudSyncPasswordLoss",
       "en": "Your sync password stays on this device and is never uploaded. If you forget it and no device or backup has the key, you cannot decrypt the existing cloud data or continue this sync.",
       "group": "Connections & sync",
-      "revision": "f1019ff2887af378",
-      "text": "Ваш синхронный пароль остается на этом устройстве и никогда не загружается. Если вы забыли его и ни у одного устройства или резервного копирования нет ключа, вы не можете расшифровать существующие данные об облаках или продолжить этот синхронизацию.",
+      "revision": "c5ce938f87dbcc8b",
+      "text": "Пароль синхронизации хранится только на этом устройстве и никогда не отправляется на сервер. Если вы забудете его и ключа не останется ни на одном устройстве или в резервной копии, вы не сможете расшифровать данные в облаке или продолжить синхронизацию.",
       "state": "ai"
     },
     {
@@ -904,8 +904,8 @@
       "id": "flutter.cloudSyncKey",
       "en": "Sync encryption password",
       "group": "Connections & sync",
-      "revision": "e3373e9e0788ba53",
-      "text": "Синхронный пароль шифрования",
+      "revision": "0b0483e4ce1ac297",
+      "text": "Пароль шифрования синхронизации",
       "state": "ai"
     },
     {
@@ -1008,16 +1008,16 @@
       "id": "flutter.cloudSyncResetWarn",
       "en": "Turn off sync on other devices first. This permanently deletes all SonaWave sync copies and their backups here. Local data and other files stay intact. For a lost password, try transferring the key by QR or encrypted profile first. Enable sync again after clearing.",
       "group": "Connections & sync",
-      "revision": "afc6592d79e37f0e",
-      "text": "Сначала выключите синхронизацию других устройств. Это постоянно удаляет все устройства. SonaWave Синхронизировать копии и их резервное копирование здесь. Местные данные и другие файлы остаются нетронутыми. Для потерянного пароля попробуйте переключить ключ на QR или зашифровать профиль сначала. Включите снова синхронизацию после очистки.",
+      "revision": "043cf01c9d1f173a",
+      "text": "Сначала отключите синхронизацию на других устройствах. Все копии синхронизации SonaWave в этом хранилище и их резервные копии будут удалены навсегда. Локальные данные и другие файлы сохранятся. Если вы забыли пароль, сначала попробуйте перенести ключ по QR-коду или через зашифрованный профиль. После очистки снова включите синхронизацию.",
       "state": "ai"
     },
     {
       "id": "flutter.cloudSyncErase",
       "en": "Permanently delete sync copies",
       "group": "Connections & sync",
-      "revision": "c8cf7679a3442a6b",
-      "text": "Постоянно удалять синхронизированные копии",
+      "revision": "93a6174a55fd6871",
+      "text": "Навсегда удалить копии синхронизации",
       "state": "ai"
     },
     {
@@ -1144,9 +1144,9 @@
       "id": "flutter.desktopCardKeepHint",
       "en": "Quitting stops playback and leaves the last track and artwork on the card. Click Play to resume in the background or click the cover or title to open the player.",
       "group": "Desktop music card",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "6bbaaf7ec33f8827",
+      "text": "При выходе воспроизведение останавливается. На карточке остаются последний трек и его обложка. Нажмите кнопку воспроизведения, чтобы продолжить в фоне, или обложку или название, чтобы открыть плеер.",
+      "state": "ai"
     },
     {
       "id": "flutter.desktopCardClose",
@@ -1241,8 +1241,8 @@
       "en": "Playlist auto-downloads",
       "harmonyKey": "auto_download_settings",
       "group": "Downloads & cache",
-      "revision": "90dd186935a98969",
-      "text": "Загрузить автозагрузку списка воспроизведения",
+      "revision": "95c18736c5737361",
+      "text": "Автозагрузка плейлистов",
       "state": "ai"
     },
     {
@@ -1259,8 +1259,8 @@
       "en": "Auto-download · On",
       "harmonyKey": "auto_download_enabled_label",
       "group": "Downloads & cache",
-      "revision": "84512cbeaf9053ab",
-      "text": "Автозагрузка",
+      "revision": "8f5e6c07023ea2f1",
+      "text": "Автозагрузка · Вкл.",
       "state": "ai"
     },
     {
@@ -1268,8 +1268,8 @@
       "en": "Auto-download · Off",
       "harmonyKey": "auto_download_disabled_label",
       "group": "Downloads & cache",
-      "revision": "8d1d268a8faea1c1",
-      "text": "Автозагрузка · Выключено",
+      "revision": "5814e5de4c94c0a9",
+      "text": "Автозагрузка · Выкл.",
       "state": "ai"
     },
     {
@@ -1376,8 +1376,8 @@
       "en": "Download quality for this playlist",
       "harmonyKey": "auto_download_quality",
       "group": "Downloads & cache",
-      "revision": "ccb5eb168d3ab36d",
-      "text": "Загрузить качество для этого списка воспроизведения",
+      "revision": "52e29a399bc161da",
+      "text": "Качество скачивания этого плейлиста",
       "state": "ai"
     },
     {
@@ -1654,8 +1654,8 @@
       "id": "flutter.listenCatalogValidityHint",
       "en": "When the cache expires, Store and supported catalogs refresh when opened. Your shelf and listening progress are kept.",
       "group": "Audiobooks & podcasts",
-      "revision": "992ecf2797eb7460",
-      "text": "Когда кэш заканчивается, храните каталоги и держите их при открытии.",
+      "revision": "f1a2267b9e5f5610",
+      "text": "После истечения срока кэша книжный магазин и поддерживаемые каталоги обновятся при открытии. Книжная полка и прогресс прослушивания сохранятся.",
       "state": "ai"
     },
     {
@@ -1815,8 +1815,8 @@
       "id": "flutter.absBookSubtitle",
       "en": "Subtitle",
       "group": "Lyrics & subtitles",
-      "revision": "5be50fdb260f6117",
-      "text": "Субтитры:",
+      "revision": "c6148434c39bae30",
+      "text": "Подзаголовок",
       "state": "ai"
     },
     {
@@ -2287,8 +2287,8 @@
       "id": "flutter.startupQueueChanged",
       "en": "The queue changed. Select a song to play.",
       "group": "Playlists & queue",
-      "revision": "9965c397ffd98821",
-      "text": "Остров изменился. Выбрать песню для игры.",
+      "revision": "ebbd0d9f5723faa1",
+      "text": "Очередь изменилась. Выберите трек заново.",
       "state": "ai"
     },
     {
@@ -2335,16 +2335,16 @@
       "id": "flutter.songCount",
       "en": "{n, plural, =1{1 song} other{{n} songs}}",
       "group": "Library & metadata",
-      "revision": "799a7b94f919e8d1",
-      "text": "{n, plural, =1{1 песня} other{{n} песня}}",
+      "revision": "aa5b93f3db61f35f",
+      "text": "{n, plural, =1{Треков: 1} other{Треков: {n}}}",
       "state": "ai"
     },
     {
       "id": "flutter.searchHint",
       "en": "Search songs",
       "group": "Library & metadata",
-      "revision": "2a567cefa0b4ed47",
-      "text": "Поиск песен",
+      "revision": "28b660ca23dd8fac",
+      "text": "Поиск треков",
       "state": "ai"
     },
     {
@@ -2565,8 +2565,8 @@
       "id": "flutter.radioNoSeek",
       "en": "Radio streams can't be seeked",
       "group": "Playback & audio",
-      "revision": "864f1ebab81218ac",
-      "text": "Радиопередача не может быть найдена",
+      "revision": "fd9e48bcea84a811",
+      "text": "В радиоэфире перемотка недоступна",
       "state": "ai"
     },
     {
@@ -2613,8 +2613,8 @@
       "id": "flutter.queueEmpty",
       "en": "Queue is empty",
       "group": "Playlists & queue",
-      "revision": "30277a0a679be356",
-      "text": "Кью пуста.",
+      "revision": "d048fe40945b5c99",
+      "text": "Очередь воспроизведения пуста",
       "state": "ai"
     },
     {
@@ -2798,8 +2798,8 @@
       "id": "flutter.androidAAudioShared",
       "en": "AAudio (shared)",
       "group": "Playback & audio",
-      "revision": "72e86a9e1fcaa95b",
-      "text": "AAudio (совместно)",
+      "revision": "2b703b9432d09fd3",
+      "text": "AAudio (общий режим)",
       "state": "ai"
     },
     {
@@ -2822,9 +2822,9 @@
       "id": "flutter.exclusiveHintWindows",
       "en": "WASAPI exclusive bypasses the Windows mixer. Output format depends on the decoder and device; DSD requires the separate DoP option. Other apps may be unable to play on this device.",
       "group": "General",
-      "revision": "4a358f31a3a22a19",
-      "text": "Эксклюзивное обходное устройство WASAPI Windows. Формат вывода зависит от декодера и устройства; DSD требует отдельного DOP опции. Другие приложения могут быть не в состоянии играть на этом устройстве.",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "flutter.exclusiveHintLinux",
@@ -2999,8 +2999,8 @@
       "id": "flutter.homeRandom",
       "en": "Random picks",
       "group": "General",
-      "revision": "f8d4ecf445552f17",
-      "text": "Случайный выбор",
+      "revision": "d83db8c9502b3bd2",
+      "text": "Случайные рекомендации",
       "state": "ai"
     },
     {
@@ -3047,8 +3047,8 @@
       "id": "flutter.albumCount",
       "en": "{n, plural, =1{1 album} other{{n} albums}}",
       "group": "Library & metadata",
-      "revision": "7e7f97c35a3cb230",
-      "text": "{n, plural, =1{1 альбом} other{{n} альбом}}",
+      "revision": "ac07de5927653870",
+      "text": "{n, plural, =1{Альбомов: 1} other{Альбомов: {n}}}",
       "state": "ai"
     },
     {
@@ -3087,24 +3087,24 @@
       "id": "flutter.star",
       "en": "Favorite",
       "group": "General",
-      "revision": "615a4debbf83626c",
-      "text": "Любимый",
+      "revision": "3221b675c6d7d786",
+      "text": "Добавить в избранное",
       "state": "ai"
     },
     {
       "id": "flutter.unstar",
       "en": "Remove from favorites",
       "group": "General",
-      "revision": "2d97c1a14c87bbd2",
-      "text": "Удалить из любимых",
+      "revision": "5d2580759a7126d3",
+      "text": "Убрать из избранного",
       "state": "ai"
     },
     {
       "id": "flutter.multiSelect",
       "en": "Select",
       "group": "General",
-      "revision": "4b017fea92fd8ac2",
-      "text": "Выбор",
+      "revision": "d291e6d734921672",
+      "text": "Множественный выбор",
       "state": "ai"
     },
     {
@@ -3120,8 +3120,8 @@
       "en": "Clear",
       "group": "General",
       "hint": "Deselect all items",
-      "revision": "aacaff090925b6fe",
-      "text": "Очистить",
+      "revision": "d9741af7ac18d821",
+      "text": "Снять выделение",
       "state": "ai"
     },
     {
@@ -3168,8 +3168,8 @@
       "id": "flutter.noPlaylists",
       "en": "No playlists yet",
       "group": "Playlists & queue",
-      "revision": "980a30174c0662ed",
-      "text": "Списоков пока нет.",
+      "revision": "02060641e79f726d",
+      "text": "Плейлистов пока нет",
       "state": "ai"
     },
     {
@@ -3360,8 +3360,8 @@
       "id": "flutter.cloudWriteback",
       "en": "Allow writeback",
       "group": "Connections & sync",
-      "revision": "7305ae4f960b6d6f",
-      "text": "Позволить записывать",
+      "revision": "7b82ffafe82ddef3",
+      "text": "Разрешить обратную запись",
       "state": "ai"
     },
     {
@@ -3408,8 +3408,8 @@
       "id": "flutter.httpDirAudioFiles",
       "en": "{n, plural, =1{1 audio file in this folder} other{{n} audio files in this folder}}",
       "group": "Playback & audio",
-      "revision": "534ad5436f2b37e5",
-      "text": "{n, plural, =1{1 аудио файл в этой папке} other{{n} аудио файл в этой папке}}",
+      "revision": "6583e45e8b1ca981",
+      "text": "{n, plural, =1{Аудиофайлов в папке: 1} other{Аудиофайлов в папке: {n}}}",
       "state": "ai"
     },
     {
@@ -3642,8 +3642,8 @@
       "id": "flutter.infoBitrate",
       "en": "Bitrate",
       "group": "General",
-      "revision": "64c518f4cd21d8a1",
-      "text": "Бутрат",
+      "revision": "fb3fd31958554582",
+      "text": "Битрейт",
       "state": "ai"
     },
     {
@@ -3658,8 +3658,8 @@
       "id": "flutter.infoDuration",
       "en": "Duration",
       "group": "General",
-      "revision": "9386401c7374e7a0",
-      "text": "Продолжительность",
+      "revision": "283a56b0d255f5a1",
+      "text": "Длительность",
       "state": "ai"
     },
     {
@@ -3832,32 +3832,32 @@
       "id": "flutter.tvHubTitle",
       "en": "What to play",
       "group": "General",
-      "revision": "5811b8c83912b8d9",
-      "text": "Что играть?",
+      "revision": "14bc44479f955e38",
+      "text": "Что послушать?",
       "state": "ai"
     },
     {
       "id": "flutter.tvRandomRoam",
       "en": "Shuffle roam",
       "group": "General",
-      "revision": "785f273c75b44082",
-      "text": "Шуффельный бросок",
+      "revision": "aee7aa1f636af9e7",
+      "text": "Случайная подборка",
       "state": "ai"
     },
     {
       "id": "flutter.playing",
       "en": "Playing",
       "group": "Playback & audio",
-      "revision": "583215efba66bc6d",
-      "text": "Воспроизводится",
+      "revision": "7f3c22c33884c564",
+      "text": "Воспроизведение",
       "state": "ai"
     },
     {
       "id": "flutter.paused",
       "en": "Paused",
       "group": "General",
-      "revision": "71fcd77ea3f22b32",
-      "text": "Приостановлено",
+      "revision": "273f8002506ebe93",
+      "text": "Пауза",
       "state": "ai"
     },
     {
@@ -4085,8 +4085,8 @@
       "id": "flutter.colTitle",
       "en": "Title",
       "group": "General",
-      "revision": "bdfe2ccd6ed0d046",
-      "text": "Название",
+      "revision": "e72fe0f8ef5500c8",
+      "text": "Трек",
       "state": "ai"
     },
     {
@@ -4109,8 +4109,8 @@
       "id": "flutter.colDuration",
       "en": "Duration",
       "group": "General",
-      "revision": "b04ad7b29ed07950",
-      "text": "Продолжительность",
+      "revision": "182f05cb4c1e199f",
+      "text": "Длительность",
       "state": "ai"
     },
     {
@@ -4166,8 +4166,8 @@
       "id": "flutter.unlike",
       "en": "Remove from favorites",
       "group": "General",
-      "revision": "142a3da3835b379e",
-      "text": "Удалить из любимых",
+      "revision": "a03b84570098fc43",
+      "text": "Убрать из избранного",
       "state": "ai"
     },
     {
@@ -4222,16 +4222,16 @@
       "id": "flutter.trayHideDesktopLyrics",
       "en": "Hide desktop lyrics",
       "group": "Lyrics & subtitles",
-      "revision": "72689796e50279bd",
-      "text": "Скрыть десктоп Lyrics",
+      "revision": "452d4e1e9217b727",
+      "text": "Скрыть текст песни на рабочем столе",
       "state": "ai"
     },
     {
       "id": "flutter.trayNothing",
       "en": "Not playing",
       "group": "General",
-      "revision": "08307cfe70adfedf",
-      "text": "Не воспроизводится",
+      "revision": "3689ab7875cff5e9",
+      "text": "Ничего не воспроизводится",
       "state": "ai"
     },
     {
@@ -4546,9 +4546,9 @@
       "id": "flutter.resumeOnLaunchHint",
       "en": "The last queue is always restored; this also starts playing it",
       "group": "General",
-      "revision": "31a9fb15b6089227",
-      "text": "Последняя очередь всегда восстанавливается; это также начинает играть",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "flutter.limitPlayHistory",
@@ -4570,8 +4570,8 @@
       "id": "flutter.mixWithOthers",
       "en": "Play simultaneously with others",
       "group": "General",
-      "revision": "9e2f95d233cae1ab",
-      "text": "Играть одновременно с другими",
+      "revision": "f36e29135437938c",
+      "text": "Воспроизводить одновременно с другими приложениями",
       "state": "ai"
     },
     {
@@ -4618,8 +4618,8 @@
       "id": "flutter.rgTrack",
       "en": "Track",
       "group": "General",
-      "revision": "d3ccb9c3e765d5ac",
-      "text": "Трек",
+      "revision": "a51698118f405f9e",
+      "text": "По треку",
       "state": "ai"
     },
     {
@@ -4642,8 +4642,8 @@
       "id": "flutter.fadeHint",
       "en": "Fade volume on play, pause and track change",
       "group": "General",
-      "revision": "426ea1615802c91e",
-      "text": "Неудачный объем игры, пауза и изменение трассы",
+      "revision": "0aa6f9e420a48558",
+      "text": "Плавно менять громкость при воспроизведении, паузе и смене трека",
       "state": "ai"
     },
     {
@@ -4682,8 +4682,8 @@
       "id": "flutter.keepScreenOnPlayer",
       "en": "Keep screen on for player",
       "group": "Playback & audio",
-      "revision": "cc6377f13b91e4f6",
-      "text": "Сохранять экран для игрока",
+      "revision": "c930bdf241fcd102",
+      "text": "Не выключать экран в плеере",
       "state": "ai"
     },
     {
@@ -4691,8 +4691,8 @@
       "en": "Keep screen on for lyrics",
       "harmonyKey": "keep_screen_on_lyrics",
       "group": "Lyrics & subtitles",
-      "revision": "9cd6d51f073c0e5d",
-      "text": "Сохранять экран для текстов",
+      "revision": "bc11b99ddf5a493e",
+      "text": "Не выключать экран с текстом песни",
       "state": "ai"
     },
     {
@@ -4723,8 +4723,8 @@
       "id": "flutter.desktopLyricsSettings",
       "en": "Desktop lyrics settings",
       "group": "Lyrics & subtitles",
-      "revision": "633e4ae315b9a4e3",
-      "text": "Настройки Desktop Lyrics",
+      "revision": "e93d528d05060919",
+      "text": "Настройки текста песен на рабочем столе",
       "state": "ai"
     },
     {
@@ -4819,17 +4819,17 @@
       "id": "flutter.lyricsDelay",
       "en": "Lyrics 0.5s later",
       "group": "Lyrics & subtitles",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "e54763238af91967",
+      "text": "Задержать текст на 0.5 с",
+      "state": "ai"
     },
     {
       "id": "flutter.lyricsAdvance",
       "en": "Lyrics 0.5s earlier",
       "group": "Lyrics & subtitles",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "8dd8741b7bd9ef65",
+      "text": "Показать текст на 0.5 с раньше",
+      "state": "ai"
     },
     {
       "id": "flutter.unlockDesktopLyrics",
@@ -4908,8 +4908,8 @@
       "en": "Player cover style",
       "harmonyKey": "play_cover_style",
       "group": "Playback & audio",
-      "revision": "e4f26c4cbeb4fc7d",
-      "text": "Стиль обложки игры",
+      "revision": "d1ccad5e9eb65dd9",
+      "text": "Стиль обложки в плеере",
       "state": "ai"
     },
     {
@@ -5124,8 +5124,8 @@
       "id": "flutter.imageCache",
       "en": "Image cache",
       "group": "Downloads & cache",
-      "revision": "c443d2ba52f57376",
-      "text": "Кэш с изображением",
+      "revision": "82a2cc05e672d63c",
+      "text": "Кэш изображений",
       "state": "ai"
     },
     {
@@ -5141,8 +5141,8 @@
       "id": "flutter.clearCacheConfirm",
       "en": "Clear this cache?",
       "group": "Downloads & cache",
-      "revision": "12358b6ec57d7ffa",
-      "text": "Очистить кэш?",
+      "revision": "7e5e65ca06e24311",
+      "text": "Очистить этот кэш?",
       "state": "ai"
     },
     {
@@ -5453,16 +5453,16 @@
       "id": "flutter.tpHealthWarning",
       "en": "The service declined 3 requests in a row (HTTP {code}). Playback continues. Check the API key and verify the service in Settings.",
       "group": "General",
-      "revision": "0e63ae7d18d9ee5e",
-      "text": "Служба отклонила 3 запроса подряд (HTTP {code}), продолжает воспроизведение. Проверьте ключ API и проверьте сервис в параметрах.",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "flutter.tpHealthMute",
       "en": "Don't remind me again",
       "group": "General",
-      "revision": "bf2c64d8e413006d",
-      "text": "Не напоминай мне снова.",
+      "revision": "0dceaa28239f46a6",
+      "text": "Больше не напоминать",
       "state": "ai"
     },
     {
@@ -5485,8 +5485,8 @@
       "id": "flutter.tpErrTimeout",
       "en": "Connection timed out",
       "group": "General",
-      "revision": "f6d23d4f8a1da977",
-      "text": "Подключение выключено",
+      "revision": "f7764b95a5abee1d",
+      "text": "Время ожидания подключения истекло",
       "state": "ai"
     },
     {
@@ -5597,9 +5597,9 @@
       "id": "flutter.debugLogEnable",
       "en": "Record debug logs",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "25baee606dcee539",
+      "text": "Вести журнал отладки",
+      "state": "ai"
     },
     {
       "id": "flutter.debugLogCopy",
@@ -5686,9 +5686,9 @@
       "id": "flutter.sectionDesktop",
       "en": "Desktop",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "c78ee8c93781b3ce",
+      "text": "Рабочий стол",
+      "state": "ai"
     },
     {
       "id": "flutter.downloadDir",
@@ -6198,16 +6198,16 @@
       "id": "flutter.localDownloaded",
       "en": "Downloaded",
       "group": "Downloads & cache",
-      "revision": "02009355cdd17c13",
-      "text": "Загружено",
+      "revision": "d23e4842d4dfc51e",
+      "text": "Скачано",
       "state": "ai"
     },
     {
       "id": "flutter.localDownloading",
       "en": "Downloading",
       "group": "Downloads & cache",
-      "revision": "4bb7584f3b9b967f",
-      "text": "Загрузка",
+      "revision": "6d3c8429627f921e",
+      "text": "Скачивание",
       "state": "ai"
     },
     {
@@ -6257,8 +6257,8 @@
       "en": "Prefer Opus downloads",
       "harmonyKey": "download_prefer_opus",
       "group": "Downloads & cache",
-      "revision": "3e71ef0930f9e84c",
-      "text": "Предпочитать загрузку Opus",
+      "revision": "ed3cce64c6864bc2",
+      "text": "Предпочитать загрузку в формате Opus",
       "state": "ai"
     },
     {
@@ -6385,8 +6385,8 @@
       "id": "flutter.aboutDesc",
       "en": "A player for your own music library: Navidrome, Subsonic, Emby, Jellyfin, fnOS, Audiobookshelf, WebDAV, SMB and local files.",
       "group": "General",
-      "revision": "bf97b4848b6fad9c",
-      "text": "Игрок для вашей собственной музыкальной библиотеки: Navidrome, Subsonic, Emby, Jellyfin, fnOS, Audiobookshelf, WebDAV, SMB и местные файлы.",
+      "revision": "afa517cb3cd23b87",
+      "text": "Плеер для вашей медиатеки с поддержкой Navidrome, Subsonic, Emby, Jellyfin, fnOS, Audiobookshelf, WebDAV, SMB и локальных файлов.",
       "state": "ai"
     },
     {
@@ -6602,8 +6602,8 @@
       "id": "flutter.srcLocalLong",
       "en": "Pick folders on this device. Tags, embedded covers, .lrc lyrics and CUE sheets are read.",
       "group": "General",
-      "revision": "5b2634eacb53cdb3",
-      "text": "Выбери папки на этом устройстве. Прочитаны метки, встроенные обложки, тексты .rc и листы CUE.",
+      "revision": "5cd935d2f3b17470",
+      "text": "Выберите папки на этом устройстве. Приложение прочитает теги, встроенные обложки, тексты песен в файлах .lrc и разметку CUE.",
       "state": "ai"
     },
     {
@@ -6634,8 +6634,8 @@
       "id": "flutter.anonymousLogin",
       "en": "Sign in anonymously",
       "group": "Accounts & membership",
-      "revision": "d9824cedb9fd36f4",
-      "text": "Подпишите анонимно",
+      "revision": "f5a44bd5a1db7fb8",
+      "text": "Войти анонимно",
       "state": "ai"
     },
     {
@@ -6690,8 +6690,8 @@
       "id": "flutter.recNewestForYou",
       "en": "Newly Added for You",
       "group": "General",
-      "revision": "71f685eb81b40bc6",
-      "text": "Новое добавление для тебя",
+      "revision": "7b4ccb2e539292a3",
+      "text": "Новинки для вас",
       "state": "ai"
     },
     {
@@ -6754,8 +6754,8 @@
       "id": "flutter.recYearCold",
       "en": "{decade} Picks",
       "group": "General",
-      "revision": "31687ee2afbeff75",
-      "text": "{decade} Выбор",
+      "revision": "fbf8fa0437374e6d",
+      "text": "Подборка за {decade}",
       "state": "ai"
     },
     {
@@ -6890,8 +6890,8 @@
       "id": "flutter.refreshNever",
       "en": "Never",
       "group": "General",
-      "revision": "9b01d7e54683d7a8",
-      "text": "Никогда",
+      "revision": "95c70e7c8d14e362",
+      "text": "Не обновлять автоматически",
       "state": "ai"
     },
     {
@@ -6954,16 +6954,16 @@
       "id": "flutter.syncDone",
       "en": "Synced {n} songs",
       "group": "Connections & sync",
-      "revision": "2171e14f411cc539",
-      "text": "Синчед {n} песня",
+      "revision": "5e298c39cb5850a1",
+      "text": "Синхронизировано треков: {n}",
       "state": "ai"
     },
     {
       "id": "flutter.syncFailed",
       "en": "Sync failed: {error}",
       "group": "Connections & sync",
-      "revision": "678296dc764956f9",
-      "text": "Синхронизация провалилась: {error}",
+      "revision": "2ca2089b9a3aa5f9",
+      "text": "Ошибка синхронизации: {error}",
       "state": "ai"
     },
     {
@@ -7138,8 +7138,8 @@
       "id": "flutter.dupHint",
       "en": "Songs with the same title and artist. Keep the best-quality copy.",
       "group": "General",
-      "revision": "3f5cdb66cfa16d05",
-      "text": "Песни с одним и тем же названием и исполнительом.",
+      "revision": "c9fa3604b0040afa",
+      "text": "Треки с одинаковым названием и исполнителем. Оставить копию с лучшим качеством звука.",
       "state": "ai"
     },
     {
@@ -7242,9 +7242,9 @@
       "id": "flutter.transcode",
       "en": "Streaming quality",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "b08bce5ed91bf29a",
+      "text": "Качество потокового аудио",
+      "state": "ai"
     },
     {
       "id": "flutter.transcodeOriginal",
@@ -7450,8 +7450,8 @@
       "id": "flutter.translateTestOk",
       "en": "Works: {text}",
       "group": "General",
-      "revision": "e1f49413e0ee701e",
-      "text": "Работы: {text}",
+      "revision": "6147a45cd1edebe1",
+      "text": "Доступно: {text}",
       "state": "ai"
     },
     {
@@ -7787,8 +7787,8 @@
       "en": "Follow theme",
       "harmonyKey": "accent_follow_theme",
       "group": "Appearance & settings",
-      "revision": "860efd16d9862821",
-      "text": "Последующая тема",
+      "revision": "29e7055d74f38801",
+      "text": "Как в теме",
       "state": "ai"
     },
     {
@@ -7940,8 +7940,8 @@
       "id": "flutter.metaTrack",
       "en": "Track",
       "group": "Library & metadata",
-      "revision": "b788c0805e63d523",
-      "text": "Трек",
+      "revision": "0fb313236041f5fc",
+      "text": "Номер трека",
       "state": "ai"
     },
     {
@@ -8021,8 +8021,8 @@
       "id": "flutter.metaUndo",
       "en": "Undo",
       "group": "Library & metadata",
-      "revision": "83a15f561d179098",
-      "text": "Отменить",
+      "revision": "45bdab2deaa8d8b3",
+      "text": "Отменить действие",
       "state": "ai"
     },
     {
@@ -8133,8 +8133,8 @@
       "id": "flutter.metaLines",
       "en": "{count} lines",
       "group": "Library & metadata",
-      "revision": "14da7f1fa38dac02",
-      "text": "{count} линия",
+      "revision": "36b7102c951b2d33",
+      "text": "Строк: {count}",
       "state": "ai"
     },
     {
@@ -8406,8 +8406,8 @@
       "id": "flutter.accountSignInAgain",
       "en": "Sign in again",
       "group": "Accounts & membership",
-      "revision": "1a1f44627005018b",
-      "text": "Подпиши еще раз.",
+      "revision": "afcf92004d1022f6",
+      "text": "Войти снова",
       "state": "ai"
     },
     {
@@ -8502,8 +8502,8 @@
       "id": "flutter.serverIconsCount",
       "en": "{n} customized",
       "group": "Connections & sync",
-      "revision": "3b8c14444cb65aac",
-      "text": "{n} индивидуализированная",
+      "revision": "c8fa0b74258e8170",
+      "text": "Изменено: {n}",
       "state": "ai"
     },
     {
@@ -8590,9 +8590,9 @@
       "id": "flutter.gaplessNotReady",
       "en": "Start playing a song to check gapless playback.",
       "group": "Playback & audio",
-      "revision": "90a21b7424c93f34",
-      "text": "Начни играть песню, чтобы проверить бездну воспроизведения.",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "flutter.gaplessCacheRetained",
@@ -8638,8 +8638,8 @@
       "id": "flutter.preCacheSongs",
       "en": "{n, plural, =1{1 song} other{{n} songs}}",
       "group": "Downloads & cache",
-      "revision": "f7a0b749fd95ae56",
-      "text": "{n, plural, =1{1 песня} other{{n} песня}}",
+      "revision": "92671a44fae88783",
+      "text": "{n, plural, =1{Треков: 1} other{Треков: {n}}}",
       "state": "ai"
     },
     {
@@ -8736,8 +8736,8 @@
       "id": "flutter.addrFnIdTab",
       "en": "FN ID",
       "group": "General",
-      "revision": "fcb9ff6a39ff63be",
-      "text": "Идентификационный номер FN",
+      "revision": "7ae63f7ad9b89e0a",
+      "text": "FN ID",
       "state": "ai"
     },
     {
@@ -8912,8 +8912,8 @@
       "id": "flutter.addrSkipSslShort",
       "en": "No cert check",
       "group": "General",
-      "revision": "fe458352183aec4c",
-      "text": "Нет чека сирты.",
+      "revision": "dde5c54dfa577bfe",
+      "text": "Пропустить проверку сертификата",
       "state": "ai"
     },
     {
@@ -8992,8 +8992,8 @@
       "id": "flutter.addrAudioBitrate",
       "en": "Bitrate",
       "group": "Playback & audio",
-      "revision": "e4848c4ce7cc3e6c",
-      "text": "Бутрат",
+      "revision": "4b053596850f7bc8",
+      "text": "Битрейт",
       "state": "ai"
     },
     {
@@ -9272,8 +9272,8 @@
       "id": "flutter.qrLoginDone",
       "en": "Signed in",
       "group": "Accounts & membership",
-      "revision": "8880dfd51122b5bc",
-      "text": "Подписано в",
+      "revision": "cecadd5a394f7c06",
+      "text": "Вход выполнен",
       "state": "ai"
     },
     {
@@ -9472,8 +9472,8 @@
       "id": "flutter.qrCfgSealFailed",
       "en": "Couldn't pack the settings. Please try again.",
       "group": "General",
-      "revision": "6c149db52e625ddc",
-      "text": "Не смог упаковать настройки. Попробуйте еще раз.",
+      "revision": "bb744cdf858755f7",
+      "text": "Не удалось упаковать настройки. Повторите попытку.",
       "state": "ai"
     },
     {
@@ -9520,16 +9520,16 @@
       "id": "flutter.qrRestoreApplying",
       "en": "Restoring settings…",
       "group": "Accounts & membership",
-      "revision": "9a534aa1b63479a9",
-      "text": "Восстановление настройок...",
+      "revision": "64d28869d49d397a",
+      "text": "Восстановление настроек…",
       "state": "ai"
     },
     {
       "id": "flutter.qrRestoreMissingProfile",
       "en": "No settings were received. Refresh the code and try again.",
       "group": "Accounts & membership",
-      "revision": "bf58f03fa32d2dbb",
-      "text": "Никаких настроек получено не было. Обновить код и попробовать снова.",
+      "revision": "46a56a46145aef80",
+      "text": "Настройки не получены. Обновите QR-код и повторите попытку.",
       "state": "ai"
     },
     {
@@ -9616,8 +9616,8 @@
       "id": "flutter.accountSignOut",
       "en": "Sign out",
       "group": "Accounts & membership",
-      "revision": "fbadc746b0c47288",
-      "text": "Выйти",
+      "revision": "f3c6a6e7e57540b9",
+      "text": "Выйти из аккаунта",
       "state": "ai"
     },
     {
@@ -9673,8 +9673,8 @@
       "id": "flutter.vipLifetime",
       "en": "Lifetime membership",
       "group": "Accounts & membership",
-      "revision": "710549c3a792be48",
-      "text": "Бессрочная подписка",
+      "revision": "e3b54e1cb877cfe9",
+      "text": "Пожизненное членство",
       "state": "ai"
     },
     {
@@ -10185,8 +10185,8 @@
       "id": "flutter.payWaiting",
       "en": "Waiting for payment…",
       "group": "General",
-      "revision": "c5cfec41bc95af86",
-      "text": "Жду оплаты...",
+      "revision": "42e7dc11a8ca07c9",
+      "text": "Ожидание оплаты…",
       "state": "ai"
     },
     {
@@ -10377,9 +10377,9 @@
       "id": "flutter.playClaimTitle",
       "en": "Claim lifetime VIP",
       "group": "Playback & audio",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "911184773c81ad50",
+      "text": "Получить бессрочный VIP-статус",
+      "state": "ai"
     },
     {
       "id": "flutter.playClaimSource",
@@ -10425,8 +10425,8 @@
       "id": "flutter.playClaimSuccess",
       "en": "Your lifetime membership is active.",
       "group": "Playback & audio",
-      "revision": "5282abc09abedd8b",
-      "text": "Ваша бессрочная подписка активна.",
+      "revision": "b1a508d641288524",
+      "text": "Пожизненное членство активировано.",
       "state": "ai"
     },
     {
@@ -10490,8 +10490,8 @@
       "en": "Remove",
       "group": "General",
       "hint": "Unlink a device",
-      "revision": "e20407d7dadedde1",
-      "text": "Убрать",
+      "revision": "9c02062f9792e7e4",
+      "text": "Отвязать",
       "state": "ai"
     },
     {
@@ -10770,24 +10770,24 @@
       "id": "flutter.privacySection",
       "en": "Privacy & agreements",
       "group": "Accounts & membership",
-      "revision": "152373d57b8fdc50",
-      "text": "Соглашения о неприкосновенности частной жизни",
+      "revision": "37352a17c33295ec",
+      "text": "Конфиденциальность и соглашения",
       "state": "ai"
     },
     {
       "id": "flutter.privacyWithdraw",
       "en": "Withdraw privacy consent",
       "group": "Accounts & membership",
-      "revision": "212f35e1420e9a30",
-      "text": "Отмена согласия на неприкосновенность частной жизни",
+      "revision": "aeb6acc7242f096e",
+      "text": "Отозвать согласие с политикой конфиденциальности",
       "state": "ai"
     },
     {
       "id": "flutter.privacyWithdrawBody",
       "en": "SonaWave will close right away, and you'll need to agree again next time you open it. Servers, playlists and other data on this device are kept. To delete your account, use \"Delete account\" instead.",
       "group": "Accounts & membership",
-      "revision": "f94de962d5434a9b",
-      "text": "SonaWave закроется прямо сейчас, и вы должны будете договориться снова, когда вы откроете его в следующий раз. Серверы, списки воспроизведения и другие данные на этом устройстве сохранены. Для удаления вашего аккаунта вместо этого используйте \"Исключить счет\".",
+      "revision": "611101e0ad19d418",
+      "text": "SonaWave сразу закроется. При следующем запуске потребуется снова дать согласие. Серверы, плейлисты и другие данные на этом устройстве сохранятся. Для удаления учётной записи выберите «Удалить учётную запись».",
       "state": "ai"
     },
     {
@@ -10898,8 +10898,8 @@
       "id": "flutter.privacyDisagreeBody",
       "en": "SonaWave can't be used without agreeing to the Privacy Policy, and will close. You can take another look at the documents first.",
       "group": "Accounts & membership",
-      "revision": "4e0dc30ccd6cacdd",
-      "text": "SonaWave не может быть использован без согласия на политику конфиденциальности и будет закрыт. Вы можете сначала еще раз взглянуть на документы.",
+      "revision": "d5a1911c6b3734a7",
+      "text": "Без согласия с политикой конфиденциальности использовать SonaWave нельзя. Приложение закроется. Перед принятием решения можно ещё раз прочитать документы.",
       "state": "ai"
     },
     {
@@ -10922,16 +10922,16 @@
       "id": "flutter.accountDelete",
       "en": "Delete account",
       "group": "Accounts & membership",
-      "revision": "19d99d5c6af8688f",
-      "text": "Удалить аккаунт",
+      "revision": "7adf63df205a0fb9",
+      "text": "Удалить учётную запись",
       "state": "ai"
     },
     {
       "id": "flutter.accountDeleteHint",
       "en": "Permanently deletes your account and membership",
       "group": "Accounts & membership",
-      "revision": "44d2a67416ab9e7a",
-      "text": "Постоянно удаляет ваш счет и членский состав",
+      "revision": "7aded0a2e1cf2266",
+      "text": "Учётная запись и привилегии участника будут удалены навсегда.",
       "state": "ai"
     },
     {
@@ -10954,8 +10954,8 @@
       "id": "flutter.accountDeleteConfirm",
       "en": "Delete account",
       "group": "Accounts & membership",
-      "revision": "bd023f908febb343",
-      "text": "Удалить аккаунт",
+      "revision": "c87edf6840785430",
+      "text": "Удалить учётную запись",
       "state": "ai"
     },
     {
@@ -11018,9 +11018,9 @@
       "id": "flutter.srcBaiduDesc",
       "en": "Play music from Baidu Netdisk",
       "group": "General",
-      "revision": "ff142cbf2cc03947",
-      "text": "Играть музыку из Baidu Netdisk",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "flutter.srcBaiduLong",
@@ -11034,8 +11034,8 @@
       "id": "flutter.baiduAuthTitle",
       "en": "Authorize Baidu Netdisk",
       "group": "Connections & sync",
-      "revision": "41023bb38a4452bc",
-      "text": "Разрешить Baidu Netdisk",
+      "revision": "0585d5b3b759f1df",
+      "text": "Разрешить доступ к Baidu Netdisk",
       "state": "ai"
     },
     {
@@ -11122,8 +11122,8 @@
       "id": "flutter.baiduAuthHint",
       "en": "Authorization only covers the \"我的应用数据/听澜盒\" folder. You can revoke it any time in your Baidu account settings.",
       "group": "Connections & sync",
-      "revision": "a68bd21169ddf4ed",
-      "text": "Разрешение покрывает только папку \"Информационно-промышленные данные\". Вы можете отменить ее в любое время в настройках счетов Baidu.",
+      "revision": "9835fd7b0d1dffaa",
+      "text": "Доступ предоставляется только к папке «我的应用数据/听澜盒». Отозвать его можно в любой момент в настройках аккаунта Baidu.",
       "state": "ai"
     },
     {
@@ -11138,8 +11138,8 @@
       "id": "flutter.baiduFolderHint",
       "en": "Baidu only lets third-party apps read their own app folder. In Baidu Netdisk, move your music folder into \"我的应用数据/听澜盒\" (instant, nothing is re-uploaded), then sync once here.",
       "group": "Library & metadata",
-      "revision": "98b4fb0973692570",
-      "text": "Байду только позволяет приложениям третьей стороны прочесть свою собственную папку приложений. В Baidu Netdisk году переведи свою музыкальную папку в папку \"Instant, ничего не перезагружено), затем синхронизируй один раз.",
+      "revision": "292ad1b0b55a3d41",
+      "text": "Baidu разрешает сторонним приложениям читать только свою папку. В Baidu Netdisk переместите папку с музыкой в «我的应用数据/听澜盒». Это происходит сразу, без повторной загрузки. Затем запустите здесь синхронизацию один раз.",
       "state": "ai"
     },
     {
@@ -11162,8 +11162,8 @@
       "id": "flutter.baiduAuthorizedAs",
       "en": "Authorized: {name}",
       "group": "Connections & sync",
-      "revision": "2c539bd4691c6c61",
-      "text": "Санкционировано: {name}",
+      "revision": "ab6fb2688d74c836",
+      "text": "Доступ разрешён: {name}",
       "state": "ai"
     },
     {
@@ -11503,9 +11503,9 @@
       "id": "flutter.obTitleAdvanced",
       "en": "Tune playback",
       "group": "Connections & sync",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "01f4083a553ed2a2",
+      "text": "Настроить воспроизведение",
+      "state": "ai"
     },
     {
       "id": "flutter.obSubAdvanced",
@@ -11739,56 +11739,56 @@
       "id": "flutter.miniBarCollapse",
       "en": "Collapse player",
       "group": "General",
-      "revision": "9391bf693599b8b4",
-      "text": "Проигрыватель коллапса",
+      "revision": "6655eeb606c4b3a8",
+      "text": "Свернуть управление воспроизведением",
       "state": "ai"
     },
     {
       "id": "flutter.checkUpdate",
       "en": "Check for updates",
       "group": "General",
-      "revision": "3cad38b490420121",
-      "text": "Проверка обновления",
+      "revision": "0a986a433a540cb1",
+      "text": "Проверить обновления",
       "state": "ai"
     },
     {
       "id": "flutter.updateSource",
       "en": "Update source",
       "group": "Connections & sync",
-      "revision": "20516e6ca337b8b8",
-      "text": "Обновить источник",
+      "revision": "61a1c94295146484",
+      "text": "Источник обновлений",
       "state": "ai"
     },
     {
       "id": "flutter.updateSourceAuto",
       "en": "Auto",
       "group": "Connections & sync",
-      "revision": "38893e59bb6d138f",
-      "text": "Авто",
+      "revision": "3a866597322d4ab1",
+      "text": "Автоматически",
       "state": "ai"
     },
     {
       "id": "flutter.updateSourceAutoHint",
       "en": "Simplified Chinese uses the China mirror, other languages use GitHub",
       "group": "Connections & sync",
-      "revision": "3b1a60b120d93534",
-      "text": "Упрощенный китайский использует китайское зеркало, другие языки - GitHub.",
+      "revision": "9f5db892b6d28356",
+      "text": "Для упрощённого китайского используется сервер в Китае, для остальных языков — GitHub.",
       "state": "ai"
     },
     {
       "id": "flutter.updateSourceGitcode",
       "en": "China mirror (GitCode)",
       "group": "Connections & sync",
-      "revision": "333c8678ca08e3be",
-      "text": "Китайское зеркало (GitCode)",
+      "revision": "4afe05ee0e82d93e",
+      "text": "Сервер в Китае (GitCode)",
       "state": "ai"
     },
     {
       "id": "flutter.updateSourceGithub",
       "en": "Global (GitHub)",
       "group": "Connections & sync",
-      "revision": "1a8e1c884272453d",
-      "text": "Глобальный уровень (GitHub)",
+      "revision": "05a5318b0f4f80e1",
+      "text": "Международный сервер (GitHub)",
       "state": "ai"
     },
     {
@@ -11803,24 +11803,24 @@
       "id": "flutter.updateChecking",
       "en": "Checking for updates…",
       "group": "General",
-      "revision": "728286fbdc2bbbf2",
-      "text": "Проверка на обновление...",
+      "revision": "39f7528033bd29e3",
+      "text": "Проверка обновлений…",
       "state": "ai"
     },
     {
       "id": "flutter.updateLatest",
       "en": "You're on the latest version",
       "group": "General",
-      "revision": "0942555b4c659a6c",
-      "text": "Ты в последней версии.",
+      "revision": "2aa01fbd7c6e788b",
+      "text": "Установлена последняя версия.",
       "state": "ai"
     },
     {
       "id": "flutter.updateFailed",
       "en": "Couldn't check for updates. Try switching the update source.",
       "group": "General",
-      "revision": "1fb48e8ae330906b",
-      "text": "Не удалось проверить обновления. Попробуйте поменять источник обновления.",
+      "revision": "895ad5f29cce7022",
+      "text": "Не удалось проверить обновления. Попробуйте сменить источник обновлений.",
       "state": "ai"
     },
     {
@@ -11835,8 +11835,8 @@
       "id": "flutter.updateCurrentVersion",
       "en": "Current version: {version}",
       "group": "General",
-      "revision": "d47148cfb37b0908",
-      "text": "Текущий вариант: {version}",
+      "revision": "6f45208d099517d6",
+      "text": "Текущая версия: {version}",
       "state": "ai"
     },
     {
@@ -11867,32 +11867,32 @@
       "id": "flutter.updateDownloading",
       "en": "Downloading… {percent}%",
       "group": "Downloads & cache",
-      "revision": "804cbcbf3b607cc4",
-      "text": "Загрузка... {percent}%",
+      "revision": "c97379aeb0ac70f1",
+      "text": "Загрузка… {percent}%",
       "state": "ai"
     },
     {
       "id": "flutter.updateInstallerStarted",
       "en": "The installer has started. SonaWave will now close.",
       "group": "General",
-      "revision": "4bf4d94af649b661",
-      "text": "Строитель уже начал. SonaWave сейчас закроется.",
+      "revision": "1cba3fbf642f552f",
+      "text": "Установщик запущен. SonaWave будет закрыт.",
       "state": "ai"
     },
     {
       "id": "flutter.updateOpenManually",
       "en": "Open this link in a browser to download:",
       "group": "General",
-      "revision": "6800b5fd7f8585cc",
-      "text": "Откройте эту ссылку в браузере для загрузки:",
+      "revision": "458e93738b64bb7d",
+      "text": "Для скачивания откройте эту ссылку в браузере:",
       "state": "ai"
     },
     {
       "id": "flutter.updateNeverRemind",
       "en": "Don't remind me",
       "group": "General",
-      "revision": "b5dfdbe226d3bb44",
-      "text": "Не напоминай мне",
+      "revision": "0ea406b5ee641015",
+      "text": "Больше не напоминать",
       "state": "ai"
     },
     {
@@ -11908,9 +11908,9 @@
       "id": "flutter.hideVideoPlaylistsDesc",
       "en": "SonaWave plays audio only, while Emby/Jellyfin playlists may also contain videos. When enabled, playlists without any audio are hidden (empty playlists are kept)",
       "group": "Playlists & queue",
-      "revision": "db2114078e5f0c4d",
-      "text": "SonaWave играет только аудио, в то время как Emby/Jellyfin плейлисты могут также содержать видео.",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "flutter.uiMode",
@@ -12052,9 +12052,9 @@
       "id": "flutter.queueClearConfirm",
       "en": "Clear the play queue? Playback stops.",
       "group": "Playlists & queue",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "9ce115dd21e820c3",
+      "text": "Очистить очередь? Воспроизведение остановится.",
+      "state": "ai"
     },
     {
       "id": "flutter.queueLocate",
@@ -12100,9 +12100,9 @@
       "id": "flutter.metaEmbedHint",
       "en": "Written into the audio file itself (MP3 / FLAC), so other players see it too. Other tags in the file are kept.",
       "group": "Library & metadata",
-      "revision": "cf797429b4a288b9",
-      "text": "Записано в сам аудио файл (MP3 / FLAC), так что другие игроки тоже видят его. Другие метки в файле сохранены.",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "flutter.metaEmbedFormatHint",
@@ -12236,9 +12236,9 @@
       "id": "flutter.dlCacheMoved",
       "en": "{n, plural, =0{No cached songs queued} =1{Queued 1 cached song to save} other{Queued {n} cached songs to save}}",
       "group": "Downloads & cache",
-      "revision": "42f6f8889113948b",
-      "text": "{n, plural, =0{Никаких скрытых песен в очереди} =1{1 клетчатая песня, чтобы спасти} other{Кьюэд {n} скафандровые песни, чтобы сохранить}}",
-      "state": "ai"
+      "revision": "fc9df375b051433e",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "flutter.localManage",
@@ -12324,9 +12324,9 @@
       "id": "flutter.downloadRecordsCleaned",
       "en": "{n, plural, =0{No missing download records} =1{Removed 1 missing download record} other{Removed {n} missing download records}}",
       "group": "Downloads & cache",
-      "revision": "ffcd85aff3c67510",
-      "text": "{n, plural, =0{Нет отсутствующих записей загрузки} =1{Удалить 1 отсутствующую запись загрузки} other{Удалить недостающие записи скачивания {n}}}",
-      "state": "ai"
+      "revision": "3168bda029a4aa8c",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "flutter.dlCacheTransferResult",
@@ -12340,9 +12340,9 @@
       "id": "flutter.dlCacheHint",
       "en": "Songs fully cached while playing. Moving them to downloads keeps them for good, without downloading again.",
       "group": "Downloads & cache",
-      "revision": "12d0a87e4c0efeb0",
-      "text": "Песни полностью скачаны во время игры. Перенос их на скачивания держит их навсегда, не загрузив снова.",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "flutter.dlImport",
@@ -12452,8 +12452,8 @@
       "id": "flutter.localMusicArchiveHint",
       "en": "You can also restore downloads for {source} when a song has a matching SonaWave JSON file and still exists on that source.",
       "group": "Library & metadata",
-      "revision": "de2b28e3a0251059",
-      "text": "Вы также можете восстановить скачивание для {source}, когда у песни есть совпадающий файл SonaWave JSPON и все еще существует на этом источнике.",
+      "revision": "35204a32c1fe7e93",
+      "text": "Можно также восстановить записи о загрузках из источника «{source}», если у трека есть одноимённый файл JSON приложения SonaWave и оригинал всё ещё доступен в этом источнике.",
       "state": "ai"
     },
     {
@@ -12468,9 +12468,9 @@
       "id": "flutter.localMusicArchiveResult",
       "en": "{restored, plural, one{Restored one download record.} other{Restored {restored} download records.}}{existing, plural, =0{} one{ One record already exists.} other{ {existing} already exist.}}",
       "group": "Library & metadata",
-      "revision": "946daf783fd649db",
-      "text": "{restored, plural, one{Возвращение одной записи скачивания.} other{Возвращение {restored} записи скачивания.}}{existing, plural, =0{} one{ Один рекорд уже существует.} other{ {existing} уже существует.}}",
-      "state": "ai"
+      "revision": "8696a8bbce94aba7",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "flutter.localMusicArchiveFailed",
@@ -12492,17 +12492,17 @@
       "id": "flutter.localMusicImportSkipped",
       "en": "{count, plural, one{Skipped one song already imported.} other{Skipped {count} songs already imported.}}",
       "group": "Library & metadata",
-      "revision": "3b1502c16c0ab96c",
-      "text": "{count, plural, one{Одна песня уже импортирована.} other{Выбросил {count} песню, уже импортированную.}}",
-      "state": "ai"
+      "revision": "ff28c5fce8b2f432",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "flutter.localMusicImportPartial",
       "en": "{count, plural, one{Couldn’t add one song.} other{Couldn’t add {count} songs.}}",
       "group": "Library & metadata",
-      "revision": "3b16e401cea76859",
-      "text": "{count, plural, one{Не мог добавить одну песню.} other{Не мог добавить {count} песню.}}",
-      "state": "ai"
+      "revision": "688de2d0fa158ac0",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "flutter.localMusicImportFailed",
@@ -12748,8 +12748,8 @@
       "id": "flutter.plRemoveDone",
       "en": "Removed {n} songs",
       "group": "Playlists & queue",
-      "revision": "90e83c27ca390119",
-      "text": "Удалить {n} песню",
+      "revision": "791829371bbef15b",
+      "text": "Убрано треков: {n}",
       "state": "ai"
     },
     {
@@ -13150,9 +13150,9 @@
       "id": "flutter.vipFeatCustomCover",
       "en": "Custom default cover",
       "group": "Library & metadata",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "b80907514f4fd302",
+      "text": "Своя обложка по умолчанию",
+      "state": "ai"
     },
     {
       "id": "flutter.defaultCoverDiscVinyl",
@@ -13439,8 +13439,8 @@
       "id": "flutter.fileopMoveDone",
       "en": "Moved {n} songs",
       "group": "General",
-      "revision": "73c6cbd81105eec8",
-      "text": "Переведено {n} песня",
+      "revision": "3e586cbc37a80d0e",
+      "text": "Перемещено треков: {n}",
       "state": "ai"
     },
     {
@@ -13471,8 +13471,8 @@
       "id": "flutter.fileopDeleteNasFolderConfirm",
       "en": "Permanently delete the folder “{name}” and all files inside it from the NAS?",
       "group": "Library & metadata",
-      "revision": "9946da5edb6104d5",
-      "text": "Непрерывно удалять папку SR{name} и все файлы внутри неё из NAS?",
+      "revision": "749043ff605730e0",
+      "text": "Навсегда удалить с NAS папку «{name}» и все файлы в ней?",
       "state": "ai"
     },
     {
@@ -13503,9 +13503,9 @@
       "id": "flutter.fileopDeleteResult",
       "en": "Deleted {ok}, failed {failed}",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "d14d8111f9776762",
+      "text": "Удалено: {ok}, ошибок: {failed}",
+      "state": "ai"
     },
     {
       "id": "flutter.fileopFolderDeleted",
@@ -13647,8 +13647,8 @@
       "id": "flutter.smbDiscStop",
       "en": "Stop",
       "group": "Connections & sync",
-      "revision": "ebac4709d87fd9f8",
-      "text": "Остановить",
+      "revision": "798c9799fa2db668",
+      "text": "Остановить сканирование",
       "state": "ai"
     },
     {
@@ -13992,8 +13992,8 @@
       "id": "flutter.metaFillIntroRemote",
       "en": "Results are written back to the server as sibling .cover.jpg / .lrc files. Audio files themselves are never modified.",
       "group": "Library & metadata",
-      "revision": "fbe77a2fa5d3b194",
-      "text": "Результаты записываются на сервер как файлы для сестринства .cover.jpg / lrc. Сами аудиофайлы никогда не модифицируются.",
+      "revision": "8f04c2b660371277",
+      "text": "Результаты записываются на сервер в файлы .cover.jpg и .lrc рядом с треками. Сами аудиофайлы не изменяются.",
       "state": "ai"
     },
     {
@@ -14108,8 +14108,8 @@
       "en": "Scan for gaps",
       "harmonyKey": "metafill_scan",
       "group": "Library & metadata",
-      "revision": "43993223e1185424",
-      "text": "Сканирование пробелов",
+      "revision": "cbb0adc4a78ac9d1",
+      "text": "Найти недостающие элементы",
       "state": "ai"
     },
     {
@@ -14215,8 +14215,8 @@
       "en": "Paused",
       "harmonyKey": "metafill_phase_paused",
       "group": "Library & metadata",
-      "revision": "af3a999bbc083fc7",
-      "text": "Приостановлено",
+      "revision": "514ce5731090fec5",
+      "text": "Пауза",
       "state": "ai"
     },
     {
@@ -14241,8 +14241,8 @@
       "id": "flutter.metaFillElapsed",
       "en": "Elapsed {time}",
       "group": "Library & metadata",
-      "revision": "0e77619a42dad23f",
-      "text": "Покрыто {time}",
+      "revision": "8661628701a1121a",
+      "text": "Прошло: {time}",
       "state": "ai"
     },
     {
@@ -14281,8 +14281,8 @@
       "id": "flutter.metaFillStatFilled",
       "en": "{n} filled",
       "group": "Library & metadata",
-      "revision": "54a3d88dd75fc960",
-      "text": "заполнено {n}",
+      "revision": "3d4a37ab63566b14",
+      "text": "Дополнено: {n}",
       "state": "ai"
     },
     {
@@ -14575,8 +14575,8 @@
       "id": "flutter.dlPermTitle",
       "en": "Allow floating lyrics",
       "group": "Downloads & cache",
-      "revision": "90745723758f49dd",
-      "text": "Разрешить плавучие тексты",
+      "revision": "2204fa9d6057d7ab",
+      "text": "Разрешить показ текста поверх других приложений",
       "state": "ai"
     },
     {
@@ -14719,8 +14719,8 @@
       "id": "flutter.carLyricsSampleTitle",
       "en": "Song",
       "group": "Lyrics & subtitles",
-      "revision": "c9460bb61585642b",
-      "text": "Трек",
+      "revision": "839c295290fcd679",
+      "text": "Название трека",
       "state": "ai"
     },
     {
@@ -15249,8 +15249,8 @@
       "id": "flutter.lyricCalWriteLrc",
       "en": "Write to .lrc",
       "group": "Lyrics & subtitles",
-      "revision": "628c000cdd65bea8",
-      "text": "Напиши .rc",
+      "revision": "e9dbfde00a045c90",
+      "text": "Записать в файл .lrc",
       "state": "ai"
     },
     {
@@ -15289,16 +15289,16 @@
       "id": "flutter.lyricCalWriteOk",
       "en": "Saved to the .lrc file next to the song",
       "group": "Lyrics & subtitles",
-      "revision": "0531b2f63f3ee725",
-      "text": "Сохранено в файле Irc рядом с песней",
+      "revision": "539ad2a063927b41",
+      "text": "Сохранено в одноимённом файле .lrc рядом с треком.",
       "state": "ai"
     },
     {
       "id": "flutter.lyricCalWriteFailed",
       "en": "Couldn't write the file. The calibration is still saved on this device.",
       "group": "Lyrics & subtitles",
-      "revision": "4196128f7bce46c1",
-      "text": "Не смог записать файл. Калибровка все еще сохранена на этом устройстве.",
+      "revision": "10effe762d81d92a",
+      "text": "Не удалось записать файл. Настройка синхронизации текста сохранена на этом устройстве.",
       "state": "ai"
     },
     {
@@ -15313,9 +15313,9 @@
       "id": "flutter.exclusiveHintAndroid",
       "en": "Android 7.0+. After permission, the DAC handles output and volume, automatically trying DoP / Native DSD.",
       "group": "General",
-      "revision": "01d4af1b3e5cd0cf",
-      "text": "Android 7.0+. После разрешения, DAC обрабатывает выход и объем, автоматически попробуя DOP / Final DSD.",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "flutter.usbNeedAndroid14",
@@ -15329,8 +15329,8 @@
       "id": "flutter.usbNoDac",
       "en": "No USB DAC detected",
       "group": "Playback & audio",
-      "revision": "0e8ff23546d73504",
-      "text": "No USB DAC",
+      "revision": "6dc627e39cfee432",
+      "text": "USB-ЦАП (DAC) не обнаружен",
       "state": "ai"
     },
     {
@@ -15370,8 +15370,8 @@
       "id": "flutter.shelfStoreTab",
       "en": "Store",
       "group": "Audiobooks & podcasts",
-      "revision": "19ea488b1a20e8f8",
-      "text": "Сохранить",
+      "revision": "c41e633ae94bb488",
+      "text": "Книжный магазин",
       "state": "ai"
     },
     {
@@ -15811,8 +15811,8 @@
       "en": "Resume",
       "harmonyKey": "history_resume",
       "group": "General",
-      "revision": "62395e273b803a00",
-      "text": "Продолжить",
+      "revision": "71d96dac94e1d70b",
+      "text": "Продолжить прослушивание",
       "state": "ai"
     },
     {
@@ -15854,8 +15854,8 @@
       "id": "flutter.bookListBookCount",
       "en": "{n, plural, =1{1 book} other{{n} books}}",
       "group": "Audiobooks & podcasts",
-      "revision": "0f1f17d02d8d5f0c",
-      "text": "{n, plural, =1{1 книга} other{{n} книга}}",
+      "revision": "59fad4917a12f55f",
+      "text": "{n, plural, =1{Книг: 1} other{Книг: {n}}}",
       "state": "ai"
     },
     {
@@ -15976,8 +15976,8 @@
       "id": "flutter.bookListResume",
       "en": "Resume",
       "group": "Audiobooks & podcasts",
-      "revision": "5323dee74c65b5c8",
-      "text": "Продолжить",
+      "revision": "cdfb25c7682c524e",
+      "text": "Продолжить прослушивание",
       "state": "ai"
     },
     {
@@ -16196,8 +16196,8 @@
       "id": "flutter.storeTitle",
       "en": "Store",
       "group": "General",
-      "revision": "603f520b4af7f078",
-      "text": "Сохранить",
+      "revision": "ad7012143645054b",
+      "text": "Книжный магазин",
       "state": "ai"
     },
     {
@@ -16228,8 +16228,8 @@
       "id": "flutter.storeAuthorPickTitle",
       "en": "Listeners of “{title}” also like",
       "group": "Connections & sync",
-      "revision": "23716a10745f6fa7",
-      "text": "Слушатели ОСТ{title}",
+      "revision": "920dfcfff667f186",
+      "text": "Тем, кто слушает «{title}», также нравится",
       "state": "ai"
     },
     {
@@ -16244,9 +16244,9 @@
       "id": "flutter.storeEmpty",
       "en": "No books yet. The library may still be syncing, or this source has no audiobooks — tap refresh at the top right to try again.",
       "group": "General",
-      "revision": "fd2148026a63a2b9",
-      "text": "Библиотека, возможно, все еще синхронизируется, или у этого источника нет аудиокниги — кран освежает справа сверху, чтобы попробовать снова.",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "flutter.bookPageTitle",
@@ -16300,9 +16300,9 @@
       "id": "flutter.bookPageOrderResetDone",
       "en": "Default chapter order restored",
       "group": "Audiobooks & podcasts",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "999151f9f14754c0",
+      "text": "Восстановлен исходный порядок глав",
+      "state": "ai"
     },
     {
       "id": "flutter.bookPageAddToList",
@@ -16348,16 +16348,16 @@
       "id": "flutter.bookLblChapterCount",
       "en": "{n, plural, =1{1 chapter} other{{n} chapters}}",
       "group": "Audiobooks & podcasts",
-      "revision": "5de23b393c7f132b",
-      "text": "{n, plural, =1{1 глава} other{{n} глава}}",
+      "revision": "b3321049b2c4b7d8",
+      "text": "{n, plural, =1{Глав: 1} other{Глав: {n}}}",
       "state": "ai"
     },
     {
       "id": "flutter.bookLblBookCount",
       "en": "{n, plural, =1{1 book} other{{n} books}}",
       "group": "Audiobooks & podcasts",
-      "revision": "cc920dc7d31272bb",
-      "text": "{n, plural, =1{1 книга} other{{n} книга}}",
+      "revision": "378486771df4e4c8",
+      "text": "{n, plural, =1{Книг: 1} other{Книг: {n}}}",
       "state": "ai"
     },
     {
@@ -16660,8 +16660,8 @@
       "id": "flutter.mediaScanQueued",
       "en": "Queued",
       "group": "Playlists & queue",
-      "revision": "56d276dd0cd2c570",
-      "text": "В очереди",
+      "revision": "33e1db4d8d03ae12",
+      "text": "Ожидание сканирования",
       "state": "ai"
     },
     {
@@ -16852,9 +16852,9 @@
       "id": "flutter.folderCardSongsDirs",
       "en": "{songs, plural, =1{1 song} other{{songs} songs}} · {dirs, plural, =1{1 folder} other{{dirs} folders}}",
       "group": "Library & metadata",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "6c34579e8bbd38d5",
+      "text": "{songs, plural, =1{Треков: 1} other{Треков: {songs}}} · {dirs, plural, =1{Папок: 1} other{Папок: {dirs}}}",
+      "state": "ai"
     },
     {
       "id": "flutter.clearRating",
@@ -16900,24 +16900,24 @@
       "id": "flutter.castReceiverHint",
       "en": "Let phones on the same Wi-Fi cast songs to this device (DLNA)",
       "group": "General",
-      "revision": "73a69140e59f66f4",
-      "text": "Пусть телефоны на том же Wi-Fi запишет песни к этому устройству (DLNA)",
+      "revision": "cce52b33b81a95eb",
+      "text": "Разрешить телефонам в той же сети Wi-Fi транслировать музыку на это устройство по DLNA.",
       "state": "ai"
     },
     {
       "id": "flutter.castReceiverSwitch",
       "en": "Allow casting to this device",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "93b7c3371cfddec8",
+      "text": "Разрешить трансляцию на это устройство",
+      "state": "ai"
     },
     {
       "id": "flutter.castReceiverSwitchHint",
       "en": "When enabled, DLNA-compatible players on the same local network can find this device and cast to it.",
       "group": "General",
-      "revision": "67a6c7d31ec8c4e0",
-      "text": "При включении DLNA-совместимые игроки в одной и той же локальной сети могут найти это устройство и откинуться на него.",
+      "revision": "9d0badee7bd8d27c",
+      "text": "Если включено, плееры с поддержкой DLNA в той же локальной сети смогут найти это устройство и начать трансляцию на него.",
       "state": "ai"
     },
     {
@@ -16964,9 +16964,9 @@
       "id": "flutter.castStatusOn",
       "en": "Waiting for casts · {addr}",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "5c14921398a62184",
+      "text": "Ожидание трансляции · {addr}",
+      "state": "ai"
     },
     {
       "id": "flutter.castStatusNoNetwork",
@@ -17004,8 +17004,8 @@
       "id": "flutter.castTag",
       "en": "Casting",
       "group": "General",
-      "revision": "a679afd9c22de660",
-      "text": "Трансляция",
+      "revision": "7ad413490c449fde",
+      "text": "Идёт трансляция",
       "state": "ai"
     },
     {
@@ -17100,17 +17100,17 @@
       "id": "flutter.castSendFailed",
       "en": "Cast failed: {error}",
       "group": "General",
-      "revision": "55f339bc8d40fbf6",
-      "text": "Не удалось: {error}",
+      "revision": "6338cb46c663bddb",
+      "text": "Ошибка трансляции: {error}",
       "state": "ai"
     },
     {
       "id": "flutter.castNothingToSend",
       "en": "Nothing in this list can be cast (CUE tracks can't be cast yet)",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "937113891e0607ea",
+      "text": "В этом списке нет треков для трансляции. Трансляция треков CUE пока не поддерживается.",
+      "state": "ai"
     },
     {
       "id": "flutter.castSectionSona",
@@ -17140,8 +17140,8 @@
       "id": "flutter.castNowTo",
       "en": "Casting to {name}",
       "group": "General",
-      "revision": "868209bbaf4a2ae6",
-      "text": "Отсев {name}",
+      "revision": "fe21217df7f8ce94",
+      "text": "Трансляция на {name}",
       "state": "ai"
     },
     {
@@ -17156,32 +17156,32 @@
       "id": "flutter.castDisconnected",
       "en": "Stopped casting; you can continue here",
       "group": "Connections & sync",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "8635a69261b96097",
+      "text": "Трансляция остановлена. Можно продолжить прослушивание на этом устройстве.",
+      "state": "ai"
     },
     {
       "id": "flutter.castEndedTaken",
       "en": "{name} switched to something else; casting stopped",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "fb5986c597bac1ac",
+      "text": "На устройстве {name} запущено другое воспроизведение. Трансляция остановлена.",
+      "state": "ai"
     },
     {
       "id": "flutter.castEndedLost",
       "en": "Lost connection to {name}; casting stopped",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "681ab266501ba969",
+      "text": "Связь с устройством {name} потеряна. Трансляция остановлена.",
+      "state": "ai"
     },
     {
       "id": "flutter.castBadgeTo",
       "en": "Casting to {name}",
       "group": "General",
-      "revision": "0909345392c7da91",
-      "text": "Отсев {name}",
+      "revision": "533372a638761157",
+      "text": "Трансляция на {name}",
       "state": "ai"
     },
     {
@@ -17617,9 +17617,9 @@
       "id": "flutter.credentialStorageUnavailable",
       "en": "The system password store is unavailable. Existing credentials are kept; new login or server changes are only held for this session. Unlock the password store and retry.",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "9afde89ccd146189",
+      "text": "Системное хранилище паролей недоступно. Имеющиеся учётные данные сохранятся. Новые входы и изменения серверов действуют только в этом сеансе. Разблокируйте хранилище и повторите попытку.",
+      "state": "ai"
     },
     {
       "id": "flutter.userRecordsUnavailable",
@@ -17761,8 +17761,8 @@
       "id": "flutter.syncStageStarred",
       "en": "Syncing favorites",
       "group": "Connections & sync",
-      "revision": "b68c115f9b13815e",
-      "text": "Синхронизация любимых",
+      "revision": "165914655a76dd9c",
+      "text": "Синхронизация избранного",
       "state": "ai"
     },
     {
@@ -17801,8 +17801,8 @@
       "id": "flutter.syncElapsed",
       "en": "Elapsed {time}",
       "group": "Connections & sync",
-      "revision": "9f7954442382cf73",
-      "text": "Покрыто {time}",
+      "revision": "c56aaf79d0617969",
+      "text": "Прошло: {time}",
       "state": "ai"
     },
     {
@@ -18322,9 +18322,9 @@
       "id": "flutter.locateSongMissing",
       "en": "The playing song is not in this library",
       "group": "Library & metadata",
-      "revision": "83d09c1d1614e12b",
-      "text": "В этой библиотеке нет игровой песни.",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "flutter.usbDeviceTitle",
@@ -18426,17 +18426,17 @@
       "id": "flutter.usbRateTitle",
       "en": "Sample rate",
       "group": "Playback & audio",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "320d25f6f6b2a532",
+      "text": "Частота дискретизации",
+      "state": "ai"
     },
     {
       "id": "flutter.usbBitsTitle",
       "en": "Bit depth",
       "group": "Playback & audio",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "e2f7b39418d79113",
+      "text": "Разрядность",
+      "state": "ai"
     },
     {
       "id": "flutter.usbAutomatic",
@@ -18466,9 +18466,9 @@
       "id": "flutter.usbVolumeHint",
       "en": "Software volume · DAC hardware volume is unchanged. Bit-perfect samples require unity gain and no processing.",
       "group": "Playback & audio",
-      "revision": "281be07ba331725f",
-      "text": "Объем программного обеспечения · DAC объем аппаратных средств не изменился.",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "flutter.usbDiagnostics",
@@ -18603,8 +18603,8 @@
       "id": "flutter.usbDsdMute",
       "en": "Mute DSD",
       "group": "Playback & audio",
-      "revision": "308c562e0acc94a3",
-      "text": "Муть DSD",
+      "revision": "78a4bac1edac163a",
+      "text": "Отключить звук DSD",
       "state": "ai"
     },
     {
@@ -18667,9 +18667,9 @@
       "id": "flutter.usbDacVolume",
       "en": "DAC volume",
       "group": "Playback & audio",
-      "revision": "3dcdbb6181b499a0",
-      "text": "DAC объем",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "flutter.usbHardwareVolumeHint",
@@ -18683,9 +18683,9 @@
       "id": "flutter.usbSoftwareVolumeHint",
       "en": "Software attenuation is active because hardware volume is unavailable, insufficient or explicitly bypassed. DSD needs PCM while this attenuation is required.",
       "group": "Playback & audio",
-      "revision": "ad6cde1124d6accc",
-      "text": "Программное смягчение является активным, поскольку объем аппаратных средств недоступен, недостаточно или явно удален. DSD нуждается в PCM, в то время как это требуется.",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "flutter.usbVolumeAttenuation",
@@ -18747,9 +18747,9 @@
       "id": "flutter.usbHardwareMinHint",
       "en": "Hardware volume is at its minimum (maximum attenuation). For a lower level, turn on Force software volume.",
       "group": "Playback & audio",
-      "revision": "b9be3ea054fbdd99",
-      "text": "Минимальный объем аппаратного обеспечения (максимальное сокращение).",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "flutter.usbHardwareMaxHint",
@@ -18795,17 +18795,17 @@
       "id": "flutter.usbForceSoftwareVolumeHint",
       "en": "Usually leave this off. Use it if hardware volume does not change the sound; DSD then uses PCM so volume remains adjustable.",
       "group": "Playback & audio",
-      "revision": "77380b249f9aceb2",
-      "text": "Обычно это оставьте. Используйте его, если объем оборудования не изменяет звук; DSD затем использует PCM, так что объем остается регулируемым.",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "flutter.usbSafeVolumeHint",
       "en": "Connections restore the saved dB target, starting at about −42.4 dB or quieter. Hardware percentages depend on the device range; switching modes preserves the dB target, rounded down in volume. Keys and sliders control the same DAC volume.",
       "group": "Playback & audio",
-      "revision": "dc1f910943f93adf",
-      "text": "Соединения восстанавливают сохранённую цель дБ, начиная с −42.4 дБ или спокойнее. Процентная доля аппаратных средств зависит от диапазона устройства; переключание режимов сохраняет цель дБ, округленная по объему. Ключи и ползунки контролируют тот же объем DAC.",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "flutter.usbDirectProcessingHint",
@@ -18883,9 +18883,9 @@
       "id": "flutter.usbFallbackSoftwareSelected",
       "en": "Forced software volume is enabled, so DSD uses PCM. Turn it off to automatically check DAC hardware volume and retry bitstream output.",
       "group": "Playback & audio",
-      "revision": "9fbfe9f39fc6657b",
-      "text": "Принудительный объем программного обеспечения включен, поэтому DSD использует PCM. Выключите его для автоматической проверки объема аппаратных средств DAC и перепробуйте битстрим.",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "flutter.usbFallbackHardwareVolume",
@@ -19139,9 +19139,9 @@
       "id": "flutter.windowsDsdOutputHint",
       "en": "Requires the full Windows build and a DoP-capable DAC. Enables WASAPI exclusive; bypasses EQ, ReplayGain, fades and speed changes. Control bitstream volume on the receiver; lower its volume before testing. Falls back to PCM if unavailable.",
       "group": "Playback & audio",
-      "revision": "8b26c8afc007faf6",
-      "text": "Требует полного Windows композиции и DOP-capable DAC. Включает эксклюзивный режим WASAPI; обходит EQ, ReplayGain, исчезает и изменяет скорость. Контролирует объем бит потока на приемнике; уменьшает его объем перед испытанием. Опускается до PCM, если он отсутствует.",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "flutter.hdmiPassthrough",
@@ -19155,9 +19155,9 @@
       "id": "flutter.hdmiPassthroughHint",
       "en": "For Android boxes connected to an HDMI receiver. Requests supported Dolby/DTS formats; bypasses EQ, ReplayGain, fades and speed changes. Control bitstream volume on the receiver. DSD HDMI passthrough is not supported. USB output takes priority.",
       "group": "General",
-      "revision": "0131b544823fb30e",
-      "text": "Для Android ящика, подключенного к приемнику HDMI. Запросы поддерживают форматы Dolby/DTS; обходит EQ, ReplayGain, исчезает и меняет скорость. Регулярный объем бит потока на приемнике. DSD пропуска HDMI не поддерживается. USB выход имеет приоритет.",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "flutter.copyAudioDiagnostics",
@@ -19395,8 +19395,8 @@
       "id": "flutter.playCoverSize",
       "en": "Player cover size",
       "group": "Playback & audio",
-      "revision": "28bdcf05751ff21a",
-      "text": "Размер покрытия игрока",
+      "revision": "5b3ef824f65f455d",
+      "text": "Размер обложки в плеере",
       "state": "ai"
     },
     {
@@ -19459,16 +19459,16 @@
       "id": "flutter.vinylRotateMiniCover",
       "en": "Rotate mini player artwork",
       "group": "Library & metadata",
-      "revision": "5f5d786269c6ce8e",
-      "text": "Поворачивай мини-плеерские работы",
+      "revision": "0b12d85ec075d8b1",
+      "text": "Вращать обложку мини-плеера",
       "state": "ai"
     },
     {
       "id": "flutter.vinylRotateMiniCoverHint",
       "en": "Keep mini player artwork rotating in sync with the player. Turn off to restore the previous behavior.",
       "group": "Library & metadata",
-      "revision": "5febdf5cd0bdc93f",
-      "text": "Продолжить работу мини-проигрывателя вращаться с игроком. Отключиться, чтобы восстановить предыдущее поведение.",
+      "revision": "a0a013cb89407706",
+      "text": "Обложка мини-плеера вращается синхронно с обложкой плеера. Отключите, чтобы вернуть прежнее поведение.",
       "state": "ai"
     },
     {
@@ -19579,8 +19579,8 @@
       "id": "flutter.coverSceneQueue",
       "en": "Playback queue",
       "group": "Playlists & queue",
-      "revision": "252e55f98da48642",
-      "text": "Очередь воспроизведения",
+      "revision": "1a5edcdd57219eae",
+      "text": "Обложка очереди воспроизведения",
       "state": "ai"
     },
     {
@@ -19956,8 +19956,8 @@
       "id": "flutter.serverSwitchRefreshing",
       "en": "Refreshing home…",
       "group": "Connections & sync",
-      "revision": "0b8cb05d6f63d82f",
-      "text": "Обновляю дом...",
+      "revision": "609bf17d32d6c98c",
+      "text": "Обновление главной страницы…",
       "state": "ai"
     },
     {
@@ -20349,9 +20349,9 @@
       "id": "flutter.downloadSaveFailedMessage",
       "en": "{n, plural, one{One song could not be saved to the download folder. It is kept in Cached and remains playable in the app.} other{{n} songs could not be saved to the download folder. They are kept in Cached and remain playable in the app.}}",
       "group": "Downloads & cache",
-      "revision": "c9e6ec5cf368ddf1",
-      "text": "{n, plural, one{Одна песня не могла быть сохранена в папке скачивания. Она хранится в Cached и остается игровой в приложении.} other{{n} песня не могла быть сохранена в папке скачивания. Она хранится в Cached и остается игровой в приложении.}}",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "flutter.downloadSaveDoNotRemind",
@@ -20381,16 +20381,16 @@
       "id": "flutter.downloadSaveFailureNotice",
       "en": "Download save failure reminders",
       "group": "Downloads & cache",
-      "revision": "9056bea7922b1ba3",
-      "text": "Загрузка напоминания о неполадке",
+      "revision": "fbb9ccac7389f9d4",
+      "text": "Уведомления об ошибках сохранения загрузок",
       "state": "ai"
     },
     {
       "id": "flutter.downloadSaveFailureNoticeHint",
       "en": "When saving fails, keep the song in Cached and show a reminder.",
       "group": "Downloads & cache",
-      "revision": "ee6ca89f43f69926",
-      "text": "Когда спасение провалится, держите песню в Кэдэд и покажите напоминание.",
+      "revision": "f83f814cd3cd5374",
+      "text": "Если сохранить трек не удастся, он останется в кэше и появится уведомление.",
       "state": "ai"
     },
     {
@@ -20907,8 +20907,8 @@
       "id": "flutter.searchSourceTitle",
       "en": "Advanced search settings",
       "group": "Library & metadata",
-      "revision": "26f2650589118885",
-      "text": "Усовершенствованные параметры поиска",
+      "revision": "9b03344f39d5293c",
+      "text": "Расширенные настройки поиска",
       "state": "ai"
     },
     {
@@ -21063,8 +21063,8 @@
       "id": "flutter.podcastEpisodeTotal",
       "en": "{n, plural, one{1 episode} other{{n} episodes}}",
       "group": "Audiobooks & podcasts",
-      "revision": "d389b7030adb9ef1",
-      "text": "{n, plural, one{1 эпизод} other{{n} эпизод}}",
+      "revision": "c8b68608c277ecd5",
+      "text": "{n, plural, one{Эпизодов: 1} other{Эпизодов: {n}}}",
       "state": "ai"
     },
     {
@@ -21487,8 +21487,8 @@
       "en": "Remove",
       "group": "Audiobooks & podcasts",
       "hint": "Remove from the bookshelf",
-      "revision": "561eacf0e29804fd",
-      "text": "Убрать",
+      "revision": "d7d3ec06e54803a0",
+      "text": "Убрать с полки",
       "state": "ai"
     },
     {
@@ -21801,8 +21801,8 @@
       "id": "flutter.lockDuration",
       "en": "Stay unlocked",
       "group": "General",
-      "revision": "e68f76dbfbd31048",
-      "text": "Оставайтесь незапертыми",
+      "revision": "dca7853a05db947e",
+      "text": "Время до повторной блокировки",
       "state": "ai"
     },
     {
@@ -22045,9 +22045,9 @@
       "id": "harmonyos.startup_queue_changed",
       "en": "The play queue has changed. Check the current track, then tap play.",
       "group": "Playlists & queue",
-      "revision": "f0000aa89fb4f595",
-      "text": "Очертания игры изменились. Проверьте текущий трек, а затем прослушивайте.",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "harmonyos.booklist_delete_named",
@@ -22333,9 +22333,9 @@
       "id": "harmonyos.listen_browse_cache_validity_hint",
       "en": "Refreshes the bookstore and available audiobook and podcast metadata after expiry. Your shelf and listening progress are kept.",
       "group": "Downloads & cache",
-      "revision": "26227f35b5bd7822",
-      "text": "Обновляет книжный магазин и доступные аудиокниги и подкастные метаданные после истечения срока действия.",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "harmonyos.listen_browse_cache_validity",
@@ -22869,8 +22869,8 @@
       "id": "harmonyos.song_cover_queue",
       "en": "Playback queue",
       "group": "Playlists & queue",
-      "revision": "5615d8383f36398a",
-      "text": "Очередь воспроизведения",
+      "revision": "702b9a0270785c32",
+      "text": "Обложка очереди воспроизведения",
       "state": "ai"
     },
     {
@@ -22997,8 +22997,8 @@
       "id": "harmonyos.ugreen_music_paths_hint",
       "en": "Read folders and track metadata directly from UGREEN Music. Select at least one music library.",
       "group": "Connections & sync",
-      "revision": "cbb38f2c2ecb1cfb",
-      "text": "Читать папки и дорожки метаданных напрямую из UGREEN Music. Выберите по крайней мере одну музыкальную библиотеку.",
+      "revision": "5b3255551615efc7",
+      "text": "Папки и метаданные треков считываются напрямую из UGREEN Music. Выберите хотя бы одну медиатеку.",
       "state": "ai"
     },
     {
@@ -23021,8 +23021,8 @@
       "id": "harmonyos.ugreen_delete_failed",
       "en": "Deletion failed. Check the NAS account’s write and delete permissions.",
       "group": "Connections & sync",
-      "revision": "6e6ede3607362eaf",
-      "text": "Ошибка удаления. Проверьте счёт NAS. Запишите и удалите разрешения.",
+      "revision": "cc50b6e06af30637",
+      "text": "Не удалось удалить. Проверьте права учётной записи NAS на запись и удаление.",
       "state": "ai"
     },
     {
@@ -23885,8 +23885,8 @@
       "id": "harmonyos.smart_recent_title",
       "en": "Newly Added for You",
       "group": "General",
-      "revision": "36b5e874b7d70579",
-      "text": "Новое добавление для тебя",
+      "revision": "f9c3a6f00d5a9e98",
+      "text": "Новинки для вас",
       "state": "ai"
     },
     {
@@ -25109,8 +25109,8 @@
       "id": "harmonyos.play_simultaneously_with_others",
       "en": "Play simultaneously with others",
       "group": "Playback & audio",
-      "revision": "43a99b509854e7d1",
-      "text": "Играть одновременно с другими",
+      "revision": "1376a95c85371d4f",
+      "text": "Воспроизводить одновременно с другими приложениями",
       "state": "ai"
     },
     {
@@ -25149,9 +25149,9 @@
       "id": "harmonyos.interrupt_mix_title",
       "en": "Play Alongside Other Apps?",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "7edd31e21dbe2d0a",
+      "text": "Разрешить воспроизведение одновременно с другими приложениями?",
+      "state": "ai"
     },
     {
       "id": "harmonyos.interrupt_mix_message",
@@ -25581,8 +25581,8 @@
       "id": "harmonyos.keep_screen_on_play",
       "en": "Keep screen on for player",
       "group": "Playback & audio",
-      "revision": "4054ae6113ecab75",
-      "text": "Сохранять экран для игрока",
+      "revision": "f9e090bae6b59b8a",
+      "text": "Не выключать экран в плеере",
       "state": "ai"
     },
     {
@@ -25973,8 +25973,8 @@
       "id": "harmonyos.car_bluetooth_lyrics_preview_song",
       "en": "Song",
       "group": "Lyrics & subtitles",
-      "revision": "31b024920c8b5003",
-      "text": "Трек",
+      "revision": "d0c9326cab912cb6",
+      "text": "Название трека",
       "state": "ai"
     },
     {
@@ -26149,16 +26149,16 @@
       "id": "harmonyos.verify_and_save",
       "en": "Save",
       "group": "General",
-      "revision": "fbd61070dabb90b0",
-      "text": "Сохранить",
+      "revision": "bf5530547f51a2a4",
+      "text": "Проверить и сохранить",
       "state": "ai"
     },
     {
       "id": "harmonyos.delete_config",
       "en": "Delete",
       "group": "General",
-      "revision": "55431868eb8e379b",
-      "text": "Удалить",
+      "revision": "577183a566feb9e7",
+      "text": "Удалить конфигурацию",
       "state": "ai"
     },
     {
@@ -26317,9 +26317,9 @@
       "id": "harmonyos.clear_lyrics_config_confirm",
       "en": "About to clear third-party lyrics configuration, confirm?",
       "group": "Lyrics & subtitles",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "56695ad5643d45b3",
+      "text": "Очистить настройки сторонних источников текстов песен?",
+      "state": "ai"
     },
     {
       "id": "harmonyos.clear_cover_config_confirm",
@@ -26509,8 +26509,8 @@
       "id": "harmonyos.bitrate",
       "en": "Bitrate",
       "group": "General",
-      "revision": "90d41752fd7e921f",
-      "text": "Бутрат",
+      "revision": "c007893e731c2921",
+      "text": "Битрейт",
       "state": "ai"
     },
     {
@@ -26957,8 +26957,8 @@
       "id": "harmonyos.duration_label",
       "en": "Duration",
       "group": "General",
-      "revision": "db37a7458e4b0e5a",
-      "text": "Продолжительность",
+      "revision": "05b037d11021b624",
+      "text": "Длительность",
       "state": "ai"
     },
     {
@@ -27181,8 +27181,8 @@
       "id": "harmonyos.friend_shared_song",
       "en": "A friend shared a song titled “%s” by %s. Come and listen!",
       "group": "Library & metadata",
-      "revision": "d92df60c326ed8b7",
-      "text": "Один друг поделился песней под названием SR%s / %s.",
+      "revision": "3c04a24c2e96400a",
+      "text": "Друг поделился с вами треком исполнителя %s — «%s». Послушайте!",
       "state": "ai"
     },
     {
@@ -27877,8 +27877,8 @@
       "id": "harmonyos.unfavorite",
       "en": "Unfavorite",
       "group": "Library & metadata",
-      "revision": "3d65e76ce4205f59",
-      "text": "Нелюбимый",
+      "revision": "15ffba35b63adc0d",
+      "text": "Убрать из избранного",
       "state": "ai"
     },
     {
@@ -27925,8 +27925,8 @@
       "id": "harmonyos.duration",
       "en": "Duration",
       "group": "General",
-      "revision": "2277aa202a48b4ff",
-      "text": "Продолжительность",
+      "revision": "55ff8b3e9c264f48",
+      "text": "Длительность",
       "state": "ai"
     },
     {
@@ -27989,8 +27989,8 @@
       "id": "harmonyos.close_player",
       "en": "Close Player",
       "group": "Playback & audio",
-      "revision": "fd7d20c92612be10",
-      "text": "Закрыть игрока",
+      "revision": "7d4e5ab9806594e5",
+      "text": "Закрыть плеер",
       "state": "ai"
     },
     {
@@ -28269,9 +28269,9 @@
       "id": "harmonyos.edit_playlist",
       "en": "Edit Playlist",
       "group": "Playlists & queue",
-      "revision": "8138d785f4d1419e",
-      "text": "Edit Playlist Игры",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "harmonyos.share_playlist",
@@ -28886,8 +28886,8 @@
       "en": "Next",
       "group": "General",
       "hint": "Go to the next page",
-      "revision": "904f2d000dd710e1",
-      "text": "Далее",
+      "revision": "d966c197cea11da3",
+      "text": "Следующая страница",
       "state": "ai"
     },
     {
@@ -29102,9 +29102,9 @@
       "id": "harmonyos.start_playing",
       "en": "Start playing",
       "group": "Playback & audio",
-      "revision": "53c8ed566770ee99",
-      "text": "Начинайте играть",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "harmonyos.no_songs_found",
@@ -29430,8 +29430,8 @@
       "id": "harmonyos.delete_confirmation",
       "en": "About to delete playlist, continue?",
       "group": "General",
-      "revision": "416f253ae23fb16e",
-      "text": "Вы собираетесь удалить плейлист, продолжайте?",
+      "revision": "7913e46a950b59e5",
+      "text": "Удалить плейлист?",
       "state": "ai"
     },
     {
@@ -29782,8 +29782,8 @@
       "id": "harmonyos.bitrate_label",
       "en": "Bitrate",
       "group": "General",
-      "revision": "d23da5cb808f3d06",
-      "text": "Бутрат",
+      "revision": "3fa4f7ecf89a0266",
+      "text": "Битрейт",
       "state": "ai"
     },
     {
@@ -30558,9 +30558,9 @@
       "id": "harmonyos.play_with_download_label_transcode",
       "en": "After transcoding, you can download and play at the same time (with some delay)",
       "group": "Downloads & cache",
-      "revision": "d49d791827099ed8",
-      "text": "После перекодирования вы можете скачать и играть одновременно (с некоторой задержкой)",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "harmonyos.play_with_download_desc",
@@ -30718,9 +30718,9 @@
       "id": "harmonyos.eq_status_inactive",
       "en": "This track plays on the system player — equalizer has no effect",
       "group": "Playback & audio",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "c38396abfb82d9d0",
+      "text": "Трек воспроизводится системным плеером. Эквалайзер не действует.",
+      "state": "ai"
     },
     {
       "id": "harmonyos.eq_status_active",
@@ -31078,8 +31078,8 @@
       "id": "harmonyos.downloading",
       "en": "Downloading",
       "group": "Downloads & cache",
-      "revision": "0d687ae25245551a",
-      "text": "Загрузка",
+      "revision": "85cba66b8617710e",
+      "text": "Скачивание",
       "state": "ai"
     },
     {
@@ -31094,8 +31094,8 @@
       "id": "harmonyos.downloaded",
       "en": "Downloaded",
       "group": "Downloads & cache",
-      "revision": "f8d28357dea0f8b3",
-      "text": "Загружено",
+      "revision": "63f12385ae9c0ef2",
+      "text": "Скачано",
       "state": "ai"
     },
     {
@@ -31222,8 +31222,8 @@
       "id": "harmonyos.sort_duration",
       "en": "Duration",
       "group": "Library & metadata",
-      "revision": "cb1b94f1f9464f41",
-      "text": "Продолжительность",
+      "revision": "5c0d4cd5a1ab8b30",
+      "text": "Длительность",
       "state": "ai"
     },
     {
@@ -31270,8 +31270,8 @@
       "id": "harmonyos.confirm_batch_delete_downloaded",
       "en": "Remove %d downloads? Files still used by other entries are kept.",
       "group": "Downloads & cache",
-      "revision": "d6a114591a4eb4d3",
-      "text": "Удалить %d загрузку? Файлы, которые все еще используются другими позициями, сохранены.",
+      "revision": "90fc9f1b226a0fc8",
+      "text": "Удалить загрузки (%d)? Файлы, используемые другими записями, сохранятся.",
       "state": "ai"
     },
     {
@@ -31438,8 +31438,8 @@
       "id": "harmonyos.download_tab_downloading",
       "en": "Downloading",
       "group": "Downloads & cache",
-      "revision": "a3b10e8ae9498032",
-      "text": "Загрузка",
+      "revision": "48654f4367a2ce4f",
+      "text": "Скачивание",
       "state": "ai"
     },
     {
@@ -31526,16 +31526,16 @@
       "id": "harmonyos.download_status_downloading",
       "en": "Downloading",
       "group": "Downloads & cache",
-      "revision": "7695eb9810dc3798",
-      "text": "Загрузка",
+      "revision": "781f600d66a13b0a",
+      "text": "Скачивание",
       "state": "ai"
     },
     {
       "id": "harmonyos.download_status_downloaded",
       "en": "Downloaded",
       "group": "Downloads & cache",
-      "revision": "324ac25544df23ef",
-      "text": "Загружено",
+      "revision": "c28f776fac417045",
+      "text": "Скачано",
       "state": "ai"
     },
     {
@@ -31550,8 +31550,8 @@
       "id": "harmonyos.download_status_paused",
       "en": "Paused",
       "group": "Downloads & cache",
-      "revision": "aa4888e93d7596f6",
-      "text": "Приостановлено",
+      "revision": "857cd25e849624b0",
+      "text": "Пауза",
       "state": "ai"
     },
     {
@@ -31590,16 +31590,16 @@
       "id": "harmonyos.download_same_tune_same",
       "en": "This song (same artist, title, duration) is already downloaded, at the same size. Download anyway?",
       "group": "Downloads & cache",
-      "revision": "9720526528599a16",
-      "text": "Эта песня (один и тот же исполнитель, название, продолжительность) уже загружена в том же размере. Загрузить в любом случае?",
+      "revision": "6ff56f9c958be4f0",
+      "text": "Такой трек уже скачан. Исполнитель, название, длительность и размер файла совпадают. Всё равно скачать?",
       "state": "ai"
     },
     {
       "id": "harmonyos.download_same_tune_smaller",
       "en": "This song (same artist, title, duration) is already downloaded, and larger. The new one is smaller. Download anyway?",
       "group": "Downloads & cache",
-      "revision": "2c3354bfe5070383",
-      "text": "Эта песня (такой же исполнитель, название, продолжительность) уже загружена и больше. Новая меньше. Загрузить все равно?",
+      "revision": "3b9f0426aeed9f87",
+      "text": "Трек с тем же исполнителем, названием и длительностью уже скачан. Новый файл меньше. Всё равно скачать?",
       "state": "ai"
     },
     {
@@ -31630,8 +31630,8 @@
       "id": "harmonyos.batch_download_same_tune",
       "en": "Some selected songs (same artist, title, duration) are already downloaded. How should the conflicts be handled?",
       "group": "Downloads & cache",
-      "revision": "6c753e86c320d85e",
-      "text": "Некоторые из выбранных песен (такие же артисты, название, продолжительность) уже загружены.",
+      "revision": "cc7ad129dbd0b03d",
+      "text": "Некоторые выбранные треки с тем же исполнителем, названием и длительностью уже скачаны. Как разрешить конфликты?",
       "state": "ai"
     },
     {
@@ -31654,8 +31654,8 @@
       "id": "harmonyos.downloaded_size_label",
       "en": "Downloaded",
       "group": "Downloads & cache",
-      "revision": "4bf894791990c3bd",
-      "text": "Загружено",
+      "revision": "51a355938f435b8a",
+      "text": "Скачано",
       "state": "ai"
     },
     {
@@ -31678,8 +31678,8 @@
       "id": "harmonyos.confirm_delete_downloaded_music",
       "en": "Remove this download? The file is kept if other entries still use it.",
       "group": "Downloads & cache",
-      "revision": "68396d54765f93b7",
-      "text": "Удалить эту загрузку? Файл сохраняется, если другие записи все еще используют его.",
+      "revision": "2cbdc7a3781b8e75",
+      "text": "Удалить эту загрузку? Если файл используется другими записями, он сохранится.",
       "state": "ai"
     },
     {
@@ -32166,9 +32166,9 @@
       "id": "harmonyos.debug_log_session_tip",
       "en": "Only logs from this app launch are shown. When disabled, console.xxx outputs and recording are both blocked.",
       "group": "General",
-      "revision": "b2f6238d4bfc2c74",
-      "text": "При отключении консоль.xxx выходы и запись заблокированы.",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "harmonyos.debug_log_session_start",
@@ -32230,8 +32230,8 @@
       "id": "harmonyos.debug_log_export_success",
       "en": "Saved to: %s",
       "group": "General",
-      "revision": "f2fa36528a4c56c8",
-      "text": "Сэкономлено: %s",
+      "revision": "9eec5737a5fe0c3f",
+      "text": "Сохранено в: %s",
       "state": "ai"
     },
     {
@@ -32446,17 +32446,17 @@
       "id": "harmonyos.listening_stats_cloud_play_count",
       "en": "Cloud Plays",
       "group": "Audiobooks & podcasts",
-      "revision": "7507c07c42d075c2",
-      "text": "Игры облаков",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "harmonyos.listening_stats_local_play_count",
       "en": "Local Plays",
       "group": "Audiobooks & podcasts",
-      "revision": "3a55e8c4bf19d921",
-      "text": "Местные игры",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "harmonyos.listening_stats_song_count",
@@ -33006,8 +33006,8 @@
       "id": "harmonyos.dup_stat",
       "en": "%d duplicate groups found, %d songs deletable, %s reclaimable",
       "group": "General",
-      "revision": "6ac1dc4b1554d959",
-      "text": "Найдено %d дубликат групп, %d песни сняты, %s можно восстановить",
+      "revision": "f7314a0a14ddaf0e",
+      "text": "Групп дубликатов: %d, треков для удаления: %d, можно освободить %s",
       "state": "ai"
     },
     {
@@ -33278,8 +33278,8 @@
       "id": "harmonyos.fn_id_placeholder",
       "en": "FN ID",
       "group": "General",
-      "revision": "a75778ae06447743",
-      "text": "Идентификационный номер FN",
+      "revision": "62bf4dfe16a41c3e",
+      "text": "FN ID",
       "state": "ai"
     },
     {
@@ -33830,8 +33830,8 @@
       "id": "harmonyos.dup_star_remove_confirm",
       "en": "About to unfavorite %d duplicate songs (files are not deleted). Continue?",
       "group": "General",
-      "revision": "bfb76188e7577273",
-      "text": "Нелюбимые песни %d (файлы не удаляются). Продолжайте?",
+      "revision": "19fbc6927336a17d",
+      "text": "Убрать из избранного дубликаты треков (%d)? Файлы не будут удалены. Продолжить?",
       "state": "ai"
     },
     {
@@ -33942,9 +33942,9 @@
       "id": "harmonyos.scan_background_hint_local",
       "en": "You can keep playing songs while scanning; favorites and playlist edits are temporarily unavailable",
       "group": "Library & metadata",
-      "revision": "2649d341902f2440",
-      "text": "Вы можете продолжать играть песни во время сканирования; любимые и редакции плейлистов временно недоступны",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "harmonyos.cross_server_import",
@@ -34230,8 +34230,8 @@
       "id": "harmonyos.xsi_export_time",
       "en": "Exported at: %s",
       "group": "General",
-      "revision": "f18625db5b8d8f2b",
-      "text": "Экспортировано в: %s",
+      "revision": "3d394f0464be06ba",
+      "text": "Время экспорта: %s",
       "state": "ai"
     },
     {
@@ -34814,8 +34814,8 @@
       "id": "harmonyos.vip_badge_lifetime",
       "en": "Lifetime VIP",
       "group": "Accounts & membership",
-      "revision": "9ff1469a259b0ae3",
-      "text": "Бессрочный VIP",
+      "revision": "3f50866dfcbfe63c",
+      "text": "Пожизненный VIP-статус",
       "state": "ai"
     },
     {
@@ -34886,9 +34886,9 @@
       "id": "harmonyos.vip_free_features_description",
       "en": "Stream your library, play local music, and follow synced lyrics. Download tracks, audiobooks, and podcast episodes individually or in batches from supported sources for offline playback. Local Cache First plays downloaded files when available. Song metadata editing, radio management, and folder tools are also free. Haven't Heard in a While uses your on-device history to recommend music for free.",
       "group": "Accounts & membership",
-      "revision": "25a727e8b00c72b9",
-      "text": "Сканировать библиотеку, играть местную музыку и следовать синхронизированным словам. Загрузить треки, аудиокниги и эпизоды подкастов по отдельности или в партиях из поддерживаемых источников для офлайнового воспроизведения. Местные кэшы играют файлы, когда они доступны. Редактирование метаданных, радио и папки также бесплатны. Не снимайте в а, а используйте свою историю для того, чтобы рекомендовать музыку бесплатно.",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "harmonyos.vip_benefit_theme",
@@ -35038,8 +35038,8 @@
       "id": "harmonyos.vip_legacy_restore_desc",
       "en": "If you bought this app when it was a paid download, restore lifetime membership for free with your order's transaction number.",
       "group": "Accounts & membership",
-      "revision": "ab1352e41c492224",
-      "text": "Если вы купили это приложение, когда это было платное скачивание, верните пожизненное членство бесплатно с номером операции вашего заказа.",
+      "revision": "b7e254124414f129",
+      "text": "Если вы приобрели приложение, когда скачивание было платным, восстановите пожизненный доступ бесплатно по номеру транзакции заказа.",
       "state": "ai"
     },
     {
@@ -35110,8 +35110,8 @@
       "id": "harmonyos.vip_logout",
       "en": "Sign out",
       "group": "Accounts & membership",
-      "revision": "95bbdd9f7c324e93",
-      "text": "Выйти",
+      "revision": "b6dc2d65e9ac09ba",
+      "text": "Выйти из аккаунта",
       "state": "ai"
     },
     {
@@ -35166,16 +35166,16 @@
       "id": "harmonyos.vip_double_charge_title",
       "en": "Lifetime access is active, but your subscription is still renewing",
       "group": "Accounts & membership",
-      "revision": "6028204705e8ecdf",
-      "text": "Доступ на всю жизнь активен, но ваша подписка все еще продлевается.",
+      "revision": "3bd7ff2d1e114f98",
+      "text": "Пожизненный доступ активирован, но автопродление подписки всё ещё включено",
       "state": "ai"
     },
     {
       "id": "harmonyos.vip_double_charge_desc",
       "en": "You already own lifetime access and no longer need a subscription. Huawei does not let apps cancel on your behalf, so please turn off auto-renewal in subscription management. The period you already paid for is unaffected.",
       "group": "Accounts & membership",
-      "revision": "67d688a245d8d03a",
-      "text": "Уауи не разрешает отменять приложения от вашего имени, так что, пожалуйста, выключите автообновление в управлении подпиской. Период, за который вы уже заплатили, не затрагивается.",
+      "revision": "0d03e691521eabae",
+      "text": "У вас уже есть пожизненный доступ, подписка больше не нужна. Huawei не разрешает приложениям отменять её за вас. Отключите автопродление в разделе управления подписками. Уже оплаченный период не изменится.",
       "state": "ai"
     },
     {
@@ -35198,8 +35198,8 @@
       "id": "harmonyos.vip_delete_account",
       "en": "Delete account",
       "group": "Accounts & membership",
-      "revision": "c3ea92cf0c200b35",
-      "text": "Удалить аккаунт",
+      "revision": "8cb5e7a43f47829c",
+      "text": "Удалить учётную запись",
       "state": "ai"
     },
     {
@@ -35702,8 +35702,8 @@
       "id": "harmonyos.local_dirs_subtitle",
       "en": "%d folders",
       "group": "Lyrics & subtitles",
-      "revision": "2fdc209966ff5e96",
-      "text": "%d папка",
+      "revision": "76a5d0369ff3aec0",
+      "text": "Папок: %d",
       "state": "ai"
     },
     {
@@ -35758,9 +35758,9 @@
       "id": "harmonyos.tutorial_card_local_title",
       "en": "Play local music",
       "group": "General",
-      "revision": "cda060173aac5041",
-      "text": "Играть местную музыку",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "harmonyos.tutorial_card_local_desc",
@@ -35782,9 +35782,9 @@
       "id": "harmonyos.tutorial_card_webdav_desc",
       "en": "Play music from cloud drives or NAS via WebDAV",
       "group": "Connections & sync",
-      "revision": "d587279b2df366ed",
-      "text": "Играть музыку с облачных дисков или с NAS до WebDAV",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "harmonyos.coming_soon_badge",
@@ -35822,8 +35822,8 @@
       "id": "harmonyos.local_import_done",
       "en": "Imported %d songs",
       "group": "General",
-      "revision": "6af37a30647a3c67",
-      "text": "Импортировал %d песню",
+      "revision": "d1352d00bcb3b9fa",
+      "text": "Импортировано треков: %d",
       "state": "ai"
     },
     {
@@ -35990,8 +35990,8 @@
       "id": "harmonyos.meta_lyrics_lines",
       "en": "%d lines",
       "group": "Lyrics & subtitles",
-      "revision": "662365efe67da007",
-      "text": "%d линия",
+      "revision": "bfd60c79e75cfbb0",
+      "text": "Строк: %d",
       "state": "ai"
     },
     {
@@ -36150,9 +36150,9 @@
       "id": "harmonyos.meta_assets_hint",
       "en": "Embedded writes into the audio file itself (written and verified on a copy first, so other players see it too). External writes sidecar .cover.jpg / .lrc files and leaves the audio untouched. Rescans never overwrite these edits.",
       "group": "Library & metadata",
-      "revision": "2c6678b7e6ea0fb6",
-      "text": "Введённый в сам аудио файл (написан и проверен на копии, так что другие игроки тоже его видят). Внешний коляску пишет файлы .cover.jpg / .lrc и оставляет звук нетронутым. Ресканы никогда не перезаписывают эти редактирования.",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "harmonyos.download_enqueue_progress",
@@ -36206,8 +36206,8 @@
       "id": "harmonyos.webdav_folder_delete_confirm",
       "en": "This will delete \"%s\" and the %d songs inside it from the server. This cannot be undone. Continue?",
       "group": "Library & metadata",
-      "revision": "1abfe7621b2ddf90",
-      "text": "Это удалит \"%s\" и %d песни внутри сервера. Это не может быть отменено. Продолжать?",
+      "revision": "d1ae4cf0ecc66e23",
+      "text": "Папка «%s» и треки в ней (%d) будут удалены с сервера. Это действие нельзя отменить. Продолжить?",
       "state": "ai"
     },
     {
@@ -36646,8 +36646,8 @@
       "id": "harmonyos.metafill_remote_scan_warn",
       "en": "This server is %s. Covers and lyrics found will be written back as sibling .cover.jpg / .lrc files, with a copy kept on this device. Every track needs network round-trips, so a large library can take a long time — stay on Wi-Fi and keep the app in the foreground. Continue?",
       "group": "Library & metadata",
-      "revision": "84c66fa8509bef76",
-      "text": "На этом сервере %s. Обложки и тексты будут написаны как файлы братьев и сестер .cover.jpg / lrc с копией, хранящейся на этом устройстве. Каждый трек нуждается в сетевых круглых трюках, так что большая библиотека может занять много времени — оставаться на Wi-Fi и держать приложение на переднем плане. Продолжайте?",
+      "revision": "eb67a036520b23ec",
+      "text": "Сервер: %s. Найденные обложки и тексты песен будут записаны на сервер в файлы .cover.jpg и .lrc рядом с треками. Копия сохранится на этом устройстве. Для каждого трека нужны сетевые запросы, поэтому обработка большой медиатеки может занять много времени. Оставайтесь в сети Wi-Fi и не сворачивайте приложение. Продолжить?",
       "state": "ai"
     },
     {
@@ -36718,8 +36718,8 @@
       "id": "harmonyos.metafill_stat_filled",
       "en": "%d filled",
       "group": "Library & metadata",
-      "revision": "269518cef1e71fd6",
-      "text": "заполнено %d",
+      "revision": "f740528b91bac779",
+      "text": "Дополнено: %d",
       "state": "ai"
     },
     {
@@ -37030,8 +37030,8 @@
       "id": "harmonyos.year_cold_start_title",
       "en": "%s Picks",
       "group": "General",
-      "revision": "083120b3b82bee77",
-      "text": "%s Выбор",
+      "revision": "38bf015d6aa35557",
+      "text": "Подборка за %s",
       "state": "ai"
     },
     {
@@ -37511,9 +37511,9 @@
       "id": "harmonyos.ob_playsource_desc",
       "en": "Cache first — use it together with play-while-downloading: it prefers the locally cached copy, so the same track never costs data twice.\nOnline only — re-fetches the latest file from the server every time.",
       "group": "Playback & audio",
-      "revision": "593ab8bb373514b3",
-      "text": "Сначала кэш, используй его вместе с игровой загрузкой: он предпочитает местный качели, так что та же дорожка никогда не стоит данных дважды.\nТолько онлайн — каждый раз перепроверяет последний файл с сервера.",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "harmonyos.ob_bitrate_desc",
@@ -37583,8 +37583,8 @@
       "id": "harmonyos.ob_sum_bitrate",
       "en": "Bitrate",
       "group": "Connections & sync",
-      "revision": "1268d2faedc2d7d1",
-      "text": "Бутрат",
+      "revision": "c578f885071bca5d",
+      "text": "Битрейт",
       "state": "ai"
     },
     {
@@ -37943,8 +37943,8 @@
       "id": "harmonyos.ob_login_ok",
       "en": "Signed in",
       "group": "Accounts & membership",
-      "revision": "2ed39697d642f09b",
-      "text": "Подписано в",
+      "revision": "600faa179c485b6e",
+      "text": "Вход выполнен",
       "state": "ai"
     },
     {
@@ -38111,8 +38111,8 @@
       "id": "harmonyos.skip_ssl_short",
       "en": "Skip cert check",
       "group": "General",
-      "revision": "03fed42b36446a10",
-      "text": "Пропустить проверку серта",
+      "revision": "cbebc52923b3d15b",
+      "text": "Пропустить проверку сертификата",
       "state": "ai"
     },
     {
@@ -38399,8 +38399,8 @@
       "id": "harmonyos.rec_refresh_never",
       "en": "Never",
       "group": "General",
-      "revision": "b7d1fc89987dc3a8",
-      "text": "Никогда",
+      "revision": "a54a96dc4a34a3f8",
+      "text": "Не обновлять автоматически",
       "state": "ai"
     },
     {
@@ -38959,8 +38959,8 @@
       "id": "harmonyos.local_delete_skipped_n",
       "en": ", %d skipped",
       "group": "General",
-      "revision": "31ca8163f46bea9e",
-      "text": ", %d пропущен",
+      "revision": "ce51557c7b96cf13",
+      "text": ", пропущено: %d",
       "state": "ai"
     },
     {
@@ -39151,8 +39151,8 @@
       "id": "harmonyos.local_move_result_ok",
       "en": "Moved %d songs",
       "group": "General",
-      "revision": "032ca44824f052f5",
-      "text": "Переведено %d песня",
+      "revision": "3d2d2fc518ec9df0",
+      "text": "Перемещено треков: %d",
       "state": "ai"
     },
     {
@@ -39687,8 +39687,8 @@
       "id": "harmonyos.progress_elapsed",
       "en": "Elapsed %s",
       "group": "General",
-      "revision": "ff5691b924bc47b8",
-      "text": "Покрыто %s",
+      "revision": "768fd66a0b4f2da5",
+      "text": "Прошло: %s",
       "state": "ai"
     },
     {
@@ -40183,8 +40183,8 @@
       "id": "harmonyos.radio_probe_first",
       "en": "No unavailable stations yet — run \"Check station availability\" first",
       "group": "General",
-      "revision": "58fe36e57b6d8542",
-      "text": "Пока нет свободных станций — сначала запустить «Чехловую станцию»",
+      "revision": "764f45570d1695fa",
+      "text": "Недоступные станции пока не найдены. Сначала проверьте доступность станций.",
       "state": "ai"
     },
     {
@@ -40399,9 +40399,9 @@
       "id": "harmonyos.play_fallback_transcode",
       "en": "This track wouldn't play directly — trying the transcoded stream",
       "group": "Playback & audio",
-      "revision": "82873b68367b3185",
-      "text": "Этот трек не будет играть напрямую — пробовать транскодированный поток",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "harmonyos.play_skip_unplayable",
@@ -40663,8 +40663,8 @@
       "id": "harmonyos.report_copy_ticket",
       "en": "Copy ticket",
       "group": "General",
-      "revision": "3dfb48a571769227",
-      "text": "Копировать билет",
+      "revision": "13b0ae319a2a6375",
+      "text": "Копировать номер обращения",
       "state": "ai"
     },
     {
@@ -40871,8 +40871,8 @@
       "id": "harmonyos.smb_discover_stop",
       "en": "Stop",
       "group": "Library & metadata",
-      "revision": "61abec25459974bf",
-      "text": "Остановить",
+      "revision": "71809ac6bfaf7971",
+      "text": "Остановить сканирование",
       "state": "ai"
     },
     {
@@ -40935,8 +40935,8 @@
       "id": "harmonyos.media_kind_mismatch_msg",
       "en": "The server found is %s, but you are adding a %s server. Logging in with this address will fail unless you also change the server type to %s. Fill in the address anyway?",
       "group": "General",
-      "revision": "cf9de62cfdd0e5ac",
-      "text": "Найден сервер %s, но вы добавляете сервер %s. Вход с этим адресом не пройдет, если вы также не измените тип сервера на %s. Заполните адрес в любом случае?",
+      "revision": "7152cbfa97a40600",
+      "text": "Обнаружен сервер типа %s, но вы добавляете сервер типа %s. Вход по этому адресу не удастся, если не изменить тип сервера на %s. Всё равно подставить адрес?",
       "state": "ai"
     },
     {
@@ -41031,24 +41031,24 @@
       "id": "harmonyos.smb_folder_delete_confirm",
       "en": "This will delete \"%s\" and the %d songs inside it from the share. This cannot be undone. Continue?",
       "group": "Library & metadata",
-      "revision": "e11befdf83ec6e2a",
-      "text": "Это удалит \"%s\" и %d песни внутри него. Это не может быть отменено. Продолжать?",
+      "revision": "0f065bb022af5fe7",
+      "text": "Папка «%s» и треки в ней (%d) будут удалены из общей папки. Это действие нельзя отменить. Продолжить?",
       "state": "ai"
     },
     {
       "id": "harmonyos.smb_folders_delete_confirm",
       "en": "This will delete %d folders and %d songs from the share. This cannot be undone. Continue?",
       "group": "Library & metadata",
-      "revision": "a99feff2f6276829",
-      "text": "Это удалит %d папку и %d песни из раздела. Это не может быть отменено. Продолжать?",
+      "revision": "366126770399fa43",
+      "text": "Из общей папки будут удалены папки (%d) и треки (%d). Это действие нельзя отменить. Продолжить?",
       "state": "ai"
     },
     {
       "id": "harmonyos.smb_songs_delete_confirm",
       "en": "This will delete %d songs from the share. This cannot be undone. Continue?",
       "group": "Library & metadata",
-      "revision": "b4975e9320e559d0",
-      "text": "Это удалит %d песню из раздела. Это нельзя отменить. Продолжайте?",
+      "revision": "6369f3a279c7906d",
+      "text": "Из общей папки будут удалены треки (%d). Это действие нельзя отменить. Продолжить?",
       "state": "ai"
     },
     {
@@ -41071,8 +41071,8 @@
       "id": "harmonyos.lyric_calibrate",
       "en": "Calibrate",
       "group": "Lyrics & subtitles",
-      "revision": "6f2b756d975a5998",
-      "text": "Калибровка",
+      "revision": "208fe9f941bbf00c",
+      "text": "Синхронизировать текст песни",
       "state": "ai"
     },
     {
@@ -41135,8 +41135,8 @@
       "id": "harmonyos.lyric_align_here",
       "en": "To playhead",
       "group": "Lyrics & subtitles",
-      "revision": "156520ff31ebf0eb",
-      "text": "За игру",
+      "revision": "1b6bb0fb7d07324d",
+      "text": "Переместить к позиции воспроизведения",
       "state": "ai"
     },
     {
@@ -41223,8 +41223,8 @@
       "id": "harmonyos.lyric_calibrate_front_stop",
       "en": "At previous line",
       "group": "Lyrics & subtitles",
-      "revision": "dcf4824069eb6bd0",
-      "text": "На предыдущей строке",
+      "revision": "4744fe3033363eb0",
+      "text": "Достигнута предыдущая строка",
       "state": "ai"
     },
     {
@@ -41263,8 +41263,8 @@
       "id": "harmonyos.lyric_global_offset_desc",
       "en": "Shifts every song, to offset Bluetooth headphone latency. For a single song, long-press its lyrics on the player",
       "group": "Lyrics & subtitles",
-      "revision": "926a4118a4c1d186",
-      "text": "Переключает каждую песню, чтобы компенсировать Bluetooth наушник запоздалый.",
+      "revision": "74fb562f07f80a57",
+      "text": "Сдвигает тексты всех песен вперёд или назад для компенсации задержки Bluetooth-наушников. Чтобы настроить один трек, нажмите и удерживайте текст песни в плеере.",
       "state": "ai"
     },
     {
@@ -41279,8 +41279,8 @@
       "id": "harmonyos.lyric_freeze_ok",
       "en": "Written to the .lrc sidecar",
       "group": "Lyrics & subtitles",
-      "revision": "e1ddbd2777d1e0b6",
-      "text": "Написано на коляске Irc",
+      "revision": "c07e4746ab5d0a60",
+      "text": "Записано в сопутствующий файл .lrc",
       "state": "ai"
     },
     {
@@ -41703,8 +41703,8 @@
       "id": "harmonyos.bitrate_direct_label",
       "en": "Direct bitrate",
       "group": "General",
-      "revision": "6528ca4dd45ac956",
-      "text": "Прямой битрат",
+      "revision": "f824c1f120134326",
+      "text": "Битрейт при прямом подключении",
       "state": "ai"
     },
     {
@@ -41863,9 +41863,9 @@
       "id": "harmonyos.library_changed_msg",
       "en": "The new address points to a different share or folder. None of the existing songs match the new location, so they would stay behind as data that can neither play nor be cleaned. Clear them and rescan?",
       "group": "Library & metadata",
-      "revision": "0cc2f8f674569e95",
-      "text": "Новый адрес указывает на другую долю или папку. Ни одна из существующих песен не совпадает с новым местом, так что они остаются в качестве данных, которые не могут ни играть, ни быть очищены. Очистить их и пересканировать?",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "harmonyos.library_changed_clear",
@@ -41943,8 +41943,8 @@
       "id": "harmonyos.usb_dev_none",
       "en": "No USB DAC detected",
       "group": "Playback & audio",
-      "revision": "9add84ade47346ba",
-      "text": "No USB DAC",
+      "revision": "917e6866701ae804",
+      "text": "USB-ЦАП (DAC) не обнаружен",
       "state": "ai"
     },
     {
@@ -42271,17 +42271,17 @@
       "id": "harmonyos.usb_volume",
       "en": "Output volume",
       "group": "Playback & audio",
-      "revision": "2ca147a9045cb478",
-      "text": "Объем выпуска",
+      "revision": "78d912bd01976725",
+      "text": "Выходная громкость",
       "state": "ai"
     },
     {
       "id": "harmonyos.usb_volume_hw_sub",
       "en": "Hardware volume: the DAC attenuates and samples pass through untouched; phone volume keys stay in sync",
       "group": "Playback & audio",
-      "revision": "c5720dbcf89a57c6",
-      "text": "Аппаратный объем: DAC мягкие и образцы проходят через нетронутые; ключи от громкости телефона остаются синхронизированными",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "harmonyos.usb_volume_sw_sub",
@@ -42295,9 +42295,9 @@
       "id": "harmonyos.usb_out_bits",
       "en": "Output bit depth",
       "group": "Playback & audio",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "d66d87f69774daef",
+      "text": "Разрядность вывода",
+      "state": "ai"
     },
     {
       "id": "harmonyos.usb_out_rate",
@@ -42407,9 +42407,9 @@
       "id": "harmonyos.usb_volume_dsd_sub",
       "en": "DSD direct output: the bit stream cannot be scaled, volume is up to the DAC; 0% mutes",
       "group": "Playback & audio",
-      "revision": "f1340d6a4422b373",
-      "text": "Прямой выход DSD: битовый поток не может быть увеличен, объем до DAC; 0% мутов",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "harmonyos.usb_exclusive_note",
@@ -42479,25 +42479,25 @@
       "id": "harmonyos.usb_volume_keys_sub",
       "en": "While exclusive output is active, the phone volume keys are mirrored to the DAC hardware volume in proportion to the system media volume (the phone itself stays silent)",
       "group": "Playback & audio",
-      "revision": "ef9becee2eb68904",
-      "text": "В то время как эксклюзивный выход активирован, ключи громкости телефона зеркально отражают объем аппаратных средств DAC пропорционально громкости системного медиа (сам телефон остается безмолвным)",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "harmonyos.usb_software_volume",
       "en": "Software volume",
       "group": "Playback & audio",
-      "revision": "c527ed63894fa7b9",
-      "text": "Объем программного обеспечения",
+      "revision": "60aabae0651032c5",
+      "text": "Программная регулировка громкости",
       "state": "ai"
     },
     {
       "id": "harmonyos.usb_software_volume_sub",
       "en": "Scales the audio samples before sending them to the DAC (no longer bit-perfect). Turn on if the slider above changes nothing (the hardware volume does not affect the headphone output)",
       "group": "Playback & audio",
-      "revision": "e791e90087e5f165",
-      "text": "Производит масштабирование звуковых образцов перед их отправкой в DAC (отменить бит-дефект). Включите, если слайдер выше ничего не изменяет (объем аппаратных средств не влияет на выход наушника).",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "harmonyos.usb_instant_pause",
@@ -42607,9 +42607,9 @@
       "id": "harmonyos.open_with_dialog_title",
       "en": "Play with SonaWave",
       "group": "General",
-      "revision": "fb89cf4eee76fda3",
-      "text": "Играть с SonaWave",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "harmonyos.open_with_switch_message",
@@ -42623,8 +42623,8 @@
       "id": "harmonyos.open_with_switch_confirm",
       "en": "Switch and play",
       "group": "General",
-      "revision": "6b24edba760d9722",
-      "text": "Переключиться и играть",
+      "revision": "be775e69c98a0370",
+      "text": "Переключиться и воспроизвести",
       "state": "ai"
     },
     {
@@ -42639,8 +42639,8 @@
       "id": "harmonyos.open_with_create_confirm",
       "en": "Create and play",
       "group": "General",
-      "revision": "d45faeca7a7e25cd",
-      "text": "Создать и играть",
+      "revision": "8ada4e24b4a79272",
+      "text": "Создать и воспроизвести",
       "state": "ai"
     },
     {
@@ -42911,9 +42911,9 @@
       "id": "harmonyos.upload_to_drive_double_traffic",
       "en": "This song is not downloaded yet, so it must be downloaded first — that uses twice the data. Continue?",
       "group": "General",
-      "revision": "c39d6233d574e567",
-      "text": "Эту песню еще не загрузили, поэтому сначала нужно загрузить — она использует в два раза больше данных.",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "harmonyos.upload_to_drive_all_on_drive",
@@ -42959,8 +42959,8 @@
       "id": "harmonyos.upload_to_drive_queue_download",
       "en": "Queue downloads",
       "group": "Downloads & cache",
-      "revision": "c06cabc8c7c1f760",
-      "text": "Загрузка",
+      "revision": "cd0ab48a3d92e73f",
+      "text": "Добавить в очередь загрузки",
       "state": "ai"
     },
     {
@@ -43119,16 +43119,16 @@
       "id": "harmonyos.metafill_intro_remote",
       "en": "Results are written back to the server as sibling .cover.jpg / .lrc files, with a copy kept on this device. Audio files themselves are never modified.",
       "group": "Library & metadata",
-      "revision": "a13984b2d60e7db2",
-      "text": "Результаты записываются на сервер как файлы для сестринства .cover.jpg / lrc с копией на этом устройстве. Аудиовизуальные файлы никогда не модифицируются.",
+      "revision": "323715fd91ae98cf",
+      "text": "Результаты записываются на сервер в файлы .cover.jpg и .lrc рядом с треками. Копия сохраняется на этом устройстве. Сами аудиофайлы не изменяются.",
       "state": "ai"
     },
     {
       "id": "harmonyos.metafill_elapsed",
       "en": "Elapsed %s",
       "group": "Library & metadata",
-      "revision": "bd38cddbc10a3d6b",
-      "text": "Покрыто %s",
+      "revision": "350f964e707f7c7c",
+      "text": "Прошло: %s",
       "state": "ai"
     },
     {
@@ -43215,8 +43215,8 @@
       "id": "harmonyos.radio_import_tab_file",
       "en": "Local file",
       "group": "General",
-      "revision": "e48c5c0eb8b57f58",
-      "text": "Местный файл",
+      "revision": "e7118f07a921df10",
+      "text": "Локальный файл",
       "state": "ai"
     },
     {
@@ -43263,8 +43263,8 @@
       "id": "harmonyos.ob_drive_account_ok",
       "en": "Signed in",
       "group": "Accounts & membership",
-      "revision": "92fa8f4b53adc553",
-      "text": "Подписано в",
+      "revision": "18c5a6bf0ed43e86",
+      "text": "Вход выполнен",
       "state": "ai"
     },
     {
@@ -43319,17 +43319,17 @@
       "id": "harmonyos.ob_src_baidupan_tag",
       "en": "Play music from Baidu Netdisk",
       "group": "Connections & sync",
-      "revision": "693e57f2d1eae960",
-      "text": "Играть музыку из Baidu Netdisk",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "harmonyos.ob_src_baidupan_desc",
       "en": "Play music straight from your Baidu Netdisk. Just sign in to Baidu and authorize — no server to set up. Note: Baidu only lets third-party apps read their own app folder, so first move your music folder into \"我的应用数据/听澜盒\" (My App Data) inside Baidu Netdisk. Moving within the netdisk is instant, nothing is re-uploaded. Playback speed depends on your Baidu membership; playback may stutter on a free account. Titles, artists and covers come from the files' own tags; playback streams while downloading.",
       "group": "Connections & sync",
-      "revision": "a8004e07a0b12523",
-      "text": "Воспроизвести музыку прямо с Baidu Netdisk года. Просто подпишитесь в Байду и санкционируйте — нет сервера для установки. Примечание: Байду позволяет только третьим сторонам прочесть свою собственную папку приложений, так что сначала переведите свою музыкальную папку в папку « βΔΔΔ/Δ» (My App Data) в Baidu Netdisk. Перейти внутрь сети — это момент времени, ничего не перезагружено. Скорость воспроизведения зависит от вашего членства в Байду; воспроизведение может заикаться на бесплатной счёт. Заголовки, исполнители и обложки приходят из собственных ярмарок файлов; потоки воспроизведения при загрузке.",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "harmonyos.baidupan_auth_label",
@@ -43415,16 +43415,16 @@
       "id": "harmonyos.baidupan_app_dir_display",
       "en": "我的应用数据/听澜盒 (My App Data)",
       "group": "Playback & audio",
-      "revision": "a483f46a91d98acd",
-      "text": "(Данные моего приложения)",
+      "revision": "778e26c408ed9197",
+      "text": "我的应用数据/听澜盒 (Данные моих приложений)",
       "state": "ai"
     },
     {
       "id": "harmonyos.baidupan_folder_hint",
       "en": "Baidu only lets third-party apps read their own app folder. In Baidu Netdisk, move your music folder into \"我的应用数据/听澜盒\". Moving within the netdisk is instant, nothing is re-uploaded.",
       "group": "Library & metadata",
-      "revision": "e5f8da5ce8dcb13a",
-      "text": "Baidu позволяет приложениям третьей стороны прочесть их собственную папку приложений. В Baidu Netdisk году переведи свою музыкальную папку в \"Internetdisk - это момент, ничего не перезагружено.",
+      "revision": "7cbd57d98b802fb0",
+      "text": "Baidu разрешает сторонним приложениям читать только свою папку. В Baidu Netdisk переместите папку с музыкой в «我的应用数据/听澜盒». Это происходит сразу, без повторной загрузки.",
       "state": "ai"
     },
     {
@@ -43519,8 +43519,8 @@
       "id": "harmonyos.remote_sync_resume_hint",
       "en": "“%s” has an unfinished metadata sync. Continue? Songs already scanned will be kept.",
       "group": "Connections & sync",
-      "revision": "1b58840fb26119d9",
-      "text": "“%s- Продолжить? Песни, уже отсканированные, будут сохранены.",
+      "revision": "55c167386d727fb1",
+      "text": "Синхронизация метаданных «%s» не завершена. Продолжить? Уже обработанные треки сохранятся.",
       "state": "ai"
     },
     {
@@ -43687,16 +43687,16 @@
       "id": "harmonyos.baidupan_app_dir_empty",
       "en": "No songs in \"我的应用数据/听澜盒\" yet. Move your music there in Baidu Netdisk first.",
       "group": "General",
-      "revision": "1c68063fadc9871b",
-      "text": "Пока нет песен в \"Космос/Звёздах\". Перенесите музыку в Baidu Netdisk.",
+      "revision": "86920ca1d2175425",
+      "text": "В «我的应用数据/听澜盒» пока нет треков. Сначала переместите туда музыку в Baidu Netdisk.",
       "state": "ai"
     },
     {
       "id": "harmonyos.baidupan_rescan_confirm",
       "en": "Rescan the \"我的应用数据/听澜盒\" folder in Baidu Netdisk to add new songs and remove deleted ones?",
       "group": "Library & metadata",
-      "revision": "9244eb07b7b51230",
-      "text": "Пересканировать папку с надписью \"оставьте\" в Baidu Netdisk, чтобы добавить новые песни и удалить удаленные песни?",
+      "revision": "c94bd28ae417d635",
+      "text": "Повторно просканировать папку «我的应用数据/听澜盒» в Baidu Netdisk, чтобы добавить новые треки и убрать из списка удалённые?",
       "state": "ai"
     },
     {
@@ -43735,8 +43735,8 @@
       "id": "harmonyos.baidupan_auth_title",
       "en": "Authorize Baidu Netdisk",
       "group": "Connections & sync",
-      "revision": "8d6ac8e90f15a645",
-      "text": "Разрешить Baidu Netdisk",
+      "revision": "e2fa0000b4244312",
+      "text": "Разрешить доступ к Baidu Netdisk",
       "state": "ai"
     },
     {
@@ -43839,8 +43839,8 @@
       "id": "harmonyos.ob_baidu_auth_hint",
       "en": "Authorization only covers the \"我的应用数据/听澜盒\" folder. You can revoke it any time in your Baidu account settings.",
       "group": "Connections & sync",
-      "revision": "367a5206873ae1ca",
-      "text": "Разрешение покрывает только папку \"Информационно-промышленные данные\". Вы можете отменить ее в любое время в настройках счетов Baidu.",
+      "revision": "88722fffb52c6ebc",
+      "text": "Доступ предоставляется только к папке «我的应用数据/听澜盒». Отозвать его можно в любой момент в настройках аккаунта Baidu.",
       "state": "ai"
     },
     {
@@ -43951,8 +43951,8 @@
       "id": "harmonyos.radio_group_delete_confirm",
       "en": "Delete group \"%s\"? The stations in it will not be deleted.",
       "group": "General",
-      "revision": "f87ed8f7129b5246",
-      "text": "Исключить группу \"%s\"? Станции в ней не будут удалены.",
+      "revision": "043bf4f59084ee5d",
+      "text": "Удалить группу «%s»? Станции из этой группы не будут удалены.",
       "state": "ai"
     },
     {
@@ -43983,9 +43983,9 @@
       "id": "harmonyos.radio_group_empty_hint",
       "en": "No groups yet. Importing stations from a link creates a group for that link automatically, or create one here.",
       "group": "General",
-      "revision": "6772e2e4a8eee455",
-      "text": "Ввоз станций из канала автоматически создает группу для этой связи или создает ее здесь.",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "harmonyos.radio_group_drag_hint",
@@ -44111,8 +44111,8 @@
       "id": "harmonyos.share_song_file",
       "en": "Share File",
       "group": "Library & metadata",
-      "revision": "de4172f5d64f43ea",
-      "text": "Разделить файл",
+      "revision": "d2297d550355d423",
+      "text": "Поделиться файлом",
       "state": "ai"
     },
     {
@@ -44239,9 +44239,9 @@
       "id": "harmonyos.ob_hint_abs",
       "en": "Use the address of the Audiobookshelf web app (default port 13378; with docker, use the port you mapped) and the same username and password you use there. Audio only: ebook-only items and video files are hidden.",
       "group": "Connections & sync",
-      "revision": "858a3c009d4f975e",
-      "text": "Используйте адрес веб-приложения Audiobookshelf (по умолчанию, порт 13378; с докером, используйте порт, который вы по карте) и то же имя пользователя и пароль, которое вы используете там.",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "harmonyos.abs_resume_toast",
@@ -44343,8 +44343,8 @@
       "id": "harmonyos.shelf_play_direct",
       "en": "Play directly",
       "group": "Audiobooks & podcasts",
-      "revision": "f65a48227b1a74b4",
-      "text": "Играть прямо",
+      "revision": "80c6bcf75308a233",
+      "text": "Воспроизвести напрямую",
       "state": "ai"
     },
     {
@@ -44367,9 +44367,9 @@
       "id": "harmonyos.shelf_direct_preview",
       "en": "Cover and play button both play",
       "group": "Audiobooks & podcasts",
-      "revision": "0b400c396f6cdc23",
-      "text": "Закрыть и играть на кнопке",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "harmonyos.shelf_directory_preview",
@@ -44623,16 +44623,16 @@
       "id": "harmonyos.shelf_multi_select",
       "en": "Select",
       "group": "Audiobooks & podcasts",
-      "revision": "d5e511e8604e1eb3",
-      "text": "Выбор",
+      "revision": "ebf65de564043b6b",
+      "text": "Множественный выбор",
       "state": "ai"
     },
     {
       "id": "harmonyos.store_tab",
       "en": "Store",
       "group": "General",
-      "revision": "2f92a7409a511566",
-      "text": "Сохранить",
+      "revision": "20f3a29dfadaaf29",
+      "text": "Книжный магазин",
       "state": "ai"
     },
     {
@@ -44719,9 +44719,9 @@
       "id": "harmonyos.store_empty",
       "en": "No books yet. The library may still be syncing, or this source has no audiobooks — tap refresh at the top right to try again.",
       "group": "General",
-      "revision": "b652a72be5b61242",
-      "text": "Библиотека, возможно, все еще синхронизируется, или у этого источника нет аудиокниги — кран освежает справа сверху, чтобы попробовать снова.",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "harmonyos.listen_chapters",
@@ -44935,8 +44935,8 @@
       "id": "harmonyos.fn_relay_waited_sec",
       "en": "Waited %d s",
       "group": "General",
-      "revision": "e7d2f19257b13ada",
-      "text": "Подождал %d с",
+      "revision": "ddf15d4a0b542668",
+      "text": "Время ожидания: %d с",
       "state": "ai"
     },
     {
@@ -44951,9 +44951,9 @@
       "id": "harmonyos.chapter_order_reset_done",
       "en": "Default chapter order restored",
       "group": "Audiobooks & podcasts",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "d112708f6224140a",
+      "text": "Восстановлен исходный порядок глав",
+      "state": "ai"
     },
     {
       "id": "harmonyos.selected_books_count",
@@ -45231,8 +45231,8 @@
       "id": "harmonyos.book_meta_title",
       "en": "Title",
       "group": "Audiobooks & podcasts",
-      "revision": "13b684e250c87686",
-      "text": "Название",
+      "revision": "8530c124f4abf9ab",
+      "text": "Название книги",
       "state": "ai"
     },
     {
@@ -45247,8 +45247,8 @@
       "id": "harmonyos.book_meta_subtitle",
       "en": "Subtitle",
       "group": "Lyrics & subtitles",
-      "revision": "4414f0d5df841d5e",
-      "text": "Субтитры:",
+      "revision": "0fdfb692760b1249",
+      "text": "Подзаголовок",
       "state": "ai"
     },
     {
@@ -45599,16 +45599,16 @@
       "id": "harmonyos.qr_approve_sync_too_big",
       "en": "Your setup is too large to send. Signing in without it.",
       "group": "Connections & sync",
-      "revision": "cf471c9b22a2e8d6",
-      "text": "Твоя подстава слишком большая, чтобы отправить.",
+      "revision": "d41c34d61d083b3b",
+      "text": "Настройки слишком велики для отправки. Выполняется вход без их синхронизации.",
       "state": "ai"
     },
     {
       "id": "harmonyos.qr_approve_sync_failed",
       "en": "Couldn't encrypt your setup. Signing in without it.",
       "group": "Connections & sync",
-      "revision": "be8a1c734d132818",
-      "text": "Я не мог зашифровать вашу установку. Подписываюсь без нее.",
+      "revision": "96ad101bb501b018",
+      "text": "Не удалось зашифровать настройки. Выполняется вход без их синхронизации.",
       "state": "ai"
     },
     {
@@ -45991,8 +45991,8 @@
       "id": "harmonyos.ob_hw_logged_in",
       "en": "Signed in: %s",
       "group": "Connections & sync",
-      "revision": "99cd73aacddbc771",
-      "text": "Подписано в: %s",
+      "revision": "65395b50763c71e4",
+      "text": "Выполнен вход: %s",
       "state": "ai"
     },
     {
@@ -46135,8 +46135,8 @@
       "id": "harmonyos.qr_restore_applying",
       "en": "Restoring settings…",
       "group": "Accounts & membership",
-      "revision": "849c65e173da25cd",
-      "text": "Восстановление настройок...",
+      "revision": "676a435beb642a4c",
+      "text": "Восстановление настроек…",
       "state": "ai"
     },
     {
@@ -46335,8 +46335,8 @@
       "id": "harmonyos.listen_mode_caution_no_remind",
       "en": "Don't remind me again",
       "group": "Audiobooks & podcasts",
-      "revision": "1e73b826ba242853",
-      "text": "Не напоминай мне снова.",
+      "revision": "ee9be248c12e4d38",
+      "text": "Больше не напоминать",
       "state": "ai"
     },
     {
@@ -46359,9 +46359,9 @@
       "id": "harmonyos.settings_metadata_sync_desc_note",
       "en": "Fewer network requests, faster pages and richer Home picks (VIP). Also on the top-right of Home",
       "group": "Library & metadata",
-      "revision": "00384d0b1edaaf4e",
-      "text": "Меньшее количество запросов от сети, более быстрые страницы и более богатый выбор дома (VIP).",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "harmonyos.settings_metadata_sync_desc_local",
@@ -46375,9 +46375,9 @@
       "id": "harmonyos.settings_metadata_sync_desc_local_note",
       "en": "Faster pages and richer Home picks (VIP). Also on the top-right of Home",
       "group": "Library & metadata",
-      "revision": "7201ec07872b49fc",
-      "text": "Более быстрые страницы и более богатый дом выбирает (VIP).",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "harmonyos.qr_scan_no_camera",
@@ -46479,9 +46479,9 @@
       "id": "harmonyos.vip_feature_custom_cover",
       "en": "Custom default cover",
       "group": "Library & metadata",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "43df25fd01b11273",
+      "text": "Своя обложка по умолчанию",
+      "state": "ai"
     },
     {
       "id": "harmonyos.cover_crop_hint",
@@ -46511,9 +46511,9 @@
       "id": "harmonyos.cast_ui_mode_desc",
       "en": "Remembers the cast layout separately. TV layout requires a window aspect ratio of at least 3:2; it falls back below this ratio and returns when widened.",
       "group": "General",
-      "revision": "ccc82594b605bbfc",
-      "text": "Для того чтобы запомнить раздельную компоновку снимков, требуется соотношение окон по крайней мере 3:2; оно опускается ниже этого соотношения и возвращается, когда расширяется.",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "harmonyos.ui_mode_title",
@@ -46535,8 +46535,8 @@
       "id": "harmonyos.open_player_page",
       "en": "Open player",
       "group": "Playback & audio",
-      "revision": "4ae71af63d6c4161",
-      "text": "Открытый игрок",
+      "revision": "052cdb8909671aba",
+      "text": "Открыть плеер",
       "state": "ai"
     },
     {
@@ -46631,9 +46631,9 @@
       "id": "harmonyos.ui_mode_pc",
       "en": "Desktop",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "d9f6692f84d8227b",
+      "text": "Режим ПК",
+      "state": "ai"
     },
     {
       "id": "harmonyos.auto_metadata_sync_title",
@@ -46863,8 +46863,8 @@
       "id": "harmonyos.pc_col_song",
       "en": "Title",
       "group": "Library & metadata",
-      "revision": "982f1c29fc4d23ce",
-      "text": "Название",
+      "revision": "8167f78f3d3f41e6",
+      "text": "Трек",
       "state": "ai"
     },
     {
@@ -46887,24 +46887,24 @@
       "id": "harmonyos.pc_col_duration",
       "en": "Time",
       "group": "General",
-      "revision": "37a197282f6cad02",
-      "text": "Время",
+      "revision": "90f086fc42c5d673",
+      "text": "Длительность",
       "state": "ai"
     },
     {
       "id": "harmonyos.cast_play",
       "en": "Cast to Device",
       "group": "Playback & audio",
-      "revision": "55520c839bfc4caa",
-      "text": "Отправить в устройство",
+      "revision": "29b6ad7da0b32d1b",
+      "text": "Транслировать на устройство",
       "state": "ai"
     },
     {
       "id": "harmonyos.pc_queue_current",
       "en": "Now Playing",
       "group": "Playlists & queue",
-      "revision": "38ba8bd6adc55732",
-      "text": "Сейчас играет",
+      "revision": "affabc91e1d18fe1",
+      "text": "Текущая очередь",
       "state": "ai"
     },
     {
@@ -47015,8 +47015,8 @@
       "id": "harmonyos.pc_not_playing",
       "en": "Not playing",
       "group": "Playback & audio",
-      "revision": "90e183e3faf61bd6",
-      "text": "Не воспроизводится",
+      "revision": "c25148fcbf7aa68f",
+      "text": "Ничего не воспроизводится",
       "state": "ai"
     },
     {
@@ -47064,24 +47064,24 @@
       "id": "harmonyos.tray_play_mode",
       "en": "Playback mode",
       "group": "Playback & audio",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "21dd38f086e6ebb3",
+      "text": "Режим воспроизведения",
+      "state": "ai"
     },
     {
       "id": "harmonyos.tray_hide_lyrics",
       "en": "Hide desktop lyrics",
       "group": "Lyrics & subtitles",
-      "revision": "67bfafb692605201",
-      "text": "Скрыть десктоп Lyrics",
+      "revision": "d8fba04904cbd1ab",
+      "text": "Скрыть текст песни на рабочем столе",
       "state": "ai"
     },
     {
       "id": "harmonyos.tray_nothing",
       "en": "Not playing",
       "group": "General",
-      "revision": "752cafaf4bc49440",
-      "text": "Не воспроизводится",
+      "revision": "10e571476a53bb64",
+      "text": "Ничего не воспроизводится",
       "state": "ai"
     },
     {
@@ -47104,8 +47104,8 @@
       "id": "harmonyos.song_recovery_not_found",
       "en": "No matching track was found in the current library. The original record was kept.",
       "group": "Library & metadata",
-      "revision": "ce63a39e0d457e81",
-      "text": "В нынешней библиотеке не было найдено ни одной подходящей дорожки.",
+      "revision": "abca63aa826f7903",
+      "text": "В текущей медиатеке нет подходящего трека. Исходная запись сохранена.",
       "state": "ai"
     },
     {
@@ -47168,8 +47168,8 @@
       "id": "harmonyos.store_loading_try_again",
       "en": "Try again",
       "group": "General",
-      "revision": "d1133f39dc5dabdc",
-      "text": "Попробуй еще раз.",
+      "revision": "fabae6fc764a0900",
+      "text": "Повторить попытку",
       "state": "ai"
     },
     {
@@ -47336,8 +47336,8 @@
       "id": "harmonyos.music_libraries_refreshing",
       "en": "Updating music library selection…",
       "group": "General",
-      "revision": "ebc92134c494a91d",
-      "text": "Обновление выбора музыкальной библиотеки...",
+      "revision": "fddb3d5e0b3ec2d6",
+      "text": "Обновление выбранных медиатек…",
       "state": "ai"
     },
     {
@@ -47416,16 +47416,16 @@
       "id": "harmonyos.tv_now_playing",
       "en": "Playing",
       "group": "Playback & audio",
-      "revision": "bb09c9b870ad9f8b",
-      "text": "Воспроизводится",
+      "revision": "5af88c1e8c02d281",
+      "text": "Воспроизведение",
       "state": "ai"
     },
     {
       "id": "harmonyos.tv_now_paused",
       "en": "Paused",
       "group": "General",
-      "revision": "b530965cca840b15",
-      "text": "Приостановлено",
+      "revision": "965435c582e5cf8d",
+      "text": "Пауза",
       "state": "ai"
     },
     {
@@ -47584,9 +47584,9 @@
       "id": "harmonyos.ugreen_scan_hint",
       "en": "Choose folders to browse and play music online. Sync from Home for faster browsing.",
       "group": "Library & metadata",
-      "revision": "984ed32eef6d7fa9",
-      "text": "Выбрать папки для просмотра и игры в интернете. Сканировать из дома для более быстрого просмотра.",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "harmonyos.ugreen_sync_quick",
@@ -47632,9 +47632,9 @@
       "id": "harmonyos.fn_access_code_hint",
       "en": "This NAS requires a fixed access code. It will be remembered on this device after verification.",
       "group": "General",
-      "revision": "8032a95a42b4b2f2",
-      "text": "Для этого NAS требуется фиксированный код доступа, который будет запоминаться на этом устройстве после проверки.",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "harmonyos.fn_access_code_placeholder",
@@ -48040,8 +48040,8 @@
       "id": "harmonyos.fnmusic_sort_year",
       "en": "Release year",
       "group": "Library & metadata",
-      "revision": "aa3f2a59f2e68345",
-      "text": "Год освобождения",
+      "revision": "9ccb89d957f1642d",
+      "text": "Год выпуска",
       "state": "ai"
     },
     {
@@ -48064,8 +48064,8 @@
       "id": "harmonyos.fnmusic_sort_count",
       "en": "Track count",
       "group": "Library & metadata",
-      "revision": "51d19d6e4bfa5fed",
-      "text": "Число дорожок",
+      "revision": "0aab56ff3bf8b977",
+      "text": "Количество треков",
       "state": "ai"
     },
     {
@@ -48088,8 +48088,8 @@
       "id": "harmonyos.fnmusic_locate_folder",
       "en": "View in folder",
       "group": "Library & metadata",
-      "revision": "e659a54ed9aa299a",
-      "text": "Вид в папке",
+      "revision": "b06b4cff72bea048",
+      "text": "Показать в папке",
       "state": "ai"
     },
     {
@@ -48496,8 +48496,8 @@
       "id": "harmonyos.abs_episode_count",
       "en": "Episodes: %d",
       "group": "Audiobooks & podcasts",
-      "revision": "e2ba50ddda366770",
-      "text": "Эпизод: %d",
+      "revision": "9b4beac7ad1b8b06",
+      "text": "Эпизодов: %d",
       "state": "ai"
     },
     {
@@ -48536,16 +48536,16 @@
       "id": "harmonyos.abs_no_books",
       "en": "No audiobooks",
       "group": "Audiobooks & podcasts",
-      "revision": "8106be9c4049928d",
-      "text": "Нет аудиокниги",
+      "revision": "58affcbb560125b4",
+      "text": "Нет аудиокниг",
       "state": "ai"
     },
     {
       "id": "harmonyos.abs_no_podcasts",
       "en": "No podcasts",
       "group": "Audiobooks & podcasts",
-      "revision": "55ee11f8822ae9ed",
-      "text": "Никаких подкастов",
+      "revision": "36ea13342840df46",
+      "text": "Нет подкастов",
       "state": "ai"
     },
     {
@@ -48568,8 +48568,8 @@
       "id": "harmonyos.abs_auto_shelf",
       "en": "Automatically add listening items to bookshelf",
       "group": "Audiobooks & podcasts",
-      "revision": "7cda866bb7a6d688",
-      "text": "Автоматически добавить подслушивающие вещи в книжную полку",
+      "revision": "318d7d7f7f5f7f40",
+      "text": "Автоматически добавлять прослушиваемые материалы на книжную полку",
       "state": "ai"
     },
     {
@@ -48792,8 +48792,8 @@
       "id": "harmonyos.abs_library_type_podcast",
       "en": "Type: Podcasts",
       "group": "Audiobooks & podcasts",
-      "revision": "8f9ab8379275ba5b",
-      "text": "Тип: Подкасты",
+      "revision": "4d7cb0575ad1a37d",
+      "text": "Тип: подкасты",
       "state": "ai"
     },
     {
@@ -49024,8 +49024,8 @@
       "id": "harmonyos.player_enter_landscape",
       "en": "Landscape player",
       "group": "Playback & audio",
-      "revision": "4a2cd75dee852252",
-      "text": "Проигрыватель ландшафта",
+      "revision": "327a0a4c9a0c24e9",
+      "text": "Воспроизвести в альбомной ориентации",
       "state": "ai"
     },
     {
@@ -49104,8 +49104,8 @@
       "id": "harmonyos.browse_refresh_cache_tab",
       "en": "Cache & Refresh",
       "group": "Downloads & cache",
-      "revision": "6cf099793a3d1de0",
-      "text": "& Обновить кэш",
+      "revision": "569b179bd91e7133",
+      "text": "Кэш и обновление",
       "state": "ai"
     },
     {
@@ -49272,9 +49272,9 @@
       "id": "harmonyos.ugreen_catalog_connection_interrupted",
       "en": "The connection to the UGREEN NAS was interrupted. Local data was kept. Check the connection and retry sync.",
       "group": "Connections & sync",
-      "revision": "0adf586bdfe1e199",
-      "text": "Связь с UGREEN NAS была прервана, местные данные были сохранены, проверьте соединение и перепроверьте синхронизацию.",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "harmonyos.ugreen_catalog_incomplete",
@@ -49568,8 +49568,8 @@
       "id": "harmonyos.cl_lockDuration",
       "en": "Stay unlocked",
       "group": "General",
-      "revision": "a1cf21413dafb3d3",
-      "text": "Оставайтесь незапертыми",
+      "revision": "c1b54eb638536f30",
+      "text": "Время до повторной блокировки",
       "state": "ai"
     },
     {
@@ -49968,8 +49968,8 @@
       "id": "harmonyos.emby_source_delete_confirm",
       "en": "Delete “%s” from the Emby server? This permanently deletes the original file and cannot be undone.",
       "group": "Connections & sync",
-      "revision": "4b354a1d9ed59afe",
-      "text": "Исключить &lt; &lt; □ &gt; &gt;%s▸ от Emby Сервер? Это постоянно удаляет оригинальный файл и не может быть отменен.",
+      "revision": "a442704579c4692c",
+      "text": "Удалить «%s» с сервера Emby? Исходный файл будет удалён с сервера без возможности восстановления.",
       "state": "ai"
     },
     {

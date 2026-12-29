@@ -24,8 +24,8 @@
       "id": "flutter.cloudServerHint",
       "en": "Keeps 3 copies per device without passwords. Deleting a server leaves other devices unchanged.",
       "group": "Connections & sync",
-      "revision": "4aeadbd33f0bba75",
-      "text": "Hält 3 Kopien pro Gerät ohne Passwörter. Das Löschen eines Servers lässt andere Geräte unverändert.",
+      "revision": "00a1036d31f4789f",
+      "text": "Pro Gerät bleiben 3 Kopien ohne Anmeldepasswörter erhalten. Das Löschen eines Servers entfernt die Verbindungen auf anderen Geräten nicht.",
       "state": "ai"
     },
     {
@@ -88,8 +88,8 @@
       "id": "flutter.cloudVerifyHint",
       "en": "This device will use the key only if it opens every copy. Nothing will be uploaded or merged.",
       "group": "Connections & sync",
-      "revision": "cc656cd8d5ec01a4",
-      "text": "Dieses Gerät verwendet den Schlüssel nur, wenn es jede Kopie öffnet. Nichts wird hochgeladen oder zusammengeführt.",
+      "revision": "b6a5ecea06847bfe",
+      "text": "Dieses Gerät übernimmt den Schlüssel erst, wenn sich alle Kopien damit öffnen lassen. Während der Prüfung werden keine Daten hochgeladen oder zusammengeführt.",
       "state": "ai"
     },
     {
@@ -144,8 +144,8 @@
       "id": "flutter.cloudVersionDeleted",
       "en": "Backup deleted",
       "group": "Connections & sync",
-      "revision": "b584c43a0e5023ef",
-      "text": "Sicherung gelöscht",
+      "revision": "dd8031a53794d5f6",
+      "text": "Sicherungsversion gelöscht",
       "state": "ai"
     },
     {
@@ -160,8 +160,8 @@
       "id": "flutter.cloudEraseWarn",
       "en": "This permanently deletes sync data and backups for all devices here and stops sync on this device. Stop sync on other devices first. Your local library stays intact. Delete?",
       "group": "Connections & sync",
-      "revision": "c6061da0c610fd77",
-      "text": "Dies löscht permanent Sync-Daten und Backups für alle Geräte hier und stoppt die Synchronisierung auf diesem Gerät. Stoppen Sie die Synchronisierung auf anderen Geräten zuerst. Ihre lokale Bibliothek bleibt intakt. Löschen?",
+      "revision": "1efcb867c8e66751",
+      "text": "Die Synchronisierungsdaten und Sicherungen aller Geräte an diesem Ort werden endgültig gelöscht. Die Synchronisierung auf diesem Gerät wird deaktiviert. Schalte sie zuerst auf den anderen Geräten aus. Deine lokale Mediathek bleibt erhalten. Löschen?",
       "state": "ai"
     },
     {
@@ -184,8 +184,8 @@
       "id": "flutter.cloudAccountRequired",
       "en": "SonaWave still holds sync data or backups for this account. Delete them before closing your account. Deletion is permanent even if you cancel account closure.",
       "group": "Playback & audio",
-      "revision": "18716bfae97a8d47",
-      "text": "SonaWave enthält noch Sync-Daten oder Backups für dieses Konto. Löschen Sie sie vor dem Schließen Ihres Kontos. Löschen ist dauerhaft, auch wenn Sie Kontoschließung stornieren.",
+      "revision": "4c2de0a473c03024",
+      "text": "SonaWave speichert noch Synchronisierungsdaten oder Sicherungen für dieses Konto. Lösche sie vor der Kontolöschung. Diese Daten bleiben unwiderruflich gelöscht, auch wenn du die Kontolöschung abbrichst.",
       "state": "ai"
     },
     {
@@ -240,8 +240,8 @@
       "id": "flutter.cloudVersionSaveDone",
       "en": "Backup saved",
       "group": "Connections & sync",
-      "revision": "633e38a03221cfe9",
-      "text": "Sicherung gespeichert",
+      "revision": "80c28039cb195af1",
+      "text": "Sicherung in der Cloud gespeichert",
       "state": "ai"
     },
     {
@@ -256,16 +256,16 @@
       "id": "flutter.cloudVersionRestore",
       "en": "Restore on this device",
       "group": "Accounts & membership",
-      "revision": "533212aa34a57928",
-      "text": "Wiederherstellen auf diesem Gerät",
+      "revision": "d270d41001d5620b",
+      "text": "Auf diesem Gerät wiederherstellen",
       "state": "ai"
     },
     {
       "id": "flutter.cloudVersionWarn",
       "en": "Replaces this item locally and pauses automatic sync. Live cloud data stays unchanged. To share the restored version, choose “Replace cloud with local” afterwards.",
       "group": "Connections & sync",
-      "revision": "92c2dfb672010bf0",
-      "text": "Ersetzt dieses Element lokal und hält die automatische Synchronisation an. Live-Cloud-Daten bleiben unverändert. Um die wiederhergestellte Version zu teilen, wählen Sie danach    .",
+      "revision": "70465c8aa284b696",
+      "text": "Dieser Eintrag wird lokal ersetzt und die automatische Synchronisierung pausiert. Die aktuellen Cloud-Daten bleiben unverändert. Um die wiederhergestellte Version zu teilen, wähle danach „Cloud-Daten durch lokale Daten ersetzen“.",
       "state": "ai"
     },
     {
@@ -384,8 +384,8 @@
       "id": "flutter.cloudRestoreLater",
       "en": "Not now",
       "group": "Accounts & membership",
-      "revision": "7373526b925fcf97",
-      "text": "Nicht jetzt",
+      "revision": "65aa483715bf54a3",
+      "text": "Jetzt nicht wiederherstellen",
       "state": "ai"
     },
     {
@@ -408,8 +408,8 @@
       "id": "flutter.cloudRestoreEmpty",
       "en": "No cloud copies found. Check the location.",
       "group": "Accounts & membership",
-      "revision": "53a7131e73ed4dff",
-      "text": "Keine Cloud-Kopien gefunden. Überprüfen Sie den Standort.",
+      "revision": "089a1d719c08847e",
+      "text": "Keine Cloud-Kopien gefunden. Prüfe den Speicherort.",
       "state": "ai"
     },
     {
@@ -528,8 +528,8 @@
       "id": "flutter.cloudSyncPodcast",
       "en": "Podcast progress",
       "group": "Audiobooks & podcasts",
-      "revision": "cff88f96b75551e0",
-      "text": "Podcast Fortschritte",
+      "revision": "b7d214d843a16c48",
+      "text": "Podcast-Wiedergabefortschritt",
       "state": "ai"
     },
     {
@@ -544,8 +544,8 @@
       "id": "flutter.cloudSyncOptionalPassword",
       "en": "Sync password (optional)",
       "group": "Connections & sync",
-      "revision": "8355e87a90f02734",
-      "text": "Synchronisierungspasswort (optional)",
+      "revision": "a18eee3bb20907e9",
+      "text": "Passwort zur Sync-Verschlüsselung (optional)",
       "state": "ai"
     },
     {
@@ -576,8 +576,8 @@
       "id": "flutter.cloudHistoryHint",
       "en": "Each library uploads its most recent plays from the past year up to the selected limit. Lowering it keeps local history intact.",
       "group": "Connections & sync",
-      "revision": "4132d968017bd28a",
-      "text": "Jede Bibliothek lädt ihre neuesten Stücke aus dem letzten Jahr bis zum ausgewählten Limit hoch.",
+      "revision": "630d5c27bf511bc7",
+      "text": "Für jede Mediathek werden die letzten Wiedergaben der vergangenen 12 Monate bis zum gewählten Limit hochgeladen. Ein niedrigeres Limit löscht keinen lokalen Verlauf.",
       "state": "ai"
     },
     {
@@ -616,16 +616,16 @@
       "id": "flutter.cloudSyncWindow",
       "en": "Upload range",
       "group": "Connections & sync",
-      "revision": "d7821d9cb84356e0",
-      "text": "Bereich hochladen",
+      "revision": "26a37483b186732f",
+      "text": "Uploadumfang",
       "state": "ai"
     },
     {
       "id": "flutter.cloudSyncYear",
       "en": "Entire last year",
       "group": "Connections & sync",
-      "revision": "f5b80118234c2e61",
-      "text": "Letztes Jahr insgesamt",
+      "revision": "568c346f474b4cbf",
+      "text": "Die letzten 12 Monate",
       "state": "ai"
     },
     {
@@ -648,8 +648,8 @@
       "id": "flutter.cloudBackupTitle",
       "en": "Backup history",
       "group": "Connections & sync",
-      "revision": "5c91433a30d62093",
-      "text": "Sicherungshistorie",
+      "revision": "f1ad14d71a432150",
+      "text": "Sicherungsverlauf",
       "state": "ai"
     },
     {
@@ -664,8 +664,8 @@
       "id": "flutter.cloudBackupBrowse",
       "en": "Viewing the directory does not enable sync. Restoring requires sync and the original key.",
       "group": "Connections & sync",
-      "revision": "80d285fc50fb3270",
-      "text": "Das Anzeigen des Verzeichnisses ermöglicht keine Synchronisierung. Die Wiederherstellung erfordert Synchronisierung und den ursprünglichen Schlüssel.",
+      "revision": "2ef5689eb05e359c",
+      "text": "Das Anzeigen der Versionsliste aktiviert die Synchronisierung nicht. Zum Wiederherstellen sind die Synchronisierung und der ursprüngliche Schlüssel erforderlich.",
       "state": "ai"
     },
     {
@@ -688,8 +688,8 @@
       "id": "flutter.cloudBackupCount",
       "en": "Server configurations: {count}",
       "group": "Connections & sync",
-      "revision": "fff8de5af82f3107",
-      "text": "Server-Konfigurationen: {count}",
+      "revision": "eb26b6cd5e4aadd4",
+      "text": "Serverkonfigurationen: {count}",
       "state": "ai"
     },
     {
@@ -704,24 +704,24 @@
       "id": "flutter.cloudBackupManual",
       "en": "Back up now",
       "group": "Connections & sync",
-      "revision": "c09e556bbadee02c",
-      "text": "Zurück!",
+      "revision": "f183cee874fef26f",
+      "text": "Jetzt sichern",
       "state": "ai"
     },
     {
       "id": "flutter.cloudBackupSummary",
       "en": "{count, plural, =1{1 backup} other{{count} backups}} · Latest {time}",
       "group": "Connections & sync",
-      "revision": "067ef4d268baa471",
-      "text": "{count, plural, =1{1 Sicherung} other{{count} Sicherungen}} Letzte {time}",
+      "revision": "e1082075a22284d3",
+      "text": "{count, plural, =1{1 Sicherung} other{{count} Sicherungen}} · Zuletzt {time}",
       "state": "ai"
     },
     {
       "id": "flutter.cloudBackupView",
       "en": "View and manage backups",
       "group": "Connections & sync",
-      "revision": "50430c7c6fc66f3d",
-      "text": "Backups anzeigen und verwalten",
+      "revision": "bd0f6ef6e71bc27e",
+      "text": "Sicherungen anzeigen und verwalten",
       "state": "ai"
     },
     {
@@ -752,16 +752,16 @@
       "id": "flutter.cloudSyncPush",
       "en": "Replace cloud with local",
       "group": "Connections & sync",
-      "revision": "4f4f8ff1cae00547",
-      "text": "Cloud durch lokale ersetzen",
+      "revision": "1bf162d97693a88a",
+      "text": "Cloud-Daten durch lokale Daten ersetzen",
       "state": "ai"
     },
     {
       "id": "flutter.cloudSyncPull",
       "en": "Replace local with cloud",
       "group": "Connections & sync",
-      "revision": "bc80563d837dfadf",
-      "text": "Lokales durch Cloud ersetzen",
+      "revision": "756808ceedc6782a",
+      "text": "Lokale Daten durch Cloud-Daten ersetzen",
       "state": "ai"
     },
     {
@@ -784,8 +784,8 @@
       "id": "flutter.cloudSyncConflict",
       "en": "History was replaced elsewhere. Merging paused. Choose a direction.",
       "group": "Connections & sync",
-      "revision": "bd23ca250e7779eb",
-      "text": "Die Geschichte wurde anderswo ersetzt. Zusammenführen hielt an. Wählen Sie eine Richtung.",
+      "revision": "95a7d415768fd08b",
+      "text": "Ein anderes Gerät hat den Verlauf überschrieben. Das Zusammenführen wurde angehalten. Wähle die Richtung für das Überschreiben.",
       "state": "ai"
     },
     {
@@ -816,8 +816,8 @@
       "id": "flutter.cloudSyncDropWarn",
       "en": "Permanently delete this device’s cloud copy and its backups? Other copies and local data will be kept.",
       "group": "Connections & sync",
-      "revision": "378755ec70116bbe",
-      "text": "Löschen Sie dieses Gerät dauerhaft , Cloud-Kopie und seine Backups ? Andere Kopien und lokale Daten werden gespeichert werden.",
+      "revision": "4d5d6c22396de9ce",
+      "text": "Die Cloud-Kopie dieses Geräts und ihre Sicherungen endgültig löschen? Andere Kopien und lokale Daten bleiben erhalten.",
       "state": "ai"
     },
     {
@@ -856,8 +856,8 @@
       "id": "flutter.cloudSyncPasswordLoss",
       "en": "Your sync password stays on this device and is never uploaded. If you forget it and no device or backup has the key, you cannot decrypt the existing cloud data or continue this sync.",
       "group": "Connections & sync",
-      "revision": "a26400d911720c01",
-      "text": "Ihr Sync-Passwort bleibt auf diesem Gerät und wird nie hochgeladen. Wenn Sie es vergessen und kein Gerät oder Backup den Schlüssel hat, können Sie die vorhandenen Cloud-Daten nicht entschlüsseln oder diesen Sync fortsetzen.",
+      "revision": "4624bbfcc0a3250d",
+      "text": "Dein Synchronisierungspasswort bleibt auf diesem Gerät und wird nie hochgeladen. Wenn du es vergisst und kein Gerät und keine Sicherung den Schlüssel enthält, kannst du die vorhandenen Cloud-Daten nicht entschlüsseln oder die Synchronisierung fortsetzen.",
       "state": "ai"
     },
     {
@@ -904,8 +904,8 @@
       "id": "flutter.cloudSyncKey",
       "en": "Sync encryption password",
       "group": "Connections & sync",
-      "revision": "a171c7757386e282",
-      "text": "Verschlüsselungskennwort synchronisieren",
+      "revision": "f2964c32eacd8684",
+      "text": "Passwort zur Sync-Verschlüsselung",
       "state": "ai"
     },
     {
@@ -1008,16 +1008,16 @@
       "id": "flutter.cloudSyncResetWarn",
       "en": "Turn off sync on other devices first. This permanently deletes all SonaWave sync copies and their backups here. Local data and other files stay intact. For a lost password, try transferring the key by QR or encrypted profile first. Enable sync again after clearing.",
       "group": "Connections & sync",
-      "revision": "d58abf44f950b697",
-      "text": "Schalten Sie die Synchronisation auf anderen Geräten zuerst aus. Dies löscht dauerhaft alle SonaWave Synchronisationskopien und deren Backups hier. Lokale Daten und andere Dateien bleiben intakt. Versuchen Sie, den Schlüssel zuerst per QR oder verschlüsseltes Profil zu übertragen.",
+      "revision": "ab3be8ca303caa25",
+      "text": "Schalte zuerst die Synchronisierung auf anderen Geräten aus. Alle SonaWave-Synchronisierungskopien und ihre Sicherungen an diesem Ort werden endgültig gelöscht. Lokale Daten und andere Dateien bleiben erhalten. Bei vergessenem Passwort versuche zuerst, den Schlüssel per QR-Code oder verschlüsseltem Profil zu übertragen. Aktiviere danach die Synchronisierung erneut.",
       "state": "ai"
     },
     {
       "id": "flutter.cloudSyncErase",
       "en": "Permanently delete sync copies",
       "group": "Connections & sync",
-      "revision": "7b9c300a3a510b80",
-      "text": "Synchronkopien dauerhaft löschen",
+      "revision": "f1d1b617e192a70b",
+      "text": "Synchronisierungskopien endgültig löschen",
       "state": "ai"
     },
     {
@@ -1144,8 +1144,8 @@
       "id": "flutter.desktopCardKeepHint",
       "en": "Quitting stops playback and leaves the last track and artwork on the card. Click Play to resume in the background or click the cover or title to open the player.",
       "group": "Desktop music card",
-      "revision": "1836dd0b7342fd12",
-      "text": "Beenden beendet die Wiedergabe und verlässt den letzten Track und das Kunstwerk auf der Karte. Klicken Sie auf Wiedergabe, um im Hintergrund wieder aufzunehmen oder klicken Sie auf das Cover oder Titel, um den Spieler zu öffnen.",
+      "revision": "903d1762aae79d51",
+      "text": "Beim Beenden stoppt die Wiedergabe. Der letzte Titel und das Cover bleiben auf der Karte. Klicke auf die Wiedergabetaste, um im Hintergrund weiterzuhören, oder auf Cover oder Titel, um den Player zu öffnen.",
       "state": "ai"
     },
     {
@@ -1160,8 +1160,8 @@
       "id": "flutter.desktopCardHint",
       "en": "Click the cover or title to open the player. Drag the card to move it. Click or drag a horizontal progress bar to seek. Right-click to change the style or keep the card on top.",
       "group": "Desktop music card",
-      "revision": "e5a4804743453408",
-      "text": "Klicken Sie auf das Cover oder Titel, um den Spieler zu öffnen. Ziehen Sie die Karte, um sie zu bewegen. Klicken Sie auf oder ziehen Sie eine horizontale Fortschrittsleiste, um zu suchen.",
+      "revision": "64075d55953e7ded",
+      "text": "Klicken Sie auf das Cover oder Titel, um den Player zu öffnen. Ziehen Sie die Karte, um sie zu bewegen. Klicken Sie auf oder ziehen Sie eine horizontale Fortschrittsleiste, um zu suchen.",
       "state": "ai"
     },
     {
@@ -1241,8 +1241,8 @@
       "en": "Playlist auto-downloads",
       "harmonyKey": "auto_download_settings",
       "group": "Downloads & cache",
-      "revision": "6c38b59a6fe342e6",
-      "text": "Auto-Downloads der Wiedergabeliste",
+      "revision": "55a3489b0ab6e029",
+      "text": "Automatische Downloads für Wiedergabelisten",
       "state": "ai"
     },
     {
@@ -1250,8 +1250,8 @@
       "en": "Auto-download",
       "harmonyKey": "auto_download_title",
       "group": "Downloads & cache",
-      "revision": "585d5a6e8b80b82a",
-      "text": "Automatisches Herunterladen",
+      "revision": "89b46ad29220aec5",
+      "text": "Automatischer Download",
       "state": "ai"
     },
     {
@@ -1259,8 +1259,8 @@
       "en": "Auto-download · On",
       "harmonyKey": "auto_download_enabled_label",
       "group": "Downloads & cache",
-      "revision": "5497701c8e3a2728",
-      "text": "Automatisches Herunterladen · An",
+      "revision": "63735808357bb03d",
+      "text": "Auto-Download · Ein",
       "state": "ai"
     },
     {
@@ -1268,8 +1268,8 @@
       "en": "Auto-download · Off",
       "harmonyKey": "auto_download_disabled_label",
       "group": "Downloads & cache",
-      "revision": "8dfa20285ea1faa9",
-      "text": "Automatisches Herunterladen · Ausschalten",
+      "revision": "5d7a7215349e19ac",
+      "text": "Auto-Download · Aus",
       "state": "ai"
     },
     {
@@ -1376,8 +1376,8 @@
       "en": "Download quality for this playlist",
       "harmonyKey": "auto_download_quality",
       "group": "Downloads & cache",
-      "revision": "4ebe0c09952e0a3f",
-      "text": "Qualität für diese Wiedergabeliste herunterladen",
+      "revision": "b09f202e981620e7",
+      "text": "Downloadqualität für diese Playlist",
       "state": "ai"
     },
     {
@@ -1654,8 +1654,8 @@
       "id": "flutter.listenCatalogValidityHint",
       "en": "When the cache expires, Store and supported catalogs refresh when opened. Your shelf and listening progress are kept.",
       "group": "Audiobooks & podcasts",
-      "revision": "a4bcbf21353f4ad4",
-      "text": "Wenn der Cache abläuft, aktualisieren sich Store und unterstützte Kataloge beim Öffnen. Ihr Regal und Ihr Hörfortschritt werden beibehalten.",
+      "revision": "101238f5c7f2df90",
+      "text": "Nach Ablauf des Caches werden der Buchladen und unterstützte Kataloge beim Öffnen aktualisiert. Bücherregal und Hörfortschritt bleiben erhalten.",
       "state": "ai"
     },
     {
@@ -2255,8 +2255,8 @@
       "id": "flutter.clearMetadataCache",
       "en": "Clear metadata cache",
       "group": "Downloads & cache",
-      "revision": "c3d0220e99be7bea",
-      "text": "Metadaten-Cache löschen",
+      "revision": "b8e7860a70a576e7",
+      "text": "Metadaten-Cache leeren",
       "state": "ai"
     },
     {
@@ -2287,9 +2287,9 @@
       "id": "flutter.startupQueueChanged",
       "en": "The queue changed. Select a song to play.",
       "group": "Playlists & queue",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "f72ed8735674fb23",
+      "text": "Die Warteschlange hat sich geändert. Wähle erneut einen Titel aus.",
+      "state": "ai"
     },
     {
       "id": "flutter.playbackFailed",
@@ -2335,16 +2335,16 @@
       "id": "flutter.songCount",
       "en": "{n, plural, =1{1 song} other{{n} songs}}",
       "group": "Library & metadata",
-      "revision": "2cc4cc6c5e42beab",
-      "text": "{n, plural, =1{1 Lied} other{{n} Lieder}}",
+      "revision": "3fcbac913ec4fe31",
+      "text": "{n, plural, =1{1 Titel} other{{n} Titel}}",
       "state": "ai"
     },
     {
       "id": "flutter.searchHint",
       "en": "Search songs",
       "group": "Library & metadata",
-      "revision": "fde6bedbec558ff6",
-      "text": "Lieder suchen",
+      "revision": "6e47326aa1927154",
+      "text": "Titel suchen",
       "state": "ai"
     },
     {
@@ -2508,8 +2508,8 @@
       "id": "flutter.connectFailed",
       "en": "Failed: {message}",
       "group": "Connections & sync",
-      "revision": "c0b05ae14f3e8fe3",
-      "text": "Fehler: {message}",
+      "revision": "e3aa59a4c3a7a73b",
+      "text": "Fehlgeschlagen: {message}",
       "state": "ai"
     },
     {
@@ -2565,8 +2565,8 @@
       "id": "flutter.radioNoSeek",
       "en": "Radio streams can't be seeked",
       "group": "Playback & audio",
-      "revision": "751519e22513fa95",
-      "text": "Radiostreams können nicht gesucht werden",
+      "revision": "e52f5292115c6eeb",
+      "text": "Bei Radio ist kein Spulen möglich",
       "state": "ai"
     },
     {
@@ -2613,8 +2613,8 @@
       "id": "flutter.queueEmpty",
       "en": "Queue is empty",
       "group": "Playlists & queue",
-      "revision": "6fc431921bacc9b6",
-      "text": "Warteschlange ist leer",
+      "revision": "54f030250e10e486",
+      "text": "Die Warteschlange ist leer",
       "state": "ai"
     },
     {
@@ -2798,8 +2798,8 @@
       "id": "flutter.androidAAudioShared",
       "en": "AAudio (shared)",
       "group": "Playback & audio",
-      "revision": "af5b64379e911ec1",
-      "text": "AAudio (geteilt)",
+      "revision": "43c457934d7d68c9",
+      "text": "AAudio (gemeinsam genutzt)",
       "state": "ai"
     },
     {
@@ -2999,8 +2999,8 @@
       "id": "flutter.homeRandom",
       "en": "Random picks",
       "group": "General",
-      "revision": "c519689d04990cce",
-      "text": "Zufällige Auswahl",
+      "revision": "36321fe7d612af0d",
+      "text": "Zufällige Empfehlungen",
       "state": "ai"
     },
     {
@@ -3047,8 +3047,8 @@
       "id": "flutter.albumCount",
       "en": "{n, plural, =1{1 album} other{{n} albums}}",
       "group": "Library & metadata",
-      "revision": "c9b6a095cd6d610a",
-      "text": "{n, plural, =1{1 album} other{{n} Alben}}",
+      "revision": "fc06cec3abbdb293",
+      "text": "{n, plural, =1{1 Album} other{{n} Alben}}",
       "state": "ai"
     },
     {
@@ -3087,24 +3087,24 @@
       "id": "flutter.star",
       "en": "Favorite",
       "group": "General",
-      "revision": "8cc83150647dcdfa",
-      "text": "Liebling",
+      "revision": "015e45709f1b2d30",
+      "text": "Zu Favoriten hinzufügen",
       "state": "ai"
     },
     {
       "id": "flutter.unstar",
       "en": "Remove from favorites",
       "group": "General",
-      "revision": "fdc5208fead0e998",
-      "text": "Von Favoriten entfernen",
+      "revision": "18ec4f336e15bacd",
+      "text": "Aus Favoriten entfernen",
       "state": "ai"
     },
     {
       "id": "flutter.multiSelect",
       "en": "Select",
       "group": "General",
-      "revision": "765d773dc75434f9",
-      "text": "Wählen",
+      "revision": "d6807737353f0979",
+      "text": "Mehrfachauswahl",
       "state": "ai"
     },
     {
@@ -3120,8 +3120,8 @@
       "en": "Clear",
       "group": "General",
       "hint": "Deselect all items",
-      "revision": "c11507ea09f9052c",
-      "text": "Leeren",
+      "revision": "6aa93135077f1075",
+      "text": "Auswahl aufheben",
       "state": "ai"
     },
     {
@@ -3360,8 +3360,8 @@
       "id": "flutter.cloudWriteback",
       "en": "Allow writeback",
       "group": "Connections & sync",
-      "revision": "5b7ac6fb233cf907",
-      "text": "Rückschreiben zulassen",
+      "revision": "bb37c06317e1d793",
+      "text": "Rückübertragung zulassen",
       "state": "ai"
     },
     {
@@ -3610,8 +3610,8 @@
       "id": "flutter.infoTitle",
       "en": "Title",
       "group": "General",
-      "revision": "305a72c966038d4c",
-      "text": "Bezeichnung",
+      "revision": "20921d1747d15d34",
+      "text": "Titel",
       "state": "ai"
     },
     {
@@ -3725,8 +3725,8 @@
       "en": "Title",
       "harmonyKey": "sort_title",
       "group": "Library & metadata",
-      "revision": "284e3763f4fd2346",
-      "text": "Bezeichnung",
+      "revision": "6ff21d266a0113b5",
+      "text": "Titel",
       "state": "ai"
     },
     {
@@ -3832,32 +3832,32 @@
       "id": "flutter.tvHubTitle",
       "en": "What to play",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "1cf6f828641688fc",
+      "text": "Was möchtest du hören?",
+      "state": "ai"
     },
     {
       "id": "flutter.tvRandomRoam",
       "en": "Shuffle roam",
       "group": "General",
-      "revision": "1ed7baae728ae0cb",
-      "text": "Shuffle-Roam",
+      "revision": "3552d77e059e4dd9",
+      "text": "Zufällige Entdeckungen",
       "state": "ai"
     },
     {
       "id": "flutter.playing",
       "en": "Playing",
       "group": "Playback & audio",
-      "revision": "25d0290c926551af",
-      "text": "Wird wiedergegeben",
+      "revision": "4ff94f0eedeb4276",
+      "text": "Wiedergabe läuft",
       "state": "ai"
     },
     {
       "id": "flutter.paused",
       "en": "Paused",
       "group": "General",
-      "revision": "29733781101dcb74",
-      "text": "Anhalten",
+      "revision": "0cc9caf415b48680",
+      "text": "Pausiert",
       "state": "ai"
     },
     {
@@ -4077,16 +4077,16 @@
       "id": "flutter.operationFailed",
       "en": "Failed: {error}",
       "group": "General",
-      "revision": "a602002dd40edf40",
-      "text": "Fehler: {error}",
+      "revision": "cfa2b94ab0f901a9",
+      "text": "Fehlgeschlagen: {error}",
       "state": "ai"
     },
     {
       "id": "flutter.colTitle",
       "en": "Title",
       "group": "General",
-      "revision": "32220e8800475381",
-      "text": "Bezeichnung",
+      "revision": "905c451a7b1f72a8",
+      "text": "Titel",
       "state": "ai"
     },
     {
@@ -4166,8 +4166,8 @@
       "id": "flutter.unlike",
       "en": "Remove from favorites",
       "group": "General",
-      "revision": "4781060fa1b81576",
-      "text": "Von Favoriten entfernen",
+      "revision": "127e1ae49e2864ae",
+      "text": "Aus Favoriten entfernen",
       "state": "ai"
     },
     {
@@ -4222,8 +4222,8 @@
       "id": "flutter.trayHideDesktopLyrics",
       "en": "Hide desktop lyrics",
       "group": "Lyrics & subtitles",
-      "revision": "a61530661a649a3c",
-      "text": "Desktop-Texte ausblenden",
+      "revision": "d684f383110aacb2",
+      "text": "Desktop-Liedtext ausblenden",
       "state": "ai"
     },
     {
@@ -4570,9 +4570,9 @@
       "id": "flutter.mixWithOthers",
       "en": "Play simultaneously with others",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "7cb2e3ccafc281e2",
+      "text": "Gleichzeitig mit anderen Apps wiedergeben",
+      "state": "ai"
     },
     {
       "id": "flutter.pauseOnUnplug",
@@ -4618,8 +4618,8 @@
       "id": "flutter.rgTrack",
       "en": "Track",
       "group": "General",
-      "revision": "204ef251cdc329ea",
-      "text": "Titel",
+      "revision": "93b7bbc976d3248e",
+      "text": "Pro Titel",
       "state": "ai"
     },
     {
@@ -4642,8 +4642,8 @@
       "id": "flutter.fadeHint",
       "en": "Fade volume on play, pause and track change",
       "group": "General",
-      "revision": "a33fc5eb893a0b73",
-      "text": "Lautstärke auf Spiel, Pause und Track-Änderung blenden",
+      "revision": "82f28d8250e3e5d5",
+      "text": "Lautstärke bei Wiedergabestart, Pause und Titelwechsel sanft anpassen",
       "state": "ai"
     },
     {
@@ -4682,8 +4682,8 @@
       "id": "flutter.keepScreenOnPlayer",
       "en": "Keep screen on for player",
       "group": "Playback & audio",
-      "revision": "ff176f472a10cd92",
-      "text": "Bildschirm für Spieler anhalten",
+      "revision": "2cbe41000880e8cd",
+      "text": "Bildschirm im Player eingeschaltet lassen",
       "state": "ai"
     },
     {
@@ -4691,8 +4691,8 @@
       "en": "Keep screen on for lyrics",
       "harmonyKey": "keep_screen_on_lyrics",
       "group": "Lyrics & subtitles",
-      "revision": "056757e709f6718b",
-      "text": "Bildschirm für Texte aufbehalten",
+      "revision": "c01ee5444952a2db",
+      "text": "Bildschirm bei Liedtexten eingeschaltet lassen",
       "state": "ai"
     },
     {
@@ -4723,8 +4723,8 @@
       "id": "flutter.desktopLyricsSettings",
       "en": "Desktop lyrics settings",
       "group": "Lyrics & subtitles",
-      "revision": "2cd8a7cf2f3656d8",
-      "text": "Einstellungen für Desktop-Texte",
+      "revision": "d0bec06617cb6b8a",
+      "text": "Einstellungen für Desktop-Liedtexte",
       "state": "ai"
     },
     {
@@ -4819,16 +4819,16 @@
       "id": "flutter.lyricsDelay",
       "en": "Lyrics 0.5s later",
       "group": "Lyrics & subtitles",
-      "revision": "a3a455063d1f87a2",
-      "text": "Text 0.5s später",
+      "revision": "8866ebf5a8967941",
+      "text": "Liedtext 0.5 s später",
       "state": "ai"
     },
     {
       "id": "flutter.lyricsAdvance",
       "en": "Lyrics 0.5s earlier",
       "group": "Lyrics & subtitles",
-      "revision": "9d07f1910e40f4e7",
-      "text": "Text 0.5s früher",
+      "revision": "bf0da3b5484f6797",
+      "text": "Liedtext 0.5 s früher",
       "state": "ai"
     },
     {
@@ -4908,8 +4908,8 @@
       "en": "Player cover style",
       "harmonyKey": "play_cover_style",
       "group": "Playback & audio",
-      "revision": "5654a686f2314e45",
-      "text": "Spieler-Cover-Stil",
+      "revision": "0ab74a95992e090c",
+      "text": "Coverstil im Player",
       "state": "ai"
     },
     {
@@ -4980,8 +4980,8 @@
       "id": "flutter.playCoverColorfulLyricsHint",
       "en": "Colorful lyrics are on. The previews show the layout only. The player background may look slightly different.",
       "group": "Lyrics & subtitles",
-      "revision": "08102459e7656d59",
-      "text": "Bunte Texte sind an. Die Vorschauen zeigen nur das Layout. Der Spieler-Hintergrund kann etwas anders aussehen.",
+      "revision": "e201a1a5d9e228a0",
+      "text": "Bunte Texte sind an. Die Vorschauen zeigen nur das Layout. Der Player-Hintergrund kann etwas anders aussehen.",
       "state": "ai"
     },
     {
@@ -4996,8 +4996,8 @@
       "id": "flutter.coverClassic",
       "en": "Classic",
       "group": "Library & metadata",
-      "revision": "4d2fc9a237e600ad",
-      "text": "Klassische",
+      "revision": "af0d3ea328d9e297",
+      "text": "Klassisch",
       "state": "ai"
     },
     {
@@ -5116,8 +5116,8 @@
       "id": "flutter.songCache",
       "en": "Song cache",
       "group": "Downloads & cache",
-      "revision": "20a454525744400c",
-      "text": "Titelcache",
+      "revision": "a63236048960cfe5",
+      "text": "Titel-Cache",
       "state": "ai"
     },
     {
@@ -5141,8 +5141,8 @@
       "id": "flutter.clearCacheConfirm",
       "en": "Clear this cache?",
       "group": "Downloads & cache",
-      "revision": "068206f5f049975b",
-      "text": "Den Cache räumen?",
+      "revision": "0f79cb97ceb58013",
+      "text": "Diesen Cache leeren?",
       "state": "ai"
     },
     {
@@ -5461,8 +5461,8 @@
       "id": "flutter.tpHealthMute",
       "en": "Don't remind me again",
       "group": "General",
-      "revision": "d45d0e456cd08df0",
-      "text": "Erinnere mich nicht noch mal.",
+      "revision": "16f04d0245c41523",
+      "text": "Nicht mehr erinnern",
       "state": "ai"
     },
     {
@@ -5485,8 +5485,8 @@
       "id": "flutter.tpErrTimeout",
       "en": "Connection timed out",
       "group": "General",
-      "revision": "d4591cae0b39132c",
-      "text": "Zeitabschaltung der Verbindung",
+      "revision": "22119760b1b2da5f",
+      "text": "Zeitüberschreitung beim Verbinden",
       "state": "ai"
     },
     {
@@ -5597,8 +5597,8 @@
       "id": "flutter.debugLogEnable",
       "en": "Record debug logs",
       "group": "General",
-      "revision": "4f15dfc47748c25f",
-      "text": "Debugprotokolle aufzeichnen",
+      "revision": "9ba54b524a243e69",
+      "text": "Debug-Protokolle aufzeichnen",
       "state": "ai"
     },
     {
@@ -5686,8 +5686,8 @@
       "id": "flutter.sectionDesktop",
       "en": "Desktop",
       "group": "General",
-      "revision": "800898eef9322b61",
-      "text": "Arbeitsfläche",
+      "revision": "56a35bfe4d9f6a4a",
+      "text": "Desktop",
       "state": "ai"
     },
     {
@@ -5742,8 +5742,8 @@
       "id": "flutter.radioDeleteDead",
       "en": "Delete unreachable stations",
       "group": "General",
-      "revision": "f61cd02b1fd4b4c9",
-      "text": "Nicht erreichbare Stationen löschen",
+      "revision": "4ac2520cbf384022",
+      "text": "Nicht erreichbare Sender löschen",
       "state": "ai"
     },
     {
@@ -6198,16 +6198,16 @@
       "id": "flutter.localDownloaded",
       "en": "Downloaded",
       "group": "Downloads & cache",
-      "revision": "338edb0731bfe749",
-      "text": "Gespeichert",
+      "revision": "7f55522128251e36",
+      "text": "Heruntergeladen",
       "state": "ai"
     },
     {
       "id": "flutter.localDownloading",
       "en": "Downloading",
       "group": "Downloads & cache",
-      "revision": "4679440254ad36ea",
-      "text": "Herunterladen",
+      "revision": "991607c58bce6fb3",
+      "text": "Download läuft",
       "state": "ai"
     },
     {
@@ -6257,8 +6257,8 @@
       "en": "Prefer Opus downloads",
       "harmonyKey": "download_prefer_opus",
       "group": "Downloads & cache",
-      "revision": "6dc7af148e47af1b",
-      "text": "Bevorzugte Opus-Downloads",
+      "revision": "417a9beb3cbabbdb",
+      "text": "Downloads im Opus-Format bevorzugen",
       "state": "ai"
     },
     {
@@ -6385,8 +6385,8 @@
       "id": "flutter.aboutDesc",
       "en": "A player for your own music library: Navidrome, Subsonic, Emby, Jellyfin, fnOS, Audiobookshelf, WebDAV, SMB and local files.",
       "group": "General",
-      "revision": "da3ae83421916e91",
-      "text": "Ein Spieler für die eigene Musikbibliothek: Navidrome, Subsonic, Emby, Jellyfin, fnOS, Audiobookshelf, WebDAV, SMB und lokale Dateien.",
+      "revision": "04d8c53a720038c0",
+      "text": "Ein Player für deine eigene Mediathek mit Navidrome, Subsonic, Emby, Jellyfin, fnOS, Audiobookshelf, WebDAV, SMB und lokalen Dateien.",
       "state": "ai"
     },
     {
@@ -6634,8 +6634,8 @@
       "id": "flutter.anonymousLogin",
       "en": "Sign in anonymously",
       "group": "Accounts & membership",
-      "revision": "2ab13c2a162b4ee3",
-      "text": "anonym anmelden",
+      "revision": "e9a109954363c1ff",
+      "text": "Anonym anmelden",
       "state": "ai"
     },
     {
@@ -6690,8 +6690,8 @@
       "id": "flutter.recNewestForYou",
       "en": "Newly Added for You",
       "group": "General",
-      "revision": "02710f7d799aad79",
-      "text": "Neu hinzugefügt für Sie",
+      "revision": "2ac575cb5ba54641",
+      "text": "Neu für dich",
       "state": "ai"
     },
     {
@@ -6754,8 +6754,8 @@
       "id": "flutter.recYearCold",
       "en": "{decade} Picks",
       "group": "General",
-      "revision": "9baf6a319cdead76",
-      "text": "{decade} Picks",
+      "revision": "d5a9dab4bf5ece53",
+      "text": "Auswahl für {decade}",
       "state": "ai"
     },
     {
@@ -6890,8 +6890,8 @@
       "id": "flutter.refreshNever",
       "en": "Never",
       "group": "General",
-      "revision": "59aea1e8490a431d",
-      "text": "Niemals",
+      "revision": "a97345f64181bfe5",
+      "text": "Nicht automatisch aktualisieren",
       "state": "ai"
     },
     {
@@ -6954,16 +6954,16 @@
       "id": "flutter.syncDone",
       "en": "Synced {n} songs",
       "group": "Connections & sync",
-      "revision": "d23f938c6fdfad2f",
-      "text": "Synchronisierte {n} Lieder",
+      "revision": "0a1c11f3533ddb54",
+      "text": "Synchronisierte Titel: {n}",
       "state": "ai"
     },
     {
       "id": "flutter.syncFailed",
       "en": "Sync failed: {error}",
       "group": "Connections & sync",
-      "revision": "9ca47cb5510c8468",
-      "text": "Synchronisieren fehlgeschlagen: {error}",
+      "revision": "8b7271b7f1797c56",
+      "text": "Synchronisierung fehlgeschlagen: {error}",
       "state": "ai"
     },
     {
@@ -7138,8 +7138,8 @@
       "id": "flutter.dupHint",
       "en": "Songs with the same title and artist. Keep the best-quality copy.",
       "group": "General",
-      "revision": "1a9a794468f8eebf",
-      "text": "Lieder mit dem gleichen Titel und Künstler. Halten Sie die beste Kopie.",
+      "revision": "2f7ce477039f7b0a",
+      "text": "Titel mit gleichem Namen und Interpreten. Die Version mit der besten Audioqualität behalten.",
       "state": "ai"
     },
     {
@@ -7242,8 +7242,8 @@
       "id": "flutter.transcode",
       "en": "Streaming quality",
       "group": "General",
-      "revision": "b4215cd3952373dd",
-      "text": "Streaming-Qualität",
+      "revision": "195ea13f2976a907",
+      "text": "Streamingqualität",
       "state": "ai"
     },
     {
@@ -7450,8 +7450,8 @@
       "id": "flutter.translateTestOk",
       "en": "Works: {text}",
       "group": "General",
-      "revision": "0109f2d1038750e0",
-      "text": "Werke: {text}",
+      "revision": "23215f6fafb7185f",
+      "text": "Verfügbar: {text}",
       "state": "ai"
     },
     {
@@ -7787,8 +7787,8 @@
       "en": "Follow theme",
       "harmonyKey": "accent_follow_theme",
       "group": "Appearance & settings",
-      "revision": "0aac1cdf46db9866",
-      "text": "Thema folgen",
+      "revision": "c6d7e71a3dd51969",
+      "text": "Design übernehmen",
       "state": "ai"
     },
     {
@@ -7890,8 +7890,8 @@
       "en": "Title",
       "harmonyKey": "meta_title",
       "group": "Library & metadata",
-      "revision": "6d14c0b53122e0b7",
-      "text": "Bezeichnung",
+      "revision": "40221cfeb6e965e1",
+      "text": "Titel",
       "state": "ai"
     },
     {
@@ -7940,8 +7940,8 @@
       "id": "flutter.metaTrack",
       "en": "Track",
       "group": "Library & metadata",
-      "revision": "86faf7e817a2f2eb",
-      "text": "Titel",
+      "revision": "e856b13551727257",
+      "text": "Titelnummer",
       "state": "ai"
     },
     {
@@ -8133,8 +8133,8 @@
       "id": "flutter.metaLines",
       "en": "{count} lines",
       "group": "Library & metadata",
-      "revision": "71a964ed57d8c71b",
-      "text": "{count} Zeilen",
+      "revision": "03b60cd0165386c0",
+      "text": "Zeilen: {count}",
       "state": "ai"
     },
     {
@@ -8406,8 +8406,8 @@
       "id": "flutter.accountSignInAgain",
       "en": "Sign in again",
       "group": "Accounts & membership",
-      "revision": "e0895a335afb84df",
-      "text": "Melden Sie sich erneut an.",
+      "revision": "e01d66083855b4c3",
+      "text": "Erneut anmelden",
       "state": "ai"
     },
     {
@@ -8502,8 +8502,8 @@
       "id": "flutter.serverIconsCount",
       "en": "{n} customized",
       "group": "Connections & sync",
-      "revision": "caa5c519a2fc733e",
-      "text": "{n} angepasst",
+      "revision": "e1430e42a272a0a3",
+      "text": "Angepasst: {n}",
       "state": "ai"
     },
     {
@@ -8638,8 +8638,8 @@
       "id": "flutter.preCacheSongs",
       "en": "{n, plural, =1{1 song} other{{n} songs}}",
       "group": "Downloads & cache",
-      "revision": "9d88bfc6886c71fe",
-      "text": "{n, plural, =1{1 Lied} other{{n} Lieder}}",
+      "revision": "a47539e98c1bd2f7",
+      "text": "{n, plural, =1{1 Titel} other{{n} Titel}}",
       "state": "ai"
     },
     {
@@ -8736,8 +8736,8 @@
       "id": "flutter.addrFnIdTab",
       "en": "FN ID",
       "group": "General",
-      "revision": "8be7c81a333b911c",
-      "text": "FN-ID",
+      "revision": "7ae63f7ad9b89e0a",
+      "text": "FN ID",
       "state": "ai"
     },
     {
@@ -8912,8 +8912,8 @@
       "id": "flutter.addrSkipSslShort",
       "en": "No cert check",
       "group": "General",
-      "revision": "2c69fa7e381bd49a",
-      "text": "Keine Bescheinigungsprüfung",
+      "revision": "a74c77996f2d7c63",
+      "text": "Zertifikatsprüfung überspringen",
       "state": "ai"
     },
     {
@@ -9272,8 +9272,8 @@
       "id": "flutter.qrLoginDone",
       "en": "Signed in",
       "group": "Accounts & membership",
-      "revision": "e6249564a53a1731",
-      "text": "Unterzeichnet in",
+      "revision": "1236be5700a3bf0a",
+      "text": "Angemeldet",
       "state": "ai"
     },
     {
@@ -9472,8 +9472,8 @@
       "id": "flutter.qrCfgSealFailed",
       "en": "Couldn't pack the settings. Please try again.",
       "group": "General",
-      "revision": "08dbdc09417dd9d9",
-      "text": "Konnte die Einstellungen nicht einpacken. Bitte versuchen Sie es noch einmal.",
+      "revision": "c57354c92c463681",
+      "text": "Einstellungen konnten nicht verpackt werden. Versuche es erneut.",
       "state": "ai"
     },
     {
@@ -9520,16 +9520,16 @@
       "id": "flutter.qrRestoreApplying",
       "en": "Restoring settings…",
       "group": "Accounts & membership",
-      "revision": "1225f5c6c5fb19b9",
-      "text": "Einstellungen wiederherstellen...",
+      "revision": "63b35ce5d8cb1ce6",
+      "text": "Einstellungen werden wiederhergestellt…",
       "state": "ai"
     },
     {
       "id": "flutter.qrRestoreMissingProfile",
       "en": "No settings were received. Refresh the code and try again.",
       "group": "Accounts & membership",
-      "revision": "aa8799fb36ce0953",
-      "text": "Es wurden keine Einstellungen empfangen. Aktualisieren Sie den Code und versuchen Sie es erneut.",
+      "revision": "65bf2485cf3d076b",
+      "text": "Keine Einstellungen empfangen. Aktualisiere den QR-Code und versuche es erneut.",
       "state": "ai"
     },
     {
@@ -10185,8 +10185,8 @@
       "id": "flutter.payWaiting",
       "en": "Waiting for payment…",
       "group": "General",
-      "revision": "8a69794735de20cb",
-      "text": "Warten auf die Zahlung...",
+      "revision": "964dce9eab846ca3",
+      "text": "Warten auf Zahlung…",
       "state": "ai"
     },
     {
@@ -10305,8 +10305,8 @@
       "id": "flutter.playRestorePurchases",
       "en": "Restore Play purchase",
       "group": "Playback & audio",
-      "revision": "665218a934ad60fa",
-      "text": "Kauf bei Google Play wiederherstellen",
+      "revision": "67eaaece9316cd49",
+      "text": "Google Play-Kauf wiederherstellen",
       "state": "ai"
     },
     {
@@ -10377,9 +10377,9 @@
       "id": "flutter.playClaimTitle",
       "en": "Claim lifetime VIP",
       "group": "Playback & audio",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "d6c06d35bb7bb784",
+      "text": "Lebenslange VIP-Mitgliedschaft einlösen",
+      "state": "ai"
     },
     {
       "id": "flutter.playClaimSource",
@@ -10490,8 +10490,8 @@
       "en": "Remove",
       "group": "General",
       "hint": "Unlink a device",
-      "revision": "9ae5316bd3eb9bf2",
-      "text": "Entfernen",
+      "revision": "adb5667929bdc7ad",
+      "text": "Verknüpfung aufheben",
       "state": "ai"
     },
     {
@@ -10770,24 +10770,24 @@
       "id": "flutter.privacySection",
       "en": "Privacy & agreements",
       "group": "Accounts & membership",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "e4ca5f24c8073592",
+      "text": "Datenschutz und Vereinbarungen",
+      "state": "ai"
     },
     {
       "id": "flutter.privacyWithdraw",
       "en": "Withdraw privacy consent",
       "group": "Accounts & membership",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "79b03a474491d218",
+      "text": "Einwilligung in die Datenschutzerklärung widerrufen",
+      "state": "ai"
     },
     {
       "id": "flutter.privacyWithdrawBody",
       "en": "SonaWave will close right away, and you'll need to agree again next time you open it. Servers, playlists and other data on this device are kept. To delete your account, use \"Delete account\" instead.",
       "group": "Accounts & membership",
-      "revision": "1565a223b1a6570d",
-      "text": "SonaWave schließt sofort und Sie müssen beim nächsten Öffnen erneut zustimmen. Server, Wiedergabelisten und andere Daten auf diesem Gerät werden gespeichert. Um Ihr Konto zu löschen, verwenden Sie stattdessen \"Konto löschen\".",
+      "revision": "629d9656a2c7a62e",
+      "text": "SonaWave wird sofort geschlossen. Beim nächsten Öffnen musst du erneut zustimmen. Server, Wiedergabelisten und andere Daten auf diesem Gerät bleiben erhalten. Um dein Konto zu löschen, wähle „Konto löschen“.",
       "state": "ai"
     },
     {
@@ -10882,8 +10882,8 @@
       "id": "flutter.privacyDisagree",
       "en": "Disagree",
       "group": "Accounts & membership",
-      "revision": "ed2613abc92da887",
-      "text": "Ablehnen",
+      "revision": "35f0b35fec049e6f",
+      "text": "Nicht zustimmen",
       "state": "ai"
     },
     {
@@ -10898,8 +10898,8 @@
       "id": "flutter.privacyDisagreeBody",
       "en": "SonaWave can't be used without agreeing to the Privacy Policy, and will close. You can take another look at the documents first.",
       "group": "Accounts & membership",
-      "revision": "f71af189a85bcd09",
-      "text": "SonaWave kann nicht ohne Zustimmung der Datenschutzrichtlinie verwendet werden und wird geschlossen. Sie können sich die Dokumente zuerst noch einmal ansehen.",
+      "revision": "606958fad1b197bf",
+      "text": "Ohne Zustimmung zur Datenschutzerklärung ist SonaWave nicht nutzbar und wird geschlossen. Du kannst die Dokumente vorher noch einmal lesen.",
       "state": "ai"
     },
     {
@@ -10930,8 +10930,8 @@
       "id": "flutter.accountDeleteHint",
       "en": "Permanently deletes your account and membership",
       "group": "Accounts & membership",
-      "revision": "1da25f4ba32a562c",
-      "text": "Löscht Ihr Konto und Ihre Mitgliedschaft dauerhaft",
+      "revision": "9ca35a7277156674",
+      "text": "Dein Konto und deine Mitgliedschaft werden endgültig gelöscht.",
       "state": "ai"
     },
     {
@@ -11034,8 +11034,8 @@
       "id": "flutter.baiduAuthTitle",
       "en": "Authorize Baidu Netdisk",
       "group": "Connections & sync",
-      "revision": "c917af9404f5fdcd",
-      "text": "Autorisieren Baidu Netdisk",
+      "revision": "f16b3a39f97d6253",
+      "text": "Zugriff auf Baidu Netdisk erlauben",
       "state": "ai"
     },
     {
@@ -11122,8 +11122,8 @@
       "id": "flutter.baiduAuthHint",
       "en": "Authorization only covers the \"我的应用数据/听澜盒\" folder. You can revoke it any time in your Baidu account settings.",
       "group": "Connections & sync",
-      "revision": "a7d7a274d07246cc",
-      "text": "Die Autorisierung deckt nur den Ordner \"Baidu\" ab. Sie können ihn jederzeit in Ihren Baidu-Kontoeinstellungen widerrufen.",
+      "revision": "02e5b6299f935cca",
+      "text": "Der Zugriff ist auf den Ordner „我的应用数据/听澜盒“ beschränkt. Du kannst ihn jederzeit in den Einstellungen deines Baidu-Kontos widerrufen.",
       "state": "ai"
     },
     {
@@ -11138,8 +11138,8 @@
       "id": "flutter.baiduFolderHint",
       "en": "Baidu only lets third-party apps read their own app folder. In Baidu Netdisk, move your music folder into \"我的应用数据/听澜盒\" (instant, nothing is re-uploaded), then sync once here.",
       "group": "Library & metadata",
-      "revision": "de2c61e79dbc91af",
-      "text": "Baidu lässt nur Apps von Drittanbietern ihren eigenen App-Ordner lesen. In Baidu Netdisk, verschieben Sie Ihren Musik-Ordner in \"Nähe, nichts wird neu geladen\", dann synchronisieren Sie einmal hier.",
+      "revision": "3c25753b87b799d4",
+      "text": "Baidu erlaubt Drittanbieter-Apps nur den Zugriff auf ihren eigenen Ordner. Verschiebe deinen Musikordner in Baidu Netdisk nach „我的应用数据/听澜盒“. Das geht sofort und ohne erneuten Upload. Synchronisiere anschließend einmal hier.",
       "state": "ai"
     },
     {
@@ -11162,8 +11162,8 @@
       "id": "flutter.baiduAuthorizedAs",
       "en": "Authorized: {name}",
       "group": "Connections & sync",
-      "revision": "edb5b1875c74cef4",
-      "text": "Zugelassen: {name}",
+      "revision": "761af0ddbaf5ea65",
+      "text": "Autorisiert: {name}",
       "state": "ai"
     },
     {
@@ -11503,8 +11503,8 @@
       "id": "flutter.obTitleAdvanced",
       "en": "Tune playback",
       "group": "Connections & sync",
-      "revision": "64f30b7bbf85b0bb",
-      "text": "Wiedergabe abstimmen",
+      "revision": "345d1aef98b34bc7",
+      "text": "Wiedergabe anpassen",
       "state": "ai"
     },
     {
@@ -11739,24 +11739,24 @@
       "id": "flutter.miniBarCollapse",
       "en": "Collapse player",
       "group": "General",
-      "revision": "1ef6e633b79c98ed",
-      "text": "Ausblendender Spieler",
+      "revision": "7774661cd3dfab9b",
+      "text": "Wiedergabesteuerung einklappen",
       "state": "ai"
     },
     {
       "id": "flutter.checkUpdate",
       "en": "Check for updates",
       "group": "General",
-      "revision": "014fd456b4200c2d",
-      "text": "Nach Aktualisierungen suchen",
+      "revision": "ba60cf1a633d05f2",
+      "text": "Nach Updates suchen",
       "state": "ai"
     },
     {
       "id": "flutter.updateSource",
       "en": "Update source",
       "group": "Connections & sync",
-      "revision": "fe8eed5ae241bb0b",
-      "text": "Quelle aktualisieren",
+      "revision": "c5c303c8fdbf9f5d",
+      "text": "Updatequelle",
       "state": "ai"
     },
     {
@@ -11771,16 +11771,16 @@
       "id": "flutter.updateSourceAutoHint",
       "en": "Simplified Chinese uses the China mirror, other languages use GitHub",
       "group": "Connections & sync",
-      "revision": "6d9e45af26fd356d",
-      "text": "Vereinfachtes Chinesisch verwendet den chinesischen Spiegel, andere Sprachen verwenden GitHub",
+      "revision": "f85a39a440710dfb",
+      "text": "Bei vereinfachtem Chinesisch wird der Server in China verwendet, sonst GitHub.",
       "state": "ai"
     },
     {
       "id": "flutter.updateSourceGitcode",
       "en": "China mirror (GitCode)",
       "group": "Connections & sync",
-      "revision": "65352da276e820e1",
-      "text": "Chinaspiegel (GitCode)",
+      "revision": "e35296457853e174",
+      "text": "Server in China (GitCode)",
       "state": "ai"
     },
     {
@@ -11803,24 +11803,24 @@
       "id": "flutter.updateChecking",
       "en": "Checking for updates…",
       "group": "General",
-      "revision": "d39904a3fe0b62fa",
-      "text": "Nach Updates suchen...",
+      "revision": "713f8b3db7438939",
+      "text": "Suche nach Updates…",
       "state": "ai"
     },
     {
       "id": "flutter.updateLatest",
       "en": "You're on the latest version",
       "group": "General",
-      "revision": "64bfb384d75d9d86",
-      "text": "Du bist auf der neuesten Version",
+      "revision": "a27abdea2543b2c9",
+      "text": "Die neueste Version ist installiert.",
       "state": "ai"
     },
     {
       "id": "flutter.updateFailed",
       "en": "Couldn't check for updates. Try switching the update source.",
       "group": "General",
-      "revision": "c2823702d621f397",
-      "text": "Ich konnte nicht nach Updates suchen. Versuchen Sie, die Updatequelle zu wechseln.",
+      "revision": "74cec229dad04f1c",
+      "text": "Suche nach Updates fehlgeschlagen. Versuche es mit einer anderen Updatequelle.",
       "state": "ai"
     },
     {
@@ -11867,32 +11867,32 @@
       "id": "flutter.updateDownloading",
       "en": "Downloading… {percent}%",
       "group": "Downloads & cache",
-      "revision": "32036a58c5d8f349",
-      "text": "Herunterladen... {percent}%",
+      "revision": "582a26fb182c9655",
+      "text": "Download läuft… {percent}%",
       "state": "ai"
     },
     {
       "id": "flutter.updateInstallerStarted",
       "en": "The installer has started. SonaWave will now close.",
       "group": "General",
-      "revision": "a1002c09b3641619",
-      "text": "Der Installer hat begonnen. SonaWave wird nun geschlossen.",
+      "revision": "e9c7f5f0ce59f811",
+      "text": "Das Installationsprogramm wurde gestartet. SonaWave wird jetzt geschlossen.",
       "state": "ai"
     },
     {
       "id": "flutter.updateOpenManually",
       "en": "Open this link in a browser to download:",
       "group": "General",
-      "revision": "5f0684b60bb58098",
-      "text": "Öffnen Sie diesen Link in einem Browser zum Herunterladen:",
+      "revision": "e5b66592ac2de96f",
+      "text": "Öffne diesen Link zum Herunterladen im Browser:",
       "state": "ai"
     },
     {
       "id": "flutter.updateNeverRemind",
       "en": "Don't remind me",
       "group": "General",
-      "revision": "e9d53fb185ec3531",
-      "text": "Erinnere mich nicht daran.",
+      "revision": "27835085fad8fb61",
+      "text": "Nicht mehr erinnern",
       "state": "ai"
     },
     {
@@ -12052,8 +12052,8 @@
       "id": "flutter.queueClearConfirm",
       "en": "Clear the play queue? Playback stops.",
       "group": "Playlists & queue",
-      "revision": "0de3bf067ad235f5",
-      "text": "Die Spielschlange löschen? Playback stoppt.",
+      "revision": "f688e3389104e66d",
+      "text": "Warteschlange leeren? Die Wiedergabe wird gestoppt.",
       "state": "ai"
     },
     {
@@ -12068,8 +12068,8 @@
       "id": "flutter.queueRemove",
       "en": "Remove from queue",
       "group": "Playlists & queue",
-      "revision": "21468615af0d773c",
-      "text": "Aus der Warteschlange entfernen",
+      "revision": "daceb036b3919aea",
+      "text": "Aus Warteschlange entfernen",
       "state": "ai"
     },
     {
@@ -12100,9 +12100,9 @@
       "id": "flutter.metaEmbedHint",
       "en": "Written into the audio file itself (MP3 / FLAC), so other players see it too. Other tags in the file are kept.",
       "group": "Library & metadata",
-      "revision": "ba054aa8a64e2544",
-      "text": "In die Audiodatei selbst geschrieben (MP3 / FLAC), so dass es auch andere Spieler sehen. Andere Tags in der Datei werden beibehalten.",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "flutter.metaEmbedFormatHint",
@@ -12732,8 +12732,8 @@
       "id": "flutter.plRemoveFromPlaylist",
       "en": "Remove from playlist",
       "group": "Playlists & queue",
-      "revision": "39108e31e7a9d270",
-      "text": "Aus der Wiedergabeliste entfernen",
+      "revision": "744139f33633c0c1",
+      "text": "Aus Wiedergabeliste entfernen",
       "state": "ai"
     },
     {
@@ -12748,8 +12748,8 @@
       "id": "flutter.plRemoveDone",
       "en": "Removed {n} songs",
       "group": "Playlists & queue",
-      "revision": "7b10a1621584d973",
-      "text": "Entfernt {n} Lieder",
+      "revision": "98316836977e8869",
+      "text": "Entfernte Titel: {n}",
       "state": "ai"
     },
     {
@@ -13036,8 +13036,8 @@
       "en": "Classic",
       "harmonyKey": "default_cover_classic",
       "group": "Library & metadata",
-      "revision": "8a1b0f745eed28a2",
-      "text": "Klassische",
+      "revision": "097ab466d9564cdd",
+      "text": "Klassisch",
       "state": "ai"
     },
     {
@@ -13150,8 +13150,8 @@
       "id": "flutter.vipFeatCustomCover",
       "en": "Custom default cover",
       "group": "Library & metadata",
-      "revision": "eb509f01a6b2bdf4",
-      "text": "Standarddefault Cover",
+      "revision": "f5679cfd331edfd9",
+      "text": "Eigenes Standardcover",
       "state": "ai"
     },
     {
@@ -13194,16 +13194,16 @@
       "id": "flutter.defaultCoverRadioWave",
       "en": "Radio 1",
       "group": "Library & metadata",
-      "revision": "718e912048bd83cc",
-      "text": "Funkgerät 1",
+      "revision": "d8524f4380235592",
+      "text": "Radio 1",
       "state": "ai"
     },
     {
       "id": "flutter.defaultCoverRadio",
       "en": "Radio 2",
       "group": "Library & metadata",
-      "revision": "e1a00d6871c46eb8",
-      "text": "Funkgerät 2",
+      "revision": "3ee62b405aa54e64",
+      "text": "Radio 2",
       "state": "ai"
     },
     {
@@ -13439,8 +13439,8 @@
       "id": "flutter.fileopMoveDone",
       "en": "Moved {n} songs",
       "group": "General",
-      "revision": "ec42661213539626",
-      "text": "Bewegte {n} Lieder",
+      "revision": "7f994af08d8314e1",
+      "text": "Verschobene Titel: {n}",
       "state": "ai"
     },
     {
@@ -13471,8 +13471,8 @@
       "id": "flutter.fileopDeleteNasFolderConfirm",
       "en": "Permanently delete the folder “{name}” and all files inside it from the NAS?",
       "group": "Library & metadata",
-      "revision": "b2859503f61d481b",
-      "text": "Löschen Sie den Ordner dauerhaft{name}und alle Dateien in ihm aus dem NAS?",
+      "revision": "e208ba40c4f74dbf",
+      "text": "Ordner „{name}“ und alle darin enthaltenen Dateien endgültig vom NAS löschen?",
       "state": "ai"
     },
     {
@@ -13503,8 +13503,8 @@
       "id": "flutter.fileopDeleteResult",
       "en": "Deleted {ok}, failed {failed}",
       "group": "General",
-      "revision": "0b103053ae74aac1",
-      "text": "Gelöscht {ok}, fehlgeschlagen {failed}",
+      "revision": "ac81b26fa1b1e1cf",
+      "text": "Gelöscht: {ok}, fehlgeschlagen: {failed}",
       "state": "ai"
     },
     {
@@ -13647,8 +13647,8 @@
       "id": "flutter.smbDiscStop",
       "en": "Stop",
       "group": "Connections & sync",
-      "revision": "8e08efe10ab1ba3c",
-      "text": "Stoppen",
+      "revision": "21918e6eae84eeb2",
+      "text": "Scan stoppen",
       "state": "ai"
     },
     {
@@ -13754,9 +13754,9 @@
       "id": "flutter.ugreenFullDesc",
       "en": "Reload songs, favorites, playlists, and folders from UGREEN Music to rebuild the local index. Only enabled folders are included.",
       "group": "Connections & sync",
-      "revision": "7efecd26d73f9f15",
-      "text": "Laden Sie Songs, Favoriten, Wiedergabelisten und Ordner von UGREEN Music neu, um den lokalen Index wieder aufzubauen.",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "flutter.ugreenQuickDone",
@@ -14108,8 +14108,8 @@
       "en": "Scan for gaps",
       "harmonyKey": "metafill_scan",
       "group": "Library & metadata",
-      "revision": "7d4e5e4ffc3f69a4",
-      "text": "Nach Lücken suchen",
+      "revision": "5e15a6ece3136843",
+      "text": "Fehlende Einträge suchen",
       "state": "ai"
     },
     {
@@ -14215,8 +14215,8 @@
       "en": "Paused",
       "harmonyKey": "metafill_phase_paused",
       "group": "Library & metadata",
-      "revision": "7bb38ae43bdfa16a",
-      "text": "Anhalten",
+      "revision": "55add961f9f80768",
+      "text": "Pausiert",
       "state": "ai"
     },
     {
@@ -14241,8 +14241,8 @@
       "id": "flutter.metaFillElapsed",
       "en": "Elapsed {time}",
       "group": "Library & metadata",
-      "revision": "c071f7b94c6fc9a0",
-      "text": "Verstrichen {time}",
+      "revision": "01fcc04c08548dba",
+      "text": "Verstrichene Zeit: {time}",
       "state": "ai"
     },
     {
@@ -14281,8 +14281,8 @@
       "id": "flutter.metaFillStatFilled",
       "en": "{n} filled",
       "group": "Library & metadata",
-      "revision": "7ad53ca05dd3f8d8",
-      "text": "{n} gefüllt",
+      "revision": "34515fb44dcacefd",
+      "text": "Ergänzt: {n}",
       "state": "ai"
     },
     {
@@ -14575,9 +14575,9 @@
       "id": "flutter.dlPermTitle",
       "en": "Allow floating lyrics",
       "group": "Downloads & cache",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "2f8ac456b6f98c87",
+      "text": "Anzeige von Liedtexten über anderen Apps erlauben",
+      "state": "ai"
     },
     {
       "id": "flutter.dlPermBody",
@@ -14615,8 +14615,8 @@
       "id": "flutter.dlAndroidLockHint",
       "en": "Touches pass through the lyrics; unlock here or from the player's More menu",
       "group": "Downloads & cache",
-      "revision": "a8d8b76b0c7b07e7",
-      "text": "Berührungen passieren die Texte; entsperren Sie hier oder aus dem Mehr Menü des Spielers",
+      "revision": "3b4d5f179f973121",
+      "text": "Berührungen passieren die Texte; entsperren Sie hier oder aus dem Mehr Menü des Players",
       "state": "ai"
     },
     {
@@ -14719,8 +14719,8 @@
       "id": "flutter.carLyricsSampleTitle",
       "en": "Song",
       "group": "Lyrics & subtitles",
-      "revision": "c6ce4f7a56a71fb0",
-      "text": "Titel",
+      "revision": "c22baccf2f3b4168",
+      "text": "Songtitel",
       "state": "ai"
     },
     {
@@ -15249,8 +15249,8 @@
       "id": "flutter.lyricCalWriteLrc",
       "en": "Write to .lrc",
       "group": "Lyrics & subtitles",
-      "revision": "4436b4cf2cc6f7da",
-      "text": "Schreiben Sie an .lrc",
+      "revision": "0f8664ee5e674d68",
+      "text": "In .lrc-Datei schreiben",
       "state": "ai"
     },
     {
@@ -15289,16 +15289,16 @@
       "id": "flutter.lyricCalWriteOk",
       "en": "Saved to the .lrc file next to the song",
       "group": "Lyrics & subtitles",
-      "revision": "e5fea32b36237c2c",
-      "text": "In der .lrc-Datei neben dem Song gespeichert",
+      "revision": "a8fa0ccb349c600b",
+      "text": "In der gleichnamigen .lrc-Datei neben dem Titel gespeichert.",
       "state": "ai"
     },
     {
       "id": "flutter.lyricCalWriteFailed",
       "en": "Couldn't write the file. The calibration is still saved on this device.",
       "group": "Lyrics & subtitles",
-      "revision": "ebbac2ca870d05ca",
-      "text": "Die Datei konnte nicht geschrieben werden. Die Kalibrierung ist noch auf diesem Gerät gespeichert.",
+      "revision": "882fc290677d6f7d",
+      "text": "Datei konnte nicht geschrieben werden. Die Anpassung bleibt auf diesem Gerät gespeichert.",
       "state": "ai"
     },
     {
@@ -15329,8 +15329,8 @@
       "id": "flutter.usbNoDac",
       "en": "No USB DAC detected",
       "group": "Playback & audio",
-      "revision": "965b4352f09eadff",
-      "text": "Nr. USB DAC festgestellt",
+      "revision": "a9c3b355d907f67f",
+      "text": "Kein USB-DAC erkannt",
       "state": "ai"
     },
     {
@@ -15370,8 +15370,8 @@
       "id": "flutter.shelfStoreTab",
       "en": "Store",
       "group": "Audiobooks & podcasts",
-      "revision": "fbe7305292236f28",
-      "text": "Speichern",
+      "revision": "9ea26637029cfb82",
+      "text": "Buchhandlung",
       "state": "ai"
     },
     {
@@ -15811,8 +15811,8 @@
       "en": "Resume",
       "harmonyKey": "history_resume",
       "group": "General",
-      "revision": "a0d1864a085abd66",
-      "text": "Fortsetzen",
+      "revision": "5a2b566d7cf75a8e",
+      "text": "Weiterhören",
       "state": "ai"
     },
     {
@@ -15976,8 +15976,8 @@
       "id": "flutter.bookListResume",
       "en": "Resume",
       "group": "Audiobooks & podcasts",
-      "revision": "db63c6e8e57e3795",
-      "text": "Fortsetzen",
+      "revision": "1aaa83e39cf6f856",
+      "text": "Weiterhören",
       "state": "ai"
     },
     {
@@ -16196,8 +16196,8 @@
       "id": "flutter.storeTitle",
       "en": "Store",
       "group": "General",
-      "revision": "a3787b9affa8e82b",
-      "text": "Speichern",
+      "revision": "97947581d320300f",
+      "text": "Buchhandlung",
       "state": "ai"
     },
     {
@@ -16300,8 +16300,8 @@
       "id": "flutter.bookPageOrderResetDone",
       "en": "Default chapter order restored",
       "group": "Audiobooks & podcasts",
-      "revision": "ea5be7873b40a82b",
-      "text": "Standardkapitel-Ordnung wiederhergestellt",
+      "revision": "e75d858a46bd6a40",
+      "text": "Standardreihenfolge der Kapitel wiederhergestellt",
       "state": "ai"
     },
     {
@@ -16404,8 +16404,8 @@
       "id": "flutter.bookLblAuthorWith",
       "en": "Author: {name}",
       "group": "Audiobooks & podcasts",
-      "revision": "1f671d815c1c1ad1",
-      "text": "Verfasser: {name}",
+      "revision": "aefc42dca22aa1fb",
+      "text": "Autor: {name}",
       "state": "ai"
     },
     {
@@ -16660,8 +16660,8 @@
       "id": "flutter.mediaScanQueued",
       "en": "Queued",
       "group": "Playlists & queue",
-      "revision": "489dee07e41a170c",
-      "text": "Eingereiht",
+      "revision": "a7be51abcb78c07f",
+      "text": "Warten auf Scan",
       "state": "ai"
     },
     {
@@ -16852,8 +16852,8 @@
       "id": "flutter.folderCardSongsDirs",
       "en": "{songs, plural, =1{1 song} other{{songs} songs}} · {dirs, plural, =1{1 folder} other{{dirs} folders}}",
       "group": "Library & metadata",
-      "revision": "1471ea939f36f577",
-      "text": "{songs, plural, =1{1 Lied} other{{songs} Lieder}} · {dirs, plural, =1{1 Ordner} other{{dirs} Ordner}}",
+      "revision": "08f935ddc9e5e67e",
+      "text": "{songs, plural, =1{1 Titel} other{{songs} Titel}} · {dirs, plural, =1{1 Ordner} other{{dirs} Ordner}}",
       "state": "ai"
     },
     {
@@ -16900,24 +16900,24 @@
       "id": "flutter.castReceiverHint",
       "en": "Let phones on the same Wi-Fi cast songs to this device (DLNA)",
       "group": "General",
-      "revision": "3cc2e09b4cd6ec82",
-      "text": "Lassen Sie Telefone auf dem gleichen Wi-Fi Songs auf dieses Gerät werfen (DLNA)",
+      "revision": "f2c4bc6fd432e620",
+      "text": "Smartphones im selben WLAN können Titel per DLNA auf diesem Gerät wiedergeben.",
       "state": "ai"
     },
     {
       "id": "flutter.castReceiverSwitch",
       "en": "Allow casting to this device",
       "group": "General",
-      "revision": "723f3fb3818ce511",
-      "text": "Gießen zu diesem Gerät zulassen",
+      "revision": "ba35f5a44c8c7925",
+      "text": "Streaming auf dieses Gerät zulassen",
       "state": "ai"
     },
     {
       "id": "flutter.castReceiverSwitchHint",
       "en": "When enabled, DLNA-compatible players on the same local network can find this device and cast to it.",
       "group": "General",
-      "revision": "7e88c193a67afffb",
-      "text": "Wenn aktiviert, können DLNA-kompatible Player im selben lokalen Netzwerk dieses Gerät finden und darauf werfen.",
+      "revision": "e760eb9deefc2824",
+      "text": "Bei aktivierter Option können DLNA-Player im selben lokalen Netzwerk dieses Gerät finden und darauf streamen.",
       "state": "ai"
     },
     {
@@ -16964,8 +16964,8 @@
       "id": "flutter.castStatusOn",
       "en": "Waiting for casts · {addr}",
       "group": "General",
-      "revision": "4fd69993813f586d",
-      "text": "Warten auf Gussstücke · {addr}",
+      "revision": "064b203a92899f3a",
+      "text": "Warten auf Übertragung · {addr}",
       "state": "ai"
     },
     {
@@ -16996,16 +16996,16 @@
       "id": "flutter.castNotes",
       "en": "Only the song's address is received; lyrics are looked up by title from your third-party lyrics source. While casting, songs stop at the end and the phone decides what plays next; when the phone stops casting, your previous queue comes back. On a computer the firewall asks the first time: allow it (if your home network is marked as public, tick public networks too), otherwise phones can't find this device.",
       "group": "General",
-      "revision": "34a8be476507474b",
-      "text": "Nur die Adresse des Liedes wird empfangen; die Texte werden durch den Titel von Ihrer Drittanbieter-Textquelle nach oben geschaut. Während des Castings stoppen die Songs am Ende und das Telefon entscheidet, was als nächstes spielt; wenn das Telefon aufhört zu werfen, kommt Ihre vorherige Warteschlange zurück. Auf einem Computer fragt die Firewall das erste Mal: Erlauben Sie es (wenn Ihr Heimnetzwerk als öffentlich markiert ist, ticken Sie öffentliche Netzwerke auch), sonst Telefone können dieses Gerät nicht finden.",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "flutter.castTag",
       "en": "Casting",
       "group": "General",
-      "revision": "bfd89da77e3e49df",
-      "text": "Streaming auf Gerät",
+      "revision": "2aa70647d131a084",
+      "text": "Streaming auf ein Gerät",
       "state": "ai"
     },
     {
@@ -17100,16 +17100,16 @@
       "id": "flutter.castSendFailed",
       "en": "Cast failed: {error}",
       "group": "General",
-      "revision": "83953fa3db6ec253",
-      "text": "Cast fehlgeschlagen: {error}",
+      "revision": "57790741706cf634",
+      "text": "Streaming fehlgeschlagen: {error}",
       "state": "ai"
     },
     {
       "id": "flutter.castNothingToSend",
       "en": "Nothing in this list can be cast (CUE tracks can't be cast yet)",
       "group": "General",
-      "revision": "6326f964e9155932",
-      "text": "Nichts in dieser Liste kann gecastet werden (CUE Tracks können noch nicht gecastet werden)",
+      "revision": "ce8ec1f6244837c5",
+      "text": "Kein Titel dieser Liste kann gestreamt werden (CUE-Titel werden noch nicht unterstützt).",
       "state": "ai"
     },
     {
@@ -17140,8 +17140,8 @@
       "id": "flutter.castNowTo",
       "en": "Casting to {name}",
       "group": "General",
-      "revision": "5fe519f4d8accd5b",
-      "text": "Gießen bis {name}",
+      "revision": "b72f3865f16369bc",
+      "text": "Streaming auf {name}",
       "state": "ai"
     },
     {
@@ -17156,32 +17156,32 @@
       "id": "flutter.castDisconnected",
       "en": "Stopped casting; you can continue here",
       "group": "Connections & sync",
-      "revision": "d1707d448c073c06",
-      "text": "Angehaltenes Gießen; Sie können hier fortfahren",
+      "revision": "dd7b44b05f8dcd17",
+      "text": "Streaming beendet. Du kannst hier weiterhören.",
       "state": "ai"
     },
     {
       "id": "flutter.castEndedTaken",
       "en": "{name} switched to something else; casting stopped",
       "group": "General",
-      "revision": "a1f012cc7ddadc2c",
-      "text": "{name} auf etwas anderes umgestellt; Gießen gestoppt",
+      "revision": "d53169df4315270c",
+      "text": "Auf {name} wird etwas anderes abgespielt. Streaming beendet.",
       "state": "ai"
     },
     {
       "id": "flutter.castEndedLost",
       "en": "Lost connection to {name}; casting stopped",
       "group": "General",
-      "revision": "6012da9b7f4c0ec0",
-      "text": "Verlorene Verbindung zu {name}; Gießen gestoppt",
+      "revision": "c505b6bccfa9db69",
+      "text": "Verbindung zu {name} verloren. Streaming beendet.",
       "state": "ai"
     },
     {
       "id": "flutter.castBadgeTo",
       "en": "Casting to {name}",
       "group": "General",
-      "revision": "33cf1a17d7b81bdd",
-      "text": "Gießen bis {name}",
+      "revision": "d133fd7931be3bf8",
+      "text": "Streaming auf {name}",
       "state": "ai"
     },
     {
@@ -17617,8 +17617,8 @@
       "id": "flutter.credentialStorageUnavailable",
       "en": "The system password store is unavailable. Existing credentials are kept; new login or server changes are only held for this session. Unlock the password store and retry.",
       "group": "General",
-      "revision": "377266ffbad506f0",
-      "text": "Der System-Passwortspeicher ist nicht verfügbar. Bestehende Anmeldeinformationen werden gespeichert; neue Login- oder Server-Änderungen werden nur für diese Sitzung durchgeführt.",
+      "revision": "b8ec3ccf112dd8d1",
+      "text": "Der Passwortspeicher des Systems ist nicht verfügbar. Vorhandene Anmeldedaten bleiben erhalten. Neue Anmeldungen und Änderungen an Servern gelten nur für diese Sitzung. Entsperre den Passwortspeicher und versuche es erneut.",
       "state": "ai"
     },
     {
@@ -17761,8 +17761,8 @@
       "id": "flutter.syncStageStarred",
       "en": "Syncing favorites",
       "group": "Connections & sync",
-      "revision": "28732ff2fe00246e",
-      "text": "Favoriten synchronisieren",
+      "revision": "0bb1e1ed66c56929",
+      "text": "Favoriten werden synchronisiert",
       "state": "ai"
     },
     {
@@ -17801,8 +17801,8 @@
       "id": "flutter.syncElapsed",
       "en": "Elapsed {time}",
       "group": "Connections & sync",
-      "revision": "1f1c7abb0f974ce3",
-      "text": "Verstrichen {time}",
+      "revision": "243b833f261f0e6b",
+      "text": "Verstrichene Zeit: {time}",
       "state": "ai"
     },
     {
@@ -18226,8 +18226,8 @@
       "id": "flutter.lyricClassic",
       "en": "Classic",
       "group": "Lyrics & subtitles",
-      "revision": "307d3681013ebf83",
-      "text": "Klassische",
+      "revision": "42375b43f192e698",
+      "text": "Klassisch",
       "state": "ai"
     },
     {
@@ -18242,8 +18242,8 @@
       "id": "flutter.playerColorMode",
       "en": "Colored player appearance",
       "group": "Playback & audio",
-      "revision": "494fd86afa6d0508",
-      "text": "Farbiges Aussehen des Spielers",
+      "revision": "1b74dcb5e5955fa9",
+      "text": "Farbiges Aussehen des Players",
       "state": "ai"
     },
     {
@@ -18426,8 +18426,8 @@
       "id": "flutter.usbRateTitle",
       "en": "Sample rate",
       "group": "Playback & audio",
-      "revision": "7f4ca51d9f4fd9d3",
-      "text": "Stichprobenrate",
+      "revision": "963a28d56617e056",
+      "text": "Abtastrate",
       "state": "ai"
     },
     {
@@ -18603,8 +18603,8 @@
       "id": "flutter.usbDsdMute",
       "en": "Mute DSD",
       "group": "Playback & audio",
-      "revision": "08a0086d995cb550",
-      "text": "Mute DSD",
+      "revision": "2fe46a86188b5513",
+      "text": "DSD stummschalten",
       "state": "ai"
     },
     {
@@ -19051,8 +19051,8 @@
       "id": "flutter.gaplessObservationHint",
       "en": "Observed from player progress. Assessment resumes after seeking or pausing once playback progresses again. This does not measure output PCM or audible gaps.",
       "group": "Playback & audio",
-      "revision": "c452795f0d730e92",
-      "text": "Beobachtet vom Fortschritt des Spielers. Die Beurteilung setzt nach dem Suchen oder Aushalten fort, sobald die Wiedergabe wieder voranschreitet. Dies misst nicht die Ausgabe PCM oder hörbare Lücken.",
+      "revision": "1e085e26855d2dab",
+      "text": "Beobachtet vom Fortschritt des Players. Die Beurteilung setzt nach dem Suchen oder Aushalten fort, sobald die Wiedergabe wieder voranschreitet. Dies misst nicht die Ausgabe PCM oder hörbare Lücken.",
       "state": "ai"
     },
     {
@@ -19395,8 +19395,8 @@
       "id": "flutter.playCoverSize",
       "en": "Player cover size",
       "group": "Playback & audio",
-      "revision": "bff016e31e95b551",
-      "text": "Größe des Spielers",
+      "revision": "5c5bd60fb2c3f614",
+      "text": "Covergröße im Player",
       "state": "ai"
     },
     {
@@ -19459,16 +19459,16 @@
       "id": "flutter.vinylRotateMiniCover",
       "en": "Rotate mini player artwork",
       "group": "Library & metadata",
-      "revision": "d3e3fc3da8785d1d",
-      "text": "Drehen Mini-Spieler Kunstwerk",
+      "revision": "ef7ce0eb917c1638",
+      "text": "Cover im Mini-Player drehen",
       "state": "ai"
     },
     {
       "id": "flutter.vinylRotateMiniCoverHint",
       "en": "Keep mini player artwork rotating in sync with the player. Turn off to restore the previous behavior.",
       "group": "Library & metadata",
-      "revision": "d557d951f09acc56",
-      "text": "Halten Sie Mini-Player-Artwork rotieren synchron mit dem Spieler. Schalten Sie aus, um das vorherige Verhalten wiederherzustellen.",
+      "revision": "ff6f12a241bca45a",
+      "text": "Das Cover im Mini-Player dreht sich synchron mit dem Player. Ausschalten, um das bisherige Verhalten wiederherzustellen.",
       "state": "ai"
     },
     {
@@ -19579,8 +19579,8 @@
       "id": "flutter.coverSceneQueue",
       "en": "Playback queue",
       "group": "Playlists & queue",
-      "revision": "5623369e841166aa",
-      "text": "Warteschlange",
+      "revision": "4ae9b46b515befbd",
+      "text": "Cover der Warteschlange",
       "state": "ai"
     },
     {
@@ -19956,8 +19956,8 @@
       "id": "flutter.serverSwitchRefreshing",
       "en": "Refreshing home…",
       "group": "Connections & sync",
-      "revision": "8394de5846642133",
-      "text": "Ich erfrische mich zu Hause...",
+      "revision": "42e163282a1baf28",
+      "text": "Startseite wird aktualisiert…",
       "state": "ai"
     },
     {
@@ -20381,16 +20381,16 @@
       "id": "flutter.downloadSaveFailureNotice",
       "en": "Download save failure reminders",
       "group": "Downloads & cache",
-      "revision": "239dbbebbecb6df3",
-      "text": "Speichern von Fehler-Erinnerungen",
+      "revision": "efa3107bd1f1422f",
+      "text": "Bei fehlgeschlagener Speicherung von Downloads benachrichtigen",
       "state": "ai"
     },
     {
       "id": "flutter.downloadSaveFailureNoticeHint",
       "en": "When saving fails, keep the song in Cached and show a reminder.",
       "group": "Downloads & cache",
-      "revision": "441efed5e5f0c5bb",
-      "text": "Wenn das Speichern fehlschlägt, halten Sie das Lied in Cached und zeigen Sie eine Erinnerung.",
+      "revision": "396daa8d2cc9330e",
+      "text": "Wenn das Speichern fehlschlägt, bleibt der Titel im Cache und ein Hinweis erscheint.",
       "state": "ai"
     },
     {
@@ -21487,8 +21487,8 @@
       "en": "Remove",
       "group": "Audiobooks & podcasts",
       "hint": "Remove from the bookshelf",
-      "revision": "a4e2cfe990d24082",
-      "text": "Entfernen",
+      "revision": "da5603fad68424fc",
+      "text": "Aus dem Bücherregal entfernen",
       "state": "ai"
     },
     {
@@ -21801,8 +21801,8 @@
       "id": "flutter.lockDuration",
       "en": "Stay unlocked",
       "group": "General",
-      "revision": "54e21be79a6583b4",
-      "text": "Entsperrt bleiben",
+      "revision": "43e4299976396368",
+      "text": "Dauer der Entsperrung",
       "state": "ai"
     },
     {
@@ -22141,8 +22141,8 @@
       "id": "harmonyos.player_cover_colorful_lyrics_hint",
       "en": "Colorful lyrics are on. The previews show the layout only. The player background may look slightly different.",
       "group": "Lyrics & subtitles",
-      "revision": "3fe4bcc5d3c721ef",
-      "text": "Bunte Texte sind an. Die Vorschauen zeigen nur das Layout. Der Spieler-Hintergrund kann etwas anders aussehen.",
+      "revision": "7ea8c95da525e220",
+      "text": "Bunte Texte sind an. Die Vorschauen zeigen nur das Layout. Der Player-Hintergrund kann etwas anders aussehen.",
       "state": "ai"
     },
     {
@@ -22869,8 +22869,8 @@
       "id": "harmonyos.song_cover_queue",
       "en": "Playback queue",
       "group": "Playlists & queue",
-      "revision": "67dbcc2f50c08e88",
-      "text": "Warteschlange",
+      "revision": "597716038536c84a",
+      "text": "Cover der Warteschlange",
       "state": "ai"
     },
     {
@@ -22997,8 +22997,8 @@
       "id": "harmonyos.ugreen_music_paths_hint",
       "en": "Read folders and track metadata directly from UGREEN Music. Select at least one music library.",
       "group": "Connections & sync",
-      "revision": "1c4cfc38d7cbc132",
-      "text": "Ordner lesen und Metadaten direkt aus UGREEN Musik verfolgen. Wählen Sie mindestens eine Musikbibliothek aus.",
+      "revision": "bea2cecf219f9775",
+      "text": "Ordner und Titelmetadaten direkt aus UGREEN Music lesen. Wähle mindestens eine Mediathek aus.",
       "state": "ai"
     },
     {
@@ -23021,8 +23021,8 @@
       "id": "harmonyos.ugreen_delete_failed",
       "en": "Deletion failed. Check the NAS account’s write and delete permissions.",
       "group": "Connections & sync",
-      "revision": "dc67588938daa9d1",
-      "text": "Löschen fehlgeschlagen. Überprüfen Sie die NAS Konto Schreiben und Löschen von Berechtigungen.",
+      "revision": "eb3cbddb12fe2dc8",
+      "text": "Löschen fehlgeschlagen. Prüfe die Schreib- und Löschrechte des NAS-Kontos.",
       "state": "ai"
     },
     {
@@ -23845,8 +23845,8 @@
       "id": "harmonyos.ob_webdav_download_warn",
       "en": "Leave it off and the player only shows file names: a WebDAV share hands over files only, so titles, artists, albums, covers and lyrics can only be read from each file's own tags while it plays — covers will mostly fall back to the default image.",
       "group": "Downloads & cache",
-      "revision": "9e2e1ac8192c7b14",
-      "text": "Lassen Sie es aus und der Spieler zeigt nur Dateinamen: eine WebDAV Freigabe übergibt nur Dateien, so dass Titel, Künstler, Alben, Cover und Texte können nur von den eigenen Tags jeder Datei gelesen werden, während sie spielt — Abdeckungen werden meist zurück auf das Standardbild fallen.",
+      "revision": "efb3b35addd090d0",
+      "text": "Lassen Sie es aus und der Player zeigt nur Dateinamen: eine WebDAV Freigabe übergibt nur Dateien, so dass Titel, Künstler, Alben, Cover und Texte können nur von den eigenen Tags jeder Datei gelesen werden, während sie spielt — Abdeckungen werden meist zurück auf das Standardbild fallen.",
       "state": "ai"
     },
     {
@@ -23885,8 +23885,8 @@
       "id": "harmonyos.smart_recent_title",
       "en": "Newly Added for You",
       "group": "General",
-      "revision": "e0b4a4946ba6c2db",
-      "text": "Neu hinzugefügt für Sie",
+      "revision": "0f7c00b94dc444bf",
+      "text": "Neu für dich",
       "state": "ai"
     },
     {
@@ -25093,25 +25093,25 @@
       "id": "harmonyos.casting_with_extend",
       "en": "Casting with extend",
       "group": "General",
-      "revision": "69110a4adb1817a5",
-      "text": "Gießen mit extend",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "harmonyos.auto_casting_with_extend",
       "en": "Auto casting with extend",
       "group": "General",
-      "revision": "60e3eb669099719f",
-      "text": "Automatisches Gießen mit Extend",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "harmonyos.play_simultaneously_with_others",
       "en": "Play simultaneously with others",
       "group": "Playback & audio",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "1315d2b0a583a1bd",
+      "text": "Gleichzeitig mit anderen Apps wiedergeben",
+      "state": "ai"
     },
     {
       "id": "harmonyos.play_simultaneously_unsupport",
@@ -25149,9 +25149,9 @@
       "id": "harmonyos.interrupt_mix_title",
       "en": "Play Alongside Other Apps?",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "d1da6feaebd71f04",
+      "text": "Gleichzeitig mit anderen Apps wiedergeben?",
+      "state": "ai"
     },
     {
       "id": "harmonyos.interrupt_mix_message",
@@ -25397,9 +25397,9 @@
       "id": "harmonyos.manual_casting_with_extend",
       "en": "Manual casting with extend",
       "group": "General",
-      "revision": "130a29a64f067a88",
-      "text": "Manuelles Gießen mit Ausdehnung",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "harmonyos.extend_casting_failed",
@@ -25581,8 +25581,8 @@
       "id": "harmonyos.keep_screen_on_play",
       "en": "Keep screen on for player",
       "group": "Playback & audio",
-      "revision": "5cf0572ad11d5d39",
-      "text": "Bildschirm für Spieler anhalten",
+      "revision": "edcd41349e99e3be",
+      "text": "Bildschirm im Player eingeschaltet lassen",
       "state": "ai"
     },
     {
@@ -25661,8 +25661,8 @@
       "id": "harmonyos.play_cover_classic",
       "en": "Classic",
       "group": "Playback & audio",
-      "revision": "e16bb5f5675e09c6",
-      "text": "Klassische",
+      "revision": "ae7692adbe8f6a4f",
+      "text": "Klassisch",
       "state": "ai"
     },
     {
@@ -25765,8 +25765,8 @@
       "id": "harmonyos.play_hide_status_bar",
       "en": "Hide status bar on player",
       "group": "Playback & audio",
-      "revision": "63dd5aa0b98d2106",
-      "text": "Statusleiste auf dem Spieler ausblenden",
+      "revision": "baa25976863a7813",
+      "text": "Statusleiste auf dem Player ausblenden",
       "state": "ai"
     },
     {
@@ -25973,8 +25973,8 @@
       "id": "harmonyos.car_bluetooth_lyrics_preview_song",
       "en": "Song",
       "group": "Lyrics & subtitles",
-      "revision": "9ab56991bae4f221",
-      "text": "Titel",
+      "revision": "5d53550605db684e",
+      "text": "Songtitel",
       "state": "ai"
     },
     {
@@ -26149,16 +26149,16 @@
       "id": "harmonyos.verify_and_save",
       "en": "Save",
       "group": "General",
-      "revision": "d1f52e546eb8a6e2",
-      "text": "Speichern",
+      "revision": "bb29df3c1fb6ecb9",
+      "text": "Prüfen und speichern",
       "state": "ai"
     },
     {
       "id": "harmonyos.delete_config",
       "en": "Delete",
       "group": "General",
-      "revision": "89e12894bf475f52",
-      "text": "Löschen",
+      "revision": "5d3bba6993038f65",
+      "text": "Konfiguration löschen",
       "state": "ai"
     },
     {
@@ -26317,8 +26317,8 @@
       "id": "harmonyos.clear_lyrics_config_confirm",
       "en": "About to clear third-party lyrics configuration, confirm?",
       "group": "Lyrics & subtitles",
-      "revision": "e1e2bbf7509d0db8",
-      "text": "Um die Konfiguration von Texten von Drittanbietern zu klären, bestätigen?",
+      "revision": "504813227f592167",
+      "text": "Einstellungen der externen Liedtextquellen löschen?",
       "state": "ai"
     },
     {
@@ -27181,8 +27181,8 @@
       "id": "harmonyos.friend_shared_song",
       "en": "A friend shared a song titled “%s” by %s. Come and listen!",
       "group": "Library & metadata",
-      "revision": "d0526a51d1af1d7c",
-      "text": "Ein Freund teilte sich ein Lied mit dem Titel \"%s\" von %s. Kommt und hört!",
+      "revision": "a1e3ede02d203598",
+      "text": "Dir wurde ein Titel von %s empfohlen: „%s“. Hör mal rein!",
       "state": "ai"
     },
     {
@@ -27877,8 +27877,8 @@
       "id": "harmonyos.unfavorite",
       "en": "Unfavorite",
       "group": "Library & metadata",
-      "revision": "c8fb165c1512749b",
-      "text": "Ungünstig",
+      "revision": "16407be9a1530fb6",
+      "text": "Aus Favoriten entfernen",
       "state": "ai"
     },
     {
@@ -27989,8 +27989,8 @@
       "id": "harmonyos.close_player",
       "en": "Close Player",
       "group": "Playback & audio",
-      "revision": "fdbdf9550c62c84c",
-      "text": "Spieler schließen",
+      "revision": "69ef18c533c24ffe",
+      "text": "Player schließen",
       "state": "ai"
     },
     {
@@ -28886,8 +28886,8 @@
       "en": "Next",
       "group": "General",
       "hint": "Go to the next page",
-      "revision": "105fd35ed8c9dac0",
-      "text": "Weiter",
+      "revision": "94692ff280b38bd5",
+      "text": "Nächste Seite",
       "state": "ai"
     },
     {
@@ -29430,8 +29430,8 @@
       "id": "harmonyos.delete_confirmation",
       "en": "About to delete playlist, continue?",
       "group": "General",
-      "revision": "e3153975cc0a29c7",
-      "text": "Über das Löschen der Wiedergabeliste, weiter?",
+      "revision": "7bb66b23dcec9502",
+      "text": "Wiedergabeliste löschen?",
       "state": "ai"
     },
     {
@@ -29726,8 +29726,8 @@
       "id": "harmonyos.title_label",
       "en": "Title",
       "group": "General",
-      "revision": "337abb6a3de7370f",
-      "text": "Bezeichnung",
+      "revision": "a6c6a63294053d76",
+      "text": "Titel",
       "state": "ai"
     },
     {
@@ -30718,8 +30718,8 @@
       "id": "harmonyos.eq_status_inactive",
       "en": "This track plays on the system player — equalizer has no effect",
       "group": "Playback & audio",
-      "revision": "e358c926d63f3203",
-      "text": "Dieser Track spielt auf dem Systemplayer — Equalizer hat keine Wirkung",
+      "revision": "0e776cd434f414f2",
+      "text": "Dieser Titel wird vom Systemplayer wiedergegeben. Der Equalizer hat keine Wirkung.",
       "state": "ai"
     },
     {
@@ -31078,8 +31078,8 @@
       "id": "harmonyos.downloading",
       "en": "Downloading",
       "group": "Downloads & cache",
-      "revision": "233063be0de6b017",
-      "text": "Herunterladen",
+      "revision": "74acdaa9c8da6421",
+      "text": "Download läuft",
       "state": "ai"
     },
     {
@@ -31094,8 +31094,8 @@
       "id": "harmonyos.downloaded",
       "en": "Downloaded",
       "group": "Downloads & cache",
-      "revision": "7d1d28d21ae6f5d2",
-      "text": "Gespeichert",
+      "revision": "4059f64bd05ac65f",
+      "text": "Heruntergeladen",
       "state": "ai"
     },
     {
@@ -31270,8 +31270,8 @@
       "id": "harmonyos.confirm_batch_delete_downloaded",
       "en": "Remove %d downloads? Files still used by other entries are kept.",
       "group": "Downloads & cache",
-      "revision": "48a53f16cb258513",
-      "text": "Entfernen %d Downloads? Dateien, die noch von anderen Einträgen verwendet werden, bleiben erhalten.",
+      "revision": "54defead1caa33bf",
+      "text": "%d Downloads entfernen? Dateien, die andere Einträge noch verwenden, bleiben erhalten.",
       "state": "ai"
     },
     {
@@ -31438,8 +31438,8 @@
       "id": "harmonyos.download_tab_downloading",
       "en": "Downloading",
       "group": "Downloads & cache",
-      "revision": "4508a66a58eed693",
-      "text": "Herunterladen",
+      "revision": "15f3bd402ca8d143",
+      "text": "Download läuft",
       "state": "ai"
     },
     {
@@ -31526,16 +31526,16 @@
       "id": "harmonyos.download_status_downloading",
       "en": "Downloading",
       "group": "Downloads & cache",
-      "revision": "dd666a83c9663bcb",
-      "text": "Herunterladen",
+      "revision": "06e5fa93e3e09483",
+      "text": "Download läuft",
       "state": "ai"
     },
     {
       "id": "harmonyos.download_status_downloaded",
       "en": "Downloaded",
       "group": "Downloads & cache",
-      "revision": "5627888c053dcaeb",
-      "text": "Gespeichert",
+      "revision": "5331ca86de5b645c",
+      "text": "Heruntergeladen",
       "state": "ai"
     },
     {
@@ -31550,8 +31550,8 @@
       "id": "harmonyos.download_status_paused",
       "en": "Paused",
       "group": "Downloads & cache",
-      "revision": "bda183b5bab4ac57",
-      "text": "Anhalten",
+      "revision": "4aaec71668af18ef",
+      "text": "Pausiert",
       "state": "ai"
     },
     {
@@ -31590,16 +31590,16 @@
       "id": "harmonyos.download_same_tune_same",
       "en": "This song (same artist, title, duration) is already downloaded, at the same size. Download anyway?",
       "group": "Downloads & cache",
-      "revision": "4addc1e4253e1504",
-      "text": "Dieses Lied (gleicher Künstler, Titel, Dauer) ist bereits in der gleichen Größe heruntergeladen.",
+      "revision": "e5194f1446be17ab",
+      "text": "Dieser Titel wurde bereits mit gleichem Interpreten, Titel, gleicher Dauer und Dateigröße heruntergeladen. Trotzdem herunterladen?",
       "state": "ai"
     },
     {
       "id": "harmonyos.download_same_tune_smaller",
       "en": "This song (same artist, title, duration) is already downloaded, and larger. The new one is smaller. Download anyway?",
       "group": "Downloads & cache",
-      "revision": "620c0a8ba03aefe9",
-      "text": "Dieser Song (gleicher Künstler, Titel, Dauer) ist bereits heruntergeladen, und größer. Der neue ist kleiner.",
+      "revision": "7a7216c19e632b0f",
+      "text": "Ein Titel mit gleichem Interpreten, Namen und gleicher Dauer wurde bereits heruntergeladen. Die neue Datei ist kleiner. Trotzdem herunterladen?",
       "state": "ai"
     },
     {
@@ -31630,8 +31630,8 @@
       "id": "harmonyos.batch_download_same_tune",
       "en": "Some selected songs (same artist, title, duration) are already downloaded. How should the conflicts be handled?",
       "group": "Downloads & cache",
-      "revision": "8ac609e7b3b5d1d4",
-      "text": "Einige ausgewählte Lieder (gleicher Künstler, Titel, Dauer) werden bereits heruntergeladen. Wie sollen die Konflikte behandelt werden?",
+      "revision": "10003b57d85fb78c",
+      "text": "Einige ausgewählte Titel mit gleichem Interpreten, Titel und gleicher Dauer sind bereits heruntergeladen. Wie möchtest du die Konflikte lösen?",
       "state": "ai"
     },
     {
@@ -31654,8 +31654,8 @@
       "id": "harmonyos.downloaded_size_label",
       "en": "Downloaded",
       "group": "Downloads & cache",
-      "revision": "49ebbc06b60b8564",
-      "text": "Gespeichert",
+      "revision": "9e77a576f5b7eba8",
+      "text": "Heruntergeladen",
       "state": "ai"
     },
     {
@@ -31678,8 +31678,8 @@
       "id": "harmonyos.confirm_delete_downloaded_music",
       "en": "Remove this download? The file is kept if other entries still use it.",
       "group": "Downloads & cache",
-      "revision": "8b5f6b81aceee93f",
-      "text": "Entfernen Sie diesen Download? Die Datei wird gespeichert, wenn andere Einträge es noch verwenden.",
+      "revision": "cb9974f57fea8ee6",
+      "text": "Diesen Download entfernen? Die Datei bleibt erhalten, wenn andere Einträge sie noch verwenden.",
       "state": "ai"
     },
     {
@@ -32230,8 +32230,8 @@
       "id": "harmonyos.debug_log_export_success",
       "en": "Saved to: %s",
       "group": "General",
-      "revision": "a47dd8485adadf62",
-      "text": "Gespeichert bis: %s",
+      "revision": "bb5385bbf17a0e5b",
+      "text": "Gespeichert unter: %s",
       "state": "ai"
     },
     {
@@ -32702,9 +32702,9 @@
       "id": "harmonyos.local_write_engine_hint",
       "en": "Pick a default write mode for the first save (migrates with config export/import):\n\n· Sidecar only: changes are stored in the database and a sidecar .local.json file; the audio file is untouched — safest;\n· Write into audio file: TagLib writes changes directly into the file's tags (written and verified on a copy first, then swapped in), so other devices/players see them too — experimental",
       "group": "General",
-      "revision": "a176b0c7de226b20",
-      "text": "Wählen Sie einen Standard-Schreibmodus für den ersten Speicher (Migrieren mit config Export/Import):\n\n· Sidecar nur: Änderungen werden in der Datenbank und einer sidecar .local.json Datei gespeichert; die Audiodatei ist unberührt — sicher;\n· In Audio-Datei schreiben: TagLib schreibt Änderungen direkt in die Tags der Datei ( zuerst auf einer Kopie geschrieben und verifiziert, dann eingetauscht), so dass andere Geräte / Spieler sehen sie auch — experimentelle",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "harmonyos.local_write_engine_json",
@@ -33006,9 +33006,9 @@
       "id": "harmonyos.dup_stat",
       "en": "%d duplicate groups found, %d songs deletable, %s reclaimable",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "81a61fbb7f396345",
+      "text": "%d Gruppen mit Duplikaten, %d löschbare Titel, %s freigebbar",
+      "state": "ai"
     },
     {
       "id": "harmonyos.dup_delete_btn",
@@ -33278,8 +33278,8 @@
       "id": "harmonyos.fn_id_placeholder",
       "en": "FN ID",
       "group": "General",
-      "revision": "3293b3b86f15b72d",
-      "text": "FN-ID",
+      "revision": "62bf4dfe16a41c3e",
+      "text": "FN ID",
       "state": "ai"
     },
     {
@@ -33454,8 +33454,8 @@
       "id": "harmonyos.force_cache_stream_hint",
       "en": "This kind of server can't play from an online link directly — a track has to be downloaded before it can be handed to the player, so this is already turned on for you. Nothing to do here.",
       "group": "Downloads & cache",
-      "revision": "c2454641eae95c7d",
-      "text": "Diese Art von Server kann nicht direkt von einem Online-Link abgespielt werden — ein Track muss heruntergeladen werden, bevor er dem Spieler übergeben werden kann, so dass dieser für Sie bereits eingeschaltet ist. Hier gibt es nichts zu tun.",
+      "revision": "83afd40e905b3eb0",
+      "text": "Diese Art von Server kann nicht direkt von einem Online-Link abgespielt werden — ein Track muss heruntergeladen werden, bevor er dem Player übergeben werden kann, so dass dieser für Sie bereits eingeschaltet ist. Hier gibt es nichts zu tun.",
       "state": "ai"
     },
     {
@@ -33806,8 +33806,8 @@
       "id": "harmonyos.dup_remove_from_playlist",
       "en": "Remove from playlist",
       "group": "Playlists & queue",
-      "revision": "9de89759a1c854cb",
-      "text": "Aus der Wiedergabeliste entfernen",
+      "revision": "c933da122aa15dd4",
+      "text": "Aus Wiedergabeliste entfernen",
       "state": "ai"
     },
     {
@@ -33830,8 +33830,8 @@
       "id": "harmonyos.dup_star_remove_confirm",
       "en": "About to unfavorite %d duplicate songs (files are not deleted). Continue?",
       "group": "General",
-      "revision": "5f14bfbd5cad2f9a",
-      "text": "Über unliebsame %d Duplikate (Dateien werden nicht gelöscht). Weiter?",
+      "revision": "2c23390ce13ffc3f",
+      "text": "%d doppelte Titel aus den Favoriten entfernen? Die Dateien werden nicht gelöscht. Fortfahren?",
       "state": "ai"
     },
     {
@@ -34206,8 +34206,8 @@
       "id": "harmonyos.xsi_failed_export_ok",
       "en": "Exported: %s",
       "group": "General",
-      "revision": "546c28d484438e87",
-      "text": "Ausgeführt: %s",
+      "revision": "9ab0e58de99a599c",
+      "text": "Exportiert: %s",
       "state": "ai"
     },
     {
@@ -34230,8 +34230,8 @@
       "id": "harmonyos.xsi_export_time",
       "en": "Exported at: %s",
       "group": "General",
-      "revision": "4df0f2fa84479668",
-      "text": "Ausgeführt am: %s",
+      "revision": "edc3211e8561f8e5",
+      "text": "Exportzeit: %s",
       "state": "ai"
     },
     {
@@ -35038,8 +35038,8 @@
       "id": "harmonyos.vip_legacy_restore_desc",
       "en": "If you bought this app when it was a paid download, restore lifetime membership for free with your order's transaction number.",
       "group": "Accounts & membership",
-      "revision": "be7fcd5379bb1669",
-      "text": "Wenn Sie diese App gekauft haben, als es ein bezahlter Download war, stellen Sie lebenslange Mitgliedschaft kostenlos mit der Transaktionsnummer Ihrer Bestellung wieder her.",
+      "revision": "af7217c17f83fb4b",
+      "text": "Wenn du die App früher kostenpflichtig heruntergeladen hast, kannst du mit der Transaktionsnummer deiner Bestellung die lebenslange Mitgliedschaft kostenlos wiederherstellen.",
       "state": "ai"
     },
     {
@@ -35166,16 +35166,16 @@
       "id": "harmonyos.vip_double_charge_title",
       "en": "Lifetime access is active, but your subscription is still renewing",
       "group": "Accounts & membership",
-      "revision": "da533746886c8e82",
-      "text": "Lifetime-Zugang ist aktiv, aber Ihr Abonnement erneuert sich immer noch",
+      "revision": "fbb26b848d8296a2",
+      "text": "Deine lebenslange Mitgliedschaft ist aktiv, aber dein Abo verlängert sich noch automatisch",
       "state": "ai"
     },
     {
       "id": "harmonyos.vip_double_charge_desc",
       "en": "You already own lifetime access and no longer need a subscription. Huawei does not let apps cancel on your behalf, so please turn off auto-renewal in subscription management. The period you already paid for is unaffected.",
       "group": "Accounts & membership",
-      "revision": "7435c8c6c887ac13",
-      "text": "Sie besitzen bereits lebenslangen Zugriff und benötigen kein Abonnement mehr. Huawei lässt Apps nicht in Ihrem Namen absagen, so dass Sie im Abonnementmanagement die automatische Erneuerung ausschalten können. Der Zeitraum, für den Sie bereits bezahlt haben, bleibt davon unberührt.",
+      "revision": "222ce24b09d69035",
+      "text": "Du hast bereits lebenslangen Zugriff und brauchst kein Abo mehr. Huawei erlaubt Apps nicht, für dich zu kündigen. Deaktiviere die automatische Verlängerung in der Aboverwaltung. Der bereits bezahlte Zeitraum bleibt unberührt.",
       "state": "ai"
     },
     {
@@ -35230,8 +35230,8 @@
       "id": "harmonyos.vip_required_title",
       "en": "VIP feature",
       "group": "Accounts & membership",
-      "revision": "b1b4896cdfd4042f",
-      "text": "VIP Merkmal",
+      "revision": "9d7abc179a3e816d",
+      "text": "VIP-Funktion",
       "state": "ai"
     },
     {
@@ -35702,8 +35702,8 @@
       "id": "harmonyos.local_dirs_subtitle",
       "en": "%d folders",
       "group": "Lyrics & subtitles",
-      "revision": "a1bda30a1a33c2e1",
-      "text": "%d Ordner",
+      "revision": "afe53ff5dcf0d862",
+      "text": "Ordner: %d",
       "state": "ai"
     },
     {
@@ -35822,8 +35822,8 @@
       "id": "harmonyos.local_import_done",
       "en": "Imported %d songs",
       "group": "General",
-      "revision": "9650fcb77e68e662",
-      "text": "Importierte %d Lieder",
+      "revision": "4b269d55beb18f77",
+      "text": "Importierte Titel: %d",
       "state": "ai"
     },
     {
@@ -35990,8 +35990,8 @@
       "id": "harmonyos.meta_lyrics_lines",
       "en": "%d lines",
       "group": "Lyrics & subtitles",
-      "revision": "f31fb708dff1f1ef",
-      "text": "%d Zeilen",
+      "revision": "a38e0b272d6c91ef",
+      "text": "Zeilen: %d",
       "state": "ai"
     },
     {
@@ -36150,9 +36150,9 @@
       "id": "harmonyos.meta_assets_hint",
       "en": "Embedded writes into the audio file itself (written and verified on a copy first, so other players see it too). External writes sidecar .cover.jpg / .lrc files and leaves the audio untouched. Rescans never overwrite these edits.",
       "group": "Library & metadata",
-      "revision": "0043d4027baba574",
-      "text": "Eingebettet schreibt in die Audiodatei selbst (beschrieben und verifiziert auf einer Kopie zuerst, so dass andere Spieler es auch sehen). Externe schreibt sidecar .cover.jpg / .lrc Dateien und lässt das Audio unberührt. Rescans nie überschreiben diese Edits.",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "harmonyos.download_enqueue_progress",
@@ -36262,9 +36262,9 @@
       "id": "harmonyos.meta_hint_local_embedded",
       "en": "Separate artists with \"/\" or commas. Manage genres as individual tags. Tags are written back into the song file itself (written and verified on a copy first, then swapped in), so other devices and players see them.",
       "group": "Library & metadata",
-      "revision": "642d062b99eb4e51",
-      "text": "Trennen Sie Künstler mit \"/\" oder Kommas. Verwalten Sie Genres als einzelne Tags. Tags werden zurück in die Songdatei selbst geschrieben (geschrieben und auf einer Kopie zuerst verifiziert, dann eingetauscht), so dass andere Geräte und Spieler sehen sie.",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "harmonyos.meta_slot_pending_embedded",
@@ -36718,8 +36718,8 @@
       "id": "harmonyos.metafill_stat_filled",
       "en": "%d filled",
       "group": "Library & metadata",
-      "revision": "de3e889372f67d16",
-      "text": "%d gefüllt",
+      "revision": "a9c5ecc062d43482",
+      "text": "Ergänzt: %d",
       "state": "ai"
     },
     {
@@ -37030,8 +37030,8 @@
       "id": "harmonyos.year_cold_start_title",
       "en": "%s Picks",
       "group": "General",
-      "revision": "f16af9a1cb3bd609",
-      "text": "%s Picks",
+      "revision": "9a4fdf56f133a44d",
+      "text": "Auswahl für %s",
       "state": "ai"
     },
     {
@@ -37943,8 +37943,8 @@
       "id": "harmonyos.ob_login_ok",
       "en": "Signed in",
       "group": "Accounts & membership",
-      "revision": "7d3da92406f1b191",
-      "text": "Unterzeichnet in",
+      "revision": "cadf8df4002ab0fd",
+      "text": "Angemeldet",
       "state": "ai"
     },
     {
@@ -38111,8 +38111,8 @@
       "id": "harmonyos.skip_ssl_short",
       "en": "Skip cert check",
       "group": "General",
-      "revision": "4c919537e7f3d430",
-      "text": "Zertifikatsüberprüfung überspringen",
+      "revision": "3a29e61fd39d092b",
+      "text": "Zertifikatsprüfung überspringen",
       "state": "ai"
     },
     {
@@ -38399,8 +38399,8 @@
       "id": "harmonyos.rec_refresh_never",
       "en": "Never",
       "group": "General",
-      "revision": "e3d7ac53423f51b2",
-      "text": "Niemals",
+      "revision": "1bdc2614fb5176f4",
+      "text": "Nicht automatisch aktualisieren",
       "state": "ai"
     },
     {
@@ -38959,8 +38959,8 @@
       "id": "harmonyos.local_delete_skipped_n",
       "en": ", %d skipped",
       "group": "General",
-      "revision": "911828376eae57ed",
-      "text": ", %d ausgelassen",
+      "revision": "a8bfeec3b7147bdc",
+      "text": ", %d übersprungen",
       "state": "ai"
     },
     {
@@ -39151,8 +39151,8 @@
       "id": "harmonyos.local_move_result_ok",
       "en": "Moved %d songs",
       "group": "General",
-      "revision": "5091f2902df8b30d",
-      "text": "Bewegte %d Lieder",
+      "revision": "903cc3de4703cf6e",
+      "text": "Verschobene Titel: %d",
       "state": "ai"
     },
     {
@@ -39503,8 +39503,8 @@
       "id": "harmonyos.theme_custom_hint",
       "en": "Choose a base color with the wheel and brightness slider. Text, gradients and player colors are matched automatically. Preview first, then apply.",
       "group": "Appearance & settings",
-      "revision": "660d159e7b53a566",
-      "text": "Wählen Sie eine Grundfarbe mit dem Rad und Helligkeit Schieberegler. Text, Gradienten und Spieler Farben werden automatisch abgestimmt. Vorschau zuerst, dann anwenden.",
+      "revision": "4a14d44922e4b045",
+      "text": "Wählen Sie eine Grundfarbe mit dem Rad und Helligkeit Schieberegler. Text, Gradienten und Player Farben werden automatisch abgestimmt. Vorschau zuerst, dann anwenden.",
       "state": "ai"
     },
     {
@@ -39687,8 +39687,8 @@
       "id": "harmonyos.progress_elapsed",
       "en": "Elapsed %s",
       "group": "General",
-      "revision": "0e20eb99c80dc145",
-      "text": "Verstrichen %s",
+      "revision": "3b88c9285976da83",
+      "text": "Verstrichene Zeit: %s",
       "state": "ai"
     },
     {
@@ -40663,8 +40663,8 @@
       "id": "harmonyos.report_copy_ticket",
       "en": "Copy ticket",
       "group": "General",
-      "revision": "65ad5720219f2791",
-      "text": "Ticket kopieren",
+      "revision": "2c45a0d0da8545e2",
+      "text": "Ticketnummer kopieren",
       "state": "ai"
     },
     {
@@ -40871,8 +40871,8 @@
       "id": "harmonyos.smb_discover_stop",
       "en": "Stop",
       "group": "Library & metadata",
-      "revision": "45c8421b41424f51",
-      "text": "Stoppen",
+      "revision": "c8bbdd1eb22b7aca",
+      "text": "Scan stoppen",
       "state": "ai"
     },
     {
@@ -40935,8 +40935,8 @@
       "id": "harmonyos.media_kind_mismatch_msg",
       "en": "The server found is %s, but you are adding a %s server. Logging in with this address will fail unless you also change the server type to %s. Fill in the address anyway?",
       "group": "General",
-      "revision": "9cdfa8a4138506dc",
-      "text": "Der gefundene Server ist %s, aber Sie fügen einen %s-Server hinzu. Die Anmeldung mit dieser Adresse scheitert, es sei denn, Sie ändern auch den Servertyp auf %s. Füllen Sie die Adresse trotzdem aus?",
+      "revision": "846903ca32db23ba",
+      "text": "Gefunden wurde ein Server vom Typ %s. Du fügst gerade einen Server vom Typ %s hinzu. Die Anmeldung mit dieser Adresse schlägt fehl, wenn du den Servertyp nicht auf %s änderst. Adresse trotzdem eintragen?",
       "state": "ai"
     },
     {
@@ -41071,8 +41071,8 @@
       "id": "harmonyos.lyric_calibrate",
       "en": "Calibrate",
       "group": "Lyrics & subtitles",
-      "revision": "9467f885d055f911",
-      "text": "Kalibrierung",
+      "revision": "25aef299cd1b13ae",
+      "text": "Liedtext synchronisieren",
       "state": "ai"
     },
     {
@@ -41135,8 +41135,8 @@
       "id": "harmonyos.lyric_align_here",
       "en": "To playhead",
       "group": "Lyrics & subtitles",
-      "revision": "4bbd91c6714edd2a",
-      "text": "Zum Spielkopf",
+      "revision": "59964b238d81b572",
+      "text": "An die Wiedergabeposition verschieben",
       "state": "ai"
     },
     {
@@ -41223,8 +41223,8 @@
       "id": "harmonyos.lyric_calibrate_front_stop",
       "en": "At previous line",
       "group": "Lyrics & subtitles",
-      "revision": "e738b41ed6805b07",
-      "text": "In der vorhergehenden Zeile",
+      "revision": "acc3cda62dbd47a6",
+      "text": "Vorherige Zeile erreicht",
       "state": "ai"
     },
     {
@@ -41263,8 +41263,8 @@
       "id": "harmonyos.lyric_global_offset_desc",
       "en": "Shifts every song, to offset Bluetooth headphone latency. For a single song, long-press its lyrics on the player",
       "group": "Lyrics & subtitles",
-      "revision": "83a31da0d06f9bfc",
-      "text": "Verschiebt jeden Song, um Bluetooth Kopfhörerlatenz zu kompensieren. Für einen einzigen Song, lange drücken Sie seine Texte auf den Spieler",
+      "revision": "f1b3c9499525d8ac",
+      "text": "Verschiebe die Liedtexte aller Titel vor oder zurück, um die Verzögerung von Bluetooth-Kopfhörern auszugleichen. Halte für einen einzelnen Titel den Liedtext im Player gedrückt.",
       "state": "ai"
     },
     {
@@ -41279,8 +41279,8 @@
       "id": "harmonyos.lyric_freeze_ok",
       "en": "Written to the .lrc sidecar",
       "group": "Lyrics & subtitles",
-      "revision": "35e866bbfa0b7215",
-      "text": "Geschrieben an den .lrc Seitenwagen",
+      "revision": "fea7b0e77b6c65fc",
+      "text": "In der zugehörigen .lrc-Datei gespeichert",
       "state": "ai"
     },
     {
@@ -41703,8 +41703,8 @@
       "id": "harmonyos.bitrate_direct_label",
       "en": "Direct bitrate",
       "group": "General",
-      "revision": "5ac68c293c3a1dcf",
-      "text": "Direkte Bitrate",
+      "revision": "487583caafae7013",
+      "text": "Bitrate bei Direktverbindung",
       "state": "ai"
     },
     {
@@ -41799,9 +41799,9 @@
       "id": "harmonyos.jellyfin_source_type_hint",
       "en": "The password field accepts your password or a Jellyfin API key (Dashboard - Advanced - API Keys). Admin accounts can also delete tracks and edit metadata; Jellyfin has no rating or sharing. Lyrics need server 10.9 or newer, otherwise SonaWave falls back to third-party lyrics. The Folders tab needs a full metadata sync from the home page first.",
       "group": "Connections & sync",
-      "revision": "5c9e95dbf30ffee7",
-      "text": "Das Passwortfeld akzeptiert Ihr Passwort oder einen Jellyfin API Schlüssel (Dashboard - Advanced - API Keys). Admin-Konten können auch Tracks löschen und Metadaten bearbeiten; Jellyfin hat keine Bewertung oder Freigabe. Lyrics benötigen Server 10.9 oder neuer, sonst SonaWave fällt auf Fremdtexte zurück.",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "harmonyos.meta_slot_server_short",
@@ -41943,8 +41943,8 @@
       "id": "harmonyos.usb_dev_none",
       "en": "No USB DAC detected",
       "group": "Playback & audio",
-      "revision": "e7b543461c65df07",
-      "text": "Nr. USB DAC festgestellt",
+      "revision": "43d264e8f1db9421",
+      "text": "Kein USB-DAC erkannt",
       "state": "ai"
     },
     {
@@ -42223,8 +42223,8 @@
       "id": "harmonyos.listen_meta_chapter_title",
       "en": "Chapter title",
       "group": "Audiobooks & podcasts",
-      "revision": "a07016654c0fe621",
-      "text": "Kapitel Titel",
+      "revision": "7e6b697ca1f8f565",
+      "text": "Kapiteltitel",
       "state": "ai"
     },
     {
@@ -42271,8 +42271,8 @@
       "id": "harmonyos.usb_volume",
       "en": "Output volume",
       "group": "Playback & audio",
-      "revision": "1861596e8babf12d",
-      "text": "Ausgabevolumen",
+      "revision": "9855fedc80a021be",
+      "text": "Ausgabelautstärke",
       "state": "ai"
     },
     {
@@ -42295,8 +42295,8 @@
       "id": "harmonyos.usb_out_bits",
       "en": "Output bit depth",
       "group": "Playback & audio",
-      "revision": "9084de1458ada02c",
-      "text": "Ausgabebit-Tiefe",
+      "revision": "cc7874f80ab47a87",
+      "text": "Bittiefe der Ausgabe",
       "state": "ai"
     },
     {
@@ -42487,8 +42487,8 @@
       "id": "harmonyos.usb_software_volume",
       "en": "Software volume",
       "group": "Playback & audio",
-      "revision": "032ea0ba9394f306",
-      "text": "Softwarevolumen",
+      "revision": "bee378b13bd433a2",
+      "text": "Software-Lautstärke",
       "state": "ai"
     },
     {
@@ -42623,9 +42623,9 @@
       "id": "harmonyos.open_with_switch_confirm",
       "en": "Switch and play",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "d3f46223fd80e633",
+      "text": "Wechseln und wiedergeben",
+      "state": "ai"
     },
     {
       "id": "harmonyos.open_with_create_message",
@@ -42639,9 +42639,9 @@
       "id": "harmonyos.open_with_create_confirm",
       "en": "Create and play",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "4408bcca0e0ad75d",
+      "text": "Erstellen und wiedergeben",
+      "state": "ai"
     },
     {
       "id": "harmonyos.open_with_unsupported",
@@ -42959,8 +42959,8 @@
       "id": "harmonyos.upload_to_drive_queue_download",
       "en": "Queue downloads",
       "group": "Downloads & cache",
-      "revision": "f91e8a33f974bbb8",
-      "text": "Downloads zur Warteschlange",
+      "revision": "b7852846ef9dc957",
+      "text": "Zur Download-Warteschlange hinzufügen",
       "state": "ai"
     },
     {
@@ -43063,8 +43063,8 @@
       "id": "harmonyos.radio_sub_never",
       "en": "Never",
       "group": "General",
-      "revision": "ecc91128faf783ab",
-      "text": "Niemals",
+      "revision": "10254f24b18161b4",
+      "text": "Nie",
       "state": "ai"
     },
     {
@@ -43095,8 +43095,8 @@
       "id": "harmonyos.radio_sub_delete",
       "en": "Delete record",
       "group": "General",
-      "revision": "bf6a733dacab3613",
-      "text": "Datensatz löschen",
+      "revision": "55add7081210f89b",
+      "text": "Eintrag löschen",
       "state": "ai"
     },
     {
@@ -43127,8 +43127,8 @@
       "id": "harmonyos.metafill_elapsed",
       "en": "Elapsed %s",
       "group": "Library & metadata",
-      "revision": "f8f9bde5424de228",
-      "text": "Verstrichen %s",
+      "revision": "25d537ecc41e709d",
+      "text": "Verstrichene Zeit: %s",
       "state": "ai"
     },
     {
@@ -43263,8 +43263,8 @@
       "id": "harmonyos.ob_drive_account_ok",
       "en": "Signed in",
       "group": "Accounts & membership",
-      "revision": "43f25956108fc699",
-      "text": "Unterzeichnet in",
+      "revision": "302946b3320bc62f",
+      "text": "Angemeldet",
       "state": "ai"
     },
     {
@@ -43415,16 +43415,16 @@
       "id": "harmonyos.baidupan_app_dir_display",
       "en": "我的应用数据/听澜盒 (My App Data)",
       "group": "Playback & audio",
-      "revision": "8f14c4f23e4611c3",
-      "text": "(Meine App-Daten)",
+      "revision": "a2444ee91fd2cb4c",
+      "text": "我的应用数据/听澜盒 (Meine App-Daten)",
       "state": "ai"
     },
     {
       "id": "harmonyos.baidupan_folder_hint",
       "en": "Baidu only lets third-party apps read their own app folder. In Baidu Netdisk, move your music folder into \"我的应用数据/听澜盒\". Moving within the netdisk is instant, nothing is re-uploaded.",
       "group": "Library & metadata",
-      "revision": "aad181f5988c1bc1",
-      "text": "Baidu lässt nur Apps von Drittanbietern ihren eigenen App-Ordner lesen. In Baidu Netdisk bewegen Sie Ihren Musik-Ordner in \"Bereitstellung\". Bewegen Sie sich innerhalb der Netzdisk ist sofort, nichts wird neu geladen.",
+      "revision": "d5c75cc2d9b6b993",
+      "text": "Baidu erlaubt Drittanbieter-Apps nur den Zugriff auf ihren eigenen Ordner. Verschiebe deinen Musikordner in Baidu Netdisk nach „我的应用数据/听澜盒“. Das geht sofort und ohne erneuten Upload.",
       "state": "ai"
     },
     {
@@ -43519,8 +43519,8 @@
       "id": "harmonyos.remote_sync_resume_hint",
       "en": "“%s” has an unfinished metadata sync. Continue? Songs already scanned will be kept.",
       "group": "Connections & sync",
-      "revision": "e73b46c99d8d6981",
-      "text": "-%s. hat eine unvollendete Metadaten-Synchronisation. Weiter? Songs, die bereits gescannt werden, werden beibehalten.",
+      "revision": "2cf365f33b5b4505",
+      "text": "Die Metadatensynchronisierung für „%s“ ist nicht abgeschlossen. Fortsetzen? Bereits gescannte Titel bleiben erhalten.",
       "state": "ai"
     },
     {
@@ -43687,16 +43687,16 @@
       "id": "harmonyos.baidupan_app_dir_empty",
       "en": "No songs in \"我的应用数据/听澜盒\" yet. Move your music there in Baidu Netdisk first.",
       "group": "General",
-      "revision": "a5433554dc740f30",
-      "text": "Noch keine Lieder in \"Neck\". Bewegen Sie Ihre Musik dort in Baidu Netdisk zuerst.",
+      "revision": "3f0e0798c045fe81",
+      "text": "Noch keine Titel in „我的应用数据/听澜盒“. Verschiebe deine Musik zuerst in Baidu Netdisk dorthin.",
       "state": "ai"
     },
     {
       "id": "harmonyos.baidupan_rescan_confirm",
       "en": "Rescan the \"我的应用数据/听澜盒\" folder in Baidu Netdisk to add new songs and remove deleted ones?",
       "group": "Library & metadata",
-      "revision": "cf2107bb55eee060",
-      "text": "Rescan der Ordner \"\"\" in Baidu Netdisk, neue Songs hinzuzufügen und gelöschte zu entfernen?",
+      "revision": "5d3c8af467851709",
+      "text": "Ordner „我的应用数据/听澜盒“ in Baidu Netdisk erneut scannen, um neue Titel hinzuzufügen und gelöschte aus der Liste zu entfernen?",
       "state": "ai"
     },
     {
@@ -43735,8 +43735,8 @@
       "id": "harmonyos.baidupan_auth_title",
       "en": "Authorize Baidu Netdisk",
       "group": "Connections & sync",
-      "revision": "564fcb406241af15",
-      "text": "Autorisieren Baidu Netdisk",
+      "revision": "43e72f2f145275a5",
+      "text": "Zugriff auf Baidu Netdisk erlauben",
       "state": "ai"
     },
     {
@@ -43839,8 +43839,8 @@
       "id": "harmonyos.ob_baidu_auth_hint",
       "en": "Authorization only covers the \"我的应用数据/听澜盒\" folder. You can revoke it any time in your Baidu account settings.",
       "group": "Connections & sync",
-      "revision": "1842371bbb699cf9",
-      "text": "Die Autorisierung deckt nur den Ordner \"Baidu\" ab. Sie können ihn jederzeit in Ihren Baidu-Kontoeinstellungen widerrufen.",
+      "revision": "3bf5876ba76e83b0",
+      "text": "Der Zugriff ist auf den Ordner „我的应用数据/听澜盒“ beschränkt. Du kannst ihn jederzeit in den Einstellungen deines Baidu-Kontos widerrufen.",
       "state": "ai"
     },
     {
@@ -43951,8 +43951,8 @@
       "id": "harmonyos.radio_group_delete_confirm",
       "en": "Delete group \"%s\"? The stations in it will not be deleted.",
       "group": "General",
-      "revision": "ce10868a55ea2601",
-      "text": "Gruppe \"%s\" löschen? Die darin befindlichen Stationen werden nicht gelöscht.",
+      "revision": "40c9c5891fe9b8a0",
+      "text": "Gruppe „%s“ löschen? Die enthaltenen Sender werden nicht gelöscht.",
       "state": "ai"
     },
     {
@@ -44343,9 +44343,9 @@
       "id": "harmonyos.shelf_play_direct",
       "en": "Play directly",
       "group": "Audiobooks & podcasts",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "1defd2202d5d9729",
+      "text": "Direkt wiedergeben",
+      "state": "ai"
     },
     {
       "id": "harmonyos.shelf_open_directory",
@@ -44623,16 +44623,16 @@
       "id": "harmonyos.shelf_multi_select",
       "en": "Select",
       "group": "Audiobooks & podcasts",
-      "revision": "2d1320c772aaf412",
-      "text": "Wählen",
+      "revision": "c6d8e1eb41f5a55b",
+      "text": "Mehrfachauswahl",
       "state": "ai"
     },
     {
       "id": "harmonyos.store_tab",
       "en": "Store",
       "group": "General",
-      "revision": "91f60b3a0bf255f5",
-      "text": "Speichern",
+      "revision": "24e874e97d0845c5",
+      "text": "Buchhandlung",
       "state": "ai"
     },
     {
@@ -44847,8 +44847,8 @@
       "id": "harmonyos.listen_author_with_colon",
       "en": "Author: %s",
       "group": "Audiobooks & podcasts",
-      "revision": "28f0001f6010798e",
-      "text": "Verfasser: %s",
+      "revision": "81145a2f9ea3b4b0",
+      "text": "Autor: %s",
       "state": "ai"
     },
     {
@@ -44935,8 +44935,8 @@
       "id": "harmonyos.fn_relay_waited_sec",
       "en": "Waited %d s",
       "group": "General",
-      "revision": "dc6e9cdc1768b4b1",
-      "text": "Erwartet %d s",
+      "revision": "3b530833731d0bb5",
+      "text": "%d Sek. gewartet",
       "state": "ai"
     },
     {
@@ -44951,8 +44951,8 @@
       "id": "harmonyos.chapter_order_reset_done",
       "en": "Default chapter order restored",
       "group": "Audiobooks & podcasts",
-      "revision": "244c84a7d7f6f65f",
-      "text": "Standardkapitel-Ordnung wiederhergestellt",
+      "revision": "2ffe150da7539bc3",
+      "text": "Standardreihenfolge der Kapitel wiederhergestellt",
       "state": "ai"
     },
     {
@@ -45231,8 +45231,8 @@
       "id": "harmonyos.book_meta_title",
       "en": "Title",
       "group": "Audiobooks & podcasts",
-      "revision": "93fe11d7af0efcb3",
-      "text": "Bezeichnung",
+      "revision": "332db23e7e079a38",
+      "text": "Buchtitel",
       "state": "ai"
     },
     {
@@ -45599,16 +45599,16 @@
       "id": "harmonyos.qr_approve_sync_too_big",
       "en": "Your setup is too large to send. Signing in without it.",
       "group": "Connections & sync",
-      "revision": "d224d3ca64b1e3d3",
-      "text": "Ihre Einrichtung ist zu groß, um sie zu senden.",
+      "revision": "85d65b1b980983ff",
+      "text": "Die Einstellungen sind zu groß zum Senden. Die Anmeldung erfolgt ohne Übertragung der Einstellungen.",
       "state": "ai"
     },
     {
       "id": "harmonyos.qr_approve_sync_failed",
       "en": "Couldn't encrypt your setup. Signing in without it.",
       "group": "Connections & sync",
-      "revision": "892a4a4a68ff775e",
-      "text": "Ich konnte Ihre Einrichtung nicht verschlüsseln.",
+      "revision": "795bfa7b1962104e",
+      "text": "Die Einstellungen konnten nicht verschlüsselt werden. Die Anmeldung erfolgt ohne Übertragung der Einstellungen.",
       "state": "ai"
     },
     {
@@ -45647,8 +45647,8 @@
       "id": "harmonyos.qr_approve_failed",
       "en": "Failed: %s",
       "group": "General",
-      "revision": "d84ffb82c52ee8bd",
-      "text": "Fehler: %s",
+      "revision": "d8dd5f6a530edc5d",
+      "text": "Fehlgeschlagen: %s",
       "state": "ai"
     },
     {
@@ -45991,8 +45991,8 @@
       "id": "harmonyos.ob_hw_logged_in",
       "en": "Signed in: %s",
       "group": "Connections & sync",
-      "revision": "373713aebc9a42d7",
-      "text": "Unterzeichnet in: %s",
+      "revision": "1816e34ed645a761",
+      "text": "Angemeldet als: %s",
       "state": "ai"
     },
     {
@@ -46135,8 +46135,8 @@
       "id": "harmonyos.qr_restore_applying",
       "en": "Restoring settings…",
       "group": "Accounts & membership",
-      "revision": "bff9658eb8ca5c51",
-      "text": "Einstellungen wiederherstellen...",
+      "revision": "8dd64728cf85f5e0",
+      "text": "Einstellungen werden wiederhergestellt…",
       "state": "ai"
     },
     {
@@ -46335,8 +46335,8 @@
       "id": "harmonyos.listen_mode_caution_no_remind",
       "en": "Don't remind me again",
       "group": "Audiobooks & podcasts",
-      "revision": "3899e44938835162",
-      "text": "Erinnere mich nicht noch mal.",
+      "revision": "b0313e356eca702d",
+      "text": "Nicht mehr erinnern",
       "state": "ai"
     },
     {
@@ -46431,16 +46431,16 @@
       "id": "harmonyos.default_cover_radio",
       "en": "Radio 1",
       "group": "Library & metadata",
-      "revision": "d24b316ec850f7d5",
-      "text": "Funkgerät 1",
+      "revision": "7dd9d516b03183bc",
+      "text": "Radio 1",
       "state": "ai"
     },
     {
       "id": "harmonyos.default_cover_radio_receiver",
       "en": "Radio 2",
       "group": "Library & metadata",
-      "revision": "e0bff97f12682a12",
-      "text": "Funkgerät 2",
+      "revision": "7edf7b9a358d99d5",
+      "text": "Radio 2",
       "state": "ai"
     },
     {
@@ -46479,8 +46479,8 @@
       "id": "harmonyos.vip_feature_custom_cover",
       "en": "Custom default cover",
       "group": "Library & metadata",
-      "revision": "ac56501938edd78a",
-      "text": "Standarddefault Cover",
+      "revision": "8fe7114d5e030966",
+      "text": "Eigenes Standardcover",
       "state": "ai"
     },
     {
@@ -46535,8 +46535,8 @@
       "id": "harmonyos.open_player_page",
       "en": "Open player",
       "group": "Playback & audio",
-      "revision": "d2d21df0aabc4fe3",
-      "text": "Spieler öffnen",
+      "revision": "34faaa7b978844bf",
+      "text": "Player öffnen",
       "state": "ai"
     },
     {
@@ -46631,8 +46631,8 @@
       "id": "harmonyos.ui_mode_pc",
       "en": "Desktop",
       "group": "General",
-      "revision": "d3c9183d841d241d",
-      "text": "Arbeitsfläche",
+      "revision": "b866022108101b74",
+      "text": "Desktopansicht",
       "state": "ai"
     },
     {
@@ -46863,8 +46863,8 @@
       "id": "harmonyos.pc_col_song",
       "en": "Title",
       "group": "Library & metadata",
-      "revision": "c3fe1c151d856420",
-      "text": "Bezeichnung",
+      "revision": "78bb614a298b4904",
+      "text": "Titel",
       "state": "ai"
     },
     {
@@ -46887,24 +46887,24 @@
       "id": "harmonyos.pc_col_duration",
       "en": "Time",
       "group": "General",
-      "revision": "9373f3c6f1d728d1",
-      "text": "Zeit",
+      "revision": "5dceafdd96fb7f60",
+      "text": "Dauer",
       "state": "ai"
     },
     {
       "id": "harmonyos.cast_play",
       "en": "Cast to Device",
       "group": "Playback & audio",
-      "revision": "482cec22a0cf632a",
-      "text": "Auf Gerät werfen",
+      "revision": "6dd09551db8b06a9",
+      "text": "Auf Gerät streamen",
       "state": "ai"
     },
     {
       "id": "harmonyos.pc_queue_current",
       "en": "Now Playing",
       "group": "Playlists & queue",
-      "revision": "c36ebd08bc092d94",
-      "text": "Aktuelle Wiedergabe",
+      "revision": "7dbf6bafa567c93b",
+      "text": "Aktuelle Warteschlange",
       "state": "ai"
     },
     {
@@ -47072,8 +47072,8 @@
       "id": "harmonyos.tray_hide_lyrics",
       "en": "Hide desktop lyrics",
       "group": "Lyrics & subtitles",
-      "revision": "1f3d362c090fccac",
-      "text": "Desktop-Texte ausblenden",
+      "revision": "c2f7e44dbcf9d00f",
+      "text": "Desktop-Liedtext ausblenden",
       "state": "ai"
     },
     {
@@ -47104,8 +47104,8 @@
       "id": "harmonyos.song_recovery_not_found",
       "en": "No matching track was found in the current library. The original record was kept.",
       "group": "Library & metadata",
-      "revision": "a58c9dc6379f468a",
-      "text": "In der aktuellen Bibliothek wurde kein passender Track gefunden.",
+      "revision": "f35356fb62d4d0d8",
+      "text": "In der aktuellen Mediathek wurde kein passender Titel gefunden. Der ursprüngliche Eintrag bleibt erhalten.",
       "state": "ai"
     },
     {
@@ -47168,16 +47168,16 @@
       "id": "harmonyos.store_loading_try_again",
       "en": "Try again",
       "group": "General",
-      "revision": "d4337aa538f8142f",
-      "text": "Versuchen Sie es noch mal.",
+      "revision": "d8f6fed725715aa2",
+      "text": "Erneut versuchen",
       "state": "ai"
     },
     {
       "id": "harmonyos.lyric_style_classic",
       "en": "Classic",
       "group": "Lyrics & subtitles",
-      "revision": "9b9cbed315eb1f88",
-      "text": "Klassische",
+      "revision": "c25d6e31e303f59a",
+      "text": "Klassisch",
       "state": "ai"
     },
     {
@@ -47336,8 +47336,8 @@
       "id": "harmonyos.music_libraries_refreshing",
       "en": "Updating music library selection…",
       "group": "General",
-      "revision": "6f959b8e241db843",
-      "text": "Musikbibliotheksauswahl aktualisieren...",
+      "revision": "e859ede3e5159211",
+      "text": "Musikbibliotheksauswahl wird aktualisiert…",
       "state": "ai"
     },
     {
@@ -47416,16 +47416,16 @@
       "id": "harmonyos.tv_now_playing",
       "en": "Playing",
       "group": "Playback & audio",
-      "revision": "6430f7c63f5f8918",
-      "text": "Wird wiedergegeben",
+      "revision": "621bb5db5613ce07",
+      "text": "Wiedergabe läuft",
       "state": "ai"
     },
     {
       "id": "harmonyos.tv_now_paused",
       "en": "Paused",
       "group": "General",
-      "revision": "dbd43a5c8df4e25e",
-      "text": "Anhalten",
+      "revision": "abb4f4c1ccae9a9c",
+      "text": "Pausiert",
       "state": "ai"
     },
     {
@@ -48040,8 +48040,8 @@
       "id": "harmonyos.fnmusic_sort_year",
       "en": "Release year",
       "group": "Library & metadata",
-      "revision": "b1d41cd31927e142",
-      "text": "Veröffentlichungsjahr",
+      "revision": "e3cd23aa11282c42",
+      "text": "Erscheinungsjahr",
       "state": "ai"
     },
     {
@@ -48064,8 +48064,8 @@
       "id": "harmonyos.fnmusic_sort_count",
       "en": "Track count",
       "group": "Library & metadata",
-      "revision": "014818e132e36fff",
-      "text": "Track zu zählen",
+      "revision": "94b5eb2f2d8de21c",
+      "text": "Anzahl der Titel",
       "state": "ai"
     },
     {
@@ -48088,8 +48088,8 @@
       "id": "harmonyos.fnmusic_locate_folder",
       "en": "View in folder",
       "group": "Library & metadata",
-      "revision": "36a65407964cf069",
-      "text": "Ansicht im Ordner",
+      "revision": "7b1bdf3f1a7bdb61",
+      "text": "Im Ordner anzeigen",
       "state": "ai"
     },
     {
@@ -48568,8 +48568,8 @@
       "id": "harmonyos.abs_auto_shelf",
       "en": "Automatically add listening items to bookshelf",
       "group": "Audiobooks & podcasts",
-      "revision": "462b4b809695e53f",
-      "text": "Bücherregal automatisch mit Hörgeräten versehen",
+      "revision": "77c4cf9f16a67fcf",
+      "text": "Gehörte Inhalte automatisch ins Bücherregal aufnehmen",
       "state": "ai"
     },
     {
@@ -49024,8 +49024,8 @@
       "id": "harmonyos.player_enter_landscape",
       "en": "Landscape player",
       "group": "Playback & audio",
-      "revision": "8272ba2ee164f838",
-      "text": "Landschaftsspieler",
+      "revision": "58a32a87a416783b",
+      "text": "Im Querformat wiedergeben",
       "state": "ai"
     },
     {
@@ -49104,8 +49104,8 @@
       "id": "harmonyos.browse_refresh_cache_tab",
       "en": "Cache & Refresh",
       "group": "Downloads & cache",
-      "revision": "1e7528cef5e7b0a9",
-      "text": "Cache & Aktualisieren",
+      "revision": "7bbc94d281d42bdb",
+      "text": "Cache und Aktualisierung",
       "state": "ai"
     },
     {
@@ -49160,9 +49160,9 @@
       "id": "harmonyos.music_metadata_refresh_scope_hint",
       "en": "After a full metadata sync, automatic refresh checks for additions and removals on the selected schedule to see whether the synced cache is still current.\n\nIf you edit a song’s title, tags, or other metadata in another client or on the server’s web interface, run a full sync to update this app’s synced cache. When editing is supported, use this app to make those changes.",
       "group": "Library & metadata",
-      "revision": "c8fa6081ee5dc7c3",
-      "text": "Nach einer vollständigen Metadaten-Synchronisierung überprüft die automatische Aktualisierung auf Ergänzungen und Entfernungen des ausgewählten Zeitplans, um zu sehen, ob der synchronisierte Cache noch aktuell ist.\n\nWenn Sie einen Titel, Tags oder andere Metadaten in einem anderen Client oder auf der Weboberfläche des Servers bearbeiten, führen Sie eine vollständige Synchronisierung aus, um diesen synchronisierten Cache der App zu aktualisieren.",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "harmonyos.online_browse_manual_refresh",
@@ -49568,8 +49568,8 @@
       "id": "harmonyos.cl_lockDuration",
       "en": "Stay unlocked",
       "group": "General",
-      "revision": "e919983a43e0b89b",
-      "text": "Entsperrt bleiben",
+      "revision": "ca749e6b829c5728",
+      "text": "Dauer der Entsperrung",
       "state": "ai"
     },
     {
@@ -49968,8 +49968,8 @@
       "id": "harmonyos.emby_source_delete_confirm",
       "en": "Delete “%s” from the Emby server? This permanently deletes the original file and cannot be undone.",
       "group": "Connections & sync",
-      "revision": "077f398b32bdec88",
-      "text": "Nichtzutreffendes streichen%sAus dem Emby Server? Dadurch wird die Originaldatei dauerhaft gelöscht und kann nicht rückgängig gemacht werden.",
+      "revision": "5c4118bc50a79f84",
+      "text": "„%s“ vom Emby-Server löschen? Die Originaldatei auf dem Server wird unwiderruflich gelöscht.",
       "state": "ai"
     },
     {

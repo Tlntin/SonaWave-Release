@@ -24,8 +24,8 @@
       "id": "flutter.cloudServerHint",
       "en": "Keeps 3 copies per device without passwords. Deleting a server leaves other devices unchanged.",
       "group": "Connections & sync",
-      "revision": "e002aaa9a821c9b3",
-      "text": "비밀번호 없이 장치 당 3개의 복사본을 유지합니다. 서버를 삭제하면 다른 장치들은 변경되지 않습니다.",
+      "revision": "747ee58c6b1966a1",
+      "text": "기기별로 로그인 비밀번호를 제외한 사본을 3개 보관합니다. 서버를 삭제해도 다른 기기의 연결은 삭제되지 않습니다.",
       "state": "ai"
     },
     {
@@ -88,17 +88,17 @@
       "id": "flutter.cloudVerifyHint",
       "en": "This device will use the key only if it opens every copy. Nothing will be uploaded or merged.",
       "group": "Connections & sync",
-      "revision": "2cd0d44a976e5df2",
-      "text": "이 장치는 모든 복사본을 열 때만 키를 사용합니다.아무것도 업로드하거나 병합되지 않습니다.",
+      "revision": "a233d032cb27fd63",
+      "text": "모든 사본을 열 수 있는 경우에만 이 기기에 키를 적용합니다. 확인 중에는 데이터를 업로드하거나 병합하지 않습니다.",
       "state": "ai"
     },
     {
       "id": "flutter.cloudQueueHint",
       "en": "When idle, a fully matched queue is loaded paused. Otherwise review it before playing.",
       "group": "Playlists & queue",
-      "revision": "7468cc479b1b4783",
-      "text": "쉬지 않을 때, 완전히 일치한 차례가 멈춰서 로드됩니다.그렇지 않으면 플레이하기 전에 그것을 검토합니다.",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "flutter.cloudQueueLoaded",
@@ -136,17 +136,17 @@
       "id": "flutter.cloudVersionDeleteWarn",
       "en": "Permanently delete this backup? Local data, live sync data and other versions will be kept.",
       "group": "Connections & sync",
-      "revision": "55f10d582ca99080",
-      "text": "이 백업을 영구적으로 삭제하시겠습니까? 로컬 데이터, 현재 동기화 데이터 및 다른 버전은 유지됩니다.",
+      "revision": "e54923d22316220d",
+      "text": "이 백업을 영구적으로 삭제할까요? 기기 데이터, 현재 동기화 데이터 및 다른 버전은 유지됩니다.",
       "state": "ai"
     },
     {
       "id": "flutter.cloudVersionDeleted",
       "en": "Backup deleted",
       "group": "Connections & sync",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "a33c003da3d965f7",
+      "text": "백업 버전을 삭제했습니다",
+      "state": "ai"
     },
     {
       "id": "flutter.cloudEraseAll",
@@ -160,9 +160,9 @@
       "id": "flutter.cloudEraseWarn",
       "en": "This permanently deletes sync data and backups for all devices here and stops sync on this device. Stop sync on other devices first. Your local library stays intact. Delete?",
       "group": "Connections & sync",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "67b41b9a43929ab9",
+      "text": "이 위치에 있는 모든 기기의 동기화 데이터와 백업을 영구적으로 삭제하고 이 기기의 동기화를 끕니다. 먼저 다른 기기에서 동기화를 끄세요. 기기 내 라이브러리는 유지됩니다. 삭제할까요?",
+      "state": "ai"
     },
     {
       "id": "flutter.cloudEraseFailed",
@@ -184,8 +184,8 @@
       "id": "flutter.cloudAccountRequired",
       "en": "SonaWave still holds sync data or backups for this account. Delete them before closing your account. Deletion is permanent even if you cancel account closure.",
       "group": "Playback & audio",
-      "revision": "959d6ea262abd43d",
-      "text": "SonaWave은 여전히 이 계정에 대한 동기화 데이터 또는 백업을 보유하고 있습니다. 계정을 닫기 전에 삭제하세요. 삭제는 계정 닫기를 취소하더라도 영구적입니다.",
+      "revision": "110c36a7045b62c6",
+      "text": "SonaWave에 이 계정의 동기화 데이터 또는 백업이 남아 있습니다. 계정을 삭제하기 전에 먼저 삭제하세요. 이후 계정 삭제를 취소해도 이미 삭제한 데이터는 복구할 수 없습니다.",
       "state": "ai"
     },
     {
@@ -240,9 +240,9 @@
       "id": "flutter.cloudVersionSaveDone",
       "en": "Backup saved",
       "group": "Connections & sync",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "dec7e8857c4c9edc",
+      "text": "클라우드에 백업했습니다",
+      "state": "ai"
     },
     {
       "id": "flutter.cloudVersionEmpty",
@@ -256,16 +256,16 @@
       "id": "flutter.cloudVersionRestore",
       "en": "Restore on this device",
       "group": "Accounts & membership",
-      "revision": "0621b015604b7255",
-      "text": "이 장치에서 복원",
+      "revision": "20346bc69c10e9d5",
+      "text": "이 기기에 복원",
       "state": "ai"
     },
     {
       "id": "flutter.cloudVersionWarn",
       "en": "Replaces this item locally and pauses automatic sync. Live cloud data stays unchanged. To share the restored version, choose “Replace cloud with local” afterwards.",
       "group": "Connections & sync",
-      "revision": "b4862a3c02e0cbdf",
-      "text": "이 항목을 로컬로 교체하고 자동 동기화를 중단합니다. 라이브 클라우드 데이터는 변경되지 않습니다. 복원된 버전을 공유하려면 나중에 \"클라우드를 로컬로 대체하십시오\"를 선택합니다.",
+      "revision": "2fba8c5043019441",
+      "text": "이 기기의 해당 항목을 덮어쓰고 자동 동기화를 일시 중지합니다. 현재 클라우드 데이터는 변경되지 않습니다. 복원한 버전을 공유하려면 복원 후 ‘기기 데이터로 클라우드 덮어쓰기’를 선택하세요.",
       "state": "ai"
     },
     {
@@ -384,8 +384,8 @@
       "id": "flutter.cloudRestoreLater",
       "en": "Not now",
       "group": "Accounts & membership",
-      "revision": "fd7eccf4f75886e9",
-      "text": "나중에",
+      "revision": "6a77b2706a9acb83",
+      "text": "지금은 복원하지 않음",
       "state": "ai"
     },
     {
@@ -408,8 +408,8 @@
       "id": "flutter.cloudRestoreEmpty",
       "en": "No cloud copies found. Check the location.",
       "group": "Accounts & membership",
-      "revision": "9cef8abfd0e586e1",
-      "text": "구름 복사본이 발견되지 않았습니다. 위치를 확인합니다.",
+      "revision": "393bb15c4504842a",
+      "text": "클라우드 사본을 찾을 수 없습니다. 동기화 위치를 확인하세요.",
       "state": "ai"
     },
     {
@@ -528,33 +528,33 @@
       "id": "flutter.cloudSyncPodcast",
       "en": "Podcast progress",
       "group": "Audiobooks & podcasts",
-      "revision": "d3fabc3ec185010c",
-      "text": "Podcast 개발",
+      "revision": "de66241b9eff6e1e",
+      "text": "팟캐스트 재생 진행 상황",
       "state": "ai"
     },
     {
       "id": "flutter.cloudSyncAutomatic",
       "en": "Automatic sync",
       "group": "Connections & sync",
-      "revision": "3faed3d794895168",
-      "text": "자동 Sync",
+      "revision": "df3d0b98665c63d9",
+      "text": "자동 동기화",
       "state": "ai"
     },
     {
       "id": "flutter.cloudSyncOptionalPassword",
       "en": "Sync password (optional)",
       "group": "Connections & sync",
-      "revision": "bdc6bad32b6a3d5a",
-      "text": "동기화 비밀번호(선택 사항)",
+      "revision": "c159dd77b284711b",
+      "text": "동기화 암호화 비밀번호(선택 사항)",
       "state": "ai"
     },
     {
       "id": "flutter.cloudSyncInterval",
       "en": "Auto-sync interval",
       "group": "Connections & sync",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "9fd1d7ae735bb27c",
+      "text": "자동 동기화 간격",
+      "state": "ai"
     },
     {
       "id": "flutter.cloudHistoryToggle",
@@ -576,9 +576,9 @@
       "id": "flutter.cloudHistoryHint",
       "en": "Each library uploads its most recent plays from the past year up to the selected limit. Lowering it keeps local history intact.",
       "group": "Connections & sync",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "e2830ed02d715c7e",
+      "text": "라이브러리별로 지난 12개월의 재생 기록을 최신순으로 설정한 한도까지 업로드합니다. 한도를 낮춰도 기기의 기록은 삭제되지 않습니다.",
+      "state": "ai"
     },
     {
       "id": "flutter.cloudHistoryManual",
@@ -608,24 +608,24 @@
       "id": "flutter.cloudSyncMinutes",
       "en": "{minutes} min",
       "group": "Connections & sync",
-      "revision": "2b943ec5e520bb47",
-      "text": "{minutes} 분",
+      "revision": "78e8aa83cd9e469e",
+      "text": "{minutes}분",
       "state": "ai"
     },
     {
       "id": "flutter.cloudSyncWindow",
       "en": "Upload range",
       "group": "Connections & sync",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "0e73cd08d9598a27",
+      "text": "업로드 범위",
+      "state": "ai"
     },
     {
       "id": "flutter.cloudSyncYear",
       "en": "Entire last year",
       "group": "Connections & sync",
-      "revision": "ac712ed4f32a06be",
-      "text": "작년 전체",
+      "revision": "f540891c97b689d8",
+      "text": "최근 1년 전체",
       "state": "ai"
     },
     {
@@ -648,9 +648,9 @@
       "id": "flutter.cloudBackupTitle",
       "en": "Backup history",
       "group": "Connections & sync",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "f84367980a7ca95e",
+      "text": "백업 기록",
+      "state": "ai"
     },
     {
       "id": "flutter.cloudBackupSetup",
@@ -664,9 +664,9 @@
       "id": "flutter.cloudBackupBrowse",
       "en": "Viewing the directory does not enable sync. Restoring requires sync and the original key.",
       "group": "Connections & sync",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "04e225232249e13b",
+      "text": "버전 목록을 보기만 하면 동기화가 켜지지 않습니다. 복원하려면 동기화를 켜고 원래 키를 사용하세요.",
+      "state": "ai"
     },
     {
       "id": "flutter.cloudBackupLocked",
@@ -688,8 +688,8 @@
       "id": "flutter.cloudBackupCount",
       "en": "Server configurations: {count}",
       "group": "Connections & sync",
-      "revision": "793fc343bde3f6c1",
-      "text": "서버 구성: {count}",
+      "revision": "10da4cb2d416f643",
+      "text": "서버 설정 {count}개",
       "state": "ai"
     },
     {
@@ -704,25 +704,25 @@
       "id": "flutter.cloudBackupManual",
       "en": "Back up now",
       "group": "Connections & sync",
-      "revision": "30833c668873808b",
-      "text": "Back up now 지금",
+      "revision": "51b71f926ebb66ea",
+      "text": "지금 백업",
       "state": "ai"
     },
     {
       "id": "flutter.cloudBackupSummary",
       "en": "{count, plural, =1{1 backup} other{{count} backups}} · Latest {time}",
       "group": "Connections & sync",
-      "revision": "68659a60aab585c6",
-      "text": "{count, plural, =1{1 백업} other{{count} 백업}} · 최신 {time}",
+      "revision": "def76cd91c49ea14",
+      "text": "{count, plural, =1{백업 1개} other{백업 {count}개}} · 최근 백업 {time}",
       "state": "ai"
     },
     {
       "id": "flutter.cloudBackupView",
       "en": "View and manage backups",
       "group": "Connections & sync",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "6907d06845ba61e6",
+      "text": "백업 보기 및 관리",
+      "state": "ai"
     },
     {
       "id": "flutter.cloudBackupScope",
@@ -736,9 +736,9 @@
       "id": "flutter.cloudBackupEmpty",
       "en": "No backups yet",
       "group": "Connections & sync",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "66a5063d4b510044",
+      "text": "아직 백업이 없습니다",
+      "state": "ai"
     },
     {
       "id": "flutter.cloudSyncReplace",
@@ -752,17 +752,17 @@
       "id": "flutter.cloudSyncPush",
       "en": "Replace cloud with local",
       "group": "Connections & sync",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "8727ede4887b38b1",
+      "text": "기기 데이터로 클라우드 덮어쓰기",
+      "state": "ai"
     },
     {
       "id": "flutter.cloudSyncPull",
       "en": "Replace local with cloud",
       "group": "Connections & sync",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "f026af2c0a946b52",
+      "text": "클라우드 데이터로 기기 덮어쓰기",
+      "state": "ai"
     },
     {
       "id": "flutter.cloudSyncWarnReplace",
@@ -784,8 +784,8 @@
       "id": "flutter.cloudSyncConflict",
       "en": "History was replaced elsewhere. Merging paused. Choose a direction.",
       "group": "Connections & sync",
-      "revision": "3652b783690a94b0",
-      "text": "역사는 다른 곳에서 대체되었습니다. 합병은 중단되었습니다. 방향을 선택하십시오.",
+      "revision": "1eeed7ece8b3cd3e",
+      "text": "다른 기기에서 기록을 덮어썼습니다. 병합이 일시 중지되었습니다. 덮어쓸 방향을 선택하세요.",
       "state": "ai"
     },
     {
@@ -816,9 +816,9 @@
       "id": "flutter.cloudSyncDropWarn",
       "en": "Permanently delete this device’s cloud copy and its backups? Other copies and local data will be kept.",
       "group": "Connections & sync",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "8841a6006278c47d",
+      "text": "이 기기의 클라우드 사본과 해당 백업을 영구적으로 삭제할까요? 다른 사본과 기기 데이터는 유지됩니다.",
+      "state": "ai"
     },
     {
       "id": "flutter.cloudSyncHistory",
@@ -856,9 +856,9 @@
       "id": "flutter.cloudSyncPasswordLoss",
       "en": "Your sync password stays on this device and is never uploaded. If you forget it and no device or backup has the key, you cannot decrypt the existing cloud data or continue this sync.",
       "group": "Connections & sync",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "744336a6f887dc81",
+      "text": "동기화 비밀번호는 이 기기에만 저장되며 업로드되지 않습니다. 비밀번호를 잊고 어떤 기기나 백업에도 키가 남아 있지 않으면 클라우드 데이터를 복호화하거나 동기화를 계속할 수 없습니다.",
+      "state": "ai"
     },
     {
       "id": "flutter.cloudSyncRequire",
@@ -896,16 +896,16 @@
       "id": "flutter.cloudSyncAuto",
       "en": "Leaving this blank still encrypts your data. A key is created on this device. Transfer it to other devices by QR code or an encrypted profile that includes the key.\n\nTo set your own password, use 12–64 printable ASCII characters without spaces. Enter the same password on each device.\n\nSyncing server passwords requires a custom password. Keep it safe. It cannot be recovered from the cloud.",
       "group": "Connections & sync",
-      "revision": "b6251192ab9af187",
-      "text": "이 키를 빈 상태로 남기는 것은 여전히 데이터를 암호화합니다.이 장치에 키가 생성됩니다.이 키를 포함하는 QR 코드 또는 암호화된 프로필을 사용하여 다른 장치로 전송합니다.\n\n스페이스 없이 12~64개의 인쇄 가능한 ASCII 문자를 사용하여 자신의 비밀번호를 설정하십시오.\n\n서버 암호를 동기화하려면 사용자 지정 암호가 필요합니다. 그것을 안전하게 유지하십시오. 그것은 클라우드에서 복구 할 수 없습니다.",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "flutter.cloudSyncKey",
       "en": "Sync encryption password",
       "group": "Connections & sync",
-      "revision": "a21dc78d9be845f2",
-      "text": "Sync 암호화 비밀번호",
+      "revision": "e6f17d3aeaa8a385",
+      "text": "동기화 암호화 비밀번호",
       "state": "ai"
     },
     {
@@ -984,9 +984,9 @@
       "id": "flutter.cloudSyncLanWarn",
       "en": "Sync data stays encrypted, but HTTP exposes your WebDAV credentials. Use only a trusted network and a dedicated account with limited access. Automatic sync will use this address too.",
       "group": "Connections & sync",
-      "revision": "521500226e70dc3a",
-      "text": "동기화 데이터는 암호화되어 있지만 HTTP은 WebDAV 인증서를 노출합니다. 신뢰할 수 있는 네트워크와 제한된 액세스가 있는 전용 계정을 사용하십시오.",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "flutter.cloudSyncReset",
@@ -1008,17 +1008,17 @@
       "id": "flutter.cloudSyncResetWarn",
       "en": "Turn off sync on other devices first. This permanently deletes all SonaWave sync copies and their backups here. Local data and other files stay intact. For a lost password, try transferring the key by QR or encrypted profile first. Enable sync again after clearing.",
       "group": "Connections & sync",
-      "revision": "ab68191a9e51ed50",
-      "text": "먼저 다른 장치에서 동기화를 끄십시오.이 방법은 SonaWave 동기화 복사본과 여기에 있는 백업을 영구적으로 삭제합니다. 로컬 데이터 및 기타 파일은 무효로 유지됩니다. 잃어버린 암호를 얻으려면 먼저 QR 또는 암호화된 프로필을 통해 키를 전송하십시오. 청소 후 다시 동기화하십시오.",
+      "revision": "7681d76fa079de58",
+      "text": "먼저 다른 기기에서 동기화를 끄세요. 이 위치에 있는 모든 SonaWave 동기화 사본과 해당 백업을 영구적으로 삭제합니다. 기기 데이터와 다른 파일은 유지됩니다. 비밀번호를 잊었다면 먼저 QR 코드나 암호화된 프로필로 키를 옮겨 보세요. 삭제한 후 동기화를 다시 켜세요.",
       "state": "ai"
     },
     {
       "id": "flutter.cloudSyncErase",
       "en": "Permanently delete sync copies",
       "group": "Connections & sync",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "ed54817292dc2067",
+      "text": "동기화 사본 영구 삭제",
+      "state": "ai"
     },
     {
       "id": "flutter.cloudSyncCleared",
@@ -1144,8 +1144,8 @@
       "id": "flutter.desktopCardKeepHint",
       "en": "Quitting stops playback and leaves the last track and artwork on the card. Click Play to resume in the background or click the cover or title to open the player.",
       "group": "Desktop music card",
-      "revision": "880f157430d492fd",
-      "text": "중단은 재생을 중단하고 카드에 마지막 트랙과 예술 작품을 남깁니다.Play를 클릭하여 배경에서 재생을 계속하거나 커버 또는 제목을 클릭하여 플레이어를 열 수 있습니다.",
+      "revision": "87e9550aabe4c506",
+      "text": "종료하면 재생이 멈추고 카드에 마지막 곡과 커버가 남습니다. 재생 버튼을 클릭하면 백그라운드에서 이어서 재생하고 커버나 곡명을 클릭하면 플레이어가 열립니다.",
       "state": "ai"
     },
     {
@@ -1241,8 +1241,8 @@
       "en": "Playlist auto-downloads",
       "harmonyKey": "auto_download_settings",
       "group": "Downloads & cache",
-      "revision": "ea12b124bdf867e6",
-      "text": "재생목록 Auto-Downloads에 대한 정보",
+      "revision": "19da45f8258376d5",
+      "text": "재생목록 자동 다운로드",
       "state": "ai"
     },
     {
@@ -1259,18 +1259,18 @@
       "en": "Auto-download · On",
       "harmonyKey": "auto_download_enabled_label",
       "group": "Downloads & cache",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "1e52993dbe2088fc",
+      "text": "자동 다운로드 · 켜짐",
+      "state": "ai"
     },
     {
       "id": "flutter.autoDownloadDisabledLabel",
       "en": "Auto-download · Off",
       "harmonyKey": "auto_download_disabled_label",
       "group": "Downloads & cache",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "637d12788b7f60da",
+      "text": "자동 다운로드 · 꺼짐",
+      "state": "ai"
     },
     {
       "id": "flutter.autoDownloadMobile",
@@ -1286,9 +1286,9 @@
       "en": "Applies immediately to all playlists. When off, only Wi-Fi or Ethernet is used.",
       "harmonyKey": "auto_download_mobile_hint",
       "group": "Downloads & cache",
-      "revision": "89a0edf2d6e131d7",
-      "text": "모든 재생목록에 즉시 적용되며, 끄면 Wi-Fi 또는 Ethernet만 사용됩니다.",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "flutter.autoDownloadYield",
@@ -1340,8 +1340,8 @@
       "en": "Auto",
       "harmonyKey": "auto_download_follow",
       "group": "Downloads & cache",
-      "revision": "af1b29c9cc6d43e7",
-      "text": "자동차",
+      "revision": "fd62957be4b83434",
+      "text": "자동",
       "state": "ai"
     },
     {
@@ -1376,9 +1376,9 @@
       "en": "Download quality for this playlist",
       "harmonyKey": "auto_download_quality",
       "group": "Downloads & cache",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "f406e2c0472f56c8",
+      "text": "이 재생목록의 다운로드 음질",
+      "state": "ai"
     },
     {
       "id": "flutter.autoDownloadOriginalOnly",
@@ -1654,9 +1654,9 @@
       "id": "flutter.listenCatalogValidityHint",
       "en": "When the cache expires, Store and supported catalogs refresh when opened. Your shelf and listening progress are kept.",
       "group": "Audiobooks & podcasts",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "fd3c7e08f65df58d",
+      "text": "캐시가 만료되면 서점과 지원되는 카탈로그는 다음에 열 때 새로고침됩니다. 책장과 청취 진행 상황은 유지됩니다.",
+      "state": "ai"
     },
     {
       "id": "flutter.listenCatalogManualRefresh",
@@ -1702,9 +1702,9 @@
       "id": "flutter.browseValidityRules",
       "en": "Applies to online browsing before a complete metadata sync. After a successful connection check, expired lists are reloaded. To refresh now, tap Refresh at the top right of Me.",
       "group": "General",
-      "revision": "faf46b6ab31f3dc4",
-      "text": "완전한 메타데이터 동기화 전에 온라인 브라우징에 적용됩니다.성공된 연결 검사 후, 만료된 목록이 다시 로드됩니다.지금 업그레이드하려면 Me의 오른쪽 상단에 있는 Refresh를 탭합니다.",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "flutter.libraryRefreshMetadataRules",
@@ -1815,8 +1815,8 @@
       "id": "flutter.absBookSubtitle",
       "en": "Subtitle",
       "group": "Lyrics & subtitles",
-      "revision": "b0debc5732d0a4e9",
-      "text": "주제 Subtitle",
+      "revision": "e577d6ce493f2208",
+      "text": "부제목",
       "state": "ai"
     },
     {
@@ -1879,17 +1879,17 @@
       "id": "flutter.releaseHistoryNewer",
       "en": "Newer releases",
       "group": "General",
-      "revision": "190fa57d4adf172f",
-      "text": "새로운 릴리스",
+      "revision": "a5d89190a59c9bc0",
+      "text": "최신 버전",
       "state": "ai"
     },
     {
       "id": "flutter.releaseHistoryOlder",
       "en": "Older releases",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "179ae635b218bac0",
+      "text": "이전 버전",
+      "state": "ai"
     },
     {
       "id": "flutter.updateNotificationIntro",
@@ -1919,9 +1919,9 @@
       "id": "flutter.updateNotificationSync",
       "en": "Email subscriptions and language preferences are saved to your account and synced across devices. Uninstalling does not unsubscribe you; use the link in any update email.",
       "group": "Connections & sync",
-      "revision": "c095e21a574e486e",
-      "text": "이메일 구독 및 언어 선호 사항은 계정에 저장되고 장치 간에 동기화됩니다.제거는 구독을 취소하지 않습니다; 모든 업데이트 이메일에 링크를 사용하십시오.",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "flutter.updateNotificationUnavailable",
@@ -2191,9 +2191,9 @@
       "id": "flutter.metadataCache",
       "en": "Metadata cache",
       "group": "Downloads & cache",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "d2a1264ffb3bff82",
+      "text": "메타데이터 캐시",
+      "state": "ai"
     },
     {
       "id": "flutter.switchOnline",
@@ -2255,9 +2255,9 @@
       "id": "flutter.clearMetadataCache",
       "en": "Clear metadata cache",
       "group": "Downloads & cache",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "d370a5c5926c5f68",
+      "text": "메타데이터 캐시 지우기",
+      "state": "ai"
     },
     {
       "id": "flutter.songIdSyncRequired",
@@ -2287,8 +2287,8 @@
       "id": "flutter.startupQueueChanged",
       "en": "The queue changed. Select a song to play.",
       "group": "Playlists & queue",
-      "revision": "cae3ef4f79cfa70e",
-      "text": "노래를 재생할 수 있는 노래를 선택합니다.",
+      "revision": "5bccccdfaa7783c2",
+      "text": "재생 대기열이 변경되었습니다. 곡을 다시 선택하세요.",
       "state": "ai"
     },
     {
@@ -2335,16 +2335,16 @@
       "id": "flutter.songCount",
       "en": "{n, plural, =1{1 song} other{{n} songs}}",
       "group": "Library & metadata",
-      "revision": "4992a78b772b63e6",
-      "text": "{n, plural, =1{1 노래} other{{n} 노래}}",
+      "revision": "1bed8e00993fd5ad",
+      "text": "{n, plural, =1{1곡} other{{n}곡}}",
       "state": "ai"
     },
     {
       "id": "flutter.searchHint",
       "en": "Search songs",
       "group": "Library & metadata",
-      "revision": "1c469611527d701a",
-      "text": "노래 검색",
+      "revision": "f01787e39a8a99e4",
+      "text": "곡 검색",
       "state": "ai"
     },
     {
@@ -2508,8 +2508,8 @@
       "id": "flutter.connectFailed",
       "en": "Failed: {message}",
       "group": "Connections & sync",
-      "revision": "674fef59501d6052",
-      "text": "실패자 : {message}",
+      "revision": "67ffcc6fe102bda4",
+      "text": "실패: {message}",
       "state": "ai"
     },
     {
@@ -2565,9 +2565,9 @@
       "id": "flutter.radioNoSeek",
       "en": "Radio streams can't be seeked",
       "group": "Playback & audio",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "f7c1ea9a67adfebc",
+      "text": "라디오에서는 재생 위치를 변경할 수 없습니다",
+      "state": "ai"
     },
     {
       "id": "flutter.shuffle",
@@ -2613,9 +2613,9 @@
       "id": "flutter.queueEmpty",
       "en": "Queue is empty",
       "group": "Playlists & queue",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "5e56e458722db8d6",
+      "text": "재생 대기열이 비어 있습니다",
+      "state": "ai"
     },
     {
       "id": "flutter.presetFlat",
@@ -2798,17 +2798,17 @@
       "id": "flutter.androidAAudioShared",
       "en": "AAudio (shared)",
       "group": "Playback & audio",
-      "revision": "4e44b4ac43d0fde0",
-      "text": "아카데미 (Share)",
+      "revision": "eda5d9bd58b79d63",
+      "text": "AAudio(공유 모드)",
       "state": "ai"
     },
     {
       "id": "flutter.androidAAudioHint",
       "en": "Applies to standard playback. If AAudio is unavailable, AudioTrack is used.",
       "group": "Playback & audio",
-      "revision": "4f76122e6b8dff94",
-      "text": "AAudio가 사용할 수 없으면 AudioTrack이 사용됩니다.",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "flutter.exclusiveOutput",
@@ -2999,9 +2999,9 @@
       "id": "flutter.homeRandom",
       "en": "Random picks",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "7f90a8a006e67b89",
+      "text": "무작위 추천",
+      "state": "ai"
     },
     {
       "id": "flutter.homeRecent",
@@ -3047,8 +3047,8 @@
       "id": "flutter.albumCount",
       "en": "{n, plural, =1{1 album} other{{n} albums}}",
       "group": "Library & metadata",
-      "revision": "9cbfed4d984908d9",
-      "text": "{n, plural, =1{1 앨범} other{{n} 앨범}}",
+      "revision": "f57dec91337ca65e",
+      "text": "{n, plural, =1{앨범 1개} other{앨범 {n}개}}",
       "state": "ai"
     },
     {
@@ -3087,24 +3087,24 @@
       "id": "flutter.star",
       "en": "Favorite",
       "group": "General",
-      "revision": "97c57f5c8513641a",
-      "text": "좋아하는",
+      "revision": "46ec76a334e53af7",
+      "text": "즐겨찾기에 추가",
       "state": "ai"
     },
     {
       "id": "flutter.unstar",
       "en": "Remove from favorites",
       "group": "General",
-      "revision": "f12b76803f623baa",
-      "text": "Favorites에서 삭제하기",
+      "revision": "2bcb2a9a500a5907",
+      "text": "즐겨찾기에서 제거",
       "state": "ai"
     },
     {
       "id": "flutter.multiSelect",
       "en": "Select",
       "group": "General",
-      "revision": "6be7f13a38994326",
-      "text": "선택하기",
+      "revision": "8b8b4d157e91f9b3",
+      "text": "다중 선택",
       "state": "ai"
     },
     {
@@ -3120,8 +3120,8 @@
       "en": "Clear",
       "group": "General",
       "hint": "Deselect all items",
-      "revision": "3ae1f7c113a9489a",
-      "text": "지우기",
+      "revision": "a0aefe4fbca53c3f",
+      "text": "모두 선택 해제",
       "state": "ai"
     },
     {
@@ -3168,8 +3168,8 @@
       "id": "flutter.noPlaylists",
       "en": "No playlists yet",
       "group": "Playlists & queue",
-      "revision": "5ba2d48d0e84a047",
-      "text": "아직 재생목록 없음",
+      "revision": "9e34297f24dfd993",
+      "text": "아직 재생목록이 없습니다",
       "state": "ai"
     },
     {
@@ -3272,9 +3272,9 @@
       "id": "flutter.srcNavidromeLong",
       "en": "Enter your Navidrome address and account. Albums, artists, playlists and favorites come from the server.",
       "group": "Connections & sync",
-      "revision": "a4f5c2792da2c8d1",
-      "text": "귀하의 Navidrome 주소와 계정을 입력합니다.앨범, 아티스트, 재생목록 및 좋아하는 것은 서버에서 온다.",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "flutter.srcSubsonic",
@@ -3360,9 +3360,9 @@
       "id": "flutter.cloudWriteback",
       "en": "Allow writeback",
       "group": "Connections & sync",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "cb735947d00126f8",
+      "text": "서버에 다시 쓰기 허용",
+      "state": "ai"
     },
     {
       "id": "flutter.cloudWritebackHint",
@@ -3408,8 +3408,8 @@
       "id": "flutter.httpDirAudioFiles",
       "en": "{n, plural, =1{1 audio file in this folder} other{{n} audio files in this folder}}",
       "group": "Playback & audio",
-      "revision": "edd638d2d97d971c",
-      "text": "{n, plural, =1{1 오디오 파일 이 폴더에} other{{n} 이 폴더에 있는 오디오 파일}}",
+      "revision": "e14a89bcbfe8a4ea",
+      "text": "{n, plural, =1{이 폴더의 오디오 파일 1개} other{이 폴더의 오디오 파일 {n}개}}",
       "state": "ai"
     },
     {
@@ -3481,8 +3481,8 @@
       "id": "flutter.previous",
       "en": "Back",
       "group": "General",
-      "revision": "4ed07ecfcc0f40e0",
-      "text": "뒤로",
+      "revision": "4160e46f917b0940",
+      "text": "이전",
       "state": "ai"
     },
     {
@@ -3642,9 +3642,9 @@
       "id": "flutter.infoBitrate",
       "en": "Bitrate",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "a53376fb4bc38ffe",
+      "text": "비트 전송률",
+      "state": "ai"
     },
     {
       "id": "flutter.infoSize",
@@ -3658,16 +3658,16 @@
       "id": "flutter.infoDuration",
       "en": "Duration",
       "group": "General",
-      "revision": "39edbe02ad9d6eca",
-      "text": "지속시간",
+      "revision": "c0cf02636cb2ea38",
+      "text": "재생 시간",
       "state": "ai"
     },
     {
       "id": "flutter.infoYear",
       "en": "Year",
       "group": "General",
-      "revision": "340913122b2a7d14",
-      "text": "올해",
+      "revision": "e74d057ce711aace",
+      "text": "연도",
       "state": "ai"
     },
     {
@@ -3750,8 +3750,8 @@
       "id": "flutter.sortYear",
       "en": "Year",
       "group": "Library & metadata",
-      "revision": "ac7fe5ac44499453",
-      "text": "올해",
+      "revision": "172cdbb2d597572f",
+      "text": "연도",
       "state": "ai"
     },
     {
@@ -3832,17 +3832,17 @@
       "id": "flutter.tvHubTitle",
       "en": "What to play",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "b0f6593e243e04be",
+      "text": "무엇을 들을까요?",
+      "state": "ai"
     },
     {
       "id": "flutter.tvRandomRoam",
       "en": "Shuffle roam",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "230d004ac7edca16",
+      "text": "무작위 탐색",
+      "state": "ai"
     },
     {
       "id": "flutter.playing",
@@ -3856,9 +3856,9 @@
       "id": "flutter.paused",
       "en": "Paused",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "9b8d8aa429cb6512",
+      "text": "일시 정지됨",
+      "state": "ai"
     },
     {
       "id": "flutter.tvAddSource",
@@ -3929,9 +3929,9 @@
       "id": "flutter.folderNeedSyncDesc",
       "en": "Folders are derived from each track's file path on the server, so a full metadata sync is needed first. After that this page mirrors your server's folder structure and opens instantly, even offline.",
       "group": "Library & metadata",
-      "revision": "4f0f6a0a5d40e6b8",
-      "text": "폴더는 서버에서 각 트랙의 파일 경로에서 파생되므로 먼저 전체 메타데이터 동기화가 필요합니다.이 페이지는 서버의 폴더 구조를 반영하고 즉시 열립니다.",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "flutter.folderNeedSyncAction",
@@ -4077,16 +4077,16 @@
       "id": "flutter.operationFailed",
       "en": "Failed: {error}",
       "group": "General",
-      "revision": "fe977200e11970e6",
-      "text": "실패자 : {error}",
+      "revision": "ab59baf4fa2a734a",
+      "text": "실패: {error}",
       "state": "ai"
     },
     {
       "id": "flutter.colTitle",
       "en": "Title",
       "group": "General",
-      "revision": "d46326acb2830e3b",
-      "text": "제목",
+      "revision": "215eb1e7b58df376",
+      "text": "곡명",
       "state": "ai"
     },
     {
@@ -4109,8 +4109,8 @@
       "id": "flutter.colDuration",
       "en": "Duration",
       "group": "General",
-      "revision": "45a77a4e41d0fd6a",
-      "text": "지속시간",
+      "revision": "decb9b1f2b354f7f",
+      "text": "재생 시간",
       "state": "ai"
     },
     {
@@ -4150,8 +4150,8 @@
       "id": "flutter.volume",
       "en": "Volume",
       "group": "Playback & audio",
-      "revision": "bfc3efe54514ee2b",
-      "text": "볼륨",
+      "revision": "1a07f4a5d8db4399",
+      "text": "음량",
       "state": "ai"
     },
     {
@@ -4166,8 +4166,8 @@
       "id": "flutter.unlike",
       "en": "Remove from favorites",
       "group": "General",
-      "revision": "08db1adb30f7501d",
-      "text": "Favorites에서 삭제하기",
+      "revision": "3992a9252235e818",
+      "text": "즐겨찾기에서 제거",
       "state": "ai"
     },
     {
@@ -4222,16 +4222,16 @@
       "id": "flutter.trayHideDesktopLyrics",
       "en": "Hide desktop lyrics",
       "group": "Lyrics & subtitles",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "eb75a062effd2762",
+      "text": "데스크톱 가사 숨기기",
+      "state": "ai"
     },
     {
       "id": "flutter.trayNothing",
       "en": "Not playing",
       "group": "General",
-      "revision": "4aef59a59edb39b7",
-      "text": "재생 중 아님",
+      "revision": "6c311fed02716c15",
+      "text": "재생 중인 곡 없음",
       "state": "ai"
     },
     {
@@ -4570,8 +4570,8 @@
       "id": "flutter.mixWithOthers",
       "en": "Play simultaneously with others",
       "group": "General",
-      "revision": "2ca26f79521aef4d",
-      "text": "다른 사람들과 동시에 연주",
+      "revision": "3751959cdc231863",
+      "text": "다른 앱과 동시 재생",
       "state": "ai"
     },
     {
@@ -4618,8 +4618,8 @@
       "id": "flutter.rgTrack",
       "en": "Track",
       "group": "General",
-      "revision": "74483f46bb844a65",
-      "text": "트랙",
+      "revision": "8426330b9d5a1e84",
+      "text": "곡별",
       "state": "ai"
     },
     {
@@ -4642,9 +4642,9 @@
       "id": "flutter.fadeHint",
       "en": "Fade volume on play, pause and track change",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "52148ce2dc6aebb2",
+      "text": "재생, 일시 정지 및 곡 전환 시 음량을 부드럽게 조절",
+      "state": "ai"
     },
     {
       "id": "flutter.lyricsSettings",
@@ -4682,8 +4682,8 @@
       "id": "flutter.keepScreenOnPlayer",
       "en": "Keep screen on for player",
       "group": "Playback & audio",
-      "revision": "17e11a1d8fba71cc",
-      "text": "플레이어를 위해 화면을 유지",
+      "revision": "8bc340ae70d9eaad",
+      "text": "재생 화면에서 화면 켜짐 유지",
       "state": "ai"
     },
     {
@@ -4691,9 +4691,9 @@
       "en": "Keep screen on for lyrics",
       "harmonyKey": "keep_screen_on_lyrics",
       "group": "Lyrics & subtitles",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "e4205aeae8c77dcb",
+      "text": "가사 화면에서 화면 켜짐 유지",
+      "state": "ai"
     },
     {
       "id": "flutter.desktopLyrics",
@@ -4723,9 +4723,9 @@
       "id": "flutter.desktopLyricsSettings",
       "en": "Desktop lyrics settings",
       "group": "Lyrics & subtitles",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "150f1d96fbcb1d8c",
+      "text": "데스크톱 가사 설정",
+      "state": "ai"
     },
     {
       "id": "flutter.desktopLyricsColor",
@@ -4819,16 +4819,16 @@
       "id": "flutter.lyricsDelay",
       "en": "Lyrics 0.5s later",
       "group": "Lyrics & subtitles",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "4956c64a70ba5070",
+      "text": "가사 0.5초 늦게",
+      "state": "ai"
     },
     {
       "id": "flutter.lyricsAdvance",
       "en": "Lyrics 0.5s earlier",
       "group": "Lyrics & subtitles",
-      "revision": "77f67bb21f0b3752",
-      "text": "Lyrics 0.5s 이전",
+      "revision": "bcbbd40623a2e263",
+      "text": "가사 0.5초 빠르게",
       "state": "ai"
     },
     {
@@ -4908,9 +4908,9 @@
       "en": "Player cover style",
       "harmonyKey": "play_cover_style",
       "group": "Playback & audio",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "f2471133c3d26a30",
+      "text": "재생 화면 커버 스타일",
+      "state": "ai"
     },
     {
       "id": "flutter.playerPageLayout",
@@ -5124,9 +5124,9 @@
       "id": "flutter.imageCache",
       "en": "Image cache",
       "group": "Downloads & cache",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "a879ab8f0493780c",
+      "text": "이미지 캐시",
+      "state": "ai"
     },
     {
       "id": "flutter.clearCache",
@@ -5141,9 +5141,9 @@
       "id": "flutter.clearCacheConfirm",
       "en": "Clear this cache?",
       "group": "Downloads & cache",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "ad9434e841bd1df8",
+      "text": "이 캐시를 지울까요?",
+      "state": "ai"
     },
     {
       "id": "flutter.cleared",
@@ -5453,16 +5453,16 @@
       "id": "flutter.tpHealthWarning",
       "en": "The service declined 3 requests in a row (HTTP {code}). Playback continues. Check the API key and verify the service in Settings.",
       "group": "General",
-      "revision": "57cbf18c673d2ed1",
-      "text": "서비스는 연속 3개의 요청(HTTP {code})을 거부했습니다. 재생은 계속됩니다.API 키를 확인하고 설정에서 서비스를 확인합니다.",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "flutter.tpHealthMute",
       "en": "Don't remind me again",
       "group": "General",
-      "revision": "e97a52c29ba6df12",
-      "text": "다시는 나를 기억하지 마라",
+      "revision": "8ae72ec9eccb7d17",
+      "text": "다시 알리지 않기",
       "state": "ai"
     },
     {
@@ -5485,9 +5485,9 @@
       "id": "flutter.tpErrTimeout",
       "en": "Connection timed out",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "22190af819411785",
+      "text": "연결 시간이 초과되었습니다",
+      "state": "ai"
     },
     {
       "id": "flutter.tpErrNetwork",
@@ -5597,9 +5597,9 @@
       "id": "flutter.debugLogEnable",
       "en": "Record debug logs",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "5f68c5ce2220b42e",
+      "text": "디버그 로그 기록",
+      "state": "ai"
     },
     {
       "id": "flutter.debugLogCopy",
@@ -5742,9 +5742,9 @@
       "id": "flutter.radioDeleteDead",
       "en": "Delete unreachable stations",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "e0d14d8f077654b8",
+      "text": "연결할 수 없는 방송국 삭제",
+      "state": "ai"
     },
     {
       "id": "flutter.radioDeleteRemote",
@@ -6166,8 +6166,8 @@
       "id": "flutter.copyLink",
       "en": "Copy link",
       "group": "General",
-      "revision": "db26d19144b561e3",
-      "text": "코피 링크",
+      "revision": "c116d5c04589b942",
+      "text": "링크 복사",
       "state": "ai"
     },
     {
@@ -6198,16 +6198,16 @@
       "id": "flutter.localDownloaded",
       "en": "Downloaded",
       "group": "Downloads & cache",
-      "revision": "0439420adfb4d376",
-      "text": "다운로드",
+      "revision": "0ad56e8e7f002763",
+      "text": "다운로드 완료",
       "state": "ai"
     },
     {
       "id": "flutter.localDownloading",
       "en": "Downloading",
       "group": "Downloads & cache",
-      "revision": "639bb0a5f5b74584",
-      "text": "다운로드",
+      "revision": "5b11f4c3bf0493f5",
+      "text": "다운로드 중",
       "state": "ai"
     },
     {
@@ -6257,8 +6257,8 @@
       "en": "Prefer Opus downloads",
       "harmonyKey": "download_prefer_opus",
       "group": "Downloads & cache",
-      "revision": "2e4317800860ad95",
-      "text": "Opus 다운로드를 선호합니다.",
+      "revision": "9fdb62460c38c2bd",
+      "text": "Opus 다운로드 우선",
       "state": "ai"
     },
     {
@@ -6385,8 +6385,8 @@
       "id": "flutter.aboutDesc",
       "en": "A player for your own music library: Navidrome, Subsonic, Emby, Jellyfin, fnOS, Audiobookshelf, WebDAV, SMB and local files.",
       "group": "General",
-      "revision": "992fe9309ba24f4d",
-      "text": "자신의 음악 라이브러리를 위한 플레이어: Navidrome, Subsonic, Emby, Jellyfin, fnOS, Audiobookshelf, WebDAV, SMB 및 로컬 파일.",
+      "revision": "b03c0c11f94f8ee9",
+      "text": "내 음악 라이브러리를 위한 플레이어입니다. Navidrome, Subsonic, Emby, Jellyfin, fnOS, Audiobookshelf, WebDAV, SMB 및 로컬 파일을 지원합니다.",
       "state": "ai"
     },
     {
@@ -6425,8 +6425,8 @@
       "id": "flutter.sleepMinutes",
       "en": "{n} min",
       "group": "Playback & audio",
-      "revision": "01ccd39b3e7f12c3",
-      "text": "{n} 분",
+      "revision": "bb6a0c71391588d2",
+      "text": "{n}분",
       "state": "ai"
     },
     {
@@ -6634,9 +6634,9 @@
       "id": "flutter.anonymousLogin",
       "en": "Sign in anonymously",
       "group": "Accounts & membership",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "7b4afb80258b6b81",
+      "text": "익명 로그인",
+      "state": "ai"
     },
     {
       "id": "flutter.scanLan",
@@ -6658,9 +6658,9 @@
       "id": "flutter.scanNothing",
       "en": "No servers found. Make sure you're on the same network and UDP 7359 is reachable.",
       "group": "Library & metadata",
-      "revision": "6651ee14b8451e2c",
-      "text": "같은 네트워크에 있는지 확인하고 UDP 7359에 도달할 수 있습니다.",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "flutter.connectOkSimple",
@@ -6690,9 +6690,9 @@
       "id": "flutter.recNewestForYou",
       "en": "Newly Added for You",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "36adf6ce99df6d8b",
+      "text": "회원님을 위한 새 음악",
+      "state": "ai"
     },
     {
       "id": "flutter.recLike",
@@ -6754,8 +6754,8 @@
       "id": "flutter.recYearCold",
       "en": "{decade} Picks",
       "group": "General",
-      "revision": "978d26a89adc71d9",
-      "text": "{decade} 조회수",
+      "revision": "ba271ccf0ff4302d",
+      "text": "{decade} 추천곡",
       "state": "ai"
     },
     {
@@ -6890,8 +6890,8 @@
       "id": "flutter.refreshNever",
       "en": "Never",
       "group": "General",
-      "revision": "6b6a90c571ec2319",
-      "text": "결코",
+      "revision": "728cba7e5e80d1f4",
+      "text": "자동 업데이트 안 함",
       "state": "ai"
     },
     {
@@ -6954,16 +6954,16 @@
       "id": "flutter.syncDone",
       "en": "Synced {n} songs",
       "group": "Connections & sync",
-      "revision": "889abc0e16037105",
-      "text": "{n} 노래",
+      "revision": "b50e777f3e48f9f3",
+      "text": "{n}곡 동기화 완료",
       "state": "ai"
     },
     {
       "id": "flutter.syncFailed",
       "en": "Sync failed: {error}",
       "group": "Connections & sync",
-      "revision": "a56a3bfbf6a4e5f2",
-      "text": "실패한 동기화: {error}",
+      "revision": "4094079358dbc22f",
+      "text": "동기화 실패: {error}",
       "state": "ai"
     },
     {
@@ -7114,8 +7114,8 @@
       "id": "flutter.statsSeconds",
       "en": "{seconds} sec",
       "group": "General",
-      "revision": "a0f3449e1a1168c8",
-      "text": "{seconds} 세트",
+      "revision": "4b0e140fd4c88e58",
+      "text": "{seconds}초",
       "state": "ai"
     },
     {
@@ -7138,8 +7138,8 @@
       "id": "flutter.dupHint",
       "en": "Songs with the same title and artist. Keep the best-quality copy.",
       "group": "General",
-      "revision": "3369dbe4a8ea42a2",
-      "text": "동일한 제목과 아티스트가있는 노래.최고 품질의 복사본을 유지하십시오.",
+      "revision": "baf986541e16e7b7",
+      "text": "곡명과 아티스트가 같은 곡 중 음질이 가장 좋은 사본을 유지합니다.",
       "state": "ai"
     },
     {
@@ -7242,8 +7242,8 @@
       "id": "flutter.transcode",
       "en": "Streaming quality",
       "group": "General",
-      "revision": "b321d650b8a20a04",
-      "text": "스트리밍 품질",
+      "revision": "7f311466c26e846f",
+      "text": "스트리밍 음질",
       "state": "ai"
     },
     {
@@ -7450,8 +7450,8 @@
       "id": "flutter.translateTestOk",
       "en": "Works: {text}",
       "group": "General",
-      "revision": "a8d1b742e49d0dcb",
-      "text": "상품명 : {text}",
+      "revision": "17ee0f0ed2846fa2",
+      "text": "사용 가능: {text}",
       "state": "ai"
     },
     {
@@ -7787,9 +7787,9 @@
       "en": "Follow theme",
       "harmonyKey": "accent_follow_theme",
       "group": "Appearance & settings",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "77469b1a5c8fd3c6",
+      "text": "테마 따르기",
+      "state": "ai"
     },
     {
       "id": "flutter.accentFollowHint",
@@ -7932,16 +7932,16 @@
       "en": "Year",
       "harmonyKey": "meta_year",
       "group": "Library & metadata",
-      "revision": "0bb19f1a3e4defc9",
-      "text": "올해",
+      "revision": "5dcc3d00f153e920",
+      "text": "연도",
       "state": "ai"
     },
     {
       "id": "flutter.metaTrack",
       "en": "Track",
       "group": "Library & metadata",
-      "revision": "4ea684aa12601c08",
-      "text": "트랙",
+      "revision": "7f84a8f6b2c5b638",
+      "text": "트랙 번호",
       "state": "ai"
     },
     {
@@ -8133,8 +8133,8 @@
       "id": "flutter.metaLines",
       "en": "{count} lines",
       "group": "Library & metadata",
-      "revision": "eb0ff471110c4806",
-      "text": "{count} 조회수",
+      "revision": "e99689bb9cc12fa1",
+      "text": "{count}줄",
       "state": "ai"
     },
     {
@@ -8406,9 +8406,9 @@
       "id": "flutter.accountSignInAgain",
       "en": "Sign in again",
       "group": "Accounts & membership",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "2f8c4d0b3d083117",
+      "text": "다시 로그인",
+      "state": "ai"
     },
     {
       "id": "flutter.accountMerged",
@@ -8502,8 +8502,8 @@
       "id": "flutter.serverIconsCount",
       "en": "{n} customized",
       "group": "Connections & sync",
-      "revision": "a5fdca77985e65e4",
-      "text": "{n} 조회수",
+      "revision": "6a543033f4d44040",
+      "text": "{n}개 변경됨",
       "state": "ai"
     },
     {
@@ -8638,8 +8638,8 @@
       "id": "flutter.preCacheSongs",
       "en": "{n, plural, =1{1 song} other{{n} songs}}",
       "group": "Downloads & cache",
-      "revision": "a0cb6b9f7349af6a",
-      "text": "{n, plural, =1{1 노래} other{{n} 노래}}",
+      "revision": "20a5360f8400ec43",
+      "text": "{n, plural, =1{1곡} other{{n}곡}}",
       "state": "ai"
     },
     {
@@ -8736,8 +8736,8 @@
       "id": "flutter.addrFnIdTab",
       "en": "FN ID",
       "group": "General",
-      "revision": "0e40aa2bd4cfc2bb",
-      "text": "FN ID에 대한 정보",
+      "revision": "7ae63f7ad9b89e0a",
+      "text": "FN ID",
       "state": "ai"
     },
     {
@@ -8912,8 +8912,8 @@
       "id": "flutter.addrSkipSslShort",
       "en": "No cert check",
       "group": "General",
-      "revision": "442fc67f33e0c1d8",
-      "text": "확실히 체크하지 않는다",
+      "revision": "2c0676028d1e057a",
+      "text": "인증서 확인 건너뛰기",
       "state": "ai"
     },
     {
@@ -8992,9 +8992,9 @@
       "id": "flutter.addrAudioBitrate",
       "en": "Bitrate",
       "group": "Playback & audio",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "32ab64430f3d661a",
+      "text": "비트 전송률",
+      "state": "ai"
     },
     {
       "id": "flutter.addrAudioQualityTier",
@@ -9272,8 +9272,8 @@
       "id": "flutter.qrLoginDone",
       "en": "Signed in",
       "group": "Accounts & membership",
-      "revision": "206c82a35cc773f4",
-      "text": "서명된 IN",
+      "revision": "4e4e60c0d00048b0",
+      "text": "로그인됨",
       "state": "ai"
     },
     {
@@ -9384,9 +9384,9 @@
       "id": "flutter.qrApproveSyncHint",
       "en": "Servers (including passwords) and settings are encrypted end to end. A child lock is added only if the other device has none. Use a profile file for radio stations. Custom sorting is excluded.",
       "group": "Connections & sync",
-      "revision": "3ad944d6927e41f0",
-      "text": "서버(비밀번호 포함) 및 설정은 끝에서 끝까지 암호화됩니다.다른 장치에 자녀 잠금이 없는 경우에만 아이 잠금이 추가됩니다.라디오 방송국에 대한 프로필 파일을 사용하십시오.사용자 지정 정렬은 제외됩니다.",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "flutter.qrApproveConfirm",
@@ -9472,8 +9472,8 @@
       "id": "flutter.qrCfgSealFailed",
       "en": "Couldn't pack the settings. Please try again.",
       "group": "General",
-      "revision": "2e169d2c1271f4da",
-      "text": "설정이 안되었네요 다시 시도해 주세요.",
+      "revision": "0d0b26418244c8d7",
+      "text": "설정 패키지를 만들지 못했습니다. 다시 시도하세요.",
       "state": "ai"
     },
     {
@@ -9520,16 +9520,16 @@
       "id": "flutter.qrRestoreApplying",
       "en": "Restoring settings…",
       "group": "Accounts & membership",
-      "revision": "9d19551d9ed5f371",
-      "text": "설정을 복원하기 위해...",
+      "revision": "e5501a340e2ea622",
+      "text": "설정 복원 중…",
       "state": "ai"
     },
     {
       "id": "flutter.qrRestoreMissingProfile",
       "en": "No settings were received. Refresh the code and try again.",
       "group": "Accounts & membership",
-      "revision": "46dddff95c876751",
-      "text": "설정이 없습니다.코드를 업데이트하고 다시 시도하십시오.",
+      "revision": "12d48b41a2f61608",
+      "text": "설정을 받지 못했습니다. QR 코드를 새로고침하고 다시 시도하세요.",
       "state": "ai"
     },
     {
@@ -9624,8 +9624,8 @@
       "id": "flutter.accountSignOutConfirm",
       "en": "Sign out of this device?",
       "group": "Accounts & membership",
-      "revision": "f445fac020939cf6",
-      "text": "이 기기에서 로그아웃하시겠습니까?",
+      "revision": "d045f28aad99d605",
+      "text": "이 기기에서 로그아웃할까요?",
       "state": "ai"
     },
     {
@@ -9681,9 +9681,9 @@
       "id": "flutter.vipLifetimeHint",
       "en": "One-time purchase, no subscription. Works on up to 5 devices (Android, TV, Windows, Linux).",
       "group": "Accounts & membership",
-      "revision": "4854987d80bf8add",
-      "text": "단일 구매, 구독 없이 최대 5개의 장치(Android, TV, Windows, Linux)에서 작동합니다.",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "flutter.vipBuyLifetime",
@@ -9873,9 +9873,9 @@
       "id": "flutter.reportIntro",
       "en": "If you find illegal, infringing or otherwise inappropriate content in the app, report it here. Every report is reviewed. No account needed.",
       "group": "General",
-      "revision": "bcfa5915b0e7f98f",
-      "text": "앱에서 불법, 침해 또는 다른 방식으로 부적절한 콘텐츠를 발견하면 여기에서 보고하십시오.",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "flutter.feedbackLoginNeeded",
@@ -9977,8 +9977,8 @@
       "id": "flutter.feedbackTicket",
       "en": "Ticket number: {ticket}\nMention it when you contact us so we can find this submission.",
       "group": "General",
-      "revision": "359002706809d558",
-      "text": "상품명 : {ticket}\n이 제출을 찾을 수 있도록 저희에게 연락할 때 그것을 언급하십시오.",
+      "revision": "64e3cdbbe94f9750",
+      "text": "문의 번호: {ticket}\n문의하실 때 이 번호를 알려 주시면 접수 내용을 찾을 수 있습니다.",
       "state": "ai"
     },
     {
@@ -10185,8 +10185,8 @@
       "id": "flutter.payWaiting",
       "en": "Waiting for payment…",
       "group": "General",
-      "revision": "21a58faf4eefed9d",
-      "text": "지불을 기다리는 중...",
+      "revision": "d18ff732c9b0b914",
+      "text": "결제 대기 중…",
       "state": "ai"
     },
     {
@@ -10337,9 +10337,9 @@
       "id": "flutter.playPurchaseCanceled",
       "en": "Purchase canceled.",
       "group": "Playback & audio",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "fb0f6260846fcd31",
+      "text": "구매가 취소되었습니다.",
+      "state": "ai"
     },
     {
       "id": "flutter.playPurchaseFailed",
@@ -10377,9 +10377,9 @@
       "id": "flutter.playClaimTitle",
       "en": "Claim lifetime VIP",
       "group": "Playback & audio",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "570dbd782144fa73",
+      "text": "평생 VIP 받기",
+      "state": "ai"
     },
     {
       "id": "flutter.playClaimSource",
@@ -10490,8 +10490,8 @@
       "en": "Remove",
       "group": "General",
       "hint": "Unlink a device",
-      "revision": "11fc4fdab1f568e3",
-      "text": "제거",
+      "revision": "24cbd877e58ccdb9",
+      "text": "연결 해제",
       "state": "ai"
     },
     {
@@ -10770,24 +10770,24 @@
       "id": "flutter.privacySection",
       "en": "Privacy & agreements",
       "group": "Accounts & membership",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "f9b1454152edd7eb",
+      "text": "개인정보 보호 및 약관",
+      "state": "ai"
     },
     {
       "id": "flutter.privacyWithdraw",
       "en": "Withdraw privacy consent",
       "group": "Accounts & membership",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "4166d7a3d61d2be7",
+      "text": "개인정보 처리방침 동의 철회",
+      "state": "ai"
     },
     {
       "id": "flutter.privacyWithdrawBody",
       "en": "SonaWave will close right away, and you'll need to agree again next time you open it. Servers, playlists and other data on this device are kept. To delete your account, use \"Delete account\" instead.",
       "group": "Accounts & membership",
-      "revision": "7b59a7cfe4d2a9f1",
-      "text": "SonaWave은 즉시 닫히고 다음번에 열면 다시 동의해야 합니다.이 장치의 서버, 재생목록 및 기타 데이터는 보존됩니다.당신의 계정을 삭제하려면 대신 \"계정 삭제\"를 사용하십시오.",
+      "revision": "b6487e7201b7c3c1",
+      "text": "SonaWave가 즉시 종료되며 다음에 앱을 열 때 다시 동의해야 합니다. 이 기기의 서버, 재생목록 및 기타 데이터는 유지됩니다. 계정을 삭제하려면 ‘계정 삭제’를 선택하세요.",
       "state": "ai"
     },
     {
@@ -10898,8 +10898,8 @@
       "id": "flutter.privacyDisagreeBody",
       "en": "SonaWave can't be used without agreeing to the Privacy Policy, and will close. You can take another look at the documents first.",
       "group": "Accounts & membership",
-      "revision": "cd0edcb53fb32f3f",
-      "text": "SonaWave은 개인 정보 보호 정책에 동의하지 않고도 사용할 수 없으며 종료됩니다.",
+      "revision": "43efca8f5fc989e6",
+      "text": "개인정보 처리방침에 동의하지 않으면 SonaWave를 사용할 수 없으며 앱이 종료됩니다. 결정하기 전에 문서를 다시 확인할 수 있습니다.",
       "state": "ai"
     },
     {
@@ -10930,8 +10930,8 @@
       "id": "flutter.accountDeleteHint",
       "en": "Permanently deletes your account and membership",
       "group": "Accounts & membership",
-      "revision": "8ee8a31b9492877c",
-      "text": "영구적으로 귀하의 계정과 회원을 삭제",
+      "revision": "2941110a1b2ca341",
+      "text": "계정과 멤버십 혜택이 영구적으로 삭제됩니다.",
       "state": "ai"
     },
     {
@@ -11034,8 +11034,8 @@
       "id": "flutter.baiduAuthTitle",
       "en": "Authorize Baidu Netdisk",
       "group": "Connections & sync",
-      "revision": "a53c78d69b6aa675",
-      "text": "Baidu Netdisk 조회수",
+      "revision": "73f4951670fc0ef1",
+      "text": "Baidu Netdisk 접근 허용",
       "state": "ai"
     },
     {
@@ -11122,8 +11122,8 @@
       "id": "flutter.baiduAuthHint",
       "en": "Authorization only covers the \"我的应用数据/听澜盒\" folder. You can revoke it any time in your Baidu account settings.",
       "group": "Connections & sync",
-      "revision": "ade4e1345432262b",
-      "text": "권한은 \"我的应用数据/听澜盒\" 폴더에만 적용됩니다.당신은 언제든지 Baidu 계정 설정을 통해 권한을 취소할 수 있습니다.",
+      "revision": "393fa24cd83706a8",
+      "text": "‘我的应用数据/听澜盒’ 폴더에만 접근할 수 있습니다. Baidu 계정 설정에서 언제든지 권한을 취소할 수 있습니다.",
       "state": "ai"
     },
     {
@@ -11138,8 +11138,8 @@
       "id": "flutter.baiduFolderHint",
       "en": "Baidu only lets third-party apps read their own app folder. In Baidu Netdisk, move your music folder into \"我的应用数据/听澜盒\" (instant, nothing is re-uploaded), then sync once here.",
       "group": "Library & metadata",
-      "revision": "36027482636791c0",
-      "text": "Baidu Netdisk에서는 음악 폴더를 \"我的应用数据/听澜盒\"로 이동 (지금 당장 아무것도 다시 업로드되지 않음), 다음 여기서 한 번 동기화합니다.",
+      "revision": "697e94c5c341b2ae",
+      "text": "Baidu는 타사 앱이 자체 폴더만 읽을 수 있도록 허용합니다. Baidu Netdisk에서 음악 폴더를 ‘我的应用数据/听澜盒’로 옮기세요. 다시 업로드할 필요 없이 즉시 이동합니다. 그런 다음 여기에서 한 번 동기화하세요.",
       "state": "ai"
     },
     {
@@ -11162,8 +11162,8 @@
       "id": "flutter.baiduAuthorizedAs",
       "en": "Authorized: {name}",
       "group": "Connections & sync",
-      "revision": "574783df248ad0d9",
-      "text": "상품명 : {name}",
+      "revision": "71a663c14feb85c2",
+      "text": "승인됨: {name}",
       "state": "ai"
     },
     {
@@ -11194,9 +11194,9 @@
       "id": "flutter.baiduWrongAccount",
       "en": "Use the original Baidu account to reauthorize. To use another account, add a server.",
       "group": "Accounts & membership",
-      "revision": "b81ea65e17215745",
-      "text": "원래의 Baidu 계정을 사용하여 재허가를 받으십시오.다른 계정을 사용하려면 서버를 추가하십시오.",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "flutter.baiduIdentityFailed",
@@ -11371,8 +11371,8 @@
       "en": "Scan",
       "harmonyKey": "ob_step_scan",
       "group": "Library & metadata",
-      "revision": "7392a613e1ba402b",
-      "text": "스캔",
+      "revision": "6745ff7dce11e76b",
+      "text": "곡 스캔",
       "state": "ai"
     },
     {
@@ -11503,9 +11503,9 @@
       "id": "flutter.obTitleAdvanced",
       "en": "Tune playback",
       "group": "Connections & sync",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "26820c875c732219",
+      "text": "재생 설정 조정",
+      "state": "ai"
     },
     {
       "id": "flutter.obSubAdvanced",
@@ -11739,16 +11739,16 @@
       "id": "flutter.miniBarCollapse",
       "en": "Collapse player",
       "group": "General",
-      "revision": "49f3b80bc488b834",
-      "text": "붕괴 플레이어",
+      "revision": "fd57efa3637d63c8",
+      "text": "재생 컨트롤 접기",
       "state": "ai"
     },
     {
       "id": "flutter.checkUpdate",
       "en": "Check for updates",
       "group": "General",
-      "revision": "52c8878c8df509fe",
-      "text": "업데이트 확인하기",
+      "revision": "261563d0ad5a1bd9",
+      "text": "업데이트 확인",
       "state": "ai"
     },
     {
@@ -11763,32 +11763,32 @@
       "id": "flutter.updateSourceAuto",
       "en": "Auto",
       "group": "Connections & sync",
-      "revision": "98acb75d588e0069",
-      "text": "자동차",
+      "revision": "831b8ef37c5a9636",
+      "text": "자동",
       "state": "ai"
     },
     {
       "id": "flutter.updateSourceAutoHint",
       "en": "Simplified Chinese uses the China mirror, other languages use GitHub",
       "group": "Connections & sync",
-      "revision": "df44f873487a6ddf",
-      "text": "단순화된 중국어는 중국 거울을 사용하고, 다른 언어는 GitHub을 사용합니다.",
+      "revision": "12fe7cba66afce3c",
+      "text": "중국어 간체에서는 중국 내 서버를 사용하고 다른 언어에서는 GitHub를 사용합니다.",
       "state": "ai"
     },
     {
       "id": "flutter.updateSourceGitcode",
       "en": "China mirror (GitCode)",
       "group": "Connections & sync",
-      "revision": "3a2a313e8ea0f53b",
-      "text": "중국 거울 (GitCode)",
+      "revision": "f5080b3681cf11b2",
+      "text": "중국 서버(GitCode)",
       "state": "ai"
     },
     {
       "id": "flutter.updateSourceGithub",
       "en": "Global (GitHub)",
       "group": "Connections & sync",
-      "revision": "5e01f62fbd0eb19d",
-      "text": "전 세계 (GitHub)",
+      "revision": "cfd71667af111850",
+      "text": "글로벌 서버(GitHub)",
       "state": "ai"
     },
     {
@@ -11803,24 +11803,24 @@
       "id": "flutter.updateChecking",
       "en": "Checking for updates…",
       "group": "General",
-      "revision": "19dd7b7e0d77d310",
-      "text": "업데이트를 확인하려면...",
+      "revision": "bc6f68e7176a8a7d",
+      "text": "업데이트 확인 중…",
       "state": "ai"
     },
     {
       "id": "flutter.updateLatest",
       "en": "You're on the latest version",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "4ef210b29a01df17",
+      "text": "최신 버전입니다.",
+      "state": "ai"
     },
     {
       "id": "flutter.updateFailed",
       "en": "Couldn't check for updates. Try switching the update source.",
       "group": "General",
-      "revision": "73fbf6e5b57ed3ea",
-      "text": "업데이트를 확인할 수 없습니다. 업데이트 소스를 변경하십시오.",
+      "revision": "a7f1469e4733847c",
+      "text": "업데이트를 확인할 수 없습니다. 업데이트 소스를 변경해 보세요.",
       "state": "ai"
     },
     {
@@ -11859,41 +11859,41 @@
       "id": "flutter.updateSkip",
       "en": "Skip this version",
       "group": "General",
-      "revision": "91d8798d396590df",
-      "text": "Skip 이 버전",
+      "revision": "25c73cdf6fc79cc3",
+      "text": "이 버전 건너뛰기",
       "state": "ai"
     },
     {
       "id": "flutter.updateDownloading",
       "en": "Downloading… {percent}%",
       "group": "Downloads & cache",
-      "revision": "841ddf840cb2fab4",
-      "text": "다운로드... {percent}%",
+      "revision": "83e1a351f0adf4d6",
+      "text": "다운로드 중… {percent}%",
       "state": "ai"
     },
     {
       "id": "flutter.updateInstallerStarted",
       "en": "The installer has started. SonaWave will now close.",
       "group": "General",
-      "revision": "b21630b028c90881",
-      "text": "설치 프로그램이 시작되었습니다. SonaWave 이제 닫습니다.",
+      "revision": "d7a12276dc5f7aa0",
+      "text": "설치 프로그램이 시작되었습니다. 이제 SonaWave가 종료됩니다.",
       "state": "ai"
     },
     {
       "id": "flutter.updateOpenManually",
       "en": "Open this link in a browser to download:",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "ae4ca6ed73ac24d9",
+      "text": "다운로드하려면 브라우저에서 다음 링크를 여세요.",
+      "state": "ai"
     },
     {
       "id": "flutter.updateNeverRemind",
       "en": "Don't remind me",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "6b89b15b3259078d",
+      "text": "다시 알리지 않기",
+      "state": "ai"
     },
     {
       "id": "flutter.hideVideoPlaylists",
@@ -11908,9 +11908,9 @@
       "id": "flutter.hideVideoPlaylistsDesc",
       "en": "SonaWave plays audio only, while Emby/Jellyfin playlists may also contain videos. When enabled, playlists without any audio are hidden (empty playlists are kept)",
       "group": "Playlists & queue",
-      "revision": "9f4024195a861c2d",
-      "text": "SonaWave은 오디오만 재생하며, Emby/Jellyfin 재생목록에는 비디오도 포함될 수 있습니다.",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "flutter.uiMode",
@@ -12036,8 +12036,8 @@
       "id": "flutter.queueCount",
       "en": "{n} songs",
       "group": "Playlists & queue",
-      "revision": "b552010589aa2cc0",
-      "text": "{n} 노래",
+      "revision": "581b34bbbf2d7980",
+      "text": "{n}곡",
       "state": "ai"
     },
     {
@@ -12052,9 +12052,9 @@
       "id": "flutter.queueClearConfirm",
       "en": "Clear the play queue? Playback stops.",
       "group": "Playlists & queue",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "1b3f9b0beb25900a",
+      "text": "재생 대기열을 비울까요? 재생이 중지됩니다.",
+      "state": "ai"
     },
     {
       "id": "flutter.queueLocate",
@@ -12324,9 +12324,9 @@
       "id": "flutter.downloadRecordsCleaned",
       "en": "{n, plural, =0{No missing download records} =1{Removed 1 missing download record} other{Removed {n} missing download records}}",
       "group": "Downloads & cache",
-      "revision": "fdd6ecf31f26ce2a",
-      "text": "{n, plural, =0{다운로드 레코드 없음} =1{1 실종된 다운로드 레코드 삭제} other{{n} 실종 다운로드 레코드 제거}}",
-      "state": "ai"
+      "revision": "3168bda029a4aa8c",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "flutter.dlCacheTransferResult",
@@ -12356,9 +12356,9 @@
       "id": "flutter.dlImportHint",
       "en": "Choose the folder where you saved your SonaWave downloads. If you have matching JSON files, keep them with the songs.",
       "group": "Downloads & cache",
-      "revision": "bec5a892d4750f5c",
-      "text": "SonaWave 다운로드를 저장한 폴더를 선택합니다.당신이 일치하는 JSON 파일을 가지고 있다면 노래와 함께 보관하십시오.",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "flutter.dlImportScanDownloadFolder",
@@ -12492,17 +12492,17 @@
       "id": "flutter.localMusicImportSkipped",
       "en": "{count, plural, one{Skipped one song already imported.} other{Skipped {count} songs already imported.}}",
       "group": "Library & metadata",
-      "revision": "14b13bb8f2a1118f",
-      "text": "{count, plural, one{이미 가져온 노래 한 곡을 구입했습니다.} other{{count} 이미 가져온 노래를 구경했습니다.}}",
-      "state": "ai"
+      "revision": "ff28c5fce8b2f432",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "flutter.localMusicImportPartial",
       "en": "{count, plural, one{Couldn’t add one song.} other{Couldn’t add {count} songs.}}",
       "group": "Library & metadata",
-      "revision": "b116381c94948213",
-      "text": "{count, plural, one{한 곡도 추가할 수 없었다.} other{{count} 노래를 추가할 수 없습니다.}}",
-      "state": "ai"
+      "revision": "688de2d0fa158ac0",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "flutter.localMusicImportFailed",
@@ -12748,8 +12748,8 @@
       "id": "flutter.plRemoveDone",
       "en": "Removed {n} songs",
       "group": "Playlists & queue",
-      "revision": "dd58618212e06fda",
-      "text": "{n} 노래 삭제",
+      "revision": "08f3b86343a9fa8e",
+      "text": "{n}곡 목록에서 제거됨",
       "state": "ai"
     },
     {
@@ -13106,8 +13106,8 @@
       "id": "flutter.coverCropHint",
       "en": "Drag to move, pinch or scroll to zoom",
       "group": "Library & metadata",
-      "revision": "2fb233a103a4b7e0",
-      "text": "Drag to move, pinch or scroll to zoom 움직이기 위해 드래그 또는 스크롤",
+      "revision": "08d9e0464e389113",
+      "text": "드래그하여 이동하고 두 손가락을 오므리거나 벌리거나 마우스 휠로 확대 및 축소하세요.",
       "state": "ai"
     },
     {
@@ -13150,9 +13150,9 @@
       "id": "flutter.vipFeatCustomCover",
       "en": "Custom default cover",
       "group": "Library & metadata",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "8b17353e579d6564",
+      "text": "기본 커버 맞춤 설정",
+      "state": "ai"
     },
     {
       "id": "flutter.defaultCoverDiscVinyl",
@@ -13439,8 +13439,8 @@
       "id": "flutter.fileopMoveDone",
       "en": "Moved {n} songs",
       "group": "General",
-      "revision": "2b2c7eb5fd1c6e94",
-      "text": "{n} 노래",
+      "revision": "8a1bfd64433175a9",
+      "text": "{n}곡 이동 완료",
       "state": "ai"
     },
     {
@@ -13471,9 +13471,9 @@
       "id": "flutter.fileopDeleteNasFolderConfirm",
       "en": "Permanently delete the folder “{name}” and all files inside it from the NAS?",
       "group": "Library & metadata",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "7a59e32feaab5938",
+      "text": "NAS에서 ‘{name}’ 폴더와 그 안의 모든 파일을 영구적으로 삭제할까요?",
+      "state": "ai"
     },
     {
       "id": "flutter.fileopDeleteFolderConfirm",
@@ -13503,9 +13503,9 @@
       "id": "flutter.fileopDeleteResult",
       "en": "Deleted {ok}, failed {failed}",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "8aa1d37cbd08e89e",
+      "text": "삭제 성공 {ok}곡, 실패 {failed}곡",
+      "state": "ai"
     },
     {
       "id": "flutter.fileopFolderDeleted",
@@ -13647,8 +13647,8 @@
       "id": "flutter.smbDiscStop",
       "en": "Stop",
       "group": "Connections & sync",
-      "revision": "8f23948495b84fec",
-      "text": "정지",
+      "revision": "711f8dff274f23e4",
+      "text": "스캔 중지",
       "state": "ai"
     },
     {
@@ -13663,9 +13663,9 @@
       "id": "flutter.smbDiscEmpty",
       "en": "Nothing found. Make sure you're on the same network as the NAS, or enter the IP manually",
       "group": "Connections & sync",
-      "revision": "cb34aeebcdf91576",
-      "text": "NAS과 같은 네트워크에 있는지 확인하거나 IP를 수동으로 입력하십시오.",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "flutter.smbDiscHint",
@@ -14108,9 +14108,9 @@
       "en": "Scan for gaps",
       "harmonyKey": "metafill_scan",
       "group": "Library & metadata",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "899a2904ef5df60e",
+      "text": "누락 항목 찾기",
+      "state": "ai"
     },
     {
       "id": "flutter.metaFillStopScan",
@@ -14197,8 +14197,8 @@
       "en": "Scanning",
       "harmonyKey": "metafill_phase_scanning",
       "group": "Library & metadata",
-      "revision": "62e6a4afd9e52015",
-      "text": "스캐닝",
+      "revision": "5ac15053c584a9a1",
+      "text": "스캔 중",
       "state": "ai"
     },
     {
@@ -14215,9 +14215,9 @@
       "en": "Paused",
       "harmonyKey": "metafill_phase_paused",
       "group": "Library & metadata",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "f39bf62293e66c52",
+      "text": "일시 정지됨",
+      "state": "ai"
     },
     {
       "id": "flutter.metaFillPhaseFinished",
@@ -14241,8 +14241,8 @@
       "id": "flutter.metaFillElapsed",
       "en": "Elapsed {time}",
       "group": "Library & metadata",
-      "revision": "68efe9b8c5e435a3",
-      "text": "{time} 조회수",
+      "revision": "4784f4a0d229980f",
+      "text": "경과 시간: {time}",
       "state": "ai"
     },
     {
@@ -14281,8 +14281,8 @@
       "id": "flutter.metaFillStatFilled",
       "en": "{n} filled",
       "group": "Library & metadata",
-      "revision": "4056ebeae90b590f",
-      "text": "{n} 조회수",
+      "revision": "592b051d728fb6f6",
+      "text": "{n}개 보완됨",
       "state": "ai"
     },
     {
@@ -14575,9 +14575,9 @@
       "id": "flutter.dlPermTitle",
       "en": "Allow floating lyrics",
       "group": "Downloads & cache",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "e986dadbc76fd7af",
+      "text": "다른 앱 위에 가사 표시 허용",
+      "state": "ai"
     },
     {
       "id": "flutter.dlPermBody",
@@ -14719,8 +14719,8 @@
       "id": "flutter.carLyricsSampleTitle",
       "en": "Song",
       "group": "Lyrics & subtitles",
-      "revision": "262c6a71915c1d68",
-      "text": "곡",
+      "revision": "32e7b80f04584e48",
+      "text": "곡명",
       "state": "ai"
     },
     {
@@ -15249,8 +15249,8 @@
       "id": "flutter.lyricCalWriteLrc",
       "en": "Write to .lrc",
       "group": "Lyrics & subtitles",
-      "revision": "11e322989584c546",
-      "text": ".lrc 에 쓰기",
+      "revision": "2441a1c2ba8ee5b9",
+      "text": ".lrc 파일에 쓰기",
       "state": "ai"
     },
     {
@@ -15289,16 +15289,16 @@
       "id": "flutter.lyricCalWriteOk",
       "en": "Saved to the .lrc file next to the song",
       "group": "Lyrics & subtitles",
-      "revision": "7a93a5c5d5e5c040",
-      "text": "노래 옆에 있는 .lrc 파일에 저장",
+      "revision": "6efd85e713cdf978",
+      "text": "곡과 같은 폴더에 있는 같은 이름의 .lrc 파일에 저장했습니다.",
       "state": "ai"
     },
     {
       "id": "flutter.lyricCalWriteFailed",
       "en": "Couldn't write the file. The calibration is still saved on this device.",
       "group": "Lyrics & subtitles",
-      "revision": "50c26533a624ebc0",
-      "text": "파일을 작성할 수 없습니다.이 장치에 캘리브레이션은 여전히 저장됩니다.",
+      "revision": "3356eae6749fa51d",
+      "text": "파일에 쓰지 못했습니다. 가사 싱크 조정은 이 기기에 저장되어 있습니다.",
       "state": "ai"
     },
     {
@@ -15329,8 +15329,8 @@
       "id": "flutter.usbNoDac",
       "en": "No USB DAC detected",
       "group": "Playback & audio",
-      "revision": "9323ccd0848fec6b",
-      "text": "USB DAC 발견",
+      "revision": "41c30114cf9f5e05",
+      "text": "USB DAC를 찾을 수 없습니다",
       "state": "ai"
     },
     {
@@ -15370,8 +15370,8 @@
       "id": "flutter.shelfStoreTab",
       "en": "Store",
       "group": "Audiobooks & podcasts",
-      "revision": "15678bf304212678",
-      "text": "스토어",
+      "revision": "e9e40f62945afcb1",
+      "text": "서점",
       "state": "ai"
     },
     {
@@ -15786,8 +15786,8 @@
       "id": "flutter.historyUnselectAll",
       "en": "Deselect all",
       "group": "General",
-      "revision": "d26cb2c9d26b1411",
-      "text": "전체 선택 해제",
+      "revision": "cf5d080ace473966",
+      "text": "모두 선택 해제",
       "state": "ai"
     },
     {
@@ -15811,8 +15811,8 @@
       "en": "Resume",
       "harmonyKey": "history_resume",
       "group": "General",
-      "revision": "75d31bd16c90364b",
-      "text": "이어 재생",
+      "revision": "8a0d494ca2da566a",
+      "text": "이어서 듣기",
       "state": "ai"
     },
     {
@@ -15854,8 +15854,8 @@
       "id": "flutter.bookListBookCount",
       "en": "{n, plural, =1{1 book} other{{n} books}}",
       "group": "Audiobooks & podcasts",
-      "revision": "154520104beef484",
-      "text": "{n, plural, =1{1 책} other{{n} 책}}",
+      "revision": "ff85536ce0937d00",
+      "text": "{n, plural, =1{1권} other{{n}권}}",
       "state": "ai"
     },
     {
@@ -15976,8 +15976,8 @@
       "id": "flutter.bookListResume",
       "en": "Resume",
       "group": "Audiobooks & podcasts",
-      "revision": "58e42d9d3b05bd06",
-      "text": "이어 재생",
+      "revision": "0062a23a2ad774df",
+      "text": "이어서 듣기",
       "state": "ai"
     },
     {
@@ -16196,8 +16196,8 @@
       "id": "flutter.storeTitle",
       "en": "Store",
       "group": "General",
-      "revision": "47da2f9e99a2110e",
-      "text": "스토어",
+      "revision": "03dabf5518296c8a",
+      "text": "서점",
       "state": "ai"
     },
     {
@@ -16300,9 +16300,9 @@
       "id": "flutter.bookPageOrderResetDone",
       "en": "Default chapter order restored",
       "group": "Audiobooks & podcasts",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "5bcff6f80fb2d108",
+      "text": "챕터 순서를 기본값으로 복원했습니다",
+      "state": "ai"
     },
     {
       "id": "flutter.bookPageAddToList",
@@ -16348,16 +16348,16 @@
       "id": "flutter.bookLblChapterCount",
       "en": "{n, plural, =1{1 chapter} other{{n} chapters}}",
       "group": "Audiobooks & podcasts",
-      "revision": "8f090bf9938968b0",
-      "text": "{n, plural, =1{1장} other{{n} 개의 글}}",
+      "revision": "c767de621d3b3c0f",
+      "text": "{n, plural, =1{챕터 1개} other{챕터 {n}개}}",
       "state": "ai"
     },
     {
       "id": "flutter.bookLblBookCount",
       "en": "{n, plural, =1{1 book} other{{n} books}}",
       "group": "Audiobooks & podcasts",
-      "revision": "29e66b458b3e4790",
-      "text": "{n, plural, =1{1 책} other{{n} 책}}",
+      "revision": "8e96c9223cb22462",
+      "text": "{n, plural, =1{1권} other{{n}권}}",
       "state": "ai"
     },
     {
@@ -16396,16 +16396,16 @@
       "id": "flutter.bookLblBookWith",
       "en": "Book: {name}",
       "group": "Audiobooks & podcasts",
-      "revision": "3f4b07ad7239c5bb",
-      "text": "상품명 : {name}",
+      "revision": "2794a5388366d1bb",
+      "text": "도서: {name}",
       "state": "ai"
     },
     {
       "id": "flutter.bookLblAuthorWith",
       "en": "Author: {name}",
       "group": "Audiobooks & podcasts",
-      "revision": "c544a146bb1e217d",
-      "text": "상품명 : {name}",
+      "revision": "abeeb1c3771ecca7",
+      "text": "저자: {name}",
       "state": "ai"
     },
     {
@@ -16660,8 +16660,8 @@
       "id": "flutter.mediaScanQueued",
       "en": "Queued",
       "group": "Playlists & queue",
-      "revision": "e4f61b55c269e81e",
-      "text": "대기열에 추가됨",
+      "revision": "c218a574c3e817dc",
+      "text": "스캔 대기 중",
       "state": "ai"
     },
     {
@@ -16852,9 +16852,9 @@
       "id": "flutter.folderCardSongsDirs",
       "en": "{songs, plural, =1{1 song} other{{songs} songs}} · {dirs, plural, =1{1 folder} other{{dirs} folders}}",
       "group": "Library & metadata",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "dfe7e66cafb43886",
+      "text": "{songs, plural, =1{1곡} other{{songs}곡}} · {dirs, plural, =1{폴더 1개} other{폴더 {dirs}개}}",
+      "state": "ai"
     },
     {
       "id": "flutter.clearRating",
@@ -16892,32 +16892,32 @@
       "id": "flutter.castReceiver",
       "en": "Cast receiver",
       "group": "General",
-      "revision": "226353deed51b675",
-      "text": "캐스트 수신기",
+      "revision": "6f816e9654200659",
+      "text": "전송 수신기",
       "state": "ai"
     },
     {
       "id": "flutter.castReceiverHint",
       "en": "Let phones on the same Wi-Fi cast songs to this device (DLNA)",
       "group": "General",
-      "revision": "3fcd44e56f9e929c",
-      "text": "이 장치에 동일한 Wi-Fi 노래를 던지는 휴대폰을 허용하십시오 (DLNA)",
+      "revision": "1dcef870bc810c83",
+      "text": "같은 Wi-Fi에 연결된 휴대전화에서 이 기기로 곡을 전송할 수 있습니다(DLNA).",
       "state": "ai"
     },
     {
       "id": "flutter.castReceiverSwitch",
       "en": "Allow casting to this device",
       "group": "General",
-      "revision": "3748164cd0320e00",
-      "text": "이 장치에 캐스팅을 허용",
+      "revision": "c8e45bce2046f949",
+      "text": "이 기기로 전송 허용",
       "state": "ai"
     },
     {
       "id": "flutter.castReceiverSwitchHint",
       "en": "When enabled, DLNA-compatible players on the same local network can find this device and cast to it.",
       "group": "General",
-      "revision": "342ed163bba133d2",
-      "text": "가능할 때, DLNA동일한 로컬 네트워크의 호환 플레이어는이 장치를 찾고 그것에 던질 수 있습니다.",
+      "revision": "bfe3ae301674eb05",
+      "text": "켜면 같은 로컬 네트워크의 DLNA 지원 플레이어에서 이 기기를 찾아 콘텐츠를 전송할 수 있습니다.",
       "state": "ai"
     },
     {
@@ -16964,8 +16964,8 @@
       "id": "flutter.castStatusOn",
       "en": "Waiting for casts · {addr}",
       "group": "General",
-      "revision": "6dd6dd21e6724bbd",
-      "text": "카지노사이트 {addr}",
+      "revision": "641de613ce09bbab",
+      "text": "전송 대기 중 · {addr}",
       "state": "ai"
     },
     {
@@ -17004,8 +17004,8 @@
       "id": "flutter.castTag",
       "en": "Casting",
       "group": "General",
-      "revision": "a27416f625dd68cd",
-      "text": "전송 중",
+      "revision": "e81648921e61fa0c",
+      "text": "기기로 전송 중",
       "state": "ai"
     },
     {
@@ -17020,8 +17020,8 @@
       "id": "flutter.castReceiving",
       "en": "Receiving cast",
       "group": "General",
-      "revision": "35223113b93f631c",
-      "text": "캐스트 수신 중",
+      "revision": "75081657bf7b4fab",
+      "text": "전송 수신 중",
       "state": "ai"
     },
     {
@@ -17100,16 +17100,16 @@
       "id": "flutter.castSendFailed",
       "en": "Cast failed: {error}",
       "group": "General",
-      "revision": "3623874a2b8c6521",
-      "text": "실패한 촬영: {error}",
+      "revision": "558f4b9b7c9fcd29",
+      "text": "기기로 전송 실패: {error}",
       "state": "ai"
     },
     {
       "id": "flutter.castNothingToSend",
       "en": "Nothing in this list can be cast (CUE tracks can't be cast yet)",
       "group": "General",
-      "revision": "c578a7d8b0f1239e",
-      "text": "이 목록의 아무것도 촬영할 수 없습니다 (CUE 트랙은 아직 촬영할수 없습니다)",
+      "revision": "4a60eb6208b2cf89",
+      "text": "목록에 전송할 수 있는 곡이 없습니다(CUE 분할 트랙은 아직 지원하지 않습니다).",
       "state": "ai"
     },
     {
@@ -17140,8 +17140,8 @@
       "id": "flutter.castNowTo",
       "en": "Casting to {name}",
       "group": "General",
-      "revision": "35c6b5212801bfc1",
-      "text": "{name} 가을",
+      "revision": "181b994615940f10",
+      "text": "{name}(으)로 전송 중",
       "state": "ai"
     },
     {
@@ -17156,32 +17156,32 @@
       "id": "flutter.castDisconnected",
       "en": "Stopped casting; you can continue here",
       "group": "Connections & sync",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "be09c900e8c5329d",
+      "text": "전송이 종료되었습니다. 이 기기에서 이어서 들을 수 있습니다.",
+      "state": "ai"
     },
     {
       "id": "flutter.castEndedTaken",
       "en": "{name} switched to something else; casting stopped",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "03ba1d8b8791d724",
+      "text": "{name}에서 다른 콘텐츠를 재생하여 전송이 종료되었습니다.",
+      "state": "ai"
     },
     {
       "id": "flutter.castEndedLost",
       "en": "Lost connection to {name}; casting stopped",
       "group": "General",
-      "revision": "ac2ff8612e98812b",
-      "text": "{name}에 연결이 잃어버렸습니다; 캐스팅이 중단되었습니다",
+      "revision": "5a7b0b900398cc41",
+      "text": "{name}와의 연결이 끊겨 전송이 종료되었습니다.",
       "state": "ai"
     },
     {
       "id": "flutter.castBadgeTo",
       "en": "Casting to {name}",
       "group": "General",
-      "revision": "bced7236f0cb34a9",
-      "text": "{name} 가을",
+      "revision": "8bc0ae76c956bab6",
+      "text": "{name}(으)로 전송 중",
       "state": "ai"
     },
     {
@@ -17504,8 +17504,8 @@
       "id": "flutter.starFailed",
       "en": "Couldn't add to favorites. Please check your network.",
       "group": "General",
-      "revision": "e79110bf549e1c8a",
-      "text": "좋아하는 사람들에 추가할 수 없었습니다.당신의 네트워크를 확인하십시오.",
+      "revision": "73b5eaccb24de74c",
+      "text": "즐겨찾기에 추가하지 못했습니다. 네트워크 연결을 확인하세요.",
       "state": "ai"
     },
     {
@@ -17617,8 +17617,8 @@
       "id": "flutter.credentialStorageUnavailable",
       "en": "The system password store is unavailable. Existing credentials are kept; new login or server changes are only held for this session. Unlock the password store and retry.",
       "group": "General",
-      "revision": "44df13e507a42de0",
-      "text": "시스템 암호 스토어는 사용할 수 없습니다. 기존 인증서는 보존됩니다; 새로운 로그인 또는 서버 변경은 이 세션 동안만 보관됩니다.",
+      "revision": "36a3d7a39d6e1889",
+      "text": "시스템 비밀번호 저장소를 사용할 수 없습니다. 기존 인증 정보는 유지됩니다. 새 로그인과 서버 변경 사항은 이번 세션에서만 유효합니다. 저장소의 잠금을 해제하고 다시 시도하세요.",
       "state": "ai"
     },
     {
@@ -17761,9 +17761,9 @@
       "id": "flutter.syncStageStarred",
       "en": "Syncing favorites",
       "group": "Connections & sync",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "43ead02b2f745f01",
+      "text": "즐겨찾기 동기화 중",
+      "state": "ai"
     },
     {
       "id": "flutter.syncStagePlaylists",
@@ -17801,8 +17801,8 @@
       "id": "flutter.syncElapsed",
       "en": "Elapsed {time}",
       "group": "Connections & sync",
-      "revision": "6ebb9d28b991d1c2",
-      "text": "{time} 조회수",
+      "revision": "a3b3a7c93c5e276c",
+      "text": "경과 시간: {time}",
       "state": "ai"
     },
     {
@@ -18426,17 +18426,17 @@
       "id": "flutter.usbRateTitle",
       "en": "Sample rate",
       "group": "Playback & audio",
-      "revision": "942b1e1882bf7546",
-      "text": "샘플 비율",
+      "revision": "52a53833e505c7c9",
+      "text": "샘플링 주파수",
       "state": "ai"
     },
     {
       "id": "flutter.usbBitsTitle",
       "en": "Bit depth",
       "group": "Playback & audio",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "73fbd7679a627903",
+      "text": "비트 깊이",
+      "state": "ai"
     },
     {
       "id": "flutter.usbAutomatic",
@@ -18603,8 +18603,8 @@
       "id": "flutter.usbDsdMute",
       "en": "Mute DSD",
       "group": "Playback & audio",
-      "revision": "a03aada887bff914",
-      "text": "DSD 조회수",
+      "revision": "26ad768b167e78db",
+      "text": "DSD 음소거",
       "state": "ai"
     },
     {
@@ -18795,9 +18795,9 @@
       "id": "flutter.usbForceSoftwareVolumeHint",
       "en": "Usually leave this off. Use it if hardware volume does not change the sound; DSD then uses PCM so volume remains adjustable.",
       "group": "Playback & audio",
-      "revision": "e5a1a754000b6dd3",
-      "text": "하드웨어 볼륨이 소리를 바꾸지 않는 경우에 사용하십시오; DSD은 볼륨을 조정할 수 있도록 PCM을 사용합니다.",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "flutter.usbSafeVolumeHint",
@@ -18883,9 +18883,9 @@
       "id": "flutter.usbFallbackSoftwareSelected",
       "en": "Forced software volume is enabled, so DSD uses PCM. Turn it off to automatically check DAC hardware volume and retry bitstream output.",
       "group": "Playback & audio",
-      "revision": "b75b4bdbb12051ae",
-      "text": "강제 소프트웨어 볼륨이 활성화되므로 DSD은 PCM를 사용합니다.이를 끄고 DAC 하드웨어 볼륨을 자동으로 확인하고 비트 스트림 출력을 재시작하십시오.",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "flutter.usbFallbackHardwareVolume",
@@ -18907,9 +18907,9 @@
       "id": "flutter.usbRememberHint",
       "en": "If USB access is already granted automatically, no extra setup is needed. Choose “Always use” or “Open by default” in Android’s USB dialog to let Android remember this DAC. A one-time Allow expires when unplugged.",
       "group": "Playback & audio",
-      "revision": "89bbf5add58c52be",
-      "text": "USB 액세스가 이미 자동으로 허용되면 추가 설정이 필요하지 않습니다. Android의 USB 대화 상자에서 \"항상 사용\"또는 \"기본적으로 열기\"를 선택하여 Android가이 DAC을 기억하도록하십시오.",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "flutter.usbRememberCaptureHint",
@@ -18931,9 +18931,9 @@
       "id": "flutter.usbRememberReconnect",
       "en": "Microphone permission is allowed. If automatic access still fails, choose “Always use” in the system USB dialog; unplug and reconnect the DAC if no dialog appears. Android manages the saved choice.",
       "group": "Playback & audio",
-      "revision": "42bbd90c17290fad",
-      "text": "마이크 권한이 허용됩니다.자동 액세스가 여전히 실패하면 시스템 USB 대화 상자에서 \"항상 사용\"을 선택하고 DAC 대화 상자가 표시되지 않으면 연결을 해제하고 다시 연결합니다. Android는 저장된 선택을 관리합니다.",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "flutter.usbRememberDenied",
@@ -19331,9 +19331,9 @@
       "id": "flutter.autoMetadataLocalHint",
       "en": "Automatic scanning of local music is not supported. Automatic sync is experimental and off by default.",
       "group": "Library & metadata",
-      "revision": "2a2d72b8f37d7911",
-      "text": "로컬 음악의 자동 스캔은 지원되지 않습니다.자동 동기화는 실험적이며 기본적으로 꺼집니다.",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "flutter.autoMetadataHint",
@@ -19395,17 +19395,17 @@
       "id": "flutter.playCoverSize",
       "en": "Player cover size",
       "group": "Playback & audio",
-      "revision": "c47367fa8fe5b3df",
-      "text": "플레이어 커버 크기",
+      "revision": "3b9af27454d8a3de",
+      "text": "재생 화면 커버 크기",
       "state": "ai"
     },
     {
       "id": "flutter.playCoverSizeHint",
       "en": "Saved separately for Classic and Vinyl. The cover fits the available space and keeps playback controls visible.",
       "group": "Playback & audio",
-      "revision": "18eff900f8ff5f6d",
-      "text": "Classic 및 Vinyl에 대해 별도로 저장되었습니다.Cover는 사용 가능한 공간에 적합하고 재생 컨트롤을 볼 수 있도록합니다.",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "flutter.playCoverSizeSmaller",
@@ -19459,16 +19459,16 @@
       "id": "flutter.vinylRotateMiniCover",
       "en": "Rotate mini player artwork",
       "group": "Library & metadata",
-      "revision": "4288b3f457f5fa80",
-      "text": "미니 플레이어 Artwork",
+      "revision": "d7468e6e938e97e1",
+      "text": "미니 플레이어 커버 회전",
       "state": "ai"
     },
     {
       "id": "flutter.vinylRotateMiniCoverHint",
       "en": "Keep mini player artwork rotating in sync with the player. Turn off to restore the previous behavior.",
       "group": "Library & metadata",
-      "revision": "a350e3e7d41249d5",
-      "text": "미니 플레이어 아트워크를 플레이어와 동기화하여 회전하도록 유지합니다.",
+      "revision": "a65ae35bb8c1ce62",
+      "text": "미니 플레이어의 커버가 재생 화면과 동기화되어 회전합니다. 끄면 이전 동작으로 돌아갑니다.",
       "state": "ai"
     },
     {
@@ -19483,9 +19483,9 @@
       "id": "flutter.songCoverHint",
       "en": "Choose artwork for each song list. Turning it off reduces image loading while scrolling.",
       "group": "Library & metadata",
-      "revision": "608e57315d0709ec",
-      "text": "각 곡 목록에 대한 예술 작품을 선택합니다.그것을 끄면 스크롤하는 동안 이미지 로딩을 줄입니다.",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "flutter.songCoverCount",
@@ -19579,8 +19579,8 @@
       "id": "flutter.coverSceneQueue",
       "en": "Playback queue",
       "group": "Playlists & queue",
-      "revision": "1fe00a0b61e80245",
-      "text": "재생 대기열",
+      "revision": "3d0e979987f65236",
+      "text": "재생 대기열 커버",
       "state": "ai"
     },
     {
@@ -19772,9 +19772,9 @@
       "id": "flutter.srcUgreenLong",
       "en": "Sign in to your NAS with a UGREEN ID or a local HTTP/HTTPS address. Read libraries and song metadata from UGREEN Music, browse online music and sync native playlists.",
       "group": "Connections & sync",
-      "revision": "e1d3a7c785e49663",
-      "text": "UGREEN ID 또는 로컬 HTTP/HTTPS 주소로 NAS에 로그인합니다.UGREEN 음악에서 라이브러리 및 노래 메타데이터를 읽고 온라인 음악을 검색하고 원래 재생목록을 동기화합니다.",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "flutter.ugreenId",
@@ -19812,9 +19812,9 @@
       "id": "flutter.ugreenIpv6Unknown",
       "en": "NAS account permissions are pending. Verify the connection to check whether automatic IPv6 discovery is available.",
       "group": "Connections & sync",
-      "revision": "de268e29197996f4",
-      "text": "NAS 계정 권한이 기다리고 있습니다.자동 IPv6 검색이 가능한지 확인하기 위해 연결을 확인합니다.",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "flutter.homeHideMetadataHint",
@@ -19956,8 +19956,8 @@
       "id": "flutter.serverSwitchRefreshing",
       "en": "Refreshing home…",
       "group": "Connections & sync",
-      "revision": "786d4a295013e432",
-      "text": "집안을 냉각시키는...",
+      "revision": "5e4a1016474f3372",
+      "text": "홈 새로고침 중…",
       "state": "ai"
     },
     {
@@ -20381,25 +20381,25 @@
       "id": "flutter.downloadSaveFailureNotice",
       "en": "Download save failure reminders",
       "group": "Downloads & cache",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "f7c841032255e92b",
+      "text": "다운로드 저장 실패 알림",
+      "state": "ai"
     },
     {
       "id": "flutter.downloadSaveFailureNoticeHint",
       "en": "When saving fails, keep the song in Cached and show a reminder.",
       "group": "Downloads & cache",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "25cc155cae5bbb68",
+      "text": "저장에 실패하면 곡을 캐시에 유지하고 알림을 표시합니다.",
+      "state": "ai"
     },
     {
       "id": "flutter.downloadClearRetainedCacheConfirm",
       "en": "Clear the music cache, including songs kept because saving to the download folder failed? These copies will be deleted.",
       "group": "Downloads & cache",
-      "revision": "14fd58357758dac1",
-      "text": "다운로드 폴더에 저장 실패 때문에 보관된 노래를 포함한 음악 캐시를 삭제합니까?이 복사본은 삭제됩니다.",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "flutter.genresTitle",
@@ -20525,9 +20525,9 @@
       "id": "flutter.absAutoShelfHint",
       "en": "Books are added when listening time on this device and the server reaches the threshold. Your progress, history, and manually added books are kept when this is off.",
       "group": "Audiobooks & podcasts",
-      "revision": "57eead1baddbd818",
-      "text": "이 장치에서 시간을 들을 때 책이 추가되며 서버가 경계에 도달합니다.당신의 진행, 기록, 그리고 수동으로 추가된 책은이 끄면 유지됩니다.",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "flutter.absShelfThreshold",
@@ -20541,8 +20541,8 @@
       "id": "flutter.absShelfMinutes",
       "en": "{minutes} min",
       "group": "Audiobooks & podcasts",
-      "revision": "dfb41502ebb541bd",
-      "text": "{minutes} 분",
+      "revision": "fae9ee88aefd63ed",
+      "text": "{minutes}분",
       "state": "ai"
     },
     {
@@ -20907,9 +20907,9 @@
       "id": "flutter.searchSourceTitle",
       "en": "Advanced search settings",
       "group": "Library & metadata",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "abe6691aa1bc5864",
+      "text": "고급 검색 설정",
+      "state": "ai"
     },
     {
       "id": "flutter.searchSourceEntryHint",
@@ -20924,9 +20924,9 @@
       "en": "Choose how to read synchronized metadata. Sync and cached features remain available.",
       "harmonyKey": "search_source_hint",
       "group": "Library & metadata",
-      "revision": "cb6497dbea126e71",
-      "text": "동기화된 메타데이터를 읽는 방법을 선택합니다.Sync 및 캐시 기능은 여전히 사용할 수 있습니다.",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "flutter.searchSourceLocal",
@@ -21063,8 +21063,8 @@
       "id": "flutter.podcastEpisodeTotal",
       "en": "{n, plural, one{1 episode} other{{n} episodes}}",
       "group": "Audiobooks & podcasts",
-      "revision": "e361f2e7136cd371",
-      "text": "{n, plural, one{1 이벤트} other{{n} 이벤트}}",
+      "revision": "ee3da723d62ff4e9",
+      "text": "{n, plural, one{에피소드 1개} other{에피소드 {n}개}}",
       "state": "ai"
     },
     {
@@ -21487,8 +21487,8 @@
       "en": "Remove",
       "group": "Audiobooks & podcasts",
       "hint": "Remove from the bookshelf",
-      "revision": "267ca23b339c1044",
-      "text": "제거",
+      "revision": "aa6bd8bb74bd2559",
+      "text": "책장에서 제거",
       "state": "ai"
     },
     {
@@ -21705,9 +21705,9 @@
       "id": "flutter.lockImportReplace",
       "en": "Restoring will replace this device’s child lock. Enter its current PIN to continue.",
       "group": "General",
-      "revision": "ea424bdc9143b546",
-      "text": "복구는 이 장치의 자녀 잠금을 대체합니다.이 장치의 현재 PIN을 입력하여 계속합니다.",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "flutter.lockImportDisable",
@@ -21721,9 +21721,9 @@
       "id": "flutter.lockImportRecovery",
       "en": "This device will use the PIN from the profile. Save this new recovery code for this device only. Cancel to skip the import.",
       "group": "Library & metadata",
-      "revision": "8cdf56ce004c1ca4",
-      "text": "이 장치는 프로필의 PIN을 사용합니다.이 새로운 복구 코드를 이 장치에만 저장합니다.입력을 건너기 위해 취소합니다.",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "flutter.profileCancelled",
@@ -21753,9 +21753,9 @@
       "id": "flutter.lockRecoveryHint",
       "en": "Keep this recovery code safe. It replaces the previous code when you save the PIN. Without an email, this is the only way to reset it.",
       "group": "Library & metadata",
-      "revision": "8673ccda7e6d1527",
-      "text": "이 복구 코드를 안전하게 유지합니다.이 코드는 PIN을 저장할 때 이전 코드를 대체합니다.이 이메일이 없으면 다시 설정할 수있는 유일한 방법입니다.",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "flutter.lockSaved",
@@ -21801,9 +21801,9 @@
       "id": "flutter.lockDuration",
       "en": "Stay unlocked",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "eabd450222de4887",
+      "text": "잠금 해제 유지 시간",
+      "state": "ai"
     },
     {
       "id": "flutter.lockOnce",
@@ -22325,9 +22325,9 @@
       "id": "harmonyos.library_browse_cache_validity_hint",
       "en": "Applies to music libraries that haven't been fully synced. After the cache expires, a successful online check refreshes the song, album and artist lists. The existing cache is kept if the check fails.",
       "group": "Downloads & cache",
-      "revision": "f20fd394e8f2f1d6",
-      "text": "완전히 동기화되지 않은 음악 라이브러리에 적용됩니다.카시가 만료되면 성공적인 온라인 체크가 노래, 앨범 및 아티스트 목록을 업데이트합니다.",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "harmonyos.listen_browse_cache_validity_hint",
@@ -22549,9 +22549,9 @@
       "id": "harmonyos.update_notice_permission_required",
       "en": "System notifications are not allowed. Enable them in this device's notification settings to receive push notifications.",
       "group": "General",
-      "revision": "0fa02f1d0a902b23",
-      "text": "시스템 알림은 허용되지 않습니다.이 장치의 알림 설정에서 푸시 알림을 수신하도록 허용합니다.",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "harmonyos.update_notice_loading",
@@ -22765,9 +22765,9 @@
       "id": "harmonyos.song_cover_settings_hint",
       "en": "Control small track-list artwork for each page. Disable it to reduce image loading while scrolling.",
       "group": "Library & metadata",
-      "revision": "359fefcd16026434",
-      "text": "각 페이지의 작은 트랙리스트 아트워크를 제어합니다.그것을 해제하여 스크롤하는 동안 이미지 로딩을 줄이십시오.",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "harmonyos.immersive_background",
@@ -22869,8 +22869,8 @@
       "id": "harmonyos.song_cover_queue",
       "en": "Playback queue",
       "group": "Playlists & queue",
-      "revision": "6bef4e72d265138d",
-      "text": "재생 대기열",
+      "revision": "3c7fc5902c54f282",
+      "text": "재생 대기열 커버",
       "state": "ai"
     },
     {
@@ -22997,8 +22997,8 @@
       "id": "harmonyos.ugreen_music_paths_hint",
       "en": "Read folders and track metadata directly from UGREEN Music. Select at least one music library.",
       "group": "Connections & sync",
-      "revision": "cc82b00ef7fc0813",
-      "text": "폴더를 읽고 UGREEN 음악에서 직접 메타데이터를 추적합니다.",
+      "revision": "16fbc88e77391a80",
+      "text": "UGREEN Music에서 폴더와 곡 메타데이터를 직접 읽습니다. 음악 라이브러리를 하나 이상 선택하세요.",
       "state": "ai"
     },
     {
@@ -23021,8 +23021,8 @@
       "id": "harmonyos.ugreen_delete_failed",
       "en": "Deletion failed. Check the NAS account’s write and delete permissions.",
       "group": "Connections & sync",
-      "revision": "b224700bc340ad72",
-      "text": "NAS 계정의 쓰기 및 삭제 권한을 확인합니다.",
+      "revision": "45a2d556842c1021",
+      "text": "삭제하지 못했습니다. NAS 계정에 쓰기 및 삭제 권한이 있는지 확인하세요.",
       "state": "ai"
     },
     {
@@ -23533,9 +23533,9 @@
       "id": "harmonyos.eq_user_replace_at_limit",
       "en": "%d presets saved. Choose one to replace with the current settings.",
       "group": "Playback & audio",
-      "revision": "c47bf5a439575337",
-      "text": "%d 사전 설정이 저장되었습니다.현재 설정으로 교체할 사전 설정을 선택합니다.",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "harmonyos.eq_user_save_failed",
@@ -23885,9 +23885,9 @@
       "id": "harmonyos.smart_recent_title",
       "en": "Newly Added for You",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "932f80bef44e5cb5",
+      "text": "회원님을 위한 새 음악",
+      "state": "ai"
     },
     {
       "id": "harmonyos.recently_added_title",
@@ -25109,8 +25109,8 @@
       "id": "harmonyos.play_simultaneously_with_others",
       "en": "Play simultaneously with others",
       "group": "Playback & audio",
-      "revision": "dcb8985ce55e20d9",
-      "text": "다른 사람들과 동시에 연주",
+      "revision": "e91ad49c9d49e1d8",
+      "text": "다른 앱과 동시 재생",
       "state": "ai"
     },
     {
@@ -25149,8 +25149,8 @@
       "id": "harmonyos.interrupt_mix_title",
       "en": "Play Alongside Other Apps?",
       "group": "General",
-      "revision": "604a7c7b08f73ab0",
-      "text": "다른 애플리케이션과 함께 플레이?",
+      "revision": "00a13338ecb1f824",
+      "text": "다른 앱과 동시에 재생할까요?",
       "state": "ai"
     },
     {
@@ -25365,8 +25365,8 @@
       "id": "harmonyos.interrupt_wait_minutes",
       "en": "%d min",
       "group": "General",
-      "revision": "6f1a25f4e1f98caf",
-      "text": "%d 분",
+      "revision": "89a19ef2192faad0",
+      "text": "%d분",
       "state": "ai"
     },
     {
@@ -25421,9 +25421,9 @@
       "id": "harmonyos.extend_casting_finish",
       "en": "Extended screen casting has ended, and the extended screen casting settings have been automatically turned off.",
       "group": "General",
-      "revision": "2da42d868565fe50",
-      "text": "확장 스크린 주조가 종료되었으며 확장 화면 주조 설정을 자동으로 끄었습니다.",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "harmonyos.extend_casting_closed",
@@ -25581,8 +25581,8 @@
       "id": "harmonyos.keep_screen_on_play",
       "en": "Keep screen on for player",
       "group": "Playback & audio",
-      "revision": "5118b4429189de6e",
-      "text": "플레이어를 위해 화면을 유지",
+      "revision": "a1ad92f8f5722ee5",
+      "text": "재생 화면에서 화면 켜짐 유지",
       "state": "ai"
     },
     {
@@ -25629,9 +25629,9 @@
       "id": "harmonyos.desktop_lyric_need_newer_system",
       "en": "Desktop lyrics are provided by the system and need API 23 or later. This system version is too old to enable it.",
       "group": "Lyrics & subtitles",
-      "revision": "2af2f1d89583bc1e",
-      "text": "데스크톱 텍스트는 시스템에 의해 제공되며 API 23 이상이 필요합니다.이 시스템 버전은 그것을 활성화하기에는 너무 오래되었습니다.",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "harmonyos.desktop_lyric_device_unsupported",
@@ -25973,8 +25973,8 @@
       "id": "harmonyos.car_bluetooth_lyrics_preview_song",
       "en": "Song",
       "group": "Lyrics & subtitles",
-      "revision": "eec2fae283b75929",
-      "text": "곡",
+      "revision": "38601680a7bee2bb",
+      "text": "곡명",
       "state": "ai"
     },
     {
@@ -26149,16 +26149,16 @@
       "id": "harmonyos.verify_and_save",
       "en": "Save",
       "group": "General",
-      "revision": "a772e9062acbfcbc",
-      "text": "저장",
+      "revision": "c04376c4d822fcb4",
+      "text": "확인 후 저장",
       "state": "ai"
     },
     {
       "id": "harmonyos.delete_config",
       "en": "Delete",
       "group": "General",
-      "revision": "8857687ff42b15ea",
-      "text": "삭제",
+      "revision": "f22fd121ec8901b0",
+      "text": "구성 삭제",
       "state": "ai"
     },
     {
@@ -26237,16 +26237,16 @@
       "id": "harmonyos.lyrics_url_example",
       "en": "Example: https://xxx.xxx.xxx/lyrics",
       "group": "Lyrics & subtitles",
-      "revision": "95e1082a3d0ef345",
-      "text": "상품명 : https://xxx.xxx.xxx/lyrics",
+      "revision": "7863f28c23619b1b",
+      "text": "예시: https://xxx.xxx.xxx/lyrics",
       "state": "ai"
     },
     {
       "id": "harmonyos.cover_url_example",
       "en": "Example: https://xxx.xxx.xxx/cover",
       "group": "Library & metadata",
-      "revision": "3fb1086676f8d026",
-      "text": "상품명 : https://xxx.xxx.xxx/cover",
+      "revision": "fc9b4e921e1c3a93",
+      "text": "예시: https://xxx.xxx.xxx/cover",
       "state": "ai"
     },
     {
@@ -26317,9 +26317,9 @@
       "id": "harmonyos.clear_lyrics_config_confirm",
       "en": "About to clear third-party lyrics configuration, confirm?",
       "group": "Lyrics & subtitles",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "b94ecdfbd5837782",
+      "text": "외부 가사 소스 설정을 지울까요?",
+      "state": "ai"
     },
     {
       "id": "harmonyos.clear_cover_config_confirm",
@@ -26509,9 +26509,9 @@
       "id": "harmonyos.bitrate",
       "en": "Bitrate",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "68e99b44e8f16d85",
+      "text": "비트 전송률",
+      "state": "ai"
     },
     {
       "id": "harmonyos.bitrate_lossless",
@@ -26893,9 +26893,9 @@
       "id": "harmonyos.fn_login_failed_msg",
       "en": "The username or password was rejected. Make sure you're using the separate account from fnOS Music, not the one you use to sign in to your fnOS NAS.\n\nTip: sign in to the fnOS Music web page in a browser first to confirm the account works, then come back.",
       "group": "Accounts & membership",
-      "revision": "1b4569f09a52f4dc",
-      "text": "사용자 이름 또는 암호가 거부되었습니다.당신이 fnOS NAS에 로그인하는 데 사용하는 계정이 아니라 fnOS Music의 별도의 계정을 사용하고 있는지 확인하십시오.\n\n팁: 브라우저에서 fnOS 음악 웹 페이지에 로그인하여 먼저 계정이 작동하는 것을 확인한 다음 다시 오세요.",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "harmonyos.unsaved_changes_title",
@@ -26957,16 +26957,16 @@
       "id": "harmonyos.duration_label",
       "en": "Duration",
       "group": "General",
-      "revision": "e969b84d8421253e",
-      "text": "지속시간",
+      "revision": "142b2a034bdbeac5",
+      "text": "재생 시간",
       "state": "ai"
     },
     {
       "id": "harmonyos.year_label",
       "en": "Year",
       "group": "General",
-      "revision": "7e687c261b442d30",
-      "text": "올해",
+      "revision": "8d061d220f418666",
+      "text": "연도",
       "state": "ai"
     },
     {
@@ -27181,8 +27181,8 @@
       "id": "harmonyos.friend_shared_song",
       "en": "A friend shared a song titled “%s” by %s. Come and listen!",
       "group": "Library & metadata",
-      "revision": "75efc9c5ee56a25a",
-      "text": "친구가 %s의 노래 \"%s\"라는 노래를 공유했습니다.",
+      "revision": "b3aa1c94fbcc43e9",
+      "text": "친구가 %s의 곡 ‘%s’을(를) 공유했습니다. 들어 보세요!",
       "state": "ai"
     },
     {
@@ -27877,9 +27877,9 @@
       "id": "harmonyos.unfavorite",
       "en": "Unfavorite",
       "group": "Library & metadata",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "47e1a02db07b6922",
+      "text": "즐겨찾기에서 제거",
+      "state": "ai"
     },
     {
       "id": "harmonyos.batch_operation",
@@ -27925,8 +27925,8 @@
       "id": "harmonyos.duration",
       "en": "Duration",
       "group": "General",
-      "revision": "e92f5ec95fa82ad6",
-      "text": "지속시간",
+      "revision": "4076c2b9555bed23",
+      "text": "재생 시간",
       "state": "ai"
     },
     {
@@ -27989,8 +27989,8 @@
       "id": "harmonyos.close_player",
       "en": "Close Player",
       "group": "Playback & audio",
-      "revision": "7887f0f1681faf38",
-      "text": "가까운 선수",
+      "revision": "9d5651cd49889f4a",
+      "text": "플레이어 닫기",
       "state": "ai"
     },
     {
@@ -28397,8 +28397,8 @@
       "id": "harmonyos.get_artists_failed",
       "en": "Failed to get artists, please check network",
       "group": "Library & metadata",
-      "revision": "a24d61a1d2e3ef73",
-      "text": "예술가를 찾지 못했는데, 네트워크를 확인하시기 바랍니다.",
+      "revision": "f6b92a5f79b1bf97",
+      "text": "아티스트를 찾지 못했는데, 네트워크를 확인하시기 바랍니다.",
       "state": "ai"
     },
     {
@@ -28533,8 +28533,8 @@
       "id": "harmonyos.sort_max_year",
       "en": "Year",
       "group": "Library & metadata",
-      "revision": "2ff51273c2360500",
-      "text": "올해",
+      "revision": "f50bdc415ac038fd",
+      "text": "연도",
       "state": "ai"
     },
     {
@@ -28886,8 +28886,8 @@
       "en": "Next",
       "group": "General",
       "hint": "Go to the next page",
-      "revision": "07396b95f995ec15",
-      "text": "다음",
+      "revision": "3350394e2f6356cb",
+      "text": "다음 페이지",
       "state": "ai"
     },
     {
@@ -29430,8 +29430,8 @@
       "id": "harmonyos.delete_confirmation",
       "en": "About to delete playlist, continue?",
       "group": "General",
-      "revision": "77af64c0a7222e1b",
-      "text": "플레이어 리스트를 삭제하고, 계속?",
+      "revision": "f6441f77ea6a1c7c",
+      "text": "재생목록을 삭제할까요?",
       "state": "ai"
     },
     {
@@ -29510,16 +29510,16 @@
       "id": "harmonyos.txt_artist_song_format",
       "en": ", input format: `[Artist] - [Song]`",
       "group": "Library & metadata",
-      "revision": "5e502d4d0e233f73",
-      "text": ", 입력 형식 : `[예술가] - [곡]`",
+      "revision": "80d67c1aa1c925e5",
+      "text": ", 입력 형식 : `[아티스트] - [곡]`",
       "state": "ai"
     },
     {
       "id": "harmonyos.txt_song_artist_format",
       "en": ", input format: [Song] - [Artist]",
       "group": "Library & metadata",
-      "revision": "df957e3c2d484cf8",
-      "text": ", 입력 형식: [노래] - [예술가]",
+      "revision": "e2bb36213e6e356f",
+      "text": ", 입력 형식: [노래] - [아티스트]",
       "state": "ai"
     },
     {
@@ -29782,9 +29782,9 @@
       "id": "harmonyos.bitrate_label",
       "en": "Bitrate",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "6623c1baccfbb596",
+      "text": "비트 전송률",
+      "state": "ai"
     },
     {
       "id": "harmonyos.channels_label",
@@ -30070,8 +30070,8 @@
       "id": "harmonyos.artist_name_placeholder",
       "en": "Please enter artist name",
       "group": "Library & metadata",
-      "revision": "e9dbb10448fa3e81",
-      "text": "예술가의 이름을 입력하시기 바랍니다.",
+      "revision": "d3183d5810a5cfa9",
+      "text": "아티스트의 이름을 입력하시기 바랍니다.",
       "state": "ai"
     },
     {
@@ -30310,8 +30310,8 @@
       "id": "harmonyos.count_songs_short",
       "en": "%d songs",
       "group": "Library & metadata",
-      "revision": "ed9e9327fcc9381b",
-      "text": "%d 노래",
+      "revision": "6555db5db9b11e9e",
+      "text": "%d곡",
       "state": "ai"
     },
     {
@@ -30718,9 +30718,9 @@
       "id": "harmonyos.eq_status_inactive",
       "en": "This track plays on the system player — equalizer has no effect",
       "group": "Playback & audio",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "f2ed3005af8e5743",
+      "text": "시스템 플레이어에서 재생 중인 곡에는 이퀄라이저가 적용되지 않습니다.",
+      "state": "ai"
     },
     {
       "id": "harmonyos.eq_status_active",
@@ -31030,9 +31030,9 @@
       "id": "harmonyos.confirm_clear_metadata_cache",
       "en": "Clear the metadata cache? Downloaded and cached songs, and locally edited covers and lyrics, are not affected. Your library will be fetched online from now on, home recommendations will be regenerated, and sync progress will no longer be tracked. You can sync again at any time.",
       "group": "Downloads & cache",
-      "revision": "1c45e6a731ec1b23",
-      "text": "메타데이터 캐시를 삭제하세요? 다운로드 및 캐시된 노래, 로컬 편집된 커버 및 텍스트는 영향을 받지 않습니다.당신의 라이브러리가 지금부터 온라인으로 검색되고, 홈 추천은 재생되고, 동기화 진행은 더 이상 추적되지 않습니다.당시는 언제든지 다시 동기화할 수 있습니다.",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "harmonyos.local_source_no_metadata_cache",
@@ -31078,8 +31078,8 @@
       "id": "harmonyos.downloading",
       "en": "Downloading",
       "group": "Downloads & cache",
-      "revision": "bba5e861040f2016",
-      "text": "다운로드",
+      "revision": "b85f79378114fb16",
+      "text": "다운로드 중",
       "state": "ai"
     },
     {
@@ -31094,8 +31094,8 @@
       "id": "harmonyos.downloaded",
       "en": "Downloaded",
       "group": "Downloads & cache",
-      "revision": "e29dd274f8381f7f",
-      "text": "다운로드",
+      "revision": "767fded07e2425a2",
+      "text": "다운로드 완료",
       "state": "ai"
     },
     {
@@ -31222,8 +31222,8 @@
       "id": "harmonyos.sort_duration",
       "en": "Duration",
       "group": "Library & metadata",
-      "revision": "4fbb18d50b66ba9c",
-      "text": "지속시간",
+      "revision": "48ea6d8aac71f1ad",
+      "text": "재생 시간",
       "state": "ai"
     },
     {
@@ -31238,9 +31238,9 @@
       "id": "harmonyos.confirm_batch_delete_local",
       "en": "Confirm to delete %d local music caches? This action cannot be undone.",
       "group": "General",
-      "revision": "bceb996d3db513f2",
-      "text": "%d 로컬 음악 캐시 삭제를 확인하세요?이 작업을 취소할 수 없습니다.",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "harmonyos.batch_delete_local_success",
@@ -31270,8 +31270,8 @@
       "id": "harmonyos.confirm_batch_delete_downloaded",
       "en": "Remove %d downloads? Files still used by other entries are kept.",
       "group": "Downloads & cache",
-      "revision": "7b8ecb2ab7c1010c",
-      "text": "%d 다운로드 삭제?다른 항목이 여전히 사용하는 파일은 보존됩니다.",
+      "revision": "a440a7d0fd24ef65",
+      "text": "다운로드 %d개를 삭제할까요? 다른 항목에서 계속 사용하는 파일은 유지됩니다.",
       "state": "ai"
     },
     {
@@ -31438,8 +31438,8 @@
       "id": "harmonyos.download_tab_downloading",
       "en": "Downloading",
       "group": "Downloads & cache",
-      "revision": "d1278186a77718ec",
-      "text": "다운로드",
+      "revision": "1c488b12dfb9e0a6",
+      "text": "다운로드 중",
       "state": "ai"
     },
     {
@@ -31526,16 +31526,16 @@
       "id": "harmonyos.download_status_downloading",
       "en": "Downloading",
       "group": "Downloads & cache",
-      "revision": "01b6f9da8fc935b6",
-      "text": "다운로드",
+      "revision": "ea9680682373119c",
+      "text": "다운로드 중",
       "state": "ai"
     },
     {
       "id": "harmonyos.download_status_downloaded",
       "en": "Downloaded",
       "group": "Downloads & cache",
-      "revision": "bf9aba8d527f0020",
-      "text": "다운로드",
+      "revision": "8a682ab431622eb1",
+      "text": "다운로드 완료",
       "state": "ai"
     },
     {
@@ -31550,9 +31550,9 @@
       "id": "harmonyos.download_status_paused",
       "en": "Paused",
       "group": "Downloads & cache",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "901628dd11b69cbb",
+      "text": "일시 정지됨",
+      "state": "ai"
     },
     {
       "id": "harmonyos.download_pause_all",
@@ -31590,16 +31590,16 @@
       "id": "harmonyos.download_same_tune_same",
       "en": "This song (same artist, title, duration) is already downloaded, at the same size. Download anyway?",
       "group": "Downloads & cache",
-      "revision": "6af182f18ed339f5",
-      "text": "이 노래 (같은 아티스트, 제목, 기간)는 이미 다운로드, 같은 크기.",
+      "revision": "2812feefc3ad5757",
+      "text": "아티스트, 곡명, 재생 시간과 파일 크기가 같은 곡이 이미 다운로드되어 있습니다. 그래도 다운로드할까요?",
       "state": "ai"
     },
     {
       "id": "harmonyos.download_same_tune_smaller",
       "en": "This song (same artist, title, duration) is already downloaded, and larger. The new one is smaller. Download anyway?",
       "group": "Downloads & cache",
-      "revision": "53ef9f88ee65a360",
-      "text": "이 노래 (같은 아티스트, 제목, 기간)는 이미 다운로드되었으며, 더 큰.",
+      "revision": "733cdb43189e72d1",
+      "text": "아티스트, 곡명, 재생 시간이 같은 곡이 이미 다운로드되어 있습니다. 새 파일이 더 작습니다. 그래도 다운로드할까요?",
       "state": "ai"
     },
     {
@@ -31630,8 +31630,8 @@
       "id": "harmonyos.batch_download_same_tune",
       "en": "Some selected songs (same artist, title, duration) are already downloaded. How should the conflicts be handled?",
       "group": "Downloads & cache",
-      "revision": "b31936496a36a9e7",
-      "text": "일부 선택된 노래 (동일한 아티스트, 제목, 기간)는 이미 다운로드되었습니다. 갈등은 어떻게 해결되어야 하는가?",
+      "revision": "5bf036d179f32028",
+      "text": "선택한 곡 중 일부는 아티스트, 곡명, 재생 시간이 같은 곡이 이미 다운로드되어 있습니다. 중복을 어떻게 처리할까요?",
       "state": "ai"
     },
     {
@@ -31654,8 +31654,8 @@
       "id": "harmonyos.downloaded_size_label",
       "en": "Downloaded",
       "group": "Downloads & cache",
-      "revision": "f313dded896a498a",
-      "text": "다운로드",
+      "revision": "60ec369f1ab635e5",
+      "text": "다운로드 완료",
       "state": "ai"
     },
     {
@@ -31678,9 +31678,9 @@
       "id": "harmonyos.confirm_delete_downloaded_music",
       "en": "Remove this download? The file is kept if other entries still use it.",
       "group": "Downloads & cache",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "9be9a655bc05ce8a",
+      "text": "이 다운로드를 삭제할까요? 다른 항목에서 계속 사용하는 파일은 유지됩니다.",
+      "state": "ai"
     },
     {
       "id": "harmonyos.delete_downloaded_music_success",
@@ -31710,9 +31710,9 @@
       "id": "harmonyos.confirm_move_to_download",
       "en": "Move this cached song to downloads? The cache will be cleared.",
       "group": "Downloads & cache",
-      "revision": "d55d2fa11fc266eb",
-      "text": "이 캐시된 노래를 다운로드로 이동하세요?캐시가 삭제됩니다.",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "harmonyos.confirm_batch_move_to_download",
@@ -32230,8 +32230,8 @@
       "id": "harmonyos.debug_log_export_success",
       "en": "Saved to: %s",
       "group": "General",
-      "revision": "4ab820a3f039e34f",
-      "text": "구입자수 : %s",
+      "revision": "c793d3407a9ff796",
+      "text": "저장 위치: %s",
       "state": "ai"
     },
     {
@@ -33006,8 +33006,8 @@
       "id": "harmonyos.dup_stat",
       "en": "%d duplicate groups found, %d songs deletable, %s reclaimable",
       "group": "General",
-      "revision": "b6bf751c60db2f39",
-      "text": "%d 복제 그룹 발견, %d 곡 삭제, %s 복구",
+      "revision": "698e0dee9c9b6139",
+      "text": "중복 그룹 %d개, 삭제 가능한 곡 %d개, 확보 가능한 공간 %s",
       "state": "ai"
     },
     {
@@ -33126,8 +33126,8 @@
       "id": "harmonyos.folder_card_songs",
       "en": "%d songs",
       "group": "Library & metadata",
-      "revision": "6c143f82df9eafa6",
-      "text": "%d 노래",
+      "revision": "7495c04793cf4ce6",
+      "text": "%d곡",
       "state": "ai"
     },
     {
@@ -33278,8 +33278,8 @@
       "id": "harmonyos.fn_id_placeholder",
       "en": "FN ID",
       "group": "General",
-      "revision": "0511fb1956e2b26d",
-      "text": "FN ID에 대한 정보",
+      "revision": "62bf4dfe16a41c3e",
+      "text": "FN ID",
       "state": "ai"
     },
     {
@@ -33598,9 +33598,9 @@
       "id": "harmonyos.hide_video_playlists_desc",
       "en": "SonaWave plays audio only, while Emby/Jellyfin playlists may also contain videos. Videos added to a playlist on the server can show up here as items that fail or misbehave during playback. When enabled, playlists without any audio are hidden (empty playlists are kept)",
       "group": "Playlists & queue",
-      "revision": "bca8ef2aae2d64ce",
-      "text": "SonaWave은 오디오만 재생하며, Emby/Jellyfin 재생목록에는 비디오도 포함될 수 있습니다. 서버에 있는 재생목록에 추가된 비디오는 재생 중에 실패하거나 잘못된 행동을 하는 항목으로 여기에 나타날 수 있습니다.",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "harmonyos.listen_mode",
@@ -33830,9 +33830,9 @@
       "id": "harmonyos.dup_star_remove_confirm",
       "en": "About to unfavorite %d duplicate songs (files are not deleted). Continue?",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "b1662bb0c807a7ea",
+      "text": "중복된 곡 %d개를 즐겨찾기에서 제거합니다. 파일은 삭제되지 않습니다. 계속할까요?",
+      "state": "ai"
     },
     {
       "id": "harmonyos.dup_pl_remove_done",
@@ -34206,8 +34206,8 @@
       "id": "harmonyos.xsi_failed_export_ok",
       "en": "Exported: %s",
       "group": "General",
-      "revision": "20841f1ae76d5655",
-      "text": "상품명 : %s",
+      "revision": "51f4b22b03cb2d55",
+      "text": "내보내기 완료: %s",
       "state": "ai"
     },
     {
@@ -34230,8 +34230,8 @@
       "id": "harmonyos.xsi_export_time",
       "en": "Exported at: %s",
       "group": "General",
-      "revision": "af8b1a5740df18cb",
-      "text": "상품명 : %s",
+      "revision": "fec0b1771f85b27c",
+      "text": "내보낸 시간: %s",
       "state": "ai"
     },
     {
@@ -34286,8 +34286,8 @@
       "id": "harmonyos.xsi_back",
       "en": "Back",
       "group": "General",
-      "revision": "ab9f99f1c01bc7a6",
-      "text": "뒤로",
+      "revision": "db276a28730bfebb",
+      "text": "이전",
       "state": "ai"
     },
     {
@@ -35014,8 +35014,8 @@
       "id": "harmonyos.vip_restore_purchase",
       "en": "Restore purchases",
       "group": "Accounts & membership",
-      "revision": "5381344d5d74f58f",
-      "text": "구매 복원",
+      "revision": "2ef73b6b3a62b0ab",
+      "text": "구매 내역 복원",
       "state": "ai"
     },
     {
@@ -35038,8 +35038,8 @@
       "id": "harmonyos.vip_legacy_restore_desc",
       "en": "If you bought this app when it was a paid download, restore lifetime membership for free with your order's transaction number.",
       "group": "Accounts & membership",
-      "revision": "bf7cda972f1cefdb",
-      "text": "이 앱을 구매한 경우 유료 다운로드였을 때, 주문의 거래 번호로 무료로 평생 멤버십을 복원합니다.",
+      "revision": "304b4bbf2f7d02f7",
+      "text": "유료 다운로드 시기에 앱을 구매했다면 주문 거래 번호로 평생 이용권을 무료로 복원할 수 있습니다.",
       "state": "ai"
     },
     {
@@ -35166,17 +35166,17 @@
       "id": "harmonyos.vip_double_charge_title",
       "en": "Lifetime access is active, but your subscription is still renewing",
       "group": "Accounts & membership",
-      "revision": "251b453e82e28a58",
-      "text": "평생 액세스가 활성화되지만 구독은 여전히 갱신 중입니다.",
+      "revision": "50dc3d334e5cd484",
+      "text": "평생 이용권이 활성화되었지만 구독 자동 갱신이 아직 켜져 있습니다",
       "state": "ai"
     },
     {
       "id": "harmonyos.vip_double_charge_desc",
       "en": "You already own lifetime access and no longer need a subscription. Huawei does not let apps cancel on your behalf, so please turn off auto-renewal in subscription management. The period you already paid for is unaffected.",
       "group": "Accounts & membership",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "f908ad1ec9df6ff4",
+      "text": "이미 평생 이용권이 있으므로 구독이 더 이상 필요하지 않습니다. Huawei는 앱이 대신 구독을 취소하는 것을 허용하지 않습니다. 구독 관리에서 자동 갱신을 끄세요. 이미 결제한 기간에는 영향이 없습니다.",
+      "state": "ai"
     },
     {
       "id": "harmonyos.vip_double_charge_action",
@@ -35230,8 +35230,8 @@
       "id": "harmonyos.vip_required_title",
       "en": "VIP feature",
       "group": "Accounts & membership",
-      "revision": "d6712ad63c76e203",
-      "text": "VIP 조회수",
+      "revision": "af2a95f1c4aee0e0",
+      "text": "VIP 전용 기능",
       "state": "ai"
     },
     {
@@ -35702,8 +35702,8 @@
       "id": "harmonyos.local_dirs_subtitle",
       "en": "%d folders",
       "group": "Lyrics & subtitles",
-      "revision": "fc5069211b364685",
-      "text": "%d 조회수",
+      "revision": "8385a4619ced4af8",
+      "text": "폴더 %d개",
       "state": "ai"
     },
     {
@@ -35822,8 +35822,8 @@
       "id": "harmonyos.local_import_done",
       "en": "Imported %d songs",
       "group": "General",
-      "revision": "6d13df0e223d846e",
-      "text": "%d 노래",
+      "revision": "b89380df6a755cf8",
+      "text": "%d곡 가져오기 완료",
       "state": "ai"
     },
     {
@@ -35854,9 +35854,9 @@
       "id": "harmonyos.local_refs_clear_confirm",
       "en": "Clear all referenced audio files? This only removes the authorization references — files themselves are not deleted. These songs will be removed from the library after the next scan.",
       "group": "General",
-      "revision": "64dc811c274f57ed",
-      "text": "참조된 모든 오디오 파일을 삭제할 수 있습니까?이 방법은 권한 참조만 삭제할 수 있습니다 – 파일 자체는 삭제되지 않습니다.이 노래는 다음 스캔 후 라이브러리에서 제거됩니다.",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "harmonyos.local_refs_added",
@@ -35990,8 +35990,8 @@
       "id": "harmonyos.meta_lyrics_lines",
       "en": "%d lines",
       "group": "Lyrics & subtitles",
-      "revision": "ecc7d438b386e0c3",
-      "text": "%d 조회수",
+      "revision": "1ba996ec1c0e180a",
+      "text": "%d줄",
       "state": "ai"
     },
     {
@@ -36014,9 +36014,9 @@
       "id": "harmonyos.meta_search_params_hint",
       "en": "Only used to search covers and lyrics online; song info is not changed. Unchecked fields are left out. Changes to song info are copied here automatically.",
       "group": "Library & metadata",
-      "revision": "98a5fe45b557c297",
-      "text": "오직 커버와 곡의 텍스트를 온라인으로 검색하는 데만 사용되며, 곡 정보는 변경되지 않으며, 확인되지 않은 필드는 남겨집니다.",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "harmonyos.meta_search_reset",
@@ -36102,9 +36102,9 @@
       "id": "harmonyos.meta_hint_external_ref",
       "en": "This song was imported from another location (referenced in place). The app can only write the audio file itself, so cover, lyrics and metadata all go inside the file — no companion files can be created next to it. The upside: everything travels with the file across devices and reinstalls.",
       "group": "Library & metadata",
-      "revision": "238759c7a8564a4f",
-      "text": "이 노래는 다른 위치에서 가져 왔습니다 (지점에서 참조).이 앱은 오디오 파일 자체만을 작성할 수 있으므로 커버, 곡 및 메타데이터는 모두 파일 내부로 이동합니다 - 옆에 동반 파일이 생성 될 수 없습니다.",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "harmonyos.meta_slot_embedded",
@@ -36326,24 +36326,24 @@
       "id": "harmonyos.third_party_guide_disclaimer",
       "en": "This app does not bundle, provide, or operate any lyrics or cover data source, and ships with no preset service address; it only implements a client for the public interface of the open-source project above. Any service you enter is deployed and operated by you. Content obtained through it, and any copyright or compliance responsibility for it, rests with the service provider and the user, not with this app. The project above is not affiliated with this app; evaluate its functionality, availability and compliance yourself.",
       "group": "General",
-      "revision": "d81776c3219f68dd",
-      "text": "이 앱은 어떤 텍스트나 데이터 원본을 묶거나 제공하거나 작동하지 않으며 사전 설정된 서비스 주소가 없으며 오픈소스 프로젝트의 공개 인터페이스에 대한 클라이언트만 구현합니다.당신이 입력하는 모든 서비스는 당신이 배포하고 운영합니다.그것을 통해 얻은 콘텐츠, 그리고 그에 대한 저작권 또는 준수 책임은 서비스 제공자와 사용자,이 앱이 아닙니다.이 프로젝트는이 앱과 관련이 없습니다.",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "harmonyos.third_party_validate_tip_lyrics",
       "en": "Test with a song you know well and that is reasonably well known (adding the artist helps). If no lyrics come back, try another song; if several in a row fail, your network may not reach the service or the server may be misconfigured.",
       "group": "Lyrics & subtitles",
-      "revision": "028cb9334129343e",
-      "text": "당신이 잘 알고있는 노래로 테스트하고 그것은 합리적으로 잘 알려져 있습니다 (예술가를 추가하면 도움이됩니다). 만약 곡이 돌아오지 않는다면 다른 노래를 시도하십시오; 연속으로 여러 노래가 실패하면 네트워크가 서비스에 도달하지 못하거나 서버가 잘못 구성 될 수 있습니다.",
+      "revision": "fe813ed2f4087c89",
+      "text": "당신이 잘 알고있는 노래로 테스트하고 그것은 합리적으로 잘 알려져 있습니다 (아티스트를 추가하면 도움이됩니다). 만약 곡이 돌아오지 않는다면 다른 노래를 시도하십시오; 연속으로 여러 노래가 실패하면 네트워크가 서비스에 도달하지 못하거나 서버가 잘못 구성 될 수 있습니다.",
       "state": "ai"
     },
     {
       "id": "harmonyos.third_party_validate_tip_cover",
       "en": "Test with a song you know well and that is reasonably well known (adding the artist helps). If no cover comes back, try another song; if several in a row fail, your network may not reach the service or the server may be misconfigured.",
       "group": "Library & metadata",
-      "revision": "fb7ca64abebcf963",
-      "text": "당신이 잘 알고있는 노래와 테스트하고 그것은 합리적으로 잘 알려져 있습니다 (예술가를 추가하면 도움이됩니다). 만약 덮개가 돌아오지 않는다면 다른 노래를 시도하십시오; 연속으로 여러 노래가 실패하면 네트워크가 서비스에 도달하지 않거나 서버가 잘못 구성 될 수 있습니다.",
+      "revision": "d47a020c391ebdd1",
+      "text": "당신이 잘 알고있는 노래와 테스트하고 그것은 합리적으로 잘 알려져 있습니다 (아티스트를 추가하면 도움이됩니다). 만약 덮개가 돌아오지 않는다면 다른 노래를 시도하십시오; 연속으로 여러 노래가 실패하면 네트워크가 서비스에 도달하지 않거나 서버가 잘못 구성 될 수 있습니다.",
       "state": "ai"
     },
     {
@@ -36718,8 +36718,8 @@
       "id": "harmonyos.metafill_stat_filled",
       "en": "%d filled",
       "group": "Library & metadata",
-      "revision": "bdfbbe0a74542a91",
-      "text": "%d 조회수",
+      "revision": "2ee94a6b6df9c66a",
+      "text": "%d개 보완됨",
       "state": "ai"
     },
     {
@@ -37030,8 +37030,8 @@
       "id": "harmonyos.year_cold_start_title",
       "en": "%s Picks",
       "group": "General",
-      "revision": "9d0d2ca81b71ed2a",
-      "text": "%s 조회수",
+      "revision": "e6831e9700b268f1",
+      "text": "%s 추천곡",
       "state": "ai"
     },
     {
@@ -37126,8 +37126,8 @@
       "id": "harmonyos.ob_prev",
       "en": "Back",
       "group": "Connections & sync",
-      "revision": "14f5e1204fca999b",
-      "text": "뒤로",
+      "revision": "a446fc67a8db1b35",
+      "text": "이전",
       "state": "ai"
     },
     {
@@ -37246,9 +37246,9 @@
       "id": "harmonyos.ob_src_local_desc",
       "en": "No server, no account. Drop audio files into the SonaWave music folder or pick a few from Files, and you are listening right away. Artwork, lyrics and album info are read automatically.",
       "group": "Connections & sync",
-      "revision": "9410a216e3b0ea5b",
-      "text": "서버가 없고 계정이 없습니다. SonaWave 음악 폴더에 오디오 파일을 떨어 뜨리거나 파일에서 몇 개를 선택하고 즉시 듣고 있습니다.",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "harmonyos.ob_src_navidrome_title",
@@ -37342,9 +37342,9 @@
       "id": "harmonyos.ob_src_jellyfin_desc",
       "en": "Jellyfin is the open-source fork of Emby - same idea, free, no paywall. If it already runs your movies and shows, its music library plugs straight in; SonaWave reads only the music side.",
       "group": "Connections & sync",
-      "revision": "55b05c2832efbda4",
-      "text": "Jellyfin은 Emby의 오픈 소스 포크입니다 - 동일한 아이디어, 무료, 지불 벽이 없습니다.이 이미 영화와 쇼를 실행하는 경우 음악 라이브러리이 바로 연결됩니다; SonaWave은 음악 측면 만 읽습니다.",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "harmonyos.ob_title_connect",
@@ -37471,8 +37471,8 @@
       "id": "harmonyos.step_prev",
       "en": "Back",
       "group": "General",
-      "revision": "a729ed2a5201f8bc",
-      "text": "뒤로",
+      "revision": "3f46af182819fda6",
+      "text": "이전",
       "state": "ai"
     },
     {
@@ -37583,9 +37583,9 @@
       "id": "harmonyos.ob_sum_bitrate",
       "en": "Bitrate",
       "group": "Connections & sync",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "1cb002397a1a3bdb",
+      "text": "비트 전송률",
+      "state": "ai"
     },
     {
       "id": "harmonyos.ob_sum_download",
@@ -37759,9 +37759,9 @@
       "id": "harmonyos.ob_multi_addr_delete_confirm",
       "en": "Remove this address? Its own settings will be removed too.",
       "group": "Connections & sync",
-      "revision": "96b981b619460556",
-      "text": "이 주소를 제거하세요?자신의 설정도 제거됩니다.",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "harmonyos.ob_multi_addr_same_opts",
@@ -37799,9 +37799,9 @@
       "id": "harmonyos.ob_way1_desc",
       "en": "Use the system Files app, or connect the phone to a computer, and copy audio files into the folder below. It is this app's public directory: no extra permission, no limit, and nothing to redo after a reinstall. Cover, lyrics and metadata can be written either inside the audio file (embedded) or as companion files next to it (external).",
       "group": "Connections & sync",
-      "revision": "4c640b24fc3d420f",
-      "text": "시스템 파일 앱을 사용하거나 휴대폰을 컴퓨터에 연결하고 오디오 파일을 아래 폴더로 복사합니다.이 앱의 공개 디렉터리입니다 : 추가 권한이 없고 제한이 없으며 재설치 후 다시 할 수있는 것이 없습니다. 커버, 곡 및 메타데이터는 오디오 파일 내부 (입장) 또는 옆에있는 동반 파일 (외부)으로 작성할 수 있습니다.",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "harmonyos.ob_way2_title",
@@ -37903,9 +37903,9 @@
       "id": "harmonyos.ob_account_guest_desc",
       "en": "Items marked VIP are member features — skipping them costs you nothing. Sign in with your HUAWEI ID to restore a previous purchase.",
       "group": "Accounts & membership",
-      "revision": "8989945800043800",
-      "text": "VIP 표시된 항목은 멤버 기능이며, 그 기능을 놓치면 아무런 비용이 들지 않습니다.HUAWEI ID로 로그인하여 이전 구매를 복원합니다.",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "harmonyos.ob_account_vip_desc",
@@ -37943,8 +37943,8 @@
       "id": "harmonyos.ob_login_ok",
       "en": "Signed in",
       "group": "Accounts & membership",
-      "revision": "5fbbb26937e30119",
-      "text": "서명된 IN",
+      "revision": "86b9a3a4fd6da665",
+      "text": "로그인됨",
       "state": "ai"
     },
     {
@@ -38111,9 +38111,9 @@
       "id": "harmonyos.skip_ssl_short",
       "en": "Skip cert check",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "2752b0cf5fea1b4d",
+      "text": "인증서 확인 건너뛰기",
+      "state": "ai"
     },
     {
       "id": "harmonyos.enable_folder_function",
@@ -38399,8 +38399,8 @@
       "id": "harmonyos.rec_refresh_never",
       "en": "Never",
       "group": "General",
-      "revision": "d7979affa5b9ac62",
-      "text": "결코",
+      "revision": "3c08ed68fac1fd6f",
+      "text": "자동 업데이트 안 함",
       "state": "ai"
     },
     {
@@ -38479,9 +38479,9 @@
       "id": "harmonyos.server_icon_reset_all_confirm",
       "en": "Clear all custom server icons? They will revert to the default text badges.",
       "group": "Connections & sync",
-      "revision": "5c2961bfced7a417",
-      "text": "모든 사용자 지정 서버 아이콘을 삭제?그들은 기본 텍스트 배지로 돌아갑니다.",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "harmonyos.server_icon_pick_gallery",
@@ -38599,9 +38599,9 @@
       "id": "harmonyos.cloud_http_read_only",
       "en": "HTTP directories are read-only. Favorites, playlists and listening progress stay on this device.",
       "group": "Connections & sync",
-      "revision": "b7f00fc3348597df",
-      "text": "HTTP 디렉토리는 읽기 전용이며, 좋아하는 목록, 재생목록 및 듣기 진행은 이 장치에 남아 있습니다.",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "harmonyos.cloud_read_only_hint",
@@ -38711,9 +38711,9 @@
       "id": "harmonyos.ob_hint_httpdir",
       "en": "Paste the full directory URL. Alternate URLs can use different paths to the same library. Use HTTPS with passwords.",
       "group": "Connections & sync",
-      "revision": "c06c4eab905a3cff",
-      "text": "전체 디렉터리 URL을 삽입합니다.다른 URL은 동일한 라이브러리로의 다른 경로를 사용할 수 있습니다.HTTPS는 암호와 함께 사용됩니다.",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "harmonyos.httpdir_sync_failed",
@@ -38799,9 +38799,9 @@
       "id": "harmonyos.song_missing_remove_message",
       "en": "The source file of \"%s\" was deleted from the server and cannot be played. Remove it from this playlist?",
       "group": "Library & metadata",
-      "revision": "2f2083922b8b5c45",
-      "text": "\"%s\"의 소스 파일은 서버에서 삭제되었으며 재생할 수 없습니다.이 재생목록에서 삭제?",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "harmonyos.song_missing_unstar_message",
@@ -38959,8 +38959,8 @@
       "id": "harmonyos.local_delete_skipped_n",
       "en": ", %d skipped",
       "group": "General",
-      "revision": "467d7a164cf1c609",
-      "text": "%d 조회수",
+      "revision": "75eb41723a53ea83",
+      "text": ", %d곡 건너뜀",
       "state": "ai"
     },
     {
@@ -39151,8 +39151,8 @@
       "id": "harmonyos.local_move_result_ok",
       "en": "Moved %d songs",
       "group": "General",
-      "revision": "0b53d3b516f117b0",
-      "text": "%d 노래",
+      "revision": "09334395387950e9",
+      "text": "%d곡 이동 완료",
       "state": "ai"
     },
     {
@@ -39359,9 +39359,9 @@
       "id": "harmonyos.first_sync_tip_msg",
       "en": "Songs you later add, delete or replace in your music folder or cloud drive won't sync to your library automatically. When that happens, tap the cloud button at the far top right of Home (Sync Metadata) to sync again.",
       "group": "Connections & sync",
-      "revision": "2535e96b9d3eaf9b",
-      "text": "음악 폴더 또는 클라우드 드라이브에서 나중에 추가, 삭제 또는 교체한 노래는 라이브러리에 자동으로 동기화되지 않습니다.그 일이 발생하면 홈 (동기 메타데이터)의 오른쪽 상단에 있는 클라우드 버튼을 탭하여 다시 동기화합니다.",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "harmonyos.first_sync_tip_ok",
@@ -39687,8 +39687,8 @@
       "id": "harmonyos.progress_elapsed",
       "en": "Elapsed %s",
       "group": "General",
-      "revision": "b39b89a6d6cad8c4",
-      "text": "%s 조회수",
+      "revision": "f593256de8818cb4",
+      "text": "경과 시간: %s",
       "state": "ai"
     },
     {
@@ -40663,9 +40663,9 @@
       "id": "harmonyos.report_copy_ticket",
       "en": "Copy ticket",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "b03926ec1fa0b03c",
+      "text": "문의 번호 복사",
+      "state": "ai"
     },
     {
       "id": "harmonyos.report_ticket_copied",
@@ -40871,8 +40871,8 @@
       "id": "harmonyos.smb_discover_stop",
       "en": "Stop",
       "group": "Library & metadata",
-      "revision": "4f5bb1ba800f3166",
-      "text": "정지",
+      "revision": "4ae21ebcaa6edc80",
+      "text": "스캔 중지",
       "state": "ai"
     },
     {
@@ -40935,8 +40935,8 @@
       "id": "harmonyos.media_kind_mismatch_msg",
       "en": "The server found is %s, but you are adding a %s server. Logging in with this address will fail unless you also change the server type to %s. Fill in the address anyway?",
       "group": "General",
-      "revision": "42d43d73325ccfab",
-      "text": "찾은 서버는 %s이지만 %s 서버를 추가하고 있습니다.이 주소로 로그인하면 서버 타입도 %s로 변경하지 않는 한 실패합니다.",
+      "revision": "455c2229b01e7f24",
+      "text": "검색된 서버는 %s이지만 현재 추가하는 서버는 %s입니다. 서버 유형을 %s(으)로 바꾸지 않으면 이 주소로 로그인할 수 없습니다. 그래도 주소를 입력할까요?",
       "state": "ai"
     },
     {
@@ -41071,9 +41071,9 @@
       "id": "harmonyos.lyric_calibrate",
       "en": "Calibrate",
       "group": "Lyrics & subtitles",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "d4097554bc8890db",
+      "text": "가사 싱크 조정",
+      "state": "ai"
     },
     {
       "id": "harmonyos.lyric_calibrate_hint",
@@ -41135,8 +41135,8 @@
       "id": "harmonyos.lyric_align_here",
       "en": "To playhead",
       "group": "Lyrics & subtitles",
-      "revision": "0619d29f7ecc2735",
-      "text": "Playhead에 관해",
+      "revision": "118116209d9af55f",
+      "text": "재생 위치에 맞추기",
       "state": "ai"
     },
     {
@@ -41223,8 +41223,8 @@
       "id": "harmonyos.lyric_calibrate_front_stop",
       "en": "At previous line",
       "group": "Lyrics & subtitles",
-      "revision": "d4afa19b2b89cf87",
-      "text": "이전 라인에서",
+      "revision": "d3b5d3d8e8c466fb",
+      "text": "이전 줄에 도달했습니다",
       "state": "ai"
     },
     {
@@ -41263,8 +41263,8 @@
       "id": "harmonyos.lyric_global_offset_desc",
       "en": "Shifts every song, to offset Bluetooth headphone latency. For a single song, long-press its lyrics on the player",
       "group": "Lyrics & subtitles",
-      "revision": "f43beebcafb21567",
-      "text": "Bluetooth 헤드폰 지연을 보상하기 위해 각 곡을 전환합니다. 단일 곡을 위해 플레이어에 곡을 오랫동안 누르십시오.",
+      "revision": "925686e140b9a968",
+      "text": "Bluetooth 이어폰의 지연을 보정하기 위해 모든 곡의 가사 표시를 앞당기거나 늦춥니다. 한 곡만 조정하려면 재생 화면에서 가사를 길게 누르세요.",
       "state": "ai"
     },
     {
@@ -41279,9 +41279,9 @@
       "id": "harmonyos.lyric_freeze_ok",
       "en": "Written to the .lrc sidecar",
       "group": "Lyrics & subtitles",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "512a535f279c5083",
+      "text": "연결된 .lrc 파일에 저장했습니다",
+      "state": "ai"
     },
     {
       "id": "harmonyos.lyric_freeze_failed",
@@ -41703,8 +41703,8 @@
       "id": "harmonyos.bitrate_direct_label",
       "en": "Direct bitrate",
       "group": "General",
-      "revision": "7c6e94404b5e6191",
-      "text": "직접 비트",
+      "revision": "568ced8c9b598210",
+      "text": "직접 연결 시 비트 전송률",
       "state": "ai"
     },
     {
@@ -41943,8 +41943,8 @@
       "id": "harmonyos.usb_dev_none",
       "en": "No USB DAC detected",
       "group": "Playback & audio",
-      "revision": "524ba56989cee1f2",
-      "text": "USB DAC 발견",
+      "revision": "3cb9545612fdd469",
+      "text": "USB DAC를 찾을 수 없습니다",
       "state": "ai"
     },
     {
@@ -42223,9 +42223,9 @@
       "id": "harmonyos.listen_meta_chapter_title",
       "en": "Chapter title",
       "group": "Audiobooks & podcasts",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "53510530ced69c2e",
+      "text": "챕터 제목",
+      "state": "ai"
     },
     {
       "id": "harmonyos.listen_meta_chapter_no",
@@ -42271,8 +42271,8 @@
       "id": "harmonyos.usb_volume",
       "en": "Output volume",
       "group": "Playback & audio",
-      "revision": "4019df8e2f1eaab2",
-      "text": "수출 Volume",
+      "revision": "f6a3e704b22ba3cd",
+      "text": "출력 음량",
       "state": "ai"
     },
     {
@@ -42295,9 +42295,9 @@
       "id": "harmonyos.usb_out_bits",
       "en": "Output bit depth",
       "group": "Playback & audio",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "1cf849f3273e855b",
+      "text": "출력 비트 깊이",
+      "state": "ai"
     },
     {
       "id": "harmonyos.usb_out_rate",
@@ -42311,8 +42311,8 @@
       "id": "harmonyos.usb_auto",
       "en": "Auto",
       "group": "Playback & audio",
-      "revision": "4d4f8819d32a9f81",
-      "text": "자동차",
+      "revision": "10863fc356603c0c",
+      "text": "자동",
       "state": "ai"
     },
     {
@@ -42359,8 +42359,8 @@
       "id": "harmonyos.usb_dsd_auto",
       "en": "Auto",
       "group": "Playback & audio",
-      "revision": "31d93e0a277595ee",
-      "text": "자동차",
+      "revision": "711a6da74e568e68",
+      "text": "자동",
       "state": "ai"
     },
     {
@@ -42487,8 +42487,8 @@
       "id": "harmonyos.usb_software_volume",
       "en": "Software volume",
       "group": "Playback & audio",
-      "revision": "ae54729d44e8c7dc",
-      "text": "소프트웨어 Volume",
+      "revision": "4fab9031ff0668eb",
+      "text": "소프트웨어 음량",
       "state": "ai"
     },
     {
@@ -42623,8 +42623,8 @@
       "id": "harmonyos.open_with_switch_confirm",
       "en": "Switch and play",
       "group": "General",
-      "revision": "7cd1d8a2ab7824a6",
-      "text": "스위치 & 플레이",
+      "revision": "99663696a10597e7",
+      "text": "전환 후 재생",
       "state": "ai"
     },
     {
@@ -42639,8 +42639,8 @@
       "id": "harmonyos.open_with_create_confirm",
       "en": "Create and play",
       "group": "General",
-      "revision": "c7c1d91f724b1199",
-      "text": "창조 및 플레이",
+      "revision": "59efaff851cdd993",
+      "text": "만들고 재생",
       "state": "ai"
     },
     {
@@ -42911,9 +42911,9 @@
       "id": "harmonyos.upload_to_drive_double_traffic",
       "en": "This song is not downloaded yet, so it must be downloaded first — that uses twice the data. Continue?",
       "group": "General",
-      "revision": "410ebb60ff0ed821",
-      "text": "이 노래는 아직 다운로드되지 않으므로 먼저 다운로드해야합니다.이 노래는 데이터의 두 배를 사용합니다.",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "harmonyos.upload_to_drive_all_on_drive",
@@ -42959,9 +42959,9 @@
       "id": "harmonyos.upload_to_drive_queue_download",
       "en": "Queue downloads",
       "group": "Downloads & cache",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "13694208331be27a",
+      "text": "다운로드 대기열에 추가",
+      "state": "ai"
     },
     {
       "id": "harmonyos.vip_feature_upload_drive",
@@ -43063,8 +43063,8 @@
       "id": "harmonyos.radio_sub_never",
       "en": "Never",
       "group": "General",
-      "revision": "0029da06ca7c2cef",
-      "text": "결코",
+      "revision": "8f6f30ec6fed8461",
+      "text": "한 번도 없음",
       "state": "ai"
     },
     {
@@ -43095,9 +43095,9 @@
       "id": "harmonyos.radio_sub_delete",
       "en": "Delete record",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "1dad539787e73427",
+      "text": "기록 삭제",
+      "state": "ai"
     },
     {
       "id": "harmonyos.radio_sub_last_ok",
@@ -43127,8 +43127,8 @@
       "id": "harmonyos.metafill_elapsed",
       "en": "Elapsed %s",
       "group": "Library & metadata",
-      "revision": "3b4861110e7e1ac1",
-      "text": "%s 조회수",
+      "revision": "1d7495b355ccdad0",
+      "text": "경과 시간: %s",
       "state": "ai"
     },
     {
@@ -43263,8 +43263,8 @@
       "id": "harmonyos.ob_drive_account_ok",
       "en": "Signed in",
       "group": "Accounts & membership",
-      "revision": "b74ccfeac99ac6b7",
-      "text": "서명된 IN",
+      "revision": "bf1fffc7ada0978f",
+      "text": "로그인됨",
       "state": "ai"
     },
     {
@@ -43415,17 +43415,17 @@
       "id": "harmonyos.baidupan_app_dir_display",
       "en": "我的应用数据/听澜盒 (My App Data)",
       "group": "Playback & audio",
-      "revision": "7482cc585da6d333",
-      "text": "我的应用数据/听澜盒 (내 앱 데이터)",
+      "revision": "331e75cc6effe759",
+      "text": "我的应用数据/听澜盒(내 앱 데이터)",
       "state": "ai"
     },
     {
       "id": "harmonyos.baidupan_folder_hint",
       "en": "Baidu only lets third-party apps read their own app folder. In Baidu Netdisk, move your music folder into \"我的应用数据/听澜盒\". Moving within the netdisk is instant, nothing is re-uploaded.",
       "group": "Library & metadata",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "f22fec874314dac3",
+      "text": "Baidu는 타사 앱이 자체 폴더만 읽을 수 있도록 허용합니다. Baidu Netdisk에서 음악 폴더를 ‘我的应用数据/听澜盒’로 옮기세요. 다시 업로드할 필요 없이 즉시 이동합니다.",
+      "state": "ai"
     },
     {
       "id": "harmonyos.baidupan_speed_hint",
@@ -43471,9 +43471,9 @@
       "id": "harmonyos.baidupan_wrong_account",
       "en": "Use the original Baidu account to reauthorize. To use another account, add a server.",
       "group": "Accounts & membership",
-      "revision": "ef3909093106cee1",
-      "text": "원래의 Baidu 계정을 사용하여 재허가를 받으십시오.다른 계정을 사용하려면 서버를 추가하십시오.",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "harmonyos.baidupan_daily_limit",
@@ -43519,9 +43519,9 @@
       "id": "harmonyos.remote_sync_resume_hint",
       "en": "“%s” has an unfinished metadata sync. Continue? Songs already scanned will be kept.",
       "group": "Connections & sync",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "1ecb3be55647228f",
+      "text": "‘%s’의 메타데이터 동기화가 끝나지 않았습니다. 이어서 진행할까요? 이미 스캔한 곡은 유지됩니다.",
+      "state": "ai"
     },
     {
       "id": "harmonyos.remote_sync_resume_continue",
@@ -43687,16 +43687,16 @@
       "id": "harmonyos.baidupan_app_dir_empty",
       "en": "No songs in \"我的应用数据/听澜盒\" yet. Move your music there in Baidu Netdisk first.",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "bf1c343f4937d6d8",
+      "text": "‘我的应用数据/听澜盒’에 아직 곡이 없습니다. 먼저 Baidu Netdisk에서 이 폴더로 음악을 옮기세요.",
+      "state": "ai"
     },
     {
       "id": "harmonyos.baidupan_rescan_confirm",
       "en": "Rescan the \"我的应用数据/听澜盒\" folder in Baidu Netdisk to add new songs and remove deleted ones?",
       "group": "Library & metadata",
-      "revision": "ce8baa126f992bd6",
-      "text": "Baidu Netdisk에서 \"我的应用数据/听澜盒\" 폴더를 복구하여 새 노래를 추가하고 삭제한 노래를 제거합니까?",
+      "revision": "858c3d6adcfd4e44",
+      "text": "Baidu Netdisk의 ‘我的应用数据/听澜盒’ 폴더를 다시 스캔하여 새 곡을 추가하고 삭제된 곡을 목록에서 제거할까요?",
       "state": "ai"
     },
     {
@@ -43735,8 +43735,8 @@
       "id": "harmonyos.baidupan_auth_title",
       "en": "Authorize Baidu Netdisk",
       "group": "Connections & sync",
-      "revision": "0bb582a03ae57fd5",
-      "text": "Baidu Netdisk 조회수",
+      "revision": "6c23e4ad09fe39f4",
+      "text": "Baidu Netdisk 접근 허용",
       "state": "ai"
     },
     {
@@ -43839,8 +43839,8 @@
       "id": "harmonyos.ob_baidu_auth_hint",
       "en": "Authorization only covers the \"我的应用数据/听澜盒\" folder. You can revoke it any time in your Baidu account settings.",
       "group": "Connections & sync",
-      "revision": "f666313d757c7862",
-      "text": "권한은 \"我的应用数据/听澜盒\" 폴더에만 적용됩니다.당신은 언제든지 Baidu 계정 설정을 통해 권한을 취소할 수 있습니다.",
+      "revision": "b1cd03471c4c85f8",
+      "text": "‘我的应用数据/听澜盒’ 폴더에만 접근할 수 있습니다. Baidu 계정 설정에서 언제든지 권한을 취소할 수 있습니다.",
       "state": "ai"
     },
     {
@@ -43951,9 +43951,9 @@
       "id": "harmonyos.radio_group_delete_confirm",
       "en": "Delete group \"%s\"? The stations in it will not be deleted.",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "6aabd9e59a68067b",
+      "text": "‘%s’ 그룹을 삭제할까요? 그룹 안의 방송국은 삭제되지 않습니다.",
+      "state": "ai"
     },
     {
       "id": "harmonyos.radio_group_op_failed",
@@ -44239,9 +44239,9 @@
       "id": "harmonyos.ob_hint_abs",
       "en": "Use the address of the Audiobookshelf web app (default port 13378; with docker, use the port you mapped) and the same username and password you use there. Audio only: ebook-only items and video files are hidden.",
       "group": "Connections & sync",
-      "revision": "838721174c4c5aba",
-      "text": "Audiobookshelf 웹 애플리케이션의 주소 (기본 포트 13378; 도커와 함께, 당신이 매핑 한 포트를 사용)와 당신이 그곳에서 사용하는 동일한 사용자 이름과 암호를 사용합니다.",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "harmonyos.abs_resume_toast",
@@ -44343,8 +44343,8 @@
       "id": "harmonyos.shelf_play_direct",
       "en": "Play directly",
       "group": "Audiobooks & podcasts",
-      "revision": "49945b6e95620b8c",
-      "text": "직접 플레이",
+      "revision": "6a6ab29eb5464490",
+      "text": "바로 재생",
       "state": "ai"
     },
     {
@@ -44623,16 +44623,16 @@
       "id": "harmonyos.shelf_multi_select",
       "en": "Select",
       "group": "Audiobooks & podcasts",
-      "revision": "c2ed792ea52e05f5",
-      "text": "선택하기",
+      "revision": "84f0c59e37fb9edf",
+      "text": "다중 선택",
       "state": "ai"
     },
     {
       "id": "harmonyos.store_tab",
       "en": "Store",
       "group": "General",
-      "revision": "63bac9ed42e31451",
-      "text": "스토어",
+      "revision": "c25602b580131b40",
+      "text": "서점",
       "state": "ai"
     },
     {
@@ -44847,16 +44847,16 @@
       "id": "harmonyos.listen_author_with_colon",
       "en": "Author: %s",
       "group": "Audiobooks & podcasts",
-      "revision": "88ac7da98822e1e9",
-      "text": "상품명 : %s",
+      "revision": "9d09691df9dac3c2",
+      "text": "저자: %s",
       "state": "ai"
     },
     {
       "id": "harmonyos.listen_book_with_colon",
       "en": "Book: %s",
       "group": "Audiobooks & podcasts",
-      "revision": "e5471da5fe076595",
-      "text": "상품명 : %s",
+      "revision": "a228eb180edef2c2",
+      "text": "도서: %s",
       "state": "ai"
     },
     {
@@ -44935,8 +44935,8 @@
       "id": "harmonyos.fn_relay_waited_sec",
       "en": "Waited %d s",
       "group": "General",
-      "revision": "6f9802c95876d7a3",
-      "text": "%d S 를 기다리다",
+      "revision": "8237c5e19e5d9d5d",
+      "text": "%d초 대기함",
       "state": "ai"
     },
     {
@@ -44951,9 +44951,9 @@
       "id": "harmonyos.chapter_order_reset_done",
       "en": "Default chapter order restored",
       "group": "Audiobooks & podcasts",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "03551ece55c04d1c",
+      "text": "챕터 순서를 기본값으로 복원했습니다",
+      "state": "ai"
     },
     {
       "id": "harmonyos.selected_books_count",
@@ -45071,8 +45071,8 @@
       "id": "harmonyos.books_title_with_count",
       "en": "Books (%d/%d)",
       "group": "Audiobooks & podcasts",
-      "revision": "aaad3f12e66d9515",
-      "text": "상품명 (%d / %d)",
+      "revision": "17fd6dbccf7e9c80",
+      "text": "도서(%d/%d)",
       "state": "ai"
     },
     {
@@ -45231,8 +45231,8 @@
       "id": "harmonyos.book_meta_title",
       "en": "Title",
       "group": "Audiobooks & podcasts",
-      "revision": "efc807955a17b6fe",
-      "text": "제목",
+      "revision": "8be35e8cfe98ee90",
+      "text": "책 제목",
       "state": "ai"
     },
     {
@@ -45247,8 +45247,8 @@
       "id": "harmonyos.book_meta_subtitle",
       "en": "Subtitle",
       "group": "Lyrics & subtitles",
-      "revision": "e35d512cb9a7be00",
-      "text": "주제 Subtitle",
+      "revision": "531c383b6ea406a2",
+      "text": "부제목",
       "state": "ai"
     },
     {
@@ -45271,8 +45271,8 @@
       "id": "harmonyos.book_meta_year",
       "en": "Year",
       "group": "Audiobooks & podcasts",
-      "revision": "0edd2addab320c04",
-      "text": "올해",
+      "revision": "fcf968193e8926e7",
+      "text": "연도",
       "state": "ai"
     },
     {
@@ -45599,16 +45599,16 @@
       "id": "harmonyos.qr_approve_sync_too_big",
       "en": "Your setup is too large to send. Signing in without it.",
       "group": "Connections & sync",
-      "revision": "ec0aea99e244b1b9",
-      "text": "당신의 설정은 전송하기에 너무 크다.이없이 서명.",
+      "revision": "de7890c658e7cedb",
+      "text": "설정 데이터가 너무 커서 보낼 수 없습니다. 설정을 동기화하지 않고 로그인합니다.",
       "state": "ai"
     },
     {
       "id": "harmonyos.qr_approve_sync_failed",
       "en": "Couldn't encrypt your setup. Signing in without it.",
       "group": "Connections & sync",
-      "revision": "5ca53311a61e64e8",
-      "text": "당신의 설치를 암호화 할 수 없습니다.그것없이 로그인.",
+      "revision": "a8fbd6fc97990d36",
+      "text": "설정을 암호화하지 못했습니다. 설정을 동기화하지 않고 로그인합니다.",
       "state": "ai"
     },
     {
@@ -45647,8 +45647,8 @@
       "id": "harmonyos.qr_approve_failed",
       "en": "Failed: %s",
       "group": "General",
-      "revision": "0213a98a1ec2dc6b",
-      "text": "실패자 : %s",
+      "revision": "88335dfb8cd0575c",
+      "text": "실패: %s",
       "state": "ai"
     },
     {
@@ -45991,8 +45991,8 @@
       "id": "harmonyos.ob_hw_logged_in",
       "en": "Signed in: %s",
       "group": "Connections & sync",
-      "revision": "022283b679c60e68",
-      "text": "상품명 : %s",
+      "revision": "567fd8e0026d0b44",
+      "text": "로그인됨: %s",
       "state": "ai"
     },
     {
@@ -46135,8 +46135,8 @@
       "id": "harmonyos.qr_restore_applying",
       "en": "Restoring settings…",
       "group": "Accounts & membership",
-      "revision": "efb70313633b6105",
-      "text": "설정을 복원하기 위해...",
+      "revision": "2e883bb23d7d24a2",
+      "text": "설정 복원 중…",
       "state": "ai"
     },
     {
@@ -46335,8 +46335,8 @@
       "id": "harmonyos.listen_mode_caution_no_remind",
       "en": "Don't remind me again",
       "group": "Audiobooks & podcasts",
-      "revision": "e4f2b312347aba0e",
-      "text": "다시는 나를 기억하지 마라",
+      "revision": "ead2ca14b0b5b6f9",
+      "text": "다시 알리지 않기",
       "state": "ai"
     },
     {
@@ -46359,9 +46359,9 @@
       "id": "harmonyos.settings_metadata_sync_desc_note",
       "en": "Fewer network requests, faster pages and richer Home picks (VIP). Also on the top-right of Home",
       "group": "Library & metadata",
-      "revision": "bc886a93f2c37b7f",
-      "text": "덜 네트워크 요청, 더 빠른 페이지 및 더 풍부한 홈 옵션(VIP)",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "harmonyos.settings_metadata_sync_desc_local",
@@ -46375,9 +46375,9 @@
       "id": "harmonyos.settings_metadata_sync_desc_local_note",
       "en": "Faster pages and richer Home picks (VIP). Also on the top-right of Home",
       "group": "Library & metadata",
-      "revision": "b001a57ab75f74ae",
-      "text": "더 빠른 페이지와 더 풍부한 홈 옵션(VIP)",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "harmonyos.qr_scan_no_camera",
@@ -46447,8 +46447,8 @@
       "id": "harmonyos.default_cover_hint_artist",
       "en": "Shown for artists without a photo",
       "group": "Library & metadata",
-      "revision": "7664ae9b9a9255f7",
-      "text": "사진 없이 예술가를 위한 쇼",
+      "revision": "7aa01525f18f50fc",
+      "text": "사진 없이 아티스트를 위한 쇼",
       "state": "ai"
     },
     {
@@ -46479,9 +46479,9 @@
       "id": "harmonyos.vip_feature_custom_cover",
       "en": "Custom default cover",
       "group": "Library & metadata",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "727b705350245f87",
+      "text": "기본 커버 맞춤 설정",
+      "state": "ai"
     },
     {
       "id": "harmonyos.cover_crop_hint",
@@ -46511,9 +46511,9 @@
       "id": "harmonyos.cast_ui_mode_desc",
       "en": "Remembers the cast layout separately. TV layout requires a window aspect ratio of at least 3:2; it falls back below this ratio and returns when widened.",
       "group": "General",
-      "revision": "ea5e033770aa8487",
-      "text": "TV 레이아웃은 최소한 3:2의 창의 측면 비율을 필요로 하며, 이 비율 아래로 떨어지며 확장할 때 반환됩니다.",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "harmonyos.ui_mode_title",
@@ -46535,8 +46535,8 @@
       "id": "harmonyos.open_player_page",
       "en": "Open player",
       "group": "Playback & audio",
-      "revision": "997cce4433e4146f",
-      "text": "오픈 플레이어",
+      "revision": "c44c50fa73cf47a8",
+      "text": "플레이어 열기",
       "state": "ai"
     },
     {
@@ -46631,8 +46631,8 @@
       "id": "harmonyos.ui_mode_pc",
       "en": "Desktop",
       "group": "General",
-      "revision": "e34d557fb42982e2",
-      "text": "데스크톱",
+      "revision": "d7964af9f4d65f65",
+      "text": "PC 화면",
       "state": "ai"
     },
     {
@@ -46863,8 +46863,8 @@
       "id": "harmonyos.pc_col_song",
       "en": "Title",
       "group": "Library & metadata",
-      "revision": "764991569d7d9e63",
-      "text": "제목",
+      "revision": "3c70effb0e14900d",
+      "text": "곡명",
       "state": "ai"
     },
     {
@@ -46887,24 +46887,24 @@
       "id": "harmonyos.pc_col_duration",
       "en": "Time",
       "group": "General",
-      "revision": "2d9330a3d2dfd4d0",
-      "text": "시간",
+      "revision": "e684f83d71273d7b",
+      "text": "재생 시간",
       "state": "ai"
     },
     {
       "id": "harmonyos.cast_play",
       "en": "Cast to Device",
       "group": "Playback & audio",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "0efdc90c049a4ce6",
+      "text": "기기로 전송",
+      "state": "ai"
     },
     {
       "id": "harmonyos.pc_queue_current",
       "en": "Now Playing",
       "group": "Playlists & queue",
-      "revision": "eb746cfeedc5caea",
-      "text": "지금 재생 중",
+      "revision": "523aaef770b91955",
+      "text": "현재 재생 대기열",
       "state": "ai"
     },
     {
@@ -46967,8 +46967,8 @@
       "id": "harmonyos.pc_sleep_minutes",
       "en": "%d min",
       "group": "Playback & audio",
-      "revision": "cf4358ae7f7f177f",
-      "text": "%d 분",
+      "revision": "9a427bbcc4c184ec",
+      "text": "%d분",
       "state": "ai"
     },
     {
@@ -46991,8 +46991,8 @@
       "id": "harmonyos.sheet_song_count",
       "en": "%d songs",
       "group": "Library & metadata",
-      "revision": "a929f1f396b8f64d",
-      "text": "%d 노래",
+      "revision": "b5b0c3eb5dc60335",
+      "text": "%d곡",
       "state": "ai"
     },
     {
@@ -47015,8 +47015,8 @@
       "id": "harmonyos.pc_not_playing",
       "en": "Not playing",
       "group": "Playback & audio",
-      "revision": "cf704e406a27d132",
-      "text": "재생 중 아님",
+      "revision": "6ebf8c7ec16bdc41",
+      "text": "재생 중인 곡 없음",
       "state": "ai"
     },
     {
@@ -47064,24 +47064,24 @@
       "id": "harmonyos.tray_play_mode",
       "en": "Playback mode",
       "group": "Playback & audio",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "4e09ef47d98479d2",
+      "text": "재생 모드",
+      "state": "ai"
     },
     {
       "id": "harmonyos.tray_hide_lyrics",
       "en": "Hide desktop lyrics",
       "group": "Lyrics & subtitles",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "3c64aeacc093b448",
+      "text": "데스크톱 가사 숨기기",
+      "state": "ai"
     },
     {
       "id": "harmonyos.tray_nothing",
       "en": "Not playing",
       "group": "General",
-      "revision": "5f15fa34bba5ffc2",
-      "text": "재생 중 아님",
+      "revision": "8dba1638a423dfd7",
+      "text": "재생 중인 곡 없음",
       "state": "ai"
     },
     {
@@ -47104,8 +47104,8 @@
       "id": "harmonyos.song_recovery_not_found",
       "en": "No matching track was found in the current library. The original record was kept.",
       "group": "Library & metadata",
-      "revision": "3f76a5b666c787cf",
-      "text": "현재 라이브러리에서 일치하는 트랙이 발견되지 않았습니다.원본 기록은 유지되었습니다.",
+      "revision": "bc925923641f3cce",
+      "text": "현재 라이브러리에서 일치하는 곡을 찾지 못했습니다. 원래 기록은 유지됩니다.",
       "state": "ai"
     },
     {
@@ -47168,8 +47168,8 @@
       "id": "harmonyos.store_loading_try_again",
       "en": "Try again",
       "group": "General",
-      "revision": "5096ab833baa1a67",
-      "text": "다시 시도하기",
+      "revision": "9da50b6ec13d0b9a",
+      "text": "다시 시도",
       "state": "ai"
     },
     {
@@ -47336,8 +47336,8 @@
       "id": "harmonyos.music_libraries_refreshing",
       "en": "Updating music library selection…",
       "group": "General",
-      "revision": "083659bab892d34c",
-      "text": "음악 라이브러리 선택을 업데이트하기...",
+      "revision": "3fb71506a6c1a4f5",
+      "text": "선택한 음악 라이브러리 업데이트 중…",
       "state": "ai"
     },
     {
@@ -47424,9 +47424,9 @@
       "id": "harmonyos.tv_now_paused",
       "en": "Paused",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "628d3ef49d6fe10d",
+      "text": "일시 정지됨",
+      "state": "ai"
     },
     {
       "id": "harmonyos.folder_image_cover_title",
@@ -47632,9 +47632,9 @@
       "id": "harmonyos.fn_access_code_hint",
       "en": "This NAS requires a fixed access code. It will be remembered on this device after verification.",
       "group": "General",
-      "revision": "cbbd6d7770941c1d",
-      "text": "이 NAS은 고정된 액세스 코드가 필요합니다.이 장치에서는 확인 후에 기억됩니다.",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "harmonyos.fn_access_code_placeholder",
@@ -47800,9 +47800,9 @@
       "id": "harmonyos.ugreen_verify_credentials_hint",
       "en": "Your new username or password is saved after sign-in succeeds. Enter a security code if prompted.",
       "group": "Connections & sync",
-      "revision": "756462fa2513dd62",
-      "text": "새 사용자 이름 또는 비밀번호는 로그인 성공 후 저장됩니다.신용되면 보안 코드를 입력합니다.",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "harmonyos.ugreen_otp_reconnected",
@@ -47848,9 +47848,9 @@
       "id": "harmonyos.ugreen_lyrics_experimental_hint",
       "en": "Experimental: save locally and try to write a same-name .lrc to the NAS (folder write access required). Playback uses local lyrics, then the sidecar, then UGREEN lyrics. Saving empty lyrics removes the local copy and sidecar.",
       "group": "Lyrics & subtitles",
-      "revision": "d1a83f25dc99d9e0",
-      "text": "실험: 로컬로 저장하고 같은 이름의 .lrc를 NAS (폴더 작성 액세스가 필요합니다)에 작성하십시오. 재생은 로컬 텍스트를 사용하고, 다음은 sidecar, 다음은 UGREEN 텍스트입니다.",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "harmonyos.ugreen_lyrics_saved",
@@ -47872,9 +47872,9 @@
       "id": "harmonyos.ugreen_music_unavailable",
       "en": "UGREEN Music is unavailable. Check that it is installed, running, and accessible to this NAS account.",
       "group": "Connections & sync",
-      "revision": "4e22a66c965270d8",
-      "text": "UGREEN 음악은 사용할 수 없습니다.이 NAS 계정에 설치되어 있고 실행되고 있는지 확인합니다.",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "harmonyos.ugreen_music_disabled",
@@ -48040,9 +48040,9 @@
       "id": "harmonyos.fnmusic_sort_year",
       "en": "Release year",
       "group": "Library & metadata",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "ed21b53f3ebd259e",
+      "text": "발매 연도",
+      "state": "ai"
     },
     {
       "id": "harmonyos.fnmusic_sort_album",
@@ -48064,8 +48064,8 @@
       "id": "harmonyos.fnmusic_sort_count",
       "en": "Track count",
       "group": "Library & metadata",
-      "revision": "349d3d7ab83ebfd0",
-      "text": "트랙 계산",
+      "revision": "0569b92ef6a3e3cd",
+      "text": "곡 수",
       "state": "ai"
     },
     {
@@ -48088,8 +48088,8 @@
       "id": "harmonyos.fnmusic_locate_folder",
       "en": "View in folder",
       "group": "Library & metadata",
-      "revision": "6163016bcfbc6ecc",
-      "text": "View in 폴더",
+      "revision": "7f27eed79ab68952",
+      "text": "폴더에서 보기",
       "state": "ai"
     },
     {
@@ -48496,8 +48496,8 @@
       "id": "harmonyos.abs_episode_count",
       "en": "Episodes: %d",
       "group": "Audiobooks & podcasts",
-      "revision": "292c93ef005cd4ff",
-      "text": "상품명 : %d",
+      "revision": "e44e57d18ab5c956",
+      "text": "에피소드 %d개",
       "state": "ai"
     },
     {
@@ -48536,16 +48536,16 @@
       "id": "harmonyos.abs_no_books",
       "en": "No audiobooks",
       "group": "Audiobooks & podcasts",
-      "revision": "6d5cbdd01a72c459",
-      "text": "오디오북이 없음",
+      "revision": "767e5568911d8225",
+      "text": "오디오북이 없습니다",
       "state": "ai"
     },
     {
       "id": "harmonyos.abs_no_podcasts",
       "en": "No podcasts",
       "group": "Audiobooks & podcasts",
-      "revision": "18f9a2443d359ef8",
-      "text": "Podcasts 없음",
+      "revision": "12800639ddf4ffe5",
+      "text": "팟캐스트가 없습니다",
       "state": "ai"
     },
     {
@@ -48568,17 +48568,17 @@
       "id": "harmonyos.abs_auto_shelf",
       "en": "Automatically add listening items to bookshelf",
       "group": "Audiobooks & podcasts",
-      "revision": "85545f6945a572b4",
-      "text": "Bookshelf에 자동으로 청취 항목 추가",
+      "revision": "267612b0c45d1107",
+      "text": "듣는 콘텐츠를 책장에 자동으로 추가",
       "state": "ai"
     },
     {
       "id": "harmonyos.abs_auto_shelf_desc",
       "en": "Items are added when listening time on this device and Audiobookshelf reaches the selected threshold. On first import, items with no listening time on the server use their saved playback position. Turning this off keeps your listening history, resume positions and manually added items.",
       "group": "Audiobooks & podcasts",
-      "revision": "12cef2dd66547105",
-      "text": "이 장치에서 시간을 듣는 동안 항목이 추가되며 Audiobookshelf은 선택한 경계에 도달합니다. 처음으로 가져오면 서버에 시간을 듣지 않는 항목은 저장된 재생 위치를 사용합니다.이 기능을 끄면 듣기 역사, 재개 위치 및 수동으로 항목을 추가합니다.",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "harmonyos.abs_listening_history",
@@ -48792,8 +48792,8 @@
       "id": "harmonyos.abs_library_type_podcast",
       "en": "Type: Podcasts",
       "group": "Audiobooks & podcasts",
-      "revision": "bc1dfc101caab60f",
-      "text": "상품명 : Podcasts",
+      "revision": "9b4f8bd3855be188",
+      "text": "유형: 팟캐스트",
       "state": "ai"
     },
     {
@@ -48856,9 +48856,9 @@
       "id": "harmonyos.abs_auto_shelf_short_desc",
       "en": "Items are added when listening time on this device and Audiobookshelf reaches the selected threshold. On first import, items with no listening time on the server use their saved playback position. Turning this off keeps your listening history, resume positions and manually added items.",
       "group": "Audiobooks & podcasts",
-      "revision": "0a4eb40ee4f36b36",
-      "text": "이 장치에서 시간을 듣는 동안 항목이 추가되며 Audiobookshelf은 선택한 경계에 도달합니다. 처음으로 가져오면 서버에 시간을 듣지 않는 항목은 저장된 재생 위치를 사용합니다.이 기능을 끄면 듣기 역사, 재개 위치 및 수동으로 항목을 추가합니다.",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "harmonyos.abs_auto_shelf_threshold",
@@ -49000,9 +49000,9 @@
       "id": "harmonyos.emby_artist_backdrop_desc",
       "en": "For Emby/Jellyfin. Use the current artist's landscape backdrop in landscape, unfolded foldable, desktop and TV players. Keep the existing background when no image is available. Off by default.",
       "group": "Library & metadata",
-      "revision": "d662592bc7d714e9",
-      "text": "Emby/Jellyfin에 대 한 현재 아티스트의 풍경 배경을 사용 하 여 풍경, 팽창 된 접이식, 데스크탑 및 TV 플레이어. 이미지가 없을 때 기존 배경을 유지 합니다.",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "harmonyos.player_landscape_style",
@@ -49024,8 +49024,8 @@
       "id": "harmonyos.player_enter_landscape",
       "en": "Landscape player",
       "group": "Playback & audio",
-      "revision": "25493d52e7027284",
-      "text": "Landscape 플레이어",
+      "revision": "bae8358c695530f3",
+      "text": "가로 모드로 재생",
       "state": "ai"
     },
     {
@@ -49104,8 +49104,8 @@
       "id": "harmonyos.browse_refresh_cache_tab",
       "en": "Cache & Refresh",
       "group": "Downloads & cache",
-      "revision": "0f9bd2116ef629c3",
-      "text": "캐시 & Refresh",
+      "revision": "76fca9929ec7ac20",
+      "text": "캐시 및 새로고침",
       "state": "ai"
     },
     {
@@ -49480,9 +49480,9 @@
       "id": "harmonyos.cl_lockImportReplace",
       "en": "Restoring will replace this device’s child lock. Enter its current PIN to continue.",
       "group": "General",
-      "revision": "ecacc772868f96ec",
-      "text": "복구는 이 장치의 자녀 잠금을 대체합니다.이 장치의 현재 PIN을 입력하여 계속합니다.",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "harmonyos.cl_lockImportDisable",
@@ -49496,9 +49496,9 @@
       "id": "harmonyos.cl_lockImportRecovery",
       "en": "This device will use the PIN from the profile. Save this new recovery code for this device only. Cancel to skip the import.",
       "group": "Library & metadata",
-      "revision": "e20f539a53536f80",
-      "text": "이 장치는 프로필의 PIN을 사용합니다.이 새로운 복구 코드를 이 장치에만 저장합니다.입력을 건너기 위해 취소합니다.",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "harmonyos.cl_profileCancelled",
@@ -49520,9 +49520,9 @@
       "id": "harmonyos.cl_lockRecoveryHint",
       "en": "Keep this recovery code safe. It replaces the previous code when you save the PIN. Without an email, this is the only way to reset it.",
       "group": "Library & metadata",
-      "revision": "7a517ddc8add1286",
-      "text": "이 복구 코드를 안전하게 유지합니다.이 코드는 PIN을 저장할 때 이전 코드를 대체합니다.이 이메일이 없으면 다시 설정할 수있는 유일한 방법입니다.",
-      "state": "ai"
+      "revision": "new",
+      "text": "",
+      "state": "missing"
     },
     {
       "id": "harmonyos.cl_lockSaved",
@@ -49568,9 +49568,9 @@
       "id": "harmonyos.cl_lockDuration",
       "en": "Stay unlocked",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "dc54d79b82b0fb5e",
+      "text": "잠금 해제 유지 시간",
+      "state": "ai"
     },
     {
       "id": "harmonyos.cl_lockOnce",
@@ -49968,9 +49968,9 @@
       "id": "harmonyos.emby_source_delete_confirm",
       "en": "Delete “%s” from the Emby server? This permanently deletes the original file and cannot be undone.",
       "group": "Connections & sync",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "c11718e0fb69015f",
+      "text": "Emby 서버에서 ‘%s’을(를) 삭제할까요? 서버의 원본 파일이 영구적으로 삭제되며 되돌릴 수 없습니다.",
+      "state": "ai"
     },
     {
       "id": "harmonyos.stop_before_song_delete",
@@ -50024,9 +50024,9 @@
       "id": "harmonyos.hw_drive_skip_backup",
       "en": "Skip this folder",
       "group": "Connections & sync",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "faa4ea708b884ea2",
+      "text": "이 폴더 건너뛰기",
+      "state": "ai"
     },
     {
       "id": "harmonyos.hw_drive_scan_all",

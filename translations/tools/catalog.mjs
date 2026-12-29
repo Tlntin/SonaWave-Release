@@ -87,6 +87,9 @@ function clientCode(locale) {
 function seedClients(flutter,harmony,all) {
   const messages = installerMessages(flutter)
   for (const locale of all ? Object.keys(languages) : ['zh-cn','zh-hk']) {
+    // Beta clients include English fallbacks and may filter different drafts.
+    // Never seed those strings as existing community translations.
+    if (['de','fr','it','pt-br','ru','ja','ko'].includes(locale)) continue
     const arb = clientCode(locale)
     const arbPath = join(flutter,'lib/l10n/app_'+arb+'.arb')
     const stringsPath = folder => join(harmony,'entry/src/main/resources',folder,'element/string.json')
