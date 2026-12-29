@@ -30870,6 +30870,11 @@
     "group": "General"
   },
   {
+    "id": "harmonyos.cl_lockCloud",
+    "en": "Cloud sync and backups",
+    "group": "Connections & sync"
+  },
+  {
     "id": "harmonyos.cl_lockSwitching",
     "en": "Switch servers",
     "group": "General"

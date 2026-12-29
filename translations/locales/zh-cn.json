@@ -49221,6 +49221,14 @@
       "state": "existing"
     },
     {
+      "id": "harmonyos.cl_lockCloud",
+      "en": "Cloud sync and backups",
+      "group": "Connections & sync",
+      "revision": "be026a0f10495079",
+      "text": "云同步与备份",
+      "state": "existing"
+    },
+    {
       "id": "harmonyos.cl_lockSwitching",
       "en": "Switch servers",
       "group": "General",

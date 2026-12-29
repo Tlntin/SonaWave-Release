@@ -49221,6 +49221,14 @@
       "state": "edited"
     },
     {
+      "id": "harmonyos.cl_lockCloud",
+      "en": "Cloud sync and backups",
+      "group": "Connections & sync",
+      "revision": "5f817a0cd71d24f7",
+      "text": "Sincronización en la nube y copias de seguridad",
+      "state": "existing"
+    },
+    {
       "id": "harmonyos.cl_lockSwitching",
       "en": "Switch servers",
       "group": "General",
