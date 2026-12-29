@@ -21973,9 +21973,9 @@
       "id": "harmonyos.music_widget_vinyl_name",
       "en": "Vinyl player",
       "group": "Appearance & settings",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "a0182ae66dde532d",
+      "text": "Giradischi",
+      "state": "ai"
     },
     {
       "id": "harmonyos.music_widget_vinyl_description",
@@ -21989,16 +21989,16 @@
       "id": "harmonyos.music_widget_open",
       "en": "Open SonaWave",
       "group": "Appearance & settings",
-      "revision": "5738c4750b305787",
-      "text": "Aperto SonaWave",
+      "revision": "13a51b56f06ae37b",
+      "text": "Apri SonaWave",
       "state": "ai"
     },
     {
       "id": "harmonyos.music_widget_retry",
       "en": "Tap Play to retry",
       "group": "Appearance & settings",
-      "revision": "ee758366404472a2",
-      "text": "Tocca Play per riprovare",
+      "revision": "8a745c1a7331f5ff",
+      "text": "Tocca Riproduci per riprovare",
       "state": "ai"
     },
     {
@@ -22013,32 +22013,32 @@
       "id": "harmonyos.auto_download_vip",
       "en": "Playlist auto-downloads require VIP.",
       "group": "Downloads & cache",
-      "revision": "40da28187de8cda6",
-      "text": "I download automatici della playlist richiedono VIP.",
+      "revision": "eb0083101e37e14a",
+      "text": "Il download automatico delle playlist richiede VIP.",
       "state": "ai"
     },
     {
       "id": "harmonyos.auto_download_checked",
       "en": "Auto-download ✓",
       "group": "Downloads & cache",
-      "revision": "665b56e7246e23c8",
-      "text": "Scaricamento automatico",
+      "revision": "27c992f305e5bc38",
+      "text": "Download automatico ✓",
       "state": "ai"
     },
     {
       "id": "harmonyos.auto_download_menu_vip",
       "en": "Auto-download · VIP",
       "group": "Downloads & cache",
-      "revision": "0887c6afea55746b",
-      "text": "Scaricamento automatico    VIP",
+      "revision": "e8719f22dcf43366",
+      "text": "Download automatico · VIP",
       "state": "ai"
     },
     {
       "id": "harmonyos.auto_download_vip_label",
       "en": "Auto-download · Off · VIP",
       "group": "Downloads & cache",
-      "revision": "2cd78832a78f8bd3",
-      "text": "Scaricamento automatico    Spento    VIP",
+      "revision": "55a47380c72666ef",
+      "text": "Download automatico · Disattivato · VIP",
       "state": "ai"
     },
     {
@@ -22573,8 +22573,8 @@
       "id": "harmonyos.update_notice_saving",
       "en": "Saving settings…",
       "group": "General",
-      "revision": "84779fa31750f734",
-      "text": "Salvataggio delle impostazioni...",
+      "revision": "50dbbd2e7f42e749",
+      "text": "Salvataggio delle impostazioni…",
       "state": "ai"
     },
     {
@@ -22693,8 +22693,8 @@
       "id": "harmonyos.update_notice_beta_how_to_update",
       "en": "Already a tester: open SonaWave in AppTest to view and update.\nNew testers: go to SonaWave > My > Settings > About > Join the beta test, or use the button below to open the invitation.",
       "group": "General",
-      "revision": "07921e62efb62bb3",
-      "text": "Già un tester: aprire SonaWave in AppTest per visualizzare e aggiornare.\nNuovi tester: vai su SonaWave    Impostazioni    Informazioni    Partecipa al beta test, oppure usa il pulsante qui sotto per aprire l'invito.",
+      "revision": "d8f3db90257656b1",
+      "text": "Già un tester: aprire SonaWave in AppTest per visualizzare e aggiornare.\nNuovi tester: vai su SonaWave → Impostazioni → Informazioni → Partecipa al beta test, oppure usa il pulsante qui sotto per aprire l'invito.",
       "state": "ai"
     },
     {
@@ -22725,8 +22725,8 @@
       "id": "harmonyos.song_cover_restore_defaults",
       "en": "Reset defaults",
       "group": "Library & metadata",
-      "revision": "b2db39a118c65ebd",
-      "text": "Reimposta le impostazioni predefinite",
+      "revision": "9acb006b3a7098ec",
+      "text": "Ripristina valori predefiniti",
       "state": "ai"
     },
     {
@@ -23029,32 +23029,32 @@
       "id": "harmonyos.ugreen_song_delete_confirm",
       "en": "Delete “%s” from the UGREEN NAS? Please confirm you have a backup.",
       "group": "Library & metadata",
-      "revision": "6d196fed49475fc0",
-      "text": "Eliminare “%s” dal UGREEN NAS? Si prega di confermare di avere un backup.",
+      "revision": "6ff9e8d9631d573c",
+      "text": "Eliminare «%s» dal NAS UGREEN? Assicurati di avere un backup.",
       "state": "ai"
     },
     {
       "id": "harmonyos.ugreen_songs_delete_confirm",
       "en": "Delete %d songs from the UGREEN NAS? Please confirm you have a backup.",
       "group": "Library & metadata",
-      "revision": "74b84783ad775923",
-      "text": "Eliminare %d canzoni dal UGREEN NAS? Si prega di confermare di avere un backup.",
+      "revision": "2100b8a3cff20adb",
+      "text": "Eliminare %d brani dal NAS UGREEN? Assicurati di avere un backup.",
       "state": "ai"
     },
     {
       "id": "harmonyos.ugreen_folder_delete_confirm",
       "en": "Delete “%s” and its %d songs from the UGREEN NAS? Please confirm you have a backup.",
       "group": "Library & metadata",
-      "revision": "6b1d3e5c7f4880de",
-      "text": "Eliminare “%s” e le sue %d canzoni dal UGREEN NAS? Si prega di confermare di avere un backup.",
+      "revision": "81cd84be65c50a2a",
+      "text": "Eliminare la cartella «%s» con %d brani dal NAS UGREEN? Assicurati di avere un backup.",
       "state": "ai"
     },
     {
       "id": "harmonyos.ugreen_folders_delete_confirm",
       "en": "Delete %d folders and their %d songs from the UGREEN NAS? Please confirm you have a backup.",
       "group": "Library & metadata",
-      "revision": "c1797055cc696955",
-      "text": "Eliminare %d cartelle e le loro %d canzoni da UGREEN NAS? Si prega di confermare di avere un backup.",
+      "revision": "df8590f248206322",
+      "text": "Eliminare %d cartelle e i %d brani che contengono dal NAS UGREEN? Assicurati di avere un backup.",
       "state": "ai"
     },
     {
@@ -23117,8 +23117,8 @@
       "id": "harmonyos.playlist_cover_saving",
       "en": "Saving cover…",
       "group": "Playlists & queue",
-      "revision": "a235de5d07b4c5d4",
-      "text": "Salvataggio copertura...",
+      "revision": "e46744f8e37ef69a",
+      "text": "Salvataggio della copertina…",
       "state": "ai"
     },
     {
@@ -23581,8 +23581,8 @@
       "id": "harmonyos.server_media_scan_action",
       "en": "Scan",
       "group": "Library & metadata",
-      "revision": "f2ccecd672008d5f",
-      "text": "Scansione",
+      "revision": "9a79351bdf80761a",
+      "text": "Scansiona",
       "state": "ai"
     },
     {
@@ -23717,8 +23717,8 @@
       "id": "harmonyos.gapless_description",
       "en": "Supports WAV, FLAC, MP3, Opus and AAC. Gapless transitions require a ready next track with matching sample rate and channel count. Silence within the files may remain.",
       "group": "Playback & audio",
-      "revision": "05a3ca5b77cfbdcb",
-      "text": "Supporta WAV, FLAC, MP3, Opus e AAC. Le transizioni Gapless richiedono una traccia successiva pronta con frequenza di campionamento e numero di canali corrispondenti. Il silenzio all'interno dei file potrebbe rimanere.",
+      "revision": "bc6eeb8bfc1b0cda",
+      "text": "Supporta WAV, FLAC, MP3, Opus e AAC. Per la riproduzione senza pause, il brano successivo deve essere pronto e avere la stessa frequenza di campionamento e lo stesso numero di canali. I silenzi nei file possono rimanere.",
       "state": "ai"
     },
     {
@@ -23781,8 +23781,8 @@
       "id": "harmonyos.dav_picker_load_failed",
       "en": "Can't open this folder — check address and credentials",
       "group": "General",
-      "revision": "5be2ef1eaefc6a60",
-      "text": "Impossibile aprire questa cartella   controllare indirizzo e credenziali",
+      "revision": "4f3e7030bff31f16",
+      "text": "Impossibile aprire questa cartella — controllare indirizzo e credenziali",
       "state": "ai"
     },
     {
@@ -23829,8 +23829,8 @@
       "id": "harmonyos.dav_path_hint",
       "en": "Where your library sits under the WebDAV root. Default / (whole share). If your music is in a Music folder, enter /Music",
       "group": "General",
-      "revision": "7fa155cbaad29d1d",
-      "text": "Dove si trova la tua libreria sotto la radice WebDAV. Default / (condivisione totale). Se la tua musica si trova in una cartella Musica, inserisci /Musica",
+      "revision": "43a3a9fcc94d1b71",
+      "text": "Percorso della libreria dalla radice WebDAV. Il valore predefinito / indica l’intera condivisione. Per la cartella Music, inserisci /Music.",
       "state": "ai"
     },
     {
@@ -24213,8 +24213,8 @@
       "id": "harmonyos.device_sync_enable",
       "en": "Nearby device sync",
       "group": "Connections & sync",
-      "revision": "c42cd7aa090fc138",
-      "text": "Sincronizzazione del dispositivo nelle vicinanze",
+      "revision": "18668564d8f27683",
+      "text": "Sincronizza con i dispositivi vicini",
       "state": "ai"
     },
     {
@@ -24253,8 +24253,8 @@
       "id": "harmonyos.device_sync_unnamed",
       "en": "Nearby device",
       "group": "Connections & sync",
-      "revision": "ff8f0b3c4b4cbef6",
-      "text": "Dispositivo nelle vicinanze",
+      "revision": "8a2b312826570f28",
+      "text": "Dispositivo vicino",
       "state": "ai"
     },
     {
@@ -24397,8 +24397,8 @@
       "id": "harmonyos.my_profile",
       "en": "My",
       "group": "General",
-      "revision": "6b8b9a5cd9304a41",
-      "text": "Mio",
+      "revision": "1a3651a0d8426c23",
+      "text": "Profilo",
       "state": "ai"
     },
     {
@@ -24853,8 +24853,8 @@
       "id": "harmonyos.regenerate",
       "en": "Regenerate",
       "group": "General",
-      "revision": "f440f8306f674afa",
-      "text": "Rigenerare",
+      "revision": "ae914cce4556ecb8",
+      "text": "Rigenera",
       "state": "ai"
     },
     {
@@ -24869,8 +24869,8 @@
       "id": "harmonyos.no_recommend_suggestion",
       "en": "No recommendations found. Try playing and favoriting more songs first.",
       "group": "General",
-      "revision": "5d738e07cba42135",
-      "text": "Non ci sono consigli. Prova a suonare e a preferire prima altre canzoni.",
+      "revision": "10404187ca3eb6f3",
+      "text": "Nessun consiglio. Ascolta altri brani e aggiungili ai preferiti.",
       "state": "ai"
     },
     {
@@ -25189,8 +25189,8 @@
       "id": "harmonyos.dsd_eq_prompt_message",
       "en": "This DSD (DSF/DFF) track requires the built-in playback engine. Enable the equalizer in Settings → Play Settings → Equalizer and try again.",
       "group": "General",
-      "revision": "6013556652b30b75",
-      "text": "Questa traccia DSD (DSF/DFF) richiede il motore di riproduzione integrato. Abilitare l'equalizzatore in Impostazioni    Impostazioni di riproduzione    Equalizzatore e riprovare.",
+      "revision": "2a44c7a47aa949d5",
+      "text": "Questa traccia DSD (DSF/DFF) richiede il motore di riproduzione integrato. Abilitare l'equalizzatore in Impostazioni → Impostazioni di riproduzione → Equalizzatore e riprovare.",
       "state": "ai"
     },
     {
@@ -25205,8 +25205,8 @@
       "id": "harmonyos.dts_eq_prompt_message",
       "en": "This DTS track requires the built-in playback engine (system version 6.1.0 or later). Enable the equalizer in Settings → Play Settings → Equalizer and try again.",
       "group": "General",
-      "revision": "83835041018a1833",
-      "text": "Questa traccia DTS richiede il motore di riproduzione integrato (versione di sistema 6.1.0 o successiva). Abilitare l'equalizzatore in Impostazioni    Impostazioni di riproduzione    Equalizzatore e riprovare.",
+      "revision": "2f2a5007cb63c64f",
+      "text": "Questa traccia DTS richiede il motore di riproduzione integrato (versione di sistema 6.1.0 o successiva). Abilitare l'equalizzatore in Impostazioni → Impostazioni di riproduzione → Equalizzatore e riprovare.",
       "state": "ai"
     },
     {
@@ -25757,17 +25757,17 @@
       "id": "harmonyos.show_playing_music_tag_hint",
       "en": "Show audio format and bitrate on the player",
       "group": "Playback & audio",
-      "revision": "8bfe45d35eb57018",
-      "text": "Mostra il formato audio e il bitrate sul lettore",
+      "revision": "d2c06dc3f7a058d7",
+      "text": "Mostra formato audio e bitrate nel lettore",
       "state": "ai"
     },
     {
       "id": "harmonyos.play_hide_status_bar",
       "en": "Hide status bar on player",
       "group": "Playback & audio",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "0d166398f3934cc5",
+      "text": "Nascondi la barra di stato nel lettore",
+      "state": "ai"
     },
     {
       "id": "harmonyos.lyric_hide_status_bar",
@@ -26227,10 +26227,10 @@
     },
     {
       "id": "harmonyos.radio_not_supported_sdk",
-      "en": "HarmonyOS 6 (API SDK < 20) and below do not support radio function",
+      "en": "Radio is unavailable on this system version (API < 20)",
       "group": "General",
-      "revision": "9d4cd4d7c63db219",
-      "text": "HarmonyOS 6 (API SDK    20) e seguenti non supportano la funzione radio",
+      "revision": "0f1ba6bb2c4f00ab",
+      "text": "La radio non è disponibile su questa versione del sistema (API < 20)",
       "state": "ai"
     },
     {
@@ -27349,8 +27349,8 @@
       "id": "harmonyos.select_success_updated",
       "en": "Selection successful, match result has been updated",
       "group": "General",
-      "revision": "1bcb7871a262542c",
-      "text": "Selezione riuscita, il risultato della partita è stato aggiornato",
+      "revision": "fec64be76804a33b",
+      "text": "Selezione confermata. Corrispondenze aggiornate.",
       "state": "ai"
     },
     {
@@ -27389,8 +27389,8 @@
       "id": "harmonyos.tab_partial_match",
       "en": "Partial Match",
       "group": "General",
-      "revision": "31d465829a02a62a",
-      "text": "Partita parziale",
+      "revision": "bd2722ec581eb800",
+      "text": "Corrispondenza parziale",
       "state": "ai"
     },
     {
@@ -27405,16 +27405,16 @@
       "id": "harmonyos.processing_status",
       "en": "Processing, %d/%d processed. Success: %d songs, Partial match: %d songs, Failed: %d songs; Time used: %s, Estimated remaining time: %s",
       "group": "General",
-      "revision": "097ae1cba564dc2e",
-      "text": "Elaborazione, %d/%d elaborato. Successo: %d canzoni, Partita: %d canzoni, Fallito: %d canzoni; Tempo utilizzato: %s, Tempo rimanente stimato: %s",
+      "revision": "2882a4493ddb676f",
+      "text": "Elaborati: %d/%d · Riusciti: %d · Parziali: %d · Errori: %d · Tempo: %s · Tempo rimanente: %s",
       "state": "ai"
     },
     {
       "id": "harmonyos.processing_completed",
       "en": "Processing completed, %d processed. Success: %d songs, Partial match: %d songs, Failed: %d songs; Time used: %s",
       "group": "General",
-      "revision": "aaecea7ca21cf0e1",
-      "text": "Elaborazione completata, %d elaborato. Successo: %d canzoni, Partita: %d canzoni, Fallito: %d canzoni; Tempo utilizzato: %s",
+      "revision": "1fbedb23c59fa86c",
+      "text": "Completati: %d · Riusciti: %d · Parziali: %d · Errori: %d · Tempo: %s",
       "state": "ai"
     },
     {
@@ -27437,16 +27437,16 @@
       "id": "harmonyos.exact_match_count",
       "en": "Exact Match (%d)",
       "group": "General",
-      "revision": "c1d0c502055a1a53",
-      "text": "Partita esatta (%d)",
+      "revision": "a805b20387301f22",
+      "text": "Corrispondenza esatta (%d)",
       "state": "ai"
     },
     {
       "id": "harmonyos.partial_match_count",
       "en": "Partial Match (%d)",
       "group": "General",
-      "revision": "5cbbd5d6e8ca3f57",
-      "text": "Partita parziale (%d)",
+      "revision": "10b803731d171be0",
+      "text": "Corrispondenza parziale (%d)",
       "state": "ai"
     },
     {
@@ -27469,16 +27469,16 @@
       "id": "harmonyos.remove_all_partial_matches_confirm",
       "en": "About to remove all \"Partial Match\" songs, continue?",
       "group": "General",
-      "revision": "314584a8350496f5",
-      "text": "In procinto di rimuovere tutte le canzoni di \"Partial Match\", continua?",
+      "revision": "2dbcca195da2d0cf",
+      "text": "Rimuovere tutti i brani con corrispondenza parziale?",
       "state": "ai"
     },
     {
       "id": "harmonyos.partial_matches_moved_to_failed",
       "en": "All \"Partial Match\" songs have been moved to the failed list",
       "group": "General",
-      "revision": "b68e56e968616fae",
-      "text": "Tutte le canzoni di \"Partial Match\" sono state spostate nella lista fallita",
+      "revision": "ec17a6d3e03fb77f",
+      "text": "Tutti i brani con corrispondenza parziale sono stati spostati in «Operazione non riuscita».",
       "state": "ai"
     },
     {
@@ -27565,16 +27565,16 @@
       "id": "harmonyos.confirm_remove_partial_matches",
       "en": "About to remove all \"Partial Match\" songs, continue?",
       "group": "General",
-      "revision": "1f904c5eb91bd000",
-      "text": "In procinto di rimuovere tutte le canzoni di \"Partial Match\", continua?",
+      "revision": "579f45cf0bc72f99",
+      "text": "Rimuovere tutti i brani con corrispondenza parziale?",
       "state": "ai"
     },
     {
       "id": "harmonyos.all_partial_matches_moved_to_failed",
       "en": "All \"Partial Match\" songs have been moved to the failed list",
       "group": "General",
-      "revision": "ad7006a650687ea6",
-      "text": "Tutte le canzoni di \"Partial Match\" sono state spostate nella lista fallita",
+      "revision": "0a6ec4a040292909",
+      "text": "Tutti i brani con corrispondenza parziale sono stati spostati in «Operazione non riuscita».",
       "state": "ai"
     },
     {
@@ -27701,8 +27701,8 @@
       "id": "harmonyos.artist_index_jump_too_large",
       "en": "Library too large (%d artists) — index jump is unavailable",
       "group": "Library & metadata",
-      "revision": "aca9bc701d45c585",
-      "text": "Libreria troppo grande (%d artisti)   il salto di indice non è disponibile",
+      "revision": "a82d96709caf6d6c",
+      "text": "Libreria troppo grande (%d artisti) — il salto di indice non è disponibile",
       "state": "ai"
     },
     {
@@ -27813,8 +27813,8 @@
       "id": "harmonyos.play_failed_local_file_missing",
       "en": "Playback failed: file not found. It may have been moved or deleted — rescan local music.",
       "group": "Playback & audio",
-      "revision": "d88ba9647026a697",
-      "text": "Riproduzione non riuscita: file non trovato. Potrebbe essere stato spostato o cancellato   riscattare musica locale.",
+      "revision": "159ecf8177cc5de8",
+      "text": "Riproduzione non riuscita: file non trovato. Potrebbe essere stato spostato o cancellato — riscattare musica locale.",
       "state": "ai"
     },
     {
@@ -28261,8 +28261,8 @@
       "id": "harmonyos.queue_cannot_remove_playing",
       "en": "Can't remove the song that's playing",
       "group": "Playlists & queue",
-      "revision": "ca74d0970dc6bf34",
-      "text": "Impossibile rimuovere la canzone che sta suonando",
+      "revision": "d55226af20432998",
+      "text": "Impossibile rimuovere dalla coda il brano in riproduzione.",
       "state": "ai"
     },
     {
@@ -29102,9 +29102,9 @@
       "id": "harmonyos.start_playing",
       "en": "Start playing",
       "group": "Playback & audio",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "9197ecca74ff8e0d",
+      "text": "Avvia riproduzione",
+      "state": "ai"
     },
     {
       "id": "harmonyos.no_songs_found",
@@ -29150,8 +29150,8 @@
       "id": "harmonyos.playlist_name",
       "en": "Name",
       "group": "Playlists & queue",
-      "revision": "d3b43bf61f4ae311",
-      "text": "Nome",
+      "revision": "220c24cd0a170b72",
+      "text": "Nome della playlist",
       "state": "ai"
     },
     {
@@ -29510,8 +29510,8 @@
       "id": "harmonyos.txt_artist_song_format",
       "en": ", input format: `[Artist] - [Song]`",
       "group": "Library & metadata",
-      "revision": "b7af85c9a5d1b566",
-      "text": ", formato di input:   [Artist] - [Canzone]",
+      "revision": "cc113c655d4c88e1",
+      "text": ", formato di input: `[Artista] - [Brano]`",
       "state": "ai"
     },
     {
@@ -30110,16 +30110,16 @@
       "id": "harmonyos.playlist_type_txt_artist_song",
       "en": "txt (`Artist - Song` format)",
       "group": "Playlists & queue",
-      "revision": "1700783627d9aed4",
-      "text": "txt (  Artista - Formato Song  )",
+      "revision": "c83b598131209f05",
+      "text": "txt (`Artista - Brano`)",
       "state": "ai"
     },
     {
       "id": "harmonyos.playlist_type_txt_song_artist",
       "en": "txt (`Song - Artist` format)",
       "group": "Playlists & queue",
-      "revision": "aba74da0dc05b3c2",
-      "text": "txt (  Canzone - Formato artista  )",
+      "revision": "f3bf0d18615759b1",
+      "text": "txt (`Brano - Artista`)",
       "state": "ai"
     },
     {
@@ -30550,17 +30550,17 @@
       "id": "harmonyos.play_with_download_label",
       "en": "Stream while downloading",
       "group": "Downloads & cache",
-      "revision": "16ea6185a2f111c9",
-      "text": "Stream durante il download",
+      "revision": "5a16599731ada622",
+      "text": "Scarica durante la riproduzione",
       "state": "ai"
     },
     {
       "id": "harmonyos.play_with_download_label_transcode",
       "en": "After transcoding, you can download and play at the same time (with some delay)",
       "group": "Downloads & cache",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "02f46817c152198e",
+      "text": "Scarica e riproduci dopo la transcodifica (con un leggero ritardo)",
+      "state": "ai"
     },
     {
       "id": "harmonyos.play_with_download_desc",
@@ -30742,8 +30742,8 @@
       "id": "harmonyos.eq_cloud_hint",
       "en": "To use it with songs from this server, turn on \"Play while downloading\" under Settings > Server > Edit address, or download the song first — once a song is fully cached or downloaded, the next play goes through the non-system engine.",
       "group": "Playback & audio",
-      "revision": "e44789ca57ba30b4",
-      "text": "Per utilizzarlo con le canzoni di questo server, attiva \"Riproduci durante il download\" in Impostazioni    Server    Modifica indirizzo, o scarica prima la canzone - una volta che una canzone è completamente memorizzata nella cache o scaricata, la riproduzione successiva passa attraverso il motore non di sistema.",
+      "revision": "a1d9a96b56d2d354",
+      "text": "Per utilizzarlo con le canzoni di questo server, attiva \"Riproduci durante il download\" in Impostazioni → Server → Modifica indirizzo, o scarica prima la canzone - una volta che una canzone è completamente memorizzata nella cache o scaricata, la riproduzione successiva passa attraverso il motore non di sistema.",
       "state": "ai"
     },
     {
@@ -31126,8 +31126,8 @@
       "id": "harmonyos.play_source_local_priority",
       "en": "Local Cache First",
       "group": "Playback & audio",
-      "revision": "d0c80ab255b46c8b",
-      "text": "Cache locale prima",
+      "revision": "af2d7f30cbebdd86",
+      "text": "Priorità alla cache locale",
       "state": "ai"
     },
     {
@@ -31174,8 +31174,8 @@
       "id": "harmonyos.play_with_download_force_local_priority",
       "en": "Download-while-playing is enabled, local cache priority is required",
       "group": "Downloads & cache",
-      "revision": "142bbec3792695bf",
-      "text": "Download-while-playing è abilitato, è richiesta la priorità della cache locale",
+      "revision": "b5bcc35968ff5fb2",
+      "text": "Per scaricare durante la riproduzione, devi dare la precedenza alla cache locale.",
       "state": "ai"
     },
     {
@@ -31270,8 +31270,8 @@
       "id": "harmonyos.confirm_batch_delete_downloaded",
       "en": "Remove %d downloads? Files still used by other entries are kept.",
       "group": "Downloads & cache",
-      "revision": "c93ae0733e6e1dcd",
-      "text": "Rimuovere %d download? I file ancora utilizzati da altre voci verranno conservati.",
+      "revision": "3c0e849991f8ccc1",
+      "text": "Eliminare i download di %d brani? I file usati da altre voci verranno conservati.",
       "state": "ai"
     },
     {
@@ -31342,8 +31342,8 @@
       "id": "harmonyos.per_cache_size_desc",
       "en": "Precache the next 1–3 tracks in actual playback order, including shuffle. Caching and navigation share the same random order. Experimental gapless playback prepares only one next track.",
       "group": "Downloads & cache",
-      "revision": "acfe87e5728e33ce",
-      "text": "Precacciare le tracce 1  3 successive in ordine di riproduzione effettivo, incluso lo shuffle. La cache e la navigazione condividono lo stesso ordine casuale. La riproduzione sperimentale senza gap prepara solo una traccia successiva.",
+      "revision": "2728f9e9321835ab",
+      "text": "Precacciare le tracce 1–3 successive in ordine di riproduzione effettivo, incluso lo shuffle. La cache e la navigazione condividono lo stesso ordine casuale. La riproduzione sperimentale senza gap prepara solo una traccia successiva.",
       "state": "ai"
     },
     {
@@ -31406,8 +31406,8 @@
       "id": "harmonyos.view_in_local_download",
       "en": "View in My > Local",
       "group": "Downloads & cache",
-      "revision": "99497c7ae0b9cee1",
-      "text": "Visualizza in My    Locale",
+      "revision": "ebca4c0347fd7503",
+      "text": "Visualizza in My → Locale",
       "state": "ai"
     },
     {
@@ -31678,8 +31678,8 @@
       "id": "harmonyos.confirm_delete_downloaded_music",
       "en": "Remove this download? The file is kept if other entries still use it.",
       "group": "Downloads & cache",
-      "revision": "6e00ca7a227b1bec",
-      "text": "Rimuovere questo download? Il file verrà conservato se altre voci lo utilizzano ancora.",
+      "revision": "98e89efc5daf0e89",
+      "text": "Eliminare questo download? Il file verrà conservato se è usato da altre voci.",
       "state": "ai"
     },
     {
@@ -32710,8 +32710,8 @@
       "id": "harmonyos.local_write_engine_json",
       "en": "Sidecar only (recommended)",
       "group": "General",
-      "revision": "33b2590179a79275",
-      "text": "Sidecar solo (consigliato)",
+      "revision": "e931d5be1c7e2c3f",
+      "text": "Solo file separato (consigliato)",
       "state": "ai"
     },
     {
@@ -32726,16 +32726,16 @@
       "id": "harmonyos.tag_write_failed_fallback",
       "en": "Writing to the audio file failed; saved via sidecar instead (the audio file was not modified)",
       "group": "General",
-      "revision": "9090d194382ff2e4",
-      "text": "Scrittura sul file audio non riuscita; salvato tramite sidecar invece (il file audio non è stato modificato)",
+      "revision": "1a4ab136652c2cab",
+      "text": "Scrittura nel file audio non riuscita. Modifiche salvate in un file separato. Il file audio è rimasto invariato.",
       "state": "ai"
     },
     {
       "id": "harmonyos.meta_saving",
       "en": "Saving...",
       "group": "Library & metadata",
-      "revision": "5883473ef0372090",
-      "text": "Salvataggio...",
+      "revision": "a8bad0a3dd96f72d",
+      "text": "Salvataggio…",
       "state": "ai"
     },
     {
@@ -32846,8 +32846,8 @@
       "id": "harmonyos.dup_scan",
       "en": "Scan",
       "group": "Library & metadata",
-      "revision": "70d2cf77dfd9e55c",
-      "text": "Scansione",
+      "revision": "78ade50efcc7de56",
+      "text": "Scansiona",
       "state": "ai"
     },
     {
@@ -32958,8 +32958,8 @@
       "id": "harmonyos.dup_keep",
       "en": "Keep",
       "group": "General",
-      "revision": "165a8754114cb2e0",
-      "text": "Conservare",
+      "revision": "0cc18fdeab285208",
+      "text": "Mantieni",
       "state": "ai"
     },
     {
@@ -33134,8 +33134,8 @@
       "id": "harmonyos.folder_card_songs_dirs",
       "en": "%1$d songs · %2$d folders",
       "group": "Library & metadata",
-      "revision": "378fe5d089fde950",
-      "text": "%1$d canzoni    %2$d cartelle",
+      "revision": "7a5429044b1b80dd",
+      "text": "%1$d canzoni · %2$d cartelle",
       "state": "ai"
     },
     {
@@ -33302,8 +33302,8 @@
       "id": "harmonyos.fn_id_hint",
       "en": "Optional — only for looking up your FN Connect address. If you know the address, just type it in. Find the FN ID under FN Connect on the fnOS desktop; a full link works too",
       "group": "General",
-      "revision": "01f1b8d42156d18a",
-      "text": "Facoltativo   solo per cercare il tuo indirizzo FN Connect. Se conosci l'indirizzo, digitalo. Trova l'ID FN in FN Connect sul desktop fnOS; funziona anche un collegamento completo",
+      "revision": "f661469da7ba566c",
+      "text": "Facoltativo — solo per cercare il tuo indirizzo FN Connect. Se conosci l'indirizzo, digitalo. Trova l'ID FN in FN Connect sul desktop fnOS; funziona anche un collegamento completo",
       "state": "ai"
     },
     {
@@ -33390,8 +33390,8 @@
       "id": "harmonyos.fn_id_result_network",
       "en": "Couldn't reach the fnOS lookup service (kept retrying for 20 seconds) — the network may be down or DNS failed. The FN ID is probably fine. Check your network and try again.",
       "group": "General",
-      "revision": "ff4d055075aa974c",
-      "text": "Impossibile raggiungere il servizio di ricerca fnOS (riprovata per 20 secondi)   la rete potrebbe essere inattiva o non riuscita. L'ID FN probabilmente va bene. Controllare la rete e riprovare.",
+      "revision": "3c2cd7598cdc2721",
+      "text": "Impossibile raggiungere il servizio di ricerca fnOS (riprovata per 20 secondi) — la rete potrebbe essere inattiva o non riuscita. L'ID FN probabilmente va bene. Controllare la rete e riprovare.",
       "state": "ai"
     },
     {
@@ -33438,16 +33438,16 @@
       "id": "harmonyos.force_cache_stream_short",
       "en": "Download-while-play (on automatically)",
       "group": "Downloads & cache",
-      "revision": "12d0fa0f7375868b",
-      "text": "Download-while-play (acceso automaticamente)",
+      "revision": "1f7eaf859dceb950",
+      "text": "Scarica durante la riproduzione (attivato automaticamente)",
       "state": "ai"
     },
     {
       "id": "harmonyos.force_cache_stream_title",
       "en": "Download-while-play · on automatically",
       "group": "Downloads & cache",
-      "revision": "181d6c1a92a8a96d",
-      "text": "Download-while-play    su automaticamente",
+      "revision": "46e046fd39f59b8d",
+      "text": "Scarica durante la riproduzione · attivato automaticamente",
       "state": "ai"
     },
     {
@@ -33478,8 +33478,8 @@
       "id": "harmonyos.play_with_download_short",
       "en": "Download-while-play",
       "group": "Downloads & cache",
-      "revision": "cf478da94e856145",
-      "text": "Download-while-play",
+      "revision": "2daf71f2d4e2a93e",
+      "text": "Scarica durante la riproduzione",
       "state": "ai"
     },
     {
@@ -34174,8 +34174,8 @@
       "id": "harmonyos.xsi_match_stat",
       "en": "Matched %d / %d songs",
       "group": "General",
-      "revision": "bd8c100a71cf1cd3",
-      "text": "Partita %d / %d canzoni",
+      "revision": "cebfd6a589282a99",
+      "text": "Brani abbinati: %d su %d",
       "state": "ai"
     },
     {
@@ -34222,8 +34222,8 @@
       "id": "harmonyos.xsi_export_title",
       "en": "SonaWave Cross-Server Import · Unmatched List",
       "group": "General",
-      "revision": "c784401a051f48b7",
-      "text": "SonaWave Cross-Server Import    Elenco non abbinato",
+      "revision": "6c2a203c15e94b71",
+      "text": "SonaWave Cross-Server Import · Elenco non abbinato",
       "state": "ai"
     },
     {
@@ -34358,8 +34358,8 @@
       "id": "harmonyos.dup_max_bitrate_hint",
       "en": "0 = no limit; files above this bitrate are not preferred (a smaller-bitrate copy is kept instead)",
       "group": "General",
-      "revision": "7f78aff90dbae5ac",
-      "text": "0    nessun limite; i file al di sopra di questo bitrate non sono preferiti (una copia a bit più piccolo è invece conservata)",
+      "revision": "b01c002c4ea575fd",
+      "text": "0 = nessun limite; i file al di sopra di questo bitrate non sono preferiti (una copia a bit più piccolo è invece conservata)",
       "state": "ai"
     },
     {
@@ -34662,9 +34662,9 @@
       "id": "harmonyos.vip_sub_autorenew_note",
       "en": "· Monthly / Annual memberships are auto-renewing: you pay the selected plan price now, and Huawei charges the same price 24 hours before each period (1 month / 1 year) ends until you cancel.\n· You will see a \"Renewing soon\" notice on the Me page 5 days before renewal.\n· To cancel: tap \"Manage / cancel auto-renewal\" below, or go to Settings → HUAWEI ID → Payments & billing → Subscriptions and cancel the SonaWave subscription. You keep access until the current period ends and will not be charged again.\n· Prefer no auto-renewal? Choose Lifetime for a one-time purchase.",
       "group": "Accounts & membership",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "adfd0c3d585d7d68",
+      "text": "· Gli abbonamenti mensili e annuali si rinnovano automaticamente. Paghi ora il prezzo del piano scelto. Huawei addebiterà lo stesso importo 24 ore prima della fine di ogni periodo (1 mese o 1 anno) fino alla disdetta.\n· Un avviso apparirà in Profilo 5 giorni prima del rinnovo.\n· Tocca «Gestisci o annulla il rinnovo automatico» qui sotto oppure annulla l’abbonamento a SonaWave in Impostazioni → HUAWEI ID → Pagamenti e fatturazione → Abbonamenti. Manterrai l’accesso fino alla fine del periodo in corso senza ulteriori addebiti.\n· Per pagare una sola volta senza rinnovo automatico, scegli l’abbonamento a vita.",
+      "state": "ai"
     },
     {
       "id": "harmonyos.vip_renew_title",
@@ -34678,8 +34678,8 @@
       "id": "harmonyos.vip_renew_manage",
       "en": "Manage / cancel auto-renewal",
       "group": "Accounts & membership",
-      "revision": "20a9aef8c1a4a49d",
-      "text": "Gestire / annullare il rinnovo automatico",
+      "revision": "2c4a6458f57188a7",
+      "text": "Gestisci o annulla il rinnovo automatico",
       "state": "ai"
     },
     {
@@ -34726,8 +34726,8 @@
       "id": "harmonyos.vip_agree_prefix",
       "en": "I have read and agree to the ",
       "group": "Accounts & membership",
-      "revision": "61fd7791aa6d5511",
-      "text": "Ho letto e accetto il ",
+      "revision": "6e38aefd7623110e",
+      "text": "Ho letto e accetto i seguenti documenti: ",
       "state": "ai"
     },
     {
@@ -34750,16 +34750,16 @@
       "id": "harmonyos.vip_agree_link_renew",
       "en": "Auto-Renewal Service Agreement",
       "group": "Accounts & membership",
-      "revision": "3895dce9f83585db",
-      "text": "Contratto di servizio di rinnovo automatico",
+      "revision": "d7004aaaa1a09165",
+      "text": "Condizioni di rinnovo automatico",
       "state": "ai"
     },
     {
       "id": "harmonyos.vip_renew_agreement",
       "en": "Auto-Renewal Service Agreement",
       "group": "Accounts & membership",
-      "revision": "28f2ec475430f4f4",
-      "text": "Contratto di servizio di rinnovo automatico",
+      "revision": "644e4937868ace2d",
+      "text": "Condizioni di rinnovo automatico",
       "state": "ai"
     },
     {
@@ -34774,8 +34774,8 @@
       "id": "harmonyos.vip_confirm_sub_title",
       "en": "Confirm auto-renewing subscription",
       "group": "Accounts & membership",
-      "revision": "d696b9a53d05ed1a",
-      "text": "Confermare l'abbonamento al rinnovo automatico",
+      "revision": "5d0dd4c41b5cb2ae",
+      "text": "Conferma l’abbonamento con rinnovo automatico",
       "state": "ai"
     },
     {
@@ -35046,8 +35046,8 @@
       "id": "harmonyos.vip_legacy_guide",
       "en": "Find it in AppGallery → Me → Payments and orders → this app's order → copy the full transaction number (prefix varies by payment method, e.g. Pe or WX)",
       "group": "Accounts & membership",
-      "revision": "812e9406501c69fc",
-      "text": "Trovalo in AppGallery    Me    Pagamenti e ordini    ordine di questa app    copia il numero completo della transazione (il prefisso varia in base al metodo di pagamento, ad esempio Pe o WX)",
+      "revision": "08d8326e77642937",
+      "text": "Trovalo in AppGallery → Me → Pagamenti e ordini → ordine di questa app → copia il numero completo della transazione (il prefisso varia in base al metodo di pagamento, ad esempio Pe o WX)",
       "state": "ai"
     },
     {
@@ -35134,8 +35134,8 @@
       "id": "harmonyos.vip_manage_subscription_failed",
       "en": "Subscription management didn't open? Go to Settings → HUAWEI ID → Payments & billing → Subscriptions.",
       "group": "Accounts & membership",
-      "revision": "ab81275e4a30a0dd",
-      "text": "La gestione degli abbonamenti non si è aperta? Vai su Impostazioni    HUAWEI ID    Pagamenti e fatturazione    Abbonamenti.",
+      "revision": "82dc8d7055ec0eba",
+      "text": "La gestione degli abbonamenti non si è aperta? Vai su Impostazioni → HUAWEI ID → Pagamenti e fatturazione → Abbonamenti.",
       "state": "ai"
     },
     {
@@ -35190,8 +35190,8 @@
       "id": "harmonyos.vip_logout_confirm",
       "en": "Sign out of your account?",
       "group": "Accounts & membership",
-      "revision": "06ee91d118eac39b",
-      "text": "Esci dal tuo account?",
+      "revision": "8c257e4958149563",
+      "text": "Vuoi uscire dall’account?",
       "state": "ai"
     },
     {
@@ -35206,9 +35206,9 @@
       "id": "harmonyos.vip_delete_account_confirm",
       "en": "This deletes your cloud account and membership data. A restored legacy order cannot be bound again.\nDeleting your account does not stop an auto-renewing subscription — cancel it in \"Manage subscription\" first. Continue?",
       "group": "Accounts & membership",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "f67dff1673ba78f1",
+      "text": "L’account cloud e i dati dell’abbonamento saranno eliminati. Non potrai più associare un vecchio ordine già collegato.\nEliminare l’account non interrompe gli addebiti automatici. Annulla prima l’abbonamento in «Gestisci abbonamento». Eliminare l’account?",
+      "state": "ai"
     },
     {
       "id": "harmonyos.vip_user_agreement",
@@ -35302,32 +35302,32 @@
       "id": "harmonyos.continue_sync_local_off",
       "en": "Sync is off on this device. Turn it on in Settings → Cloud sync → Nearby device sync and try again.",
       "group": "Connections & sync",
-      "revision": "445a736cd944fd0f",
-      "text": "La sincronizzazione è disattivata su questo dispositivo. Attivarla in Impostazioni    Sincronizzazione cloud    Sincronizza dispositivo nelle vicinanze e riprovare.",
+      "revision": "a5254a17c35f0ac5",
+      "text": "La sincronizzazione è disattivata su questo dispositivo. Attivarla in Impostazioni → Sincronizzazione cloud → Sincronizza dispositivo nelle vicinanze e riprovare.",
       "state": "ai"
     },
     {
       "id": "harmonyos.continue_sync_sender_off",
       "en": "Sync is off on the sending device. Turn it on there in Settings → Cloud sync → Nearby device sync and try again.",
       "group": "Connections & sync",
-      "revision": "6f7ae85effca4678",
-      "text": "La sincronizzazione è disattivata sul dispositivo di invio. Attivala in Impostazioni    Sincronizzazione cloud    Sincronizza dispositivo nelle vicinanze e riprova.",
+      "revision": "d365d8ee7329f90c",
+      "text": "La sincronizzazione è disattivata sul dispositivo di invio. Attivala in Impostazioni → Sincronizzazione cloud → Sincronizza dispositivo nelle vicinanze e riprova.",
       "state": "ai"
     },
     {
       "id": "harmonyos.continue_sync_both_off",
       "en": "Sync is off on both devices. Turn it on in Settings → Cloud sync → Nearby device sync on each device and try again.",
       "group": "Connections & sync",
-      "revision": "38f739d942424a74",
-      "text": "La sincronizzazione è disattivata su entrambi i dispositivi. Attivarla in Impostazioni    Sincronizzazione cloud    Sincronizza dispositivo nelle vicinanze su ciascun dispositivo e riprovare.",
+      "revision": "da48a22963973898",
+      "text": "La sincronizzazione è disattivata su entrambi i dispositivi. Attivarla in Impostazioni → Sincronizzazione cloud → Sincronizza dispositivo nelle vicinanze su ciascun dispositivo e riprovare.",
       "state": "ai"
     },
     {
       "id": "harmonyos.continue_switch_server_vip",
       "en": "Continuing would switch to the server the other device is using, which needs VIP — skipped this time.",
       "group": "Accounts & membership",
-      "revision": "9586ceb7decff47f",
-      "text": "Continuando passerebbe al server che l'altro dispositivo sta utilizzando, che ha bisogno di VIP    saltato questa volta.",
+      "revision": "74ebd7cf51bd0998",
+      "text": "Continuando passerebbe al server che l'altro dispositivo sta utilizzando, che ha bisogno di VIP — saltato questa volta.",
       "state": "ai"
     },
     {
@@ -35342,8 +35342,8 @@
       "id": "harmonyos.vip_feature_playwithdownload",
       "en": "Play-while-downloading is a VIP feature",
       "group": "Downloads & cache",
-      "revision": "3ce3ea47c702d9c1",
-      "text": "Il play-while-downloading è una funzione VIP",
+      "revision": "22caeaeb2ed8d9fb",
+      "text": "Per scaricare durante la riproduzione occorre un abbonamento VIP.",
       "state": "ai"
     },
     {
@@ -35454,8 +35454,8 @@
       "id": "harmonyos.vip_benefits_summary",
       "en": "Multi-server & multi-address · Play while downloading · Metadata sync · Smart recommendations · Listening stats · Duplicate check · Cross-server import · Text import · Backup & restore",
       "group": "Accounts & membership",
-      "revision": "076ed2b25cb69428",
-      "text": "Multi-server e multi-indirizzo    Riproduzione durante il download    Sincronizzazione dei metadati    Raccomandazioni intelligenti    Statistiche di ascolto    Controllo duplicato    Importazione cross-server    Importazione testo    Backup e ripristino",
+      "revision": "beea248eb5f5b976",
+      "text": "Multi-server e multi-indirizzo · Riproduzione durante il download · Sincronizzazione dei metadati · Raccomandazioni intelligenti · Statistiche di ascolto · Controllo duplicato · Importazione cross-server · Importazione testo · Backup e ripristino",
       "state": "ai"
     },
     {
@@ -35470,8 +35470,8 @@
       "id": "harmonyos.apptest_need_install",
       "en": "AppTest is required. Opening its install page — come back and tap again once installed.",
       "group": "General",
-      "revision": "b21568a81f8c7508",
-      "text": "AppTest è richiesto. Aprire la sua pagina di installazione   tornare e toccare di nuovo una volta installato.",
+      "revision": "25380be44ade91bb",
+      "text": "Si è aperta la pagina di installazione di AppTest. Installa l’app, torna qui e riprova.",
       "state": "ai"
     },
     {
@@ -35678,8 +35678,8 @@
       "id": "harmonyos.local_empty_hint",
       "en": "Tap the button below, or the \"+\" in the top-right corner of Home, to add a music folder or files. You can also add them under Me → Settings → Local Music",
       "group": "General",
-      "revision": "de77bbbe2580395b",
-      "text": "Tocca il pulsante qui sotto, o il \"+\" nell'angolo in alto a destra di Home, per aggiungere una cartella o file musicali. Puoi anche aggiungerli sotto Me    Impostazioni    Musica locale",
+      "revision": "ba63c49d089b8e36",
+      "text": "Aggiungi cartelle o file musicali con il pulsante qui sotto o con «+» in alto a destra nella home. Puoi anche espandere «Musica locale» in Profilo → Impostazioni.",
       "state": "ai"
     },
     {
@@ -35846,16 +35846,16 @@
       "id": "harmonyos.local_refs_clear",
       "en": "Clear",
       "group": "General",
-      "revision": "513f4d623e6a3a53",
-      "text": "Svuota",
+      "revision": "e04b412d3f4c9226",
+      "text": "Rimuovi riferimenti",
       "state": "ai"
     },
     {
       "id": "harmonyos.local_refs_clear_confirm",
       "en": "Clear all referenced audio files? This only removes the authorization references — files themselves are not deleted. These songs will be removed from the library after the next scan.",
       "group": "General",
-      "revision": "c5ea563d7fe428ee",
-      "text": "Cancellare tutti i file audio referenziati? Questo rimuove solo i riferimenti di autorizzazione   i file stessi non vengono eliminati. Questi brani verranno rimossi dalla libreria dopo la scansione successiva.",
+      "revision": "8829ea1c089c02ee",
+      "text": "Rimuovere tutti i riferimenti ai file audio? Verranno rimossi solo i riferimenti autorizzati. I file non saranno eliminati. I brani verranno rimossi dalla libreria alla prossima scansione.",
       "state": "ai"
     },
     {
@@ -36174,16 +36174,16 @@
       "id": "harmonyos.meta_basic_slot",
       "en": "Save to",
       "group": "Library & metadata",
-      "revision": "8593c68458db12d9",
-      "text": "Salva in",
+      "revision": "57e7b69aaff0f78f",
+      "text": "Posizione di salvataggio",
       "state": "ai"
     },
     {
       "id": "harmonyos.meta_hint_local_external",
       "en": "Separate artists with \"/\" or commas. Manage genres as individual tags. Tags are saved to the library and a .local.json file next to the song; the audio file itself is untouched — safest. Rescans never overwrite these edits.",
       "group": "Library & metadata",
-      "revision": "8177dc290d24b3c5",
-      "text": "Separa gli artisti con \"/\" o virgole. Gestisci i generi come tag individuali. I tag vengono salvati nella libreria e un file .local.json accanto alla canzone; il file audio stesso è intatto   più sicuro. Rescans non sovrascrive mai queste modifiche.",
+      "revision": "a084486a66ec40ca",
+      "text": "Separa gli artisti con \"/\" o virgole. Gestisci i generi come tag individuali. I tag vengono salvati nella libreria e un file .local.json accanto alla canzone; il file audio stesso è intatto — più sicuro. Rescans non sovrascrive mai queste modifiche.",
       "state": "ai"
     },
     {
@@ -36206,8 +36206,8 @@
       "id": "harmonyos.webdav_folder_delete_confirm",
       "en": "This will delete \"%s\" and the %d songs inside it from the server. This cannot be undone. Continue?",
       "group": "Library & metadata",
-      "revision": "52033fd8493fc88d",
-      "text": "Questo cancellerà \"%s\" e le %d canzoni al suo interno dal server. Questo non può essere annullato. Continua?",
+      "revision": "4fd8d58ba69a27f7",
+      "text": "Eliminare la cartella «%s» con %d brani dal server WebDAV? L’operazione è irreversibile.",
       "state": "ai"
     },
     {
@@ -36222,8 +36222,8 @@
       "id": "harmonyos.webdav_folders_delete_confirm",
       "en": "This will delete %d folders (%d songs) from the server. This cannot be undone. Continue?",
       "group": "Library & metadata",
-      "revision": "8e77faa4679bc0ce",
-      "text": "Questo cancellerà %d cartelle (%d canzoni) dal server. Questo non può essere annullato. Continua?",
+      "revision": "a690a49fd25c0ec2",
+      "text": "Eliminare %d cartelle e i %d brani che contengono dal server WebDAV? L’operazione è irreversibile.",
       "state": "ai"
     },
     {
@@ -36238,16 +36238,16 @@
       "id": "harmonyos.webdav_songs_delete_confirm",
       "en": "This will delete %d songs from the server. This cannot be undone. Continue?",
       "group": "Library & metadata",
-      "revision": "e53bc8b500db000c",
-      "text": "Questo cancellerà %d canzoni dal server. Questo non può essere annullato. Continua?",
+      "revision": "c2383e520506eee1",
+      "text": "Eliminare %d brani dal server WebDAV? L’operazione è irreversibile.",
       "state": "ai"
     },
     {
       "id": "harmonyos.webdav_song_delete_confirm",
       "en": "\"%s\" will be deleted from the WebDAV drive. This cannot be undone. Continue?",
       "group": "Library & metadata",
-      "revision": "0930bb19f70c725c",
-      "text": "\"%s\" verrà eliminato dall'unità WebDAV. Questo non può essere annullato. Continua?",
+      "revision": "b60607e5822ef583",
+      "text": "Eliminare «%s» dal server WebDAV? L’operazione è irreversibile.",
       "state": "ai"
     },
     {
@@ -36454,8 +36454,8 @@
       "id": "harmonyos.third_party_err_network",
       "en": "Network request failed — could not reach the address. Check the URL spelling and your network connection.",
       "group": "General",
-      "revision": "0c839a25d6cca95f",
-      "text": "La richiesta di rete non riuscita   non è riuscita a raggiungere l'indirizzo. Controllare l'ortografia URL e la connessione di rete.",
+      "revision": "db62f58ffce4a394",
+      "text": "La richiesta di rete non riuscita — non è riuscita a raggiungere l'indirizzo. Controllare l'ortografia URL e la connessione di rete.",
       "state": "ai"
     },
     {
@@ -36742,16 +36742,16 @@
       "id": "harmonyos.metafill_stat_detail",
       "en": "%d covers · %d lyrics",
       "group": "Library & metadata",
-      "revision": "961aed7f8b86a17d",
-      "text": "%d copertine    %d testi",
+      "revision": "f6c32d2dbbe3a358",
+      "text": "%d copertine · %d testi",
       "state": "ai"
     },
     {
       "id": "harmonyos.metafill_background_hint",
       "en": "You can leave this page or background the app while filling; the task keeps running. Progress shows in the top-right of the home page — tap it to come back.",
       "group": "Library & metadata",
-      "revision": "a4ee4f6bbfe1160f",
-      "text": "Puoi lasciare questa pagina o lo sfondo dell'app durante il riempimento; l'attività continua a funzionare. Progressi mostra in alto a destra della home page   toccalo per tornare.",
+      "revision": "57c9d60b1cc9b321",
+      "text": "Puoi lasciare questa pagina o lo sfondo dell'app durante il riempimento; l'attività continua a funzionare. Progressi mostra in alto a destra della home page — toccalo per tornare.",
       "state": "ai"
     },
     {
@@ -36830,8 +36830,8 @@
       "id": "harmonyos.metafill_need_service",
       "en": "The matching third-party service is not configured — tap to set it up",
       "group": "Library & metadata",
-      "revision": "fd7880e17c938d19",
-      "text": "Il servizio di terze parti corrispondente non è configurato   tocca per configurarlo",
+      "revision": "329b6646494b96da",
+      "text": "Il servizio di terze parti corrispondente non è configurato — tocca per configurarlo",
       "state": "ai"
     },
     {
@@ -36966,9 +36966,9 @@
       "id": "harmonyos.meta_purge_stale_done",
       "en": "Removed",
       "group": "Library & metadata",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "844cb24732c2e389",
+      "text": "Pulizia completata",
+      "state": "ai"
     },
     {
       "id": "harmonyos.folder_bulk_head",
@@ -37070,8 +37070,8 @@
       "id": "harmonyos.ob_welcome_title",
       "en": "Welcome to SonaWave",
       "group": "Connections & sync",
-      "revision": "03ddd50a38adcd06",
-      "text": "Benvenuti nel SonaWave",
+      "revision": "79d99d86b9e00a5f",
+      "text": "Ti diamo il benvenuto in SonaWave",
       "state": "ai"
     },
     {
@@ -37214,8 +37214,8 @@
       "id": "harmonyos.ob_title_source",
       "en": "Where is your music?",
       "group": "Connections & sync",
-      "revision": "f65e3a315b6030df",
-      "text": "Dov'è la tua musica?",
+      "revision": "fd522ca6d6b2a128",
+      "text": "Dov’è la tua musica?",
       "state": "ai"
     },
     {
@@ -37294,8 +37294,8 @@
       "id": "harmonyos.ob_src_subsonic_desc",
       "en": "Subsonic is the most widely implemented self-hosted music API — Airsonic, Gonic, music-tag-web and many more speak it. If your server mentions \"Subsonic API\", this is the one.",
       "group": "Connections & sync",
-      "revision": "d19d84b90dc2f7e5",
-      "text": "Subsonic è la musica self-hosted più ampiamente implementata API   Airsonic, Gonic, music-tag-web e molti altri lo parlano. Se il tuo server menziona \"Subsonic API\", questo è quello.",
+      "revision": "5cd888bf6c15cb77",
+      "text": "Subsonic è la musica self-hosted più ampiamente implementata API — Airsonic, Gonic, music-tag-web e molti altri lo parlano. Se il tuo server menziona \"Subsonic API\", questo è quello.",
       "state": "ai"
     },
     {
@@ -37414,8 +37414,8 @@
       "id": "harmonyos.ob_hint_emby",
       "en": "The password field accepts your password or an Emby API key (Dashboard → Advanced → API Keys). Admin accounts can also delete tracks and edit metadata.",
       "group": "Connections & sync",
-      "revision": "bdbff551db2c3723",
-      "text": "Il campo password accetta la password o una chiave Emby API (Dashboard    Avanzate    API Keys). Gli account di amministrazione possono anche eliminare le tracce e modificare i metadati.",
+      "revision": "f878d5df245df26f",
+      "text": "Il campo password accetta la password o una chiave Emby API (Dashboard → Avanzate → API Keys). Gli account di amministrazione possono anche eliminare le tracce e modificare i metadati.",
       "state": "ai"
     },
     {
@@ -37446,16 +37446,16 @@
       "id": "harmonyos.step_1_of_2_type",
       "en": "Step 1 of 2 · Choose server type",
       "group": "General",
-      "revision": "06de587d1f603cef",
-      "text": "Passo 1 di 2    Scegli il tipo di server",
+      "revision": "3960ac36b8627529",
+      "text": "Passo 1 di 2 · Scegli il tipo di server",
       "state": "ai"
     },
     {
       "id": "harmonyos.step_2_of_2_detail",
       "en": "Step 2 of 2 · Fill in server details",
       "group": "General",
-      "revision": "d39405c7ed10b148",
-      "text": "Passo 2 di 2    Compilare i dettagli del server",
+      "revision": "da39da795b337e00",
+      "text": "Passo 2 di 2 · Compilare i dettagli del server",
       "state": "ai"
     },
     {
@@ -37503,16 +37503,16 @@
       "id": "harmonyos.ob_sub_advanced",
       "en": "All optional — the defaults are fine, and nothing here is permanent.",
       "group": "Connections & sync",
-      "revision": "cc171e9a38cd0b93",
-      "text": "Tutti gli optional   i valori predefiniti vanno bene, e nulla qui è permanente.",
+      "revision": "824b00378fa4f367",
+      "text": "Tutti gli optional — i valori predefiniti vanno bene, e nulla qui è permanente.",
       "state": "ai"
     },
     {
       "id": "harmonyos.ob_playsource_desc",
       "en": "Cache first — use it together with play-while-downloading: it prefers the locally cached copy, so the same track never costs data twice.\nOnline only — re-fetches the latest file from the server every time.",
       "group": "Playback & audio",
-      "revision": "d3bac6aa5a41d16d",
-      "text": "Cache first   usalo insieme al play-while-downloading: preferisce la copia cache locale, quindi la stessa traccia non costa mai due volte i dati.\nSolo online: ogni volta viene ri-fetchato il file più recente dal server.",
+      "revision": "fca6a3d482c6e34a",
+      "text": "Cache first — usalo insieme al play-while-downloading: preferisce la copia cache locale, quindi la stessa traccia non costa mai due volte i dati.\nSolo online: ogni volta viene ri-fetchato il file più recente dal server.",
       "state": "ai"
     },
     {
@@ -37551,8 +37551,8 @@
       "id": "harmonyos.ob_sum_name",
       "en": "Name",
       "group": "Connections & sync",
-      "revision": "954102e54f2ac8be",
-      "text": "Nome",
+      "revision": "a1dcb6b4bd748775",
+      "text": "Nome del server",
       "state": "ai"
     },
     {
@@ -37591,9 +37591,9 @@
       "id": "harmonyos.ob_sum_download",
       "en": "Play while downloading",
       "group": "Downloads & cache",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "f1ebf5562c1dca4c",
+      "text": "Scarica durante la riproduzione",
+      "state": "ai"
     },
     {
       "id": "harmonyos.ob_sum_precache",
@@ -37679,8 +37679,8 @@
       "id": "harmonyos.ob_after_hint",
       "en": "To change anything later, go to My → the settings icon at the top right, then edit this server.",
       "group": "Connections & sync",
-      "revision": "b9bb8ea9f4223e6a",
-      "text": "Per cambiare qualcosa in seguito, vai su Il mio    l'icona delle impostazioni in alto a destra, quindi modifica questo server.",
+      "revision": "b2cd9ae3c62004d0",
+      "text": "Per modificare un server, apri Profilo → Impostazioni (icona in alto a destra) e seleziona il server.",
       "state": "ai"
     },
     {
@@ -37767,8 +37767,8 @@
       "id": "harmonyos.ob_multi_addr_same_opts",
       "en": "Each address has its own playback source, transcoding and download-while-playing settings. Tap an address to change them.",
       "group": "Connections & sync",
-      "revision": "0f211cbc2958b700",
-      "text": "Ogni indirizzo ha la propria sorgente di riproduzione, transcodifica e impostazioni di download-while-playing. Toccare un indirizzo per cambiarli.",
+      "revision": "d44d35b4f3ebe57e",
+      "text": "Ogni indirizzo ha impostazioni separate per la sorgente di riproduzione, la transcodifica e il download durante la riproduzione. Tocca un indirizzo per modificarle.",
       "state": "ai"
     },
     {
@@ -37839,8 +37839,8 @@
       "id": "harmonyos.ob_local_after_hint",
       "en": "To change folders or import more later, edit the local source under My → Settings → Servers.",
       "group": "Connections & sync",
-      "revision": "86c9aea4697052f7",
-      "text": "Per modificare le cartelle o importarne di più in un secondo momento, modificare l'origine locale in La mia    Impostazioni    Server.",
+      "revision": "2e58fa4c2524f385",
+      "text": "Per cambiare cartella o importare altra musica, modifica «Musica locale» in Profilo → Impostazioni → Server.",
       "state": "ai"
     },
     {
@@ -37855,8 +37855,8 @@
       "id": "harmonyos.navidrome_is_subsonic_hint",
       "en": "This server is not Navidrome — switch the source to Subsonic and try again",
       "group": "Connections & sync",
-      "revision": "2802857f2ae053e1",
-      "text": "Questo server non è Navidrome   passare l'origine a Subsonic e riprovare",
+      "revision": "c81417f7005c91b3",
+      "text": "Questo server non è Navidrome — passare l'origine a Subsonic e riprovare",
       "state": "ai"
     },
     {
@@ -37919,8 +37919,8 @@
       "id": "harmonyos.ob_account_free_desc",
       "en": "Skip the VIP items for now — you can subscribe later under My → Membership.",
       "group": "Accounts & membership",
-      "revision": "ad4cf442a1c2d3f0",
-      "text": "Salta gli elementi VIP per ora: puoi iscriverti in seguito sotto La mia    Iscrizione.",
+      "revision": "a10b0fd11e641abf",
+      "text": "Puoi saltare le funzioni VIP e abbonarti in seguito da Profilo → Abbonamento.",
       "state": "ai"
     },
     {
@@ -37991,8 +37991,8 @@
       "id": "harmonyos.first_sync_message",
       "en": "Caches your songs, albums, artists, favourites and playlists on this device. You get:\n\n· Faster browsing — no round trip to the server every time\n· Richer recommendations — smart playlists and decade/genre discovery need this data\n· Fewer API calls — the same content is not requested over and over\n· Works on weak networks — browse your library even when the server is slow\n\nOnly text metadata is synced, no audio, so it takes very little space. Large libraries can take a while; you can send it to the background.",
       "group": "Connections & sync",
-      "revision": "8731d604b5aa908d",
-      "text": "Cache i tuoi brani, album, artisti, preferiti e playlist su questo dispositivo.\n\nNavigazione più veloce: nessun viaggio di andata e ritorno al server ogni volta\nRaccomandazioni più ricche: le playlist intelligenti e la scoperta di un decennio/genere necessitano di questi dati\nMeno API chiamate   lo stesso contenuto non è richiesto più e più volte\nFunziona su reti deboli: sfoglia la libreria anche quando il server è lento\n\nSolo i metadati di testo sono sincronizzati, senza audio, quindi richiede pochissimo spazio. Le librerie di grandi dimensioni possono richiedere un po 'di tempo; puoi inviarlo in background.",
+      "revision": "fc82dd7d911d6afd",
+      "text": "Cache i tuoi brani, album, artisti, preferiti e playlist su questo dispositivo.\n\nNavigazione più veloce: nessun viaggio di andata e ritorno al server ogni volta\nRaccomandazioni più ricche: le playlist intelligenti e la scoperta di un decennio/genere necessitano di questi dati\nMeno API chiamate — lo stesso contenuto non è richiesto più e più volte\nFunziona su reti deboli: sfoglia la libreria anche quando il server è lento\n\nSolo i metadati di testo sono sincronizzati, senza audio, quindi richiede pochissimo spazio. Le librerie di grandi dimensioni possono richiedere un po 'di tempo; puoi inviarlo in background.",
       "state": "ai"
     },
     {
@@ -38199,8 +38199,8 @@
       "id": "harmonyos.third_party_services_desc",
       "en": "Connect self-hosted lyrics/cover services",
       "group": "General",
-      "revision": "95972488fd36d7c1",
-      "text": "Connetti i testi self-hosted/servizi di copertina",
+      "revision": "f508e58bb38d1664",
+      "text": "Collega i tuoi servizi per testi e copertine",
       "state": "ai"
     },
     {
@@ -38303,8 +38303,8 @@
       "id": "harmonyos.third_party_health_auth",
       "en": "Authentication or access denied · HTTP %d",
       "group": "Connections & sync",
-      "revision": "a36bbd48ee8b83e2",
-      "text": "Autenticazione o accesso negato    HTTP %d",
+      "revision": "c111b8c6d539fb9e",
+      "text": "Autenticazione o accesso negato · HTTP %d",
       "state": "ai"
     },
     {
@@ -38663,8 +38663,8 @@
       "id": "harmonyos.ob_src_httpdir_tag",
       "en": "Nginx directory · Read only",
       "group": "Connections & sync",
-      "revision": "c1468badce3e5e0e",
-      "text": "Nginx directory    Solo lettura",
+      "revision": "f59d1beae16f3712",
+      "text": "Nginx directory · Solo lettura",
       "state": "ai"
     },
     {
@@ -38751,16 +38751,16 @@
       "id": "harmonyos.ob_hint_webdav",
       "en": "Point the address at the WebDAV server (e.g. http://your-nas:5005) and put the folder holding your music in Access path below — or tap Browse to pick it online. Use your drive's WebDAV username and password.",
       "group": "Connections & sync",
-      "revision": "1c3a98c56b58d791",
-      "text": "Punta l'indirizzo sul server WebDAV (ad esempio http://your-nas:5005) e metti la cartella che tiene la tua musica nel percorso di Access qui sotto   o tocca Sfoglia per selezionarla online. Usa il nome utente e la password WebDAV dell'unità.",
+      "revision": "91ca53c18e5976dc",
+      "text": "Punta l'indirizzo sul server WebDAV (ad esempio http://your-nas:5005) e metti la cartella che tiene la tua musica nel percorso di Access qui sotto — o tocca Sfoglia per selezionarla online. Usa il nome utente e la password WebDAV dell'unità.",
       "state": "ai"
     },
     {
       "id": "harmonyos.fnmusic_source_type_hint",
       "en": "Point the address at the root of the fnOS Music service, usually https://your-nas/music (keep the /music sub-path — the request signature depends on it). Sign in with a Music account; fnOS does not expose authorised sign-in with the NAS account, so third-party clients cannot use it. Bitrate can be lossless direct streaming or MP3 transcoding (the server offers only this one tier, ~160-192 kbps). It supports track favourites only (there is no album/artist favourite endpoint), and has no ratings or sharing",
       "group": "Connections & sync",
-      "revision": "cf28721307d1b605",
-      "text": "Punta l'indirizzo alla radice del servizio fnOS Music, di solito https://your-nas/music (mantenere il /music sub-path   la firma della richiesta dipende da esso). Accedi con un account Music; fnOS non espone l'accesso autorizzato con l'account NAS, quindi i client di terze parti non possono usarlo. Il bitrate può essere lossless streaming diretto o MP3 transcodifica (il server offre solo questo livello,   160-192 kbps). Supporta solo la condivisione di brani preferiti (non ci sono gli endpoint preferiti).",
+      "revision": "fec16424543e7c06",
+      "text": "Punta l'indirizzo alla radice del servizio fnOS Music, di solito https://your-nas/music (mantenere il /music sub-path — la firma della richiesta dipende da esso). Accedi con un account Music; fnOS non espone l'accesso autorizzato con l'account NAS, quindi i client di terze parti non possono usarlo. Il bitrate può essere lossless streaming diretto o MP3 transcodifica (il server offre solo questo livello, — 160-192 kbps). Supporta solo la condivisione di brani preferiti (non ci sono gli endpoint preferiti).",
       "state": "ai"
     },
     {
@@ -38775,8 +38775,8 @@
       "id": "harmonyos.ob_hint_fnmusic",
       "en": "The address must point at the music service itself, usually https://your-nas/music — keep the trailing /music. Sign in with a Music account, not your fnOS NAS account (fnOS does not offer that kind of authorised sign-in).",
       "group": "Connections & sync",
-      "revision": "7ecaf127a67cf662",
-      "text": "L'indirizzo deve puntare al servizio musicale stesso, di solito https://your-nas/music   mantenere il trailing / musica. Accedi con un account Musica, non il tuo account fnOS NAS (fnOS non offre quel tipo di accesso autorizzato).",
+      "revision": "ea65df5a5d622229",
+      "text": "Inserisci l’indirizzo del servizio musicale, di solito https://your-nas/music. Mantieni il suffisso /music. Accedi con l’account Musica. L’accesso con l’account NAS di fnOS non è supportato.",
       "state": "ai"
     },
     {
@@ -38951,8 +38951,8 @@
       "id": "harmonyos.local_batch_delete_confirm_n",
       "en": "%d tracks will be deleted. This cannot be undone. Continue?",
       "group": "General",
-      "revision": "329015d8acb7ee0c",
-      "text": "%d tracce verranno eliminate. Questo non può essere annullato. Continua?",
+      "revision": "c3a2751270a2ad56",
+      "text": "Eliminare %d brani? L’operazione è irreversibile.",
       "state": "ai"
     },
     {
@@ -38983,8 +38983,8 @@
       "id": "harmonyos.local_deleting",
       "en": "Deleting",
       "group": "General",
-      "revision": "e90722109aaf3a8b",
-      "text": "Eliminazione",
+      "revision": "779abfef270cf420",
+      "text": "Eliminazione…",
       "state": "ai"
     },
     {
@@ -39191,8 +39191,8 @@
       "id": "harmonyos.folder_name_invalid",
       "en": "Name cannot be empty or contain / \\ : * ? \" < > |",
       "group": "Library & metadata",
-      "revision": "3162a313926195d0",
-      "text": "Il nome non può essere vuoto o contenere /    : * ?",
+      "revision": "3796208b65fa77f3",
+      "text": "Il nome non può essere vuoto né contenere questi caratteri: / \\ : * ? \" < > |",
       "state": "ai"
     },
     {
@@ -39607,8 +39607,8 @@
       "id": "harmonyos.radio_import_parsed",
       "en": "Parsed %d stations · %s",
       "group": "General",
-      "revision": "9945b3c31c9d0393",
-      "text": "Stazioni per %d    %s",
+      "revision": "3cd1c68c7ec854fe",
+      "text": "Stazioni per %d · %s",
       "state": "ai"
     },
     {
@@ -39679,8 +39679,8 @@
       "id": "harmonyos.radio_import_stats",
       "en": "Added %d · Already there %d · Unreachable %d · Failed %d",
       "group": "General",
-      "revision": "3256c191b893ece3",
-      "text": "Aggiunto %d    Già presente %d    Irraggiungibile %d    Fallito %d",
+      "revision": "dac518794cae1a99",
+      "text": "Aggiunto %d · Già presente %d · Irraggiungibile %d · Fallito %d",
       "state": "ai"
     },
     {
@@ -39991,40 +39991,40 @@
       "id": "harmonyos.import_discard_confirm",
       "en": "Discard the match results? Nothing will be saved.",
       "group": "General",
-      "revision": "933882eb112709c2",
-      "text": "Scarta i risultati della partita? Nulla verrà salvato.",
+      "revision": "0d7aad29e4b00b79",
+      "text": "Scartare i risultati? Le corrispondenze non saranno salvate.",
       "state": "ai"
     },
     {
       "id": "harmonyos.import_cancel_confirm",
       "en": "Cancel this match run? Nothing matched will be saved.",
       "group": "General",
-      "revision": "f683a7747f0ce582",
-      "text": "Annullare l'esecuzione di questa partita? Nulla di ciò che corrisponde verrà salvato.",
+      "revision": "c98c84d08199853f",
+      "text": "Annullare la ricerca delle corrispondenze? I risultati non verranno salvati.",
       "state": "ai"
     },
     {
       "id": "harmonyos.import_clear_similar_action",
       "en": "Clear all partial matches",
       "group": "General",
-      "revision": "363487d90318e6f6",
-      "text": "Cancella tutte le partite parziali",
+      "revision": "15b907928703a0a7",
+      "text": "Rimuovi tutte le corrispondenze parziali",
       "state": "ai"
     },
     {
       "id": "harmonyos.import_clear_similar_confirm",
       "en": "Clear all %d partial matches? They move to the Failed list and will not be saved.",
       "group": "General",
-      "revision": "570c1d9f04596845",
-      "text": "Cancellare tutte le %d partite parziali? Passano alla lista fallita e non verranno salvate.",
+      "revision": "25a29cfee7937b43",
+      "text": "Rimuovere tutti i %d brani con corrispondenza parziale? Verranno spostati in «Operazione non riuscita» e non saranno salvati nella playlist.",
       "state": "ai"
     },
     {
       "id": "harmonyos.import_clear_similar_done",
       "en": "Cleared %d partial matches",
       "group": "General",
-      "revision": "bfda74a885313ed6",
-      "text": "Cancellato %d partite parziali",
+      "revision": "309613d29245beef",
+      "text": "Brani con corrispondenza parziale rimossi: %d",
       "state": "ai"
     },
     {
@@ -40055,16 +40055,16 @@
       "id": "harmonyos.folder_partial_banner",
       "en": "Metadata incomplete: showing %d of %d cached songs. Folders may be missing — tap to run a full sync.",
       "group": "Library & metadata",
-      "revision": "c82b5ecf612caac0",
-      "text": "Metadati incompleti: mostra %d di %d canzoni memorizzate nella cache. Le cartelle potrebbero mancare   tocca per eseguire una sincronizzazione completa.",
+      "revision": "8a38906f880c48bf",
+      "text": "Metadati incompleti: mostra %d di %d canzoni memorizzate nella cache. Le cartelle potrebbero mancare — tocca per eseguire una sincronizzazione completa.",
       "state": "ai"
     },
     {
       "id": "harmonyos.folder_partial_banner_nototal",
       "en": "Metadata incomplete: showing %d cached songs. Folders may be missing — tap to run a full sync.",
       "group": "Library & metadata",
-      "revision": "5da765bc3c818b04",
-      "text": "Metadati incompleti: mostra %d canzoni memorizzate nella cache. Le cartelle potrebbero mancare   tocca per eseguire una sincronizzazione completa.",
+      "revision": "76ea852b064de17a",
+      "text": "Metadati incompleti: mostra %d canzoni memorizzate nella cache. Le cartelle potrebbero mancare — tocca per eseguire una sincronizzazione completa.",
       "state": "ai"
     },
     {
@@ -40087,8 +40087,8 @@
       "id": "harmonyos.radio_write_denied_local",
       "en": "Server does not allow adding stations (admin required); saved locally",
       "group": "General",
-      "revision": "470658fe3291dee5",
-      "text": "Server non consente l'aggiunta di stazioni (admin richiesto); salvato localmente",
+      "revision": "85764f8978413f86",
+      "text": "Per aggiungere stazioni sul server servono i privilegi di amministratore. La stazione è stata salvata sul dispositivo.",
       "state": "ai"
     },
     {
@@ -40775,8 +40775,8 @@
       "id": "harmonyos.ob_src_smb_desc",
       "en": "Works with Synology, UGREEN, fnOS, QNAP, and Windows / macOS shared folders. Point the address at smb://host/share (e.g. smb://192.168.1.10/music); which folder inside the share holds your music goes in Access path. SMB2/SMB3 only (anything made after 2008) — SMB1 and AD domain accounts are not supported. SMB has no web URL, so playback always streams through the cache — and that is free for SMB, no membership needed.",
       "group": "Connections & sync",
-      "revision": "7256408dc49a0600",
-      "text": "Lavora con Synology, UGREEN, fnOS, QNAPe Windows / macOS cartelle condivise. Punta l'indirizzo a smb://host/share (ad esempio smb://192.168.1.10/musica); quale cartella all'interno della condivisione contiene la tua musica va nel percorso di Access. Solo SMB2/SMB3 (qualsiasi cosa fatta dopo il 2008)   Gli account di dominio SMB1 e AD non sono supportati. SMB non ha web URL, quindi la riproduzione scorre sempre attraverso la cache - e questo è gratuito per SMB, nessuna adesione necessaria.",
+      "revision": "61222abd89908605",
+      "text": "Lavora con Synology, UGREEN, fnOS, QNAPe Windows / macOS cartelle condivise. Punta l'indirizzo a smb://host/share (ad esempio smb://192.168.1.10/musica); quale cartella all'interno della condivisione contiene la tua musica va nel percorso di Access. Solo SMB2/SMB3 (qualsiasi cosa fatta dopo il 2008) — Gli account di dominio SMB1 e AD non sono supportati. SMB non ha web URL, quindi la riproduzione scorre sempre attraverso la cache - e questo è gratuito per SMB, nessuna adesione necessaria.",
       "state": "ai"
     },
     {
@@ -40951,8 +40951,8 @@
       "id": "harmonyos.smb_path_hint",
       "en": "Where the library lives inside the share. The first segment must be the share name, e.g. /music or /personal_folder/Music",
       "group": "Connections & sync",
-      "revision": "8c22105231bfc6ac",
-      "text": "Dove la biblioteca vive all'interno della condivisione. Il primo segmento deve essere il nome della condivisione, ad esempio /musica o /personal_folder/Music",
+      "revision": "ac030df2f0fc3373",
+      "text": "Percorso della libreria. Il primo segmento deve essere il nome della condivisione, ad esempio /music o /personal_folder/Music.",
       "state": "ai"
     },
     {
@@ -41031,24 +41031,24 @@
       "id": "harmonyos.smb_folder_delete_confirm",
       "en": "This will delete \"%s\" and the %d songs inside it from the share. This cannot be undone. Continue?",
       "group": "Library & metadata",
-      "revision": "0b150b01f19e3eca",
-      "text": "Questo cancellerà \"%s\" e le %d canzoni al suo interno dalla condivisione. Questo non può essere annullato. Continua?",
+      "revision": "931d0aa3905c8a7b",
+      "text": "Eliminare la cartella «%s» con %d brani dalla condivisione SMB? L’operazione è irreversibile.",
       "state": "ai"
     },
     {
       "id": "harmonyos.smb_folders_delete_confirm",
       "en": "This will delete %d folders and %d songs from the share. This cannot be undone. Continue?",
       "group": "Library & metadata",
-      "revision": "496aeb9988ee2b23",
-      "text": "Questo cancellerà %d cartelle e %d canzoni dalla condivisione. Questo non può essere annullato. Continua?",
+      "revision": "eddb6cf91c1802e6",
+      "text": "Eliminare %d cartelle e i %d brani che contengono dalla condivisione SMB? L’operazione è irreversibile.",
       "state": "ai"
     },
     {
       "id": "harmonyos.smb_songs_delete_confirm",
       "en": "This will delete %d songs from the share. This cannot be undone. Continue?",
       "group": "Library & metadata",
-      "revision": "47b938c787c5814f",
-      "text": "Questo cancellerà %d canzoni dalla condivisione. Questo non può essere annullato. Continua?",
+      "revision": "443af46524ea0722",
+      "text": "Eliminare %d brani dalla condivisione SMB? L’operazione è irreversibile.",
       "state": "ai"
     },
     {
@@ -41255,56 +41255,56 @@
       "id": "harmonyos.lyric_global_offset",
       "en": "Global lyric offset",
       "group": "Lyrics & subtitles",
-      "revision": "15ec7ade36c49f85",
-      "text": "Compensazione lirica globale",
+      "revision": "f35e6c6f4f23b448",
+      "text": "Sfasamento globale dei testi",
       "state": "ai"
     },
     {
       "id": "harmonyos.lyric_global_offset_desc",
       "en": "Shifts every song, to offset Bluetooth headphone latency. For a single song, long-press its lyrics on the player",
       "group": "Lyrics & subtitles",
-      "revision": "f2c8e918aa441185",
-      "text": "Anticipa o ritarda i testi di tutti i brani per compensare la latenza delle cuffie Bluetooth. Per regolare un singolo brano tieni premuto il testo nel lettore.",
+      "revision": "758b9703e4445035",
+      "text": "Anticipa o ritarda i testi di tutti i brani per compensare la latenza delle cuffie Bluetooth. Per regolare un solo brano, tieni premuto il testo nel lettore.",
       "state": "ai"
     },
     {
       "id": "harmonyos.lyric_freeze",
-      "en": "Write to .lrc file (survives re-scan)",
+      "en": "Save to a .lrc file for use on other devices",
       "group": "Lyrics & subtitles",
-      "revision": "18e755650a48d085",
-      "text": "Scrivi al file .lrc (sopravvissuti re-scan)",
+      "revision": "2e97eb01882dd7c5",
+      "text": "Salva in un file .lrc utilizzabile su altri dispositivi",
       "state": "ai"
     },
     {
       "id": "harmonyos.lyric_freeze_ok",
       "en": "Written to the .lrc sidecar",
       "group": "Lyrics & subtitles",
-      "revision": "e439b6c24c9371f4",
-      "text": "Salvato nel file .lrc associato",
+      "revision": "fa7b0141d5ca307f",
+      "text": "Salvato nel file .lrc con lo stesso nome",
       "state": "ai"
     },
     {
       "id": "harmonyos.lyric_freeze_failed",
       "en": "Write failed; calibration is still saved on this device",
       "group": "Lyrics & subtitles",
-      "revision": "59cbc565af315fbc",
-      "text": "Scrittura non riuscita; la calibrazione è ancora salvata su questo dispositivo",
+      "revision": "eeb44fd3a1ad4775",
+      "text": "Scrittura non riuscita. La correzione resta salvata su questo dispositivo.",
       "state": "ai"
     },
     {
       "id": "harmonyos.lyric_freeze_unsupported",
       "en": "This server has no lyric write API; calibration stays on this device",
       "group": "Lyrics & subtitles",
-      "revision": "d31836c30d43dc8c",
-      "text": "Questo server non ha testo lirico scrivere API; la calibrazione rimane su questo dispositivo",
+      "revision": "1bac65eeb5304d40",
+      "text": "Questo server non consente di salvare i testi. La correzione è salvata solo su questo dispositivo.",
       "state": "ai"
     },
     {
       "id": "harmonyos.lyric_calibrate_limit",
       "en": "At the ±60s limit",
       "group": "Lyrics & subtitles",
-      "revision": "56ea56bcd2c3a276",
-      "text": "Al limite degli anni 60",
+      "revision": "949d367be3540477",
+      "text": "Raggiunto il limite di ±60 s",
       "state": "ai"
     },
     {
@@ -41383,8 +41383,8 @@
       "id": "harmonyos.lyric_translate_offer",
       "en": "Foreign lyrics — translate",
       "group": "Lyrics & subtitles",
-      "revision": "454a56480733bca1",
-      "text": "Testo della canzone   translate",
+      "revision": "61fe71f5e68a57c0",
+      "text": "Testo della canzone — translate",
       "state": "ai"
     },
     {
@@ -41591,8 +41591,8 @@
       "id": "harmonyos.lyric_translate_ok",
       "en": "Engine works — translation is on",
       "group": "Lyrics & subtitles",
-      "revision": "f304893f2abd320d",
-      "text": "Il motore funziona   la traduzione è su",
+      "revision": "e253ee45384af396",
+      "text": "Il motore funziona — la traduzione è su",
       "state": "ai"
     },
     {
@@ -41759,8 +41759,8 @@
       "id": "harmonyos.meta_hint_fn",
       "en": "Separate artists with \"/\" or commas. Manage genres as individual tags. Changes go straight to the fnOS Music server. Cover art has no write API, but lyrics can be edited (stored on this device — see the Cover & Lyrics tab).",
       "group": "Library & metadata",
-      "revision": "73941283f27b3c70",
-      "text": "Separa gli artisti con \"/\" o virgole. Gestisci i generi come singoli tag. Le modifiche vanno direttamente al server fnOS Music. La copertina non ha scrittura API, ma i testi possono essere modificati (memorizzati su questo dispositivo   vedi la scheda Cover & Lyrics).",
+      "revision": "7783478aecce9942",
+      "text": "Separa gli artisti con \"/\" o virgole. Gestisci i generi come singoli tag. Le modifiche vanno direttamente al server fnOS Music. La copertina non ha scrittura API, ma i testi possono essere modificati (memorizzati su questo dispositivo — vedi la scheda Cover & Lyrics).",
       "state": "ai"
     },
     {
@@ -41975,8 +41975,8 @@
       "id": "harmonyos.usb_dev_ready",
       "en": "Ready, takes over on playback",
       "group": "Playback & audio",
-      "revision": "77d81747f30151e9",
-      "text": "Pronto, prende il sopravvento sulla riproduzione",
+      "revision": "47e602512eb197c0",
+      "text": "Pronto. Controllo esclusivo all’avvio della riproduzione",
       "state": "ai"
     },
     {
@@ -42071,8 +42071,8 @@
       "id": "harmonyos.usb_xfer_errors",
       "en": "ISO errors",
       "group": "Playback & audio",
-      "revision": "bb97404bb4d5db36",
-      "text": "Errori ISO",
+      "revision": "9bb699f859e4d306",
+      "text": "Errori di trasferimento isocrono",
       "state": "ai"
     },
     {
@@ -42111,8 +42111,8 @@
       "id": "harmonyos.usb_exclusive_caution",
       "en": "USB exclusive output uses more power and is watched closely by the system in the background. If you lock the screen or keep switching to other music or video apps, the system may cut power and background resources and playback can stutter or drop out. The safe way to use it is to just listen while it is on; power the hub externally when the DAC is connected through a hub or dock; and leave \"Read DAC hardware buttons\" off unless you use those buttons.",
       "group": "Playback & audio",
-      "revision": "c7d80df546dce00b",
-      "text": "USB output esclusivo utilizza più potenza ed è guardato da vicino dal sistema in background. Se si blocca lo schermo o si continua a passare ad altre applicazioni musicali o video, il sistema può tagliare le risorse di alimentazione e di sfondo e la riproduzione può balbettare o uscire. Il modo sicuro per usarlo è quello di ascoltare solo mentre è acceso; alimentare l'hub esternamente quando l'DAC è collegato tramite un hub o dock; e lasciare \"Leggi i pulsanti hardware DAC\" fuori a meno che non si utilizzano quei pulsanti.",
+      "revision": "83a19a7afae1bc29",
+      "text": "L’uscita USB esclusiva consuma più energia ed è soggetta a maggiori restrizioni in background. Prima di attivarla: Bloccando lo schermo o passando spesso ad altre app audio o video, il sistema può limitare l’alimentazione e le risorse in background, causando interruzioni. Per maggiore stabilità, resta in questa app durante l’ascolto. Se colleghi il DAC tramite hub o dock, alimenta l’hub con una sorgente esterna. Lascia disattivata l’opzione «Leggi i tasti del DAC» se non usi questi tasti.",
       "state": "ai"
     },
     {
@@ -42127,32 +42127,32 @@
       "id": "harmonyos.usb_exclusive_caution_intro",
       "en": "USB exclusive output uses more power and is watched closely by the system in the background. Before turning it on:",
       "group": "Playback & audio",
-      "revision": "01c0d970ca2d620d",
-      "text": "USB output esclusivo utilizza più potenza ed è guardato da vicino dal sistema in background. Prima di accenderlo:",
+      "revision": "625b7850d18c7c2a",
+      "text": "L’uscita USB esclusiva consuma più energia ed è soggetta a maggiori restrizioni in background. Prima di attivarla:",
       "state": "ai"
     },
     {
       "id": "harmonyos.usb_exclusive_caution_item_focus",
       "en": "Locking the screen or switching back and forth to other music or video apps may make the system cut power and background resources, so playback can stutter or drop out. The safe way is to just listen while it is on.",
       "group": "Playback & audio",
-      "revision": "cbaf3a9d18506683",
-      "text": "Bloccare lo schermo o passare avanti e indietro ad altre app musicali o video può far sì che il sistema tagli le risorse di alimentazione e di sfondo, quindi la riproduzione può balbettare o uscire. Il modo sicuro è quello di ascoltare solo mentre è acceso.",
+      "revision": "6cfc19c4b1b82388",
+      "text": "Bloccando lo schermo o passando spesso ad altre app audio o video, il sistema può limitare l’alimentazione e le risorse in background, causando interruzioni. Per maggiore stabilità, resta in questa app durante l’ascolto.",
       "state": "ai"
     },
     {
       "id": "harmonyos.usb_exclusive_caution_item_power",
       "en": "Power the hub externally when the DAC is connected through a hub or dock.",
       "group": "Playback & audio",
-      "revision": "02ce5741c26cdc16",
-      "text": "Accendere l'hub esternamente quando l'DAC è collegato tramite un hub o un dock.",
+      "revision": "b629209a62048896",
+      "text": "Se colleghi il DAC tramite hub o dock, alimenta l’hub con una sorgente esterna.",
       "state": "ai"
     },
     {
       "id": "harmonyos.usb_exclusive_caution_item_hid",
       "en": "Leave \"Read DAC hardware buttons\" off unless you use those buttons.",
       "group": "Playback & audio",
-      "revision": "b751f7b8c5d79fc7",
-      "text": "Lascia \"Leggi i pulsanti hardware DAC\" disattivati a meno che non si utilizzino quei pulsanti.",
+      "revision": "a5958a0d66a67814",
+      "text": "Lascia disattivata l’opzione «Leggi i tasti del DAC» se non usi questi tasti.",
       "state": "ai"
     },
     {
@@ -42319,16 +42319,16 @@
       "id": "harmonyos.usb_out_bits_sub",
       "en": "Auto = follow the source: 16-bit sources play at 16 bit, higher-resolution sources at the highest bit depth the DAC supports",
       "group": "Playback & audio",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "e508b7a973662688",
+      "text": "In automatico, le sorgenti a 16 bit restano a 16 bit. Per quelle a risoluzione superiore si usa la profondità massima supportata dal DAC.",
+      "state": "ai"
     },
     {
       "id": "harmonyos.usb_out_rate_sub",
       "en": "Auto = follow the source; rates the DAC lacks are resampled to the nearest one",
       "group": "Playback & audio",
-      "revision": "c8f5fe3f3edda0be",
-      "text": "Auto    seguire la fonte; i tassi di DAC manca sono ricampionati a quello più vicino",
+      "revision": "7011e935f773815c",
+      "text": "Il modo automatico segue la sorgente. Le frequenze non supportate dal DAC vengono convertite alla frequenza disponibile più vicina.",
       "state": "ai"
     },
     {
@@ -42351,8 +42351,8 @@
       "id": "harmonyos.usb_dsd_mode_sub",
       "en": "Auto: DoP first, then native DSD, falling back to PCM when the DAC cannot take it. A DSD track that is playing is re-mounted right away",
       "group": "Playback & audio",
-      "revision": "83f39390caf20840",
-      "text": "Auto: DoP in primo luogo, poi nativo DSD, tornando indietro a PCM quando l'DAC non può prenderlo. Una traccia DSD che sta suonando è rimontata subito",
+      "revision": "129d740bc55a1628",
+      "text": "In automatico si usa prima DoP, poi DSD nativo. Se il DAC non li supporta, si passa al PCM. Il brano DSD in corso viene ricaricato dalla stessa posizione.",
       "state": "ai"
     },
     {
@@ -42391,24 +42391,24 @@
       "id": "harmonyos.usb_dsd_caps_native",
       "en": "native up to %s",
       "group": "Playback & audio",
-      "revision": "0e2612f585d6ca6e",
-      "text": "nativo fino a %s",
+      "revision": "bf18d9a349634a43",
+      "text": "DSD nativo fino a %s",
       "state": "ai"
     },
     {
       "id": "harmonyos.usb_dsd_caps_none",
       "en": "This DAC declares no ≥24-bit / 176.4 kHz path, so DSD can only be converted to PCM",
       "group": "Playback & audio",
-      "revision": "5007a7ce0e56039c",
-      "text": "Questo DAC dichiara no   24-bit / 176.4 kHz percorso, quindi DSD può essere convertito solo in PCM",
+      "revision": "af42640446a0cbd8",
+      "text": "Il DAC non indica uscite ≥24 bit / 176,4 kHz. Il DSD può essere riprodotto solo convertendolo in PCM.",
       "state": "ai"
     },
     {
       "id": "harmonyos.usb_volume_dsd_sub",
       "en": "DSD direct output: the bit stream cannot be scaled, volume is up to the DAC; 0% mutes",
       "group": "Playback & audio",
-      "revision": "b5f630b778550e03",
-      "text": "DSD uscita diretta: il flusso di bit non può essere scalato, il volume è fino a DAC; 0% silenziati",
+      "revision": "ead9db6a1cbacb35",
+      "text": "Uscita DSD diretta. Il flusso non può essere attenuato. Il DAC regola il volume. A 0% l’audio viene silenziato.",
       "state": "ai"
     },
     {
@@ -42455,8 +42455,8 @@
       "id": "harmonyos.usb_experimental",
       "en": "Experimental: direct USB DAC output is still being refined. It has been verified on a couple of UAC1 full-speed devices (PCM) and a UAC2 high-speed device (PCM / DoP / native DSD); other DACs may still behave differently. If you hear artifacts or a track will not play, turn the switch off to fall back to the system output, and please report it with a log.",
       "group": "Playback & audio",
-      "revision": "b8c3bd0c8d53e538",
-      "text": "Sperimentale: l'uscita diretta USB DAC è ancora in fase di perfezionamento. È stata verificata su un paio di dispositivi a piena velocità UAC1 (PCM) e un dispositivo ad alta velocità UAC2 (PCM / DoP / nativo DSD); altri DAC possono ancora comportarsi in modo diverso. Se si sentono artefatti o una traccia non verrà riprodotta, spegnere l'interruttore per tornare all'uscita del sistema e segnalarlo con un registro.",
+      "revision": "5d06c2dffec69318",
+      "text": "L’uscita diretta su DAC USB è sperimentale. I test hanno riguardato pochi dispositivi UAC1 Full Speed (PCM) e UAC2 High Speed (PCM, DoP, DSD nativo). Altri DAC possono comportarsi diversamente. In caso di rumori, assenza di audio o problemi di riproduzione, disattiva l’opzione qui sopra per tornare all’uscita di sistema e invia una segnalazione con il registro.",
       "state": "ai"
     },
     {
@@ -42511,8 +42511,8 @@
       "id": "harmonyos.usb_instant_pause_sub",
       "en": "Shrinks the buffer from half a second to about 1/8 s so pause and seek feel immediate. While the screen is locked or the app is in the background it goes back to half a second (small buffers drop out when the phone is busy), then shrinks again in the foreground",
       "group": "Playback & audio",
-      "revision": "e20510059ebae143",
-      "text": "Riduce il buffer da mezzo secondo a circa 1/8 s quindi metti in pausa e cerca di sentirti immediato. Mentre lo schermo è bloccato o l'app è in background, risale a mezzo secondo (piccoli buffer cadono quando il telefono è occupato), quindi si restringe di nuovo in primo piano",
+      "revision": "a0482521ace7ccfa",
+      "text": "Riduce il buffer da mezzo secondo a circa 1/8 di secondo per velocizzare la pausa e gli spostamenti. Per evitare interruzioni sotto carico torna a mezzo secondo in background o con lo schermo bloccato e si riduce di nuovo in primo piano.",
       "state": "ai"
     },
     {
@@ -42527,16 +42527,16 @@
       "id": "harmonyos.usb_hid_keys",
       "en": "Read DAC hardware buttons",
       "group": "Playback & audio",
-      "revision": "94cd2bd2210085d5",
-      "text": "Leggere i pulsanti hardware DAC",
+      "revision": "21392f54b2ebbca3",
+      "text": "Leggi i tasti del DAC",
       "state": "ai"
     },
     {
       "id": "harmonyos.usb_hid_keys_sub",
       "en": "The DAC's own play/pause, next/previous and volume buttons. Off by default: with it on, playback may stutter periodically while locked or in the background, so leave it off unless you use those buttons",
       "group": "Playback & audio",
-      "revision": "9a099a5bf228cb47",
-      "text": "I pulsanti di riproduzione/pausa dell'DAC, next/precedente e volume. Disattivato per impostazione predefinita: con esso acceso, la riproduzione può balbettare periodicamente mentre è bloccata o in background, quindi lascialo fuori a meno che non usi quei pulsanti",
+      "revision": "11c68a7834bfe40d",
+      "text": "Usa i tasti del DAC per riproduzione/pausa, brano successivo/precedente e volume. Disattivato per impostazione predefinita. Può causare interruzioni periodiche a schermo bloccato o in background. Attivalo solo se usi questi tasti.",
       "state": "ai"
     },
     {
@@ -42583,8 +42583,8 @@
       "id": "harmonyos.apptest_need_install_title",
       "en": "AppTest is required",
       "group": "General",
-      "revision": "3702a5af2376cbd1",
-      "text": "AppTest è richiesto",
+      "revision": "6a518419bcc1cf4c",
+      "text": "È necessario AppTest",
       "state": "ai"
     },
     {
@@ -43103,8 +43103,8 @@
       "id": "harmonyos.radio_sub_last_ok",
       "en": "Last import: %s · %d entries, %d added",
       "group": "General",
-      "revision": "dd9d4ffe630b80b5",
-      "text": "Ultima importazione: %s    %d voci, %d aggiunto",
+      "revision": "7afe56b5c667cf49",
+      "text": "Ultima importazione: %s · %d voci, %d aggiunto",
       "state": "ai"
     },
     {
@@ -43135,8 +43135,8 @@
       "id": "harmonyos.metafill_elapsed_eta",
       "en": "Elapsed %s · about %s left",
       "group": "Library & metadata",
-      "revision": "919889ba7b8dc233",
-      "text": "Scaduto %s    circa %s sinistra",
+      "revision": "2937e06e8fa81847",
+      "text": "Scaduto %s · circa %s sinistra",
       "state": "ai"
     },
     {
@@ -43279,8 +43279,8 @@
       "id": "harmonyos.ob_drive_auth_hint",
       "en": "The authorization is only used to read music under the folder you choose. You can revoke it any time in Settings → Servers.",
       "group": "Connections & sync",
-      "revision": "dc5faf26fd495022",
-      "text": "L'autorizzazione viene utilizzata solo per leggere la musica nella cartella scelta. Puoi revocarla in qualsiasi momento in Impostazioni    Server.",
+      "revision": "e2ab904e96f51ffb",
+      "text": "L'autorizzazione viene utilizzata solo per leggere la musica nella cartella scelta. Puoi revocarla in qualsiasi momento in Impostazioni → Server.",
       "state": "ai"
     },
     {
@@ -43327,9 +43327,9 @@
       "id": "harmonyos.ob_src_baidupan_desc",
       "en": "Play music straight from your Baidu Netdisk. Just sign in to Baidu and authorize — no server to set up. Note: Baidu only lets third-party apps read their own app folder, so first move your music folder into \"我的应用数据/听澜盒\" (My App Data) inside Baidu Netdisk. Moving within the netdisk is instant, nothing is re-uploaded. Playback speed depends on your Baidu membership; playback may stutter on a free account. Titles, artists and covers come from the files' own tags; playback streams while downloading.",
       "group": "Connections & sync",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "f379c54716349746",
+      "text": "Ascolta musica da Baidu Netdisk. Accedi a Baidu e autorizza l’accesso senza configurare un server. Baidu consente di leggere solo la cartella dell’app. In Baidu Netdisk sposta la cartella musicale in «我的应用数据/听澜盒». Lo spostamento è immediato e non richiede nuovi caricamenti. La velocità dipende dal piano Baidu. Con un account gratuito la riproduzione può interrompersi. Titoli, artisti e copertine provengono dai tag dei file. La riproduzione inizia durante il download.",
+      "state": "ai"
     },
     {
       "id": "harmonyos.baidupan_auth_label",
@@ -43383,8 +43383,8 @@
       "id": "harmonyos.baidupan_vip_0",
       "en": "Free account · playback may stutter",
       "group": "Accounts & membership",
-      "revision": "889f49c5c1883fd6",
-      "text": "Conto gratuito    la riproduzione può balbettare",
+      "revision": "433ef98207359928",
+      "text": "Conto gratuito · la riproduzione può balbettare",
       "state": "ai"
     },
     {
@@ -43423,8 +43423,8 @@
       "id": "harmonyos.baidupan_folder_hint",
       "en": "Baidu only lets third-party apps read their own app folder. In Baidu Netdisk, move your music folder into \"我的应用数据/听澜盒\". Moving within the netdisk is instant, nothing is re-uploaded.",
       "group": "Library & metadata",
-      "revision": "62491edfb7a3014d",
-      "text": "Baidu consente alle app di terze parti di leggere solo la propria cartella. In Baidu Netdisk sposta la cartella della musica in «我的应用数据/听澜盒». Lo spostamento è immediato e non richiede un nuovo caricamento.",
+      "revision": "9cf022fbc5f5f08d",
+      "text": "Baidu consente di leggere solo la cartella dell’app. In Baidu Netdisk sposta la cartella musicale in «我的应用数据/听澜盒». Lo spostamento è immediato e non richiede nuovi caricamenti.",
       "state": "ai"
     },
     {
@@ -43687,16 +43687,16 @@
       "id": "harmonyos.baidupan_app_dir_empty",
       "en": "No songs in \"我的应用数据/听澜盒\" yet. Move your music there in Baidu Netdisk first.",
       "group": "General",
-      "revision": "5d7b025ceb16642c",
-      "text": "Nessun brano in «我的应用数据/听澜盒». Sposta prima la musica in questa cartella in Baidu Netdisk.",
+      "revision": "11d5248f3f199cd3",
+      "text": "Nessun brano in «我的应用数据/听澜盒». Sposta prima la musica in questa cartella su Baidu Netdisk.",
       "state": "ai"
     },
     {
       "id": "harmonyos.baidupan_rescan_confirm",
       "en": "Rescan the \"我的应用数据/听澜盒\" folder in Baidu Netdisk to add new songs and remove deleted ones?",
       "group": "Library & metadata",
-      "revision": "3dd9e32729fd443a",
-      "text": "Scansionare di nuovo «我的应用数据/听澜盒» in Baidu Netdisk per aggiungere i nuovi brani e rimuovere dall’elenco quelli eliminati?",
+      "revision": "b072e22362181e9d",
+      "text": "Ripetere la scansione di «我的应用数据/听澜盒» in Baidu Netdisk per aggiungere i nuovi brani e rimuovere quelli eliminati?",
       "state": "ai"
     },
     {
@@ -43839,8 +43839,8 @@
       "id": "harmonyos.ob_baidu_auth_hint",
       "en": "Authorization only covers the \"我的应用数据/听澜盒\" folder. You can revoke it any time in your Baidu account settings.",
       "group": "Connections & sync",
-      "revision": "1e78da375b67f85a",
-      "text": "L’autorizzazione riguarda solo la cartella «我的应用数据/听澜盒». Puoi revocarla in qualsiasi momento nelle impostazioni del tuo account Baidu.",
+      "revision": "02148d7f51de66af",
+      "text": "L’autorizzazione riguarda solo «我的应用数据/听澜盒». Puoi revocarla in qualsiasi momento dalle impostazioni dell’account Baidu.",
       "state": "ai"
     },
     {
@@ -44415,8 +44415,8 @@
       "id": "harmonyos.shelf_mark_summary",
       "en": "%1$d succeeded · %2$d awaiting confirmation · %3$d incomplete",
       "group": "Audiobooks & podcasts",
-      "revision": "8655d95854626e2e",
-      "text": "%1$d riuscito    %2$d in attesa di conferma    %3$d incompleto",
+      "revision": "779426b09ebcc151",
+      "text": "%1$d riuscito · %2$d in attesa di conferma · %3$d incompleto",
       "state": "ai"
     },
     {
@@ -44503,8 +44503,8 @@
       "id": "harmonyos.shelf_directory_progress",
       "en": "Chapter %1$d of %2$d · %3$s",
       "group": "Audiobooks & podcasts",
-      "revision": "bb1fc3f61a3dd521",
-      "text": "Capitolo %1$d di %2$d    %3$s",
+      "revision": "ea5a4cd58b3fa9e2",
+      "text": "Capitolo %1$d di %2$d · %3$s",
       "state": "ai"
     },
     {
@@ -44599,8 +44599,8 @@
       "id": "harmonyos.shelf_add_done",
       "en": "Added to bookshelf",
       "group": "Audiobooks & podcasts",
-      "revision": "037af6ec440822ef",
-      "text": "Aggiunto al bookshelf",
+      "revision": "4fea14d7db0ec0d7",
+      "text": "Aggiunto alla libreria",
       "state": "ai"
     },
     {
@@ -44767,8 +44767,8 @@
       "id": "harmonyos.history_listened_to",
       "en": "Up to ch.%d · %s",
       "group": "General",
-      "revision": "bd7f7c20a456543c",
-      "text": "Fino a ch.%d    %s",
+      "revision": "00590cc1b42ba387",
+      "text": "Fino a ch.%d · %s",
       "state": "ai"
     },
     {
@@ -44919,8 +44919,8 @@
       "id": "harmonyos.fn_relay_connecting_hint",
       "en": "fnOS FN Connect goes through the official relay and usually takes 5–10 seconds. Please wait",
       "group": "Connections & sync",
-      "revision": "163cee4b91cefabf",
-      "text": "fnOS FN Connect passa attraverso il relè ufficiale e di solito richiede 5  10 secondi.",
+      "revision": "f0f59fde3a6f9fbd",
+      "text": "fnOS FN Connect passa attraverso il relè ufficiale e di solito richiede 5–10 secondi.",
       "state": "ai"
     },
     {
@@ -45311,8 +45311,8 @@
       "id": "harmonyos.book_meta_search",
       "en": "Match online",
       "group": "Audiobooks & podcasts",
-      "revision": "c373f54f469a4786",
-      "text": "Partita online",
+      "revision": "20d850d60740789e",
+      "text": "Cerca corrispondenze online",
       "state": "ai"
     },
     {
@@ -45375,8 +45375,8 @@
       "id": "harmonyos.book_meta_saving",
       "en": "Saving...",
       "group": "Audiobooks & podcasts",
-      "revision": "424d5e9136b02454",
-      "text": "Salvataggio...",
+      "revision": "c4f57d94c6d663e0",
+      "text": "Salvataggio…",
       "state": "ai"
     },
     {
@@ -45423,8 +45423,8 @@
       "id": "harmonyos.shelf_tab_books",
       "en": "Shelf %d",
       "group": "Audiobooks & podcasts",
-      "revision": "1ccb8db93cf029c8",
-      "text": "Mensola %d",
+      "revision": "e557e1f321803c49",
+      "text": "Libreria %d",
       "state": "ai"
     },
     {
@@ -45807,8 +45807,8 @@
       "id": "harmonyos.qr_scan_action",
       "en": "Scan",
       "group": "Library & metadata",
-      "revision": "a1a19c24f1306951",
-      "text": "Scansione",
+      "revision": "36bfcbf36d51e121",
+      "text": "Scansiona",
       "state": "ai"
     },
     {
@@ -45823,8 +45823,8 @@
       "id": "harmonyos.color_mode_auto",
       "en": "Match system",
       "group": "Appearance & settings",
-      "revision": "b3e5979900b406fe",
-      "text": "Sistema di corrispondenza",
+      "revision": "35b15e64f0d1b16f",
+      "text": "Come il sistema",
       "state": "ai"
     },
     {
@@ -46095,8 +46095,8 @@
       "id": "harmonyos.ob_skip_confirm_later",
       "en": "If you skip, you can add music later in My → Settings → Add Server.",
       "group": "Connections & sync",
-      "revision": "a1b28adc178d0428",
-      "text": "Se si salta, è possibile aggiungere musica in seguito in My    Settings    Add Server.",
+      "revision": "1ff597b3afbd2633",
+      "text": "Potrai aggiungere una sorgente musicale in seguito da Profilo → Impostazioni → Aggiungi server.",
       "state": "ai"
     },
     {
@@ -46215,8 +46215,8 @@
       "id": "harmonyos.qr_restore_replace_warn",
       "en": "Restoring replaces the servers and settings on this device with the other device's (same as importing a config file).",
       "group": "Accounts & membership",
-      "revision": "ecd1e26f23396049",
-      "text": "Il ripristino sostituisce i server e le impostazioni su questo dispositivo con quelle dell'altro dispositivo (come l'importazione di un file di configurazione).",
+      "revision": "f2c058b8fc8b977e",
+      "text": "Come quando importi un file di configurazione, i server e le impostazioni di questo dispositivo verranno sostituiti con quelli dell’altro dispositivo.",
       "state": "ai"
     },
     {
@@ -46751,16 +46751,16 @@
       "id": "harmonyos.pc_mode_caution_item_cast_setting",
       "en": "Change it back on your phone in Settings · Preferred cast layout, or on the cast device in Settings · Appearance · Interface style.",
       "group": "Appearance & settings",
-      "revision": "4609cb876881bf45",
-      "text": "Cambiarlo nuovamente sul telefono in Impostazioni    layout di cast preferito o sul dispositivo di cast in Impostazioni    Aspetto    Stile interfaccia.",
+      "revision": "13b8cf6e94993cbc",
+      "text": "Cambiarlo nuovamente sul telefono in Impostazioni · layout di cast preferito o sul dispositivo di cast in Impostazioni · Aspetto · Stile interfaccia.",
       "state": "ai"
     },
     {
       "id": "harmonyos.pc_mode_caution_item_setting",
       "en": "You can also change it back in Settings · Appearance · Interface style",
       "group": "Appearance & settings",
-      "revision": "2efd4b656f100fde",
-      "text": "Puoi anche modificarlo di nuovo in Impostazioni    Aspetto    Stile interfaccia",
+      "revision": "4c714b63865a30b6",
+      "text": "Puoi anche modificarlo di nuovo in Impostazioni · Aspetto · Stile interfaccia",
       "state": "ai"
     },
     {
@@ -47072,16 +47072,16 @@
       "id": "harmonyos.tray_hide_lyrics",
       "en": "Hide desktop lyrics",
       "group": "Lyrics & subtitles",
-      "revision": "2a4996ba7731e400",
-      "text": "Nascondi testo sul desktop",
+      "revision": "dd69501f77f55ff9",
+      "text": "Nascondi testi sul desktop",
       "state": "ai"
     },
     {
       "id": "harmonyos.tray_nothing",
       "en": "Not playing",
       "group": "General",
-      "revision": "6caf304985de7bc4",
-      "text": "Nessuna riproduzione in corso",
+      "revision": "0b5beec21248b74e",
+      "text": "Nessuna riproduzione",
       "state": "ai"
     },
     {
@@ -47472,16 +47472,16 @@
       "id": "harmonyos.ob_src_ugreen_tag",
       "en": "UGREEN ID / address · Music folders",
       "group": "Connections & sync",
-      "revision": "7c5f66d604efdedf",
-      "text": "UGREEN ID / indirizzo    Cartelle musicali",
+      "revision": "d0a01ef9c2d2354b",
+      "text": "UGREEN ID / indirizzo · Cartelle musicali",
       "state": "ai"
     },
     {
       "id": "harmonyos.ob_src_ugreen_desc",
       "en": "Connect directly to music folders on your UGREEN NAS without installing another music server.\n\n1. Start with your UGREEN ID, or switch to LAN / domain and enter the NAS web address.\n2. Sign in with your NAS account. If security verification is enabled, enter the current code from your authenticator when prompted.\n3. Browse to a music folder, such as /volume1/Music, then scan and play. Artwork, lyrics and tags are read from the audio files or files in the same folder.",
       "group": "Connections & sync",
-      "revision": "42f7263410a13b9a",
-      "text": "Connettiti direttamente alle cartelle musicali sul tuo UGREEN NAS senza installare un altro server musicale.\n\n1. Inizia con il tuo ID UGREEN o passa a LAN / dominio e inserisci l'indirizzo web NAS.\n2. Accedi con il tuo account NAS. Se la verifica della sicurezza è abilitata, inserisci il codice corrente dal tuo autenticatore quando richiesto.\n3. Sfoglia in una cartella musicale, come /volume1/Musica, quindi eseguire la scansione e la riproduzione. Opere d'arte, testi e tag vengono letti dai file audio o file nella stessa cartella.",
+      "revision": "d06b2ffbb1846f96",
+      "text": "Connettiti direttamente alle cartelle musicali sul tuo UGREEN NAS senza installare un altro server musicale.\n\n1. Inizia con il tuo ID UGREEN o passa a LAN / dominio e inserisci l'indirizzo web NAS.\n2. Accedi con il tuo account NAS. Se la verifica della sicurezza è abilitata, inserisci il codice corrente dal tuo autenticatore quando richiesto.\n3. Sfoglia in una cartella musicale, come /volume1/Music, quindi eseguire la scansione e la riproduzione. Opere d'arte, testi e tag vengono letti dai file audio o file nella stessa cartella.",
       "state": "ai"
     },
     {
@@ -47496,8 +47496,8 @@
       "id": "harmonyos.ugreen_path_hint",
       "en": "Use Browse to choose a music folder, or enter its full path, such as /volume1/Music. Your account needs read access to this folder.",
       "group": "Connections & sync",
-      "revision": "ab10178f7dead13c",
-      "text": "Usa Sfoglia per scegliere una cartella musicale o inserisci il suo percorso completo, ad esempio /volume1/Music. Il tuo account ha bisogno di leggere l'accesso a questa cartella.",
+      "revision": "a87cc537b1c57718",
+      "text": "Seleziona la cartella musicale con Sfoglia o inserisci il percorso completo, ad esempio /volume1/Music. L’account deve avere accesso in lettura.",
       "state": "ai"
     },
     {
@@ -47552,8 +47552,8 @@
       "id": "harmonyos.ugreen_onboarding_steps",
       "en": "UGREEN ID → NAS account → Music folder",
       "group": "Connections & sync",
-      "revision": "8061c502c1e3bd7b",
-      "text": "UGREEN ID    NAS account    Cartella musicale",
+      "revision": "1077e70a80a2e75c",
+      "text": "UGREEN ID → NAS account → Cartella musicale",
       "state": "ai"
     },
     {
@@ -47984,8 +47984,8 @@
       "id": "harmonyos.ugreen_music_personal_only",
       "en": "This NAS account is viewing only its personal library and returned 0 songs. To include shared music, open UGREEN Music > Settings > Music library > View and play, select personal and shared libraries, then retry.",
       "group": "Connections & sync",
-      "revision": "b6e9ae4fb195b0ee",
-      "text": "Questo account NAS visualizza solo la sua libreria personale e restituisce 0 canzoni. Per includere musica condivisa, apri UGREEN Musica    Impostazioni    Libreria musicale    Visualizza e riproduci, seleziona librerie personali e condivise, quindi riprova.",
+      "revision": "59b68375762eb0cc",
+      "text": "Questo account NAS visualizza solo la sua libreria personale e restituisce 0 canzoni. Per includere musica condivisa, apri UGREEN Musica → Impostazioni → Libreria musicale → Visualizza e riproduci, seleziona librerie personali e condivise, quindi riprova.",
       "state": "ai"
     },
     {
@@ -48272,8 +48272,8 @@
       "id": "harmonyos.ob_purpose_cover_hint",
       "en": "You can change this in Playback Settings → Bookshelf cover action.",
       "group": "Library & metadata",
-      "revision": "c71fb14db804cae0",
-      "text": "Puoi modificarlo in Playback Settings    Bookshelf cover action.",
+      "revision": "a6e1bfbd3b03e0db",
+      "text": "Puoi modificarlo in Playback Settings → Bookshelf cover action.",
       "state": "ai"
     },
     {
@@ -48424,8 +48424,8 @@
       "id": "harmonyos.file_podcast_saving_backup",
       "en": "Saving backup",
       "group": "Audiobooks & podcasts",
-      "revision": "5ad9a8956244c351",
-      "text": "Salvataggio del backup",
+      "revision": "4a045f6eb9f4f66a",
+      "text": "Salvataggio del backup…",
       "state": "ai"
     },
     {
@@ -48664,8 +48664,8 @@
       "id": "harmonyos.abs_sort_name",
       "en": "Name",
       "group": "Audiobooks & podcasts",
-      "revision": "63ef6d107f6f6bfb",
-      "text": "Nome",
+      "revision": "6dd9cae56c2b7b7d",
+      "text": "Per nome",
       "state": "ai"
     },
     {
@@ -49040,8 +49040,8 @@
       "id": "harmonyos.search_source_title",
       "en": "Browse & Refresh",
       "group": "Library & metadata",
-      "revision": "3ae9a92eef6a2a61",
-      "text": "Sfoglia & Aggiorna",
+      "revision": "a47b137ec3bce9fa",
+      "text": "Esplorazione e aggiornamento",
       "state": "ai"
     },
     {
@@ -49216,8 +49216,8 @@
       "id": "harmonyos.search_source_rules",
       "en": "Local first: use cached matches; request the server when none are available.\nOnline: request the server every time.\nMerge: combine cached and server results by item ID, keeping different versions with the same name. Keep local results if the server is unavailable.\nFor music servers. Local files, cloud drives and file shares keep their scanned index; audiobooks keep their existing behavior. Playlist names and genre filters remain local.",
       "group": "Library & metadata",
-      "revision": "ba2d8219fa51f203",
-      "text": "Prima locale: utilizzare le corrispondenze memorizzate nella cache; richiedere il server quando non sono disponibili.\nOnline: richiedi il server ogni volta.\nUnisci: combina i risultati della cache e del server per ID elemento, mantenendo versioni diverse con lo stesso nome. Mantieni i risultati locali se il server non è disponibile.\nPer i server musicali. I file locali, le unità cloud e le condivisioni di file mantengono il loro indice scansionato; gli audiolibri mantengono il loro comportamento esistente. I nomi delle playlist e i filtri di genere rimangono locali.",
+      "revision": "f862d3b2cf120e0b",
+      "text": "Priorità ai dati locali: usa i risultati nella cache. Interroga il server solo se non ci sono risultati.\nOnline: interroga sempre il server.\nUnisci: combina i risultati locali e del server per ID, mantenendo le versioni diverse con lo stesso nome. Se il server non risponde, conserva i risultati locali.\nVale per i server musicali. File locali, unità cloud e cartelle condivise continuano a usare l’indice della scansione. Nulla cambia per gli audiolibri. I nomi delle playlist e i filtri per genere restano locali.",
       "state": "ai"
     },
     {
@@ -49288,16 +49288,16 @@
       "id": "harmonyos.cl_childLock",
       "en": "Child lock",
       "group": "General",
-      "revision": "c7eebcc8eb836bed",
-      "text": "Blocco bambini",
+      "revision": "8ac4a5d479e2c162",
+      "text": "Controllo genitori",
       "state": "ai"
     },
     {
       "id": "harmonyos.cl_lockIntro",
       "en": "Protect this device. Playback, browsing and search stay available.",
       "group": "General",
-      "revision": "1d14cd69052adcbf",
-      "text": "Proteggi questo dispositivo. Riproduzione, navigazione e ricerca rimangono disponibili.",
+      "revision": "b8f2217234ce0e64",
+      "text": "Protegge solo questo dispositivo. Riproduzione, navigazione e ricerca restano disponibili.",
       "state": "ai"
     },
     {
@@ -49344,8 +49344,8 @@
       "id": "harmonyos.cl_lockData",
       "en": "Transfer settings and clear history",
       "group": "General",
-      "revision": "4688fc05b769618f",
-      "text": "Impostazioni di trasferimento e cronologia chiara",
+      "revision": "0320260f99adf42e",
+      "text": "Trasferire le impostazioni e cancellare la cronologia",
       "state": "ai"
     },
     {
@@ -49384,8 +49384,8 @@
       "id": "harmonyos.cl_lockSettings",
       "en": "Open settings",
       "group": "Appearance & settings",
-      "revision": "dfe59ed7ea3f7392",
-      "text": "Apri impostazioni",
+      "revision": "1d72a18f1b2405ba",
+      "text": "Aprire le impostazioni",
       "state": "ai"
     },
     {
@@ -49400,16 +49400,16 @@
       "id": "harmonyos.cl_lockPin",
       "en": "Enter child lock PIN",
       "group": "General",
-      "revision": "eca4c3e33ff020ad",
-      "text": "Inserisci il PIN di blocco del bambino",
+      "revision": "ede6dd37801632a5",
+      "text": "Inserisci il PIN del controllo genitori",
       "state": "ai"
     },
     {
       "id": "harmonyos.cl_lockNew",
       "en": "Set a 4–6 digit PIN",
       "group": "General",
-      "revision": "c859552cd2073558",
-      "text": "Impostare un PIN a 4  6 cifre",
+      "revision": "a5b2575ca0c6f402",
+      "text": "Imposta un PIN di 4–6 cifre",
       "state": "ai"
     },
     {
@@ -49424,8 +49424,8 @@
       "id": "harmonyos.cl_lockMismatch",
       "en": "PINs do not match",
       "group": "General",
-      "revision": "cfae4ab3e46717b5",
-      "text": "I PIN non corrispondono",
+      "revision": "ab1a97faebc0047d",
+      "text": "I PIN non coincidono.",
       "state": "ai"
     },
     {
@@ -49472,32 +49472,32 @@
       "id": "harmonyos.cl_lockExportPin",
       "en": "Enter this device’s PIN to include the child lock in the profile.",
       "group": "General",
-      "revision": "d5703906c9537f5d",
-      "text": "Inserisci il PIN di questo dispositivo per includere il blocco bambino nel profilo.",
+      "revision": "c08b80edfa46e549",
+      "text": "Inserisci il PIN del controllo genitori di questo dispositivo per includerlo nella configurazione.",
       "state": "ai"
     },
     {
       "id": "harmonyos.cl_lockImportReplace",
       "en": "Restoring will replace this device’s child lock. Enter its current PIN to continue.",
       "group": "General",
-      "revision": "a952026d5a9a4b5c",
-      "text": "Il ripristino sostituirà il blocco figlio di questo dispositivo. Inserisci il PIN corrente per continuare.",
+      "revision": "40354a7861465411",
+      "text": "Il ripristino sostituirà il controllo genitori su questo dispositivo. Inserisci il PIN attuale per continuare.",
       "state": "ai"
     },
     {
       "id": "harmonyos.cl_lockImportDisable",
       "en": "This profile will turn off child lock on this device. Enter the current PIN to turn it off.",
       "group": "General",
-      "revision": "ec6018f7deafd6bb",
-      "text": "Questo profilo spegnerà il blocco figlio su questo dispositivo. Inserisci il PIN corrente per disattivarlo.",
+      "revision": "16367c33c0d9a441",
+      "text": "Questo profilo disattiverà il controllo genitori del dispositivo. Inserisci il PIN attuale per disattivarlo.",
       "state": "ai"
     },
     {
       "id": "harmonyos.cl_lockImportRecovery",
       "en": "This device will use the PIN from the profile. Save this new recovery code for this device only. Cancel to skip the import.",
       "group": "Library & metadata",
-      "revision": "a8852c3b61e71911",
-      "text": "Questo dispositivo utilizzerà il PIN dal profilo. Salva questo nuovo codice di ripristino solo per questo dispositivo. Annulla per saltare l'importazione.",
+      "revision": "50364d60281ebc6e",
+      "text": "Questo dispositivo userà il PIN del profilo. Salva separatamente il nuovo codice di recupero, valido solo su questo dispositivo. Annulla per saltare l’importazione.",
       "state": "ai"
     },
     {
@@ -49520,24 +49520,24 @@
       "id": "harmonyos.cl_lockRecoveryHint",
       "en": "Keep this recovery code safe. It replaces the previous code when you save the PIN. Without an email, this is the only way to reset it.",
       "group": "Library & metadata",
-      "revision": "218c0881600072d3",
-      "text": "Mantieni questo codice di ripristino sicuro. Sostituisce il codice precedente quando salvi il PIN. Senza un'e-mail, questo è l'unico modo per ripristinarlo.",
+      "revision": "3848b3561e007487",
+      "text": "Conserva il codice di recupero. Quando salvi il PIN, il vecchio codice non è più valido. Senza email, questo codice è l’unico modo per reimpostare il PIN.",
       "state": "ai"
     },
     {
       "id": "harmonyos.cl_lockSaved",
       "en": "I saved the code",
       "group": "General",
-      "revision": "8f35c78e9861feab",
-      "text": "Ho salvato il codice",
+      "revision": "b5e100e0eef244e6",
+      "text": "Codice salvato",
       "state": "ai"
     },
     {
       "id": "harmonyos.cl_lockUseEmail",
       "en": "Reset via the original account email",
       "group": "Accounts & membership",
-      "revision": "6a91062025df5142",
-      "text": "Reimposta tramite l'email dell'account originale",
+      "revision": "253e391ea0f22406",
+      "text": "Reimposta tramite l’email dell’account originale",
       "state": "ai"
     },
     {
@@ -49552,16 +49552,16 @@
       "id": "harmonyos.cl_lockChanged",
       "en": "PIN reset. Try your action again.",
       "group": "General",
-      "revision": "e6513ccba4283d60",
-      "text": "Ripristino PIN. Riprova la tua azione.",
+      "revision": "2143cbc911f890c5",
+      "text": "PIN reimpostato. Riprova.",
       "state": "ai"
     },
     {
       "id": "harmonyos.cl_lockChange",
       "en": "Change PIN",
       "group": "General",
-      "revision": "1c62fc0f7b183868",
-      "text": "Modifica PIN",
+      "revision": "fd0b58d213b44b25",
+      "text": "Modifica il PIN del controllo genitori",
       "state": "ai"
     },
     {
@@ -49576,8 +49576,8 @@
       "id": "harmonyos.cl_lockOnce",
       "en": "This action only",
       "group": "General",
-      "revision": "2cd86f22eaf3659a",
-      "text": "Solo questa azione",
+      "revision": "a6bf637ebf1d40dd",
+      "text": "Solo per questa azione",
       "state": "ai"
     },
     {
@@ -49592,32 +49592,32 @@
       "id": "harmonyos.cl_lockBackspace",
       "en": "Backspace",
       "group": "General",
-      "revision": "cbd3b9365574ff00",
-      "text": "Backspace",
+      "revision": "18843f791d80a1cb",
+      "text": "Cancella l’ultima cifra",
       "state": "ai"
     },
     {
       "id": "harmonyos.cl_lockEnable",
       "en": "Enable child lock",
       "group": "General",
-      "revision": "05fc827436eed74a",
-      "text": "Abilita blocco bambino",
+      "revision": "9c5a1b8db1a14d71",
+      "text": "Attiva il controllo genitori",
       "state": "ai"
     },
     {
       "id": "harmonyos.cl_lockDisable",
       "en": "Disable child lock",
       "group": "General",
-      "revision": "58fa6a1d02328356",
-      "text": "Disabilita blocco bambino",
+      "revision": "7f41b356411ec476",
+      "text": "Disattiva il controllo genitori",
       "state": "ai"
     },
     {
       "id": "harmonyos.cl_lockCode",
       "en": "Enter the 6-digit email code",
       "group": "General",
-      "revision": "9108872cf640ca53",
-      "text": "Inserisci il codice email a 6 cifre",
+      "revision": "29d11780f8910650",
+      "text": "Inserisci il codice a 6 cifre ricevuto via email",
       "state": "ai"
     },
     {
@@ -49664,8 +49664,8 @@
       "id": "harmonyos.emby_signin_help",
       "en": "Enter your password or an Emby API key from Advanced → API Keys in the dashboard. Administrators can also delete songs and edit metadata. Emby does not support ratings or sharing.",
       "group": "Connections & sync",
-      "revision": "be41ef79a2674730",
-      "text": "Inserisci la tua password o una chiave Emby API da Advanced    API Keys nella dashboard. Gli amministratori possono anche eliminare le canzoni e modificare i metadati. Emby non supporta le valutazioni o la condivisione.",
+      "revision": "78b37afebd5e28c1",
+      "text": "Inserisci la tua password o una chiave Emby API da Advanced → API Keys nella dashboard. Gli amministratori possono anche eliminare le canzoni e modificare i metadati. Emby non supporta le valutazioni o la condivisione.",
       "state": "ai"
     },
     {
@@ -49688,24 +49688,24 @@
       "id": "harmonyos.playlist_import_matching",
       "en": "Matching songs · %s",
       "group": "Playlists & queue",
-      "revision": "bfcbaf60decf2044",
-      "text": "Canzoni corrispondenti    %s",
+      "revision": "a6d9159bf1827337",
+      "text": "Canzoni corrispondenti · %s",
       "state": "ai"
     },
     {
       "id": "harmonyos.playlist_import_eta",
       "en": "Elapsed %s · About %s left",
       "group": "Playlists & queue",
-      "revision": "d11e38b8f5f73269",
-      "text": "Scaduto %s    Circa %s sinistra",
+      "revision": "4b3b3ff26d38ce4a",
+      "text": "Scaduto %s · Circa %s sinistra",
       "state": "ai"
     },
     {
       "id": "harmonyos.playlist_import_totals",
       "en": "Exact matches %s · Partial matches %s · Failed %s",
       "group": "Playlists & queue",
-      "revision": "a493a18116367755",
-      "text": "Partite esatte %s    Partite parziali %s    Partite fallite %s",
+      "revision": "c4d344ab526fdc79",
+      "text": "Esatte %s · Parziali %s · Errori %s",
       "state": "ai"
     },
     {
@@ -49768,8 +49768,8 @@
       "id": "harmonyos.quick_sync_books_done",
       "en": "Incremental sync complete. Books updated · %s. Removed · %s.",
       "group": "Audiobooks & podcasts",
-      "revision": "db693fbb71417b31",
-      "text": "Sincronizzazione incrementale completa. Libri aggiornati    %s. Rimosso    %s.",
+      "revision": "3b2e1e102ce2edaa",
+      "text": "Sincronizzazione incrementale completa. Libri aggiornati · %s. Rimosso · %s.",
       "state": "ai"
     },
     {
@@ -49912,16 +49912,16 @@
       "id": "harmonyos.full_sync_books_kept",
       "en": "Full sync canceled. Books saved · %s. You can resume later.",
       "group": "Audiobooks & podcasts",
-      "revision": "e28f8414ca60a10e",
-      "text": "Completa sincronizzazione annullata. Libri salvati    %s. È possibile riprendere più tardi.",
+      "revision": "c012db985776db62",
+      "text": "Completa sincronizzazione annullata. Libri salvati · %s. È possibile riprendere più tardi.",
       "state": "ai"
     },
     {
       "id": "harmonyos.partial_sync_books_kept",
       "en": "Incremental sync canceled. Books cached · %s.",
       "group": "Audiobooks & podcasts",
-      "revision": "a7f06bd03b8e7064",
-      "text": "Sincronizzazione incrementale annullata. Libri nella cache    %s.",
+      "revision": "4fdd114f909ffc6d",
+      "text": "Sincronizzazione incrementale annullata. Libri nella cache · %s.",
       "state": "ai"
     },
     {
@@ -49968,8 +49968,8 @@
       "id": "harmonyos.emby_source_delete_confirm",
       "en": "Delete “%s” from the Emby server? This permanently deletes the original file and cannot be undone.",
       "group": "Connections & sync",
-      "revision": "24952d1ba69487a0",
-      "text": "Eliminare «%s» dal server Emby? Il file originale sul server verrà eliminato definitivamente. L’operazione è irreversibile.",
+      "revision": "5475d74de3486d48",
+      "text": "Eliminare «%s» dal server Emby? Il file originale sul server verrà eliminato definitivamente.",
       "state": "ai"
     },
     {
@@ -50000,8 +50000,8 @@
       "id": "harmonyos.hw_drive_authorized_days",
       "en": "HUAWEI Drive authorized. Days remaining · %s",
       "group": "Connections & sync",
-      "revision": "404d4097d299c8d6",
-      "text": "HUAWEI Drive autorizzato. Giorni rimanenti    %s",
+      "revision": "8ccaaacab5d35bba",
+      "text": "HUAWEI Drive autorizzato. Giorni rimanenti · %s",
       "state": "ai"
     },
     {

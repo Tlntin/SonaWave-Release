@@ -26227,10 +26227,10 @@
     },
     {
       "id": "harmonyos.radio_not_supported_sdk",
-      "en": "HarmonyOS 6 (API SDK < 20) and below do not support radio function",
+      "en": "Radio is unavailable on this system version (API < 20)",
       "group": "General",
-      "revision": "26604f63a3bee1e5",
-      "text": "鴻蒒9（API SDK < 20）以下版本不支持開啟電台",
+      "revision": "c0ab8d4f2069aae7",
+      "text": "此系統版本不支援電台 (API < 20)",
       "state": "existing"
     },
     {
@@ -41269,7 +41269,7 @@
     },
     {
       "id": "harmonyos.lyric_freeze",
-      "en": "Write to .lrc file (survives re-scan)",
+      "en": "Save to a .lrc file for use on other devices",
       "group": "Lyrics & subtitles",
       "revision": "1be657d3dec14c26",
       "text": "寫入 .lrc 檔案（換裝置也不丟）",

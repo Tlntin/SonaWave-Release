@@ -12236,7 +12236,7 @@
       "id": "flutter.dlCacheMoved",
       "en": "{n, plural, =0{No cached songs queued} =1{Queued 1 cached song to save} other{Queued {n} cached songs to save}}",
       "group": "Downloads & cache",
-      "revision": "fc9df375b051433e",
+      "revision": "new",
       "text": "",
       "state": "missing"
     },
@@ -12324,7 +12324,7 @@
       "id": "flutter.downloadRecordsCleaned",
       "en": "{n, plural, =0{No missing download records} =1{Removed 1 missing download record} other{Removed {n} missing download records}}",
       "group": "Downloads & cache",
-      "revision": "3168bda029a4aa8c",
+      "revision": "new",
       "text": "",
       "state": "missing"
     },
@@ -12468,7 +12468,7 @@
       "id": "flutter.localMusicArchiveResult",
       "en": "{restored, plural, one{Restored one download record.} other{Restored {restored} download records.}}{existing, plural, =0{} one{ One record already exists.} other{ {existing} already exist.}}",
       "group": "Library & metadata",
-      "revision": "8696a8bbce94aba7",
+      "revision": "new",
       "text": "",
       "state": "missing"
     },
@@ -12492,7 +12492,7 @@
       "id": "flutter.localMusicImportSkipped",
       "en": "{count, plural, one{Skipped one song already imported.} other{Skipped {count} songs already imported.}}",
       "group": "Library & metadata",
-      "revision": "ff28c5fce8b2f432",
+      "revision": "new",
       "text": "",
       "state": "missing"
     },
@@ -12500,7 +12500,7 @@
       "id": "flutter.localMusicImportPartial",
       "en": "{count, plural, one{Couldn’t add one song.} other{Couldn’t add {count} songs.}}",
       "group": "Library & metadata",
-      "revision": "688de2d0fa158ac0",
+      "revision": "new",
       "text": "",
       "state": "missing"
     },
@@ -21973,8 +21973,8 @@
       "id": "harmonyos.music_widget_vinyl_name",
       "en": "Vinyl player",
       "group": "Appearance & settings",
-      "revision": "339d9390e83293eb",
-      "text": "Винилплеер",
+      "revision": "880b76bfaef7c604",
+      "text": "Виниловый проигрыватель",
       "state": "ai"
     },
     {
@@ -21989,40 +21989,40 @@
       "id": "harmonyos.music_widget_open",
       "en": "Open SonaWave",
       "group": "Appearance & settings",
-      "revision": "8d5fed40cd1a63a6",
-      "text": "Открыто SonaWave",
+      "revision": "f0b92b152b948998",
+      "text": "Открыть SonaWave",
       "state": "ai"
     },
     {
       "id": "harmonyos.music_widget_retry",
       "en": "Tap Play to retry",
       "group": "Appearance & settings",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "9af43788fb58222a",
+      "text": "Нажмите «Воспроизвести» ещё раз",
+      "state": "ai"
     },
     {
       "id": "harmonyos.auto_download_standard",
       "en": "Standard",
       "group": "Downloads & cache",
-      "revision": "abe7e36509fc063f",
-      "text": "Стандартные",
+      "revision": "a3009bb412d1d159",
+      "text": "Стандартное",
       "state": "ai"
     },
     {
       "id": "harmonyos.auto_download_vip",
       "en": "Playlist auto-downloads require VIP.",
       "group": "Downloads & cache",
-      "revision": "da378d85aa735ac1",
-      "text": "Для загрузки автозагрузок списка воспроизведения требуется VIP.",
+      "revision": "3fbf44b45aa62b87",
+      "text": "Автозагрузка плейлистов доступна только с VIP.",
       "state": "ai"
     },
     {
       "id": "harmonyos.auto_download_checked",
       "en": "Auto-download ✓",
       "group": "Downloads & cache",
-      "revision": "ed60e92feed77b9f",
-      "text": "Автозагрузка",
+      "revision": "18e86703c63f7e0b",
+      "text": "Автозагрузка ✓",
       "state": "ai"
     },
     {
@@ -22037,8 +22037,8 @@
       "id": "harmonyos.auto_download_vip_label",
       "en": "Auto-download · Off · VIP",
       "group": "Downloads & cache",
-      "revision": "f953eeca6d603a4f",
-      "text": "Автозагрузка · Выключено · VIP",
+      "revision": "094af90faf1b9f3b",
+      "text": "Автозагрузка · Выкл. · VIP",
       "state": "ai"
     },
     {
@@ -22573,8 +22573,8 @@
       "id": "harmonyos.update_notice_saving",
       "en": "Saving settings…",
       "group": "General",
-      "revision": "33fb3071b61ead24",
-      "text": "Сохранить настройки...",
+      "revision": "85239b385c94fc80",
+      "text": "Сохранение настроек…",
       "state": "ai"
     },
     {
@@ -22629,8 +22629,8 @@
       "id": "harmonyos.update_notice_open_apptest",
       "en": "Open AppTest",
       "group": "General",
-      "revision": "8a442a34c8657f55",
-      "text": "Открытое испытание",
+      "revision": "561d9ac19cc551be",
+      "text": "Открыть AppTest",
       "state": "ai"
     },
     {
@@ -22725,8 +22725,8 @@
       "id": "harmonyos.song_cover_restore_defaults",
       "en": "Reset defaults",
       "group": "Library & metadata",
-      "revision": "0ab6ba867849695a",
-      "text": "Перезагрузить по умолчанию",
+      "revision": "d56c700f2800fe30",
+      "text": "Восстановить по умолчанию",
       "state": "ai"
     },
     {
@@ -23029,40 +23029,40 @@
       "id": "harmonyos.ugreen_song_delete_confirm",
       "en": "Delete “%s” from the UGREEN NAS? Please confirm you have a backup.",
       "group": "Library & metadata",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "5a4a3f7836cf3f12",
+      "text": "Удалить «%s» с NAS UGREEN? Убедитесь, что у вас есть резервная копия.",
+      "state": "ai"
     },
     {
       "id": "harmonyos.ugreen_songs_delete_confirm",
       "en": "Delete %d songs from the UGREEN NAS? Please confirm you have a backup.",
       "group": "Library & metadata",
-      "revision": "4b88671dafe508cc",
-      "text": "Удалить %d песню из UGREEN NAS? Пожалуйста, подтвердите, что у вас есть резервное копирование.",
+      "revision": "f9c41890b8b54926",
+      "text": "Удалить треки (%d) с NAS UGREEN? Убедитесь, что у вас есть резервная копия.",
       "state": "ai"
     },
     {
       "id": "harmonyos.ugreen_folder_delete_confirm",
       "en": "Delete “%s” and its %d songs from the UGREEN NAS? Please confirm you have a backup.",
       "group": "Library & metadata",
-      "revision": "a1d5f70a7b09161d",
-      "text": "Удалите Δ%s γ и его %d песни из UGREEN NAS? Пожалуйста, подтвердите, что у вас есть резервное копирование.",
+      "revision": "2ef952e85d432951",
+      "text": "Удалить папку «%s» со всеми треками (%d) с NAS UGREEN? Убедитесь, что у вас есть резервная копия.",
       "state": "ai"
     },
     {
       "id": "harmonyos.ugreen_folders_delete_confirm",
       "en": "Delete %d folders and their %d songs from the UGREEN NAS? Please confirm you have a backup.",
       "group": "Library & metadata",
-      "revision": "36f962b924ffa7b0",
-      "text": "Удалить %d папку и их %d песни из UGREEN NAS? Пожалуйста, подтвердите, что у вас есть резервное копирование.",
+      "revision": "2451766d406ccce3",
+      "text": "Удалить папки (%d) и все треки в них (%d) с NAS UGREEN? Убедитесь, что у вас есть резервная копия.",
       "state": "ai"
     },
     {
       "id": "harmonyos.ugreen_prefer_external",
       "en": "For UGREEN Music, save small sidecar files alongside your music. This keeps the original audio unchanged and makes subsequent reads faster.",
       "group": "Connections & sync",
-      "revision": "251a27e39e3bc26f",
-      "text": "Для UGREEN Music сохранить файлы маленьких колясок вместе с вашей музыкой. Это сохраняет оригинальный звук без изменений и делает последующие чтения более быстрыми.",
+      "revision": "cea56fa41847fd11",
+      "text": "Для UGREEN Music рекомендуем сохранять изменения в небольших отдельных файлах рядом с оригиналом. Аудиофайл останется без изменений, а последующее чтение ускорится.",
       "state": "ai"
     },
     {
@@ -23117,8 +23117,8 @@
       "id": "harmonyos.playlist_cover_saving",
       "en": "Saving cover…",
       "group": "Playlists & queue",
-      "revision": "a10eae8cd0ff1e2b",
-      "text": "Спасаю укрытие...",
+      "revision": "cf3b359ebeec0d38",
+      "text": "Сохранение обложки…",
       "state": "ai"
     },
     {
@@ -23581,8 +23581,8 @@
       "id": "harmonyos.server_media_scan_action",
       "en": "Scan",
       "group": "Library & metadata",
-      "revision": "7cdc6550de2fc337",
-      "text": "Сканирование",
+      "revision": "2bdaecc80e85f165",
+      "text": "Сканировать",
       "state": "ai"
     },
     {
@@ -23717,8 +23717,8 @@
       "id": "harmonyos.gapless_description",
       "en": "Supports WAV, FLAC, MP3, Opus and AAC. Gapless transitions require a ready next track with matching sample rate and channel count. Silence within the files may remain.",
       "group": "Playback & audio",
-      "revision": "9da3bb44f75dcfef",
-      "text": "Поддержка WAV, FLAC, MP3, Opus и AAC. &lt; &lt; Без пробелов &gt; &gt; переходы требуют подготовки следующего трека с совпадающей частотой отбора проб и числом каналов. Молчание в файлах может остаться.",
+      "revision": "4d5c99bd996cef70",
+      "text": "Поддерживаются WAV, FLAC, MP3, Opus и AAC. Для воспроизведения без пауз следующий трек должен быть готов, а частота дискретизации и число каналов должны совпадать. Тишина в самих файлах может сохраниться.",
       "state": "ai"
     },
     {
@@ -23829,8 +23829,8 @@
       "id": "harmonyos.dav_path_hint",
       "en": "Where your library sits under the WebDAV root. Default / (whole share). If your music is in a Music folder, enter /Music",
       "group": "General",
-      "revision": "6a7652adb0a945c7",
-      "text": "Где ваша библиотека расположена под корнем WebDAV. По умолчанию / (вся доля). Если ваша музыка в музыкальной папке, введите / Music",
+      "revision": "6a83d13adc7b2e81",
+      "text": "Путь к медиатеке от корня WebDAV. По умолчанию / означает весь общий ресурс. Для папки Music введите /Music.",
       "state": "ai"
     },
     {
@@ -24213,8 +24213,8 @@
       "id": "harmonyos.device_sync_enable",
       "en": "Nearby device sync",
       "group": "Connections & sync",
-      "revision": "c8fa0ca0228a855e",
-      "text": "Синхронизация рядом с устройством",
+      "revision": "a073b739fbd1571a",
+      "text": "Синхронизация с устройствами поблизости",
       "state": "ai"
     },
     {
@@ -24253,8 +24253,8 @@
       "id": "harmonyos.device_sync_unnamed",
       "en": "Nearby device",
       "group": "Connections & sync",
-      "revision": "a675d06079017b82",
-      "text": "Рядовое устройство",
+      "revision": "1f7d4af47a3e8725",
+      "text": "Устройство поблизости",
       "state": "ai"
     },
     {
@@ -24397,8 +24397,8 @@
       "id": "harmonyos.my_profile",
       "en": "My",
       "group": "General",
-      "revision": "e2b77ea27a02192a",
-      "text": "Мой",
+      "revision": "150dcf780efef11d",
+      "text": "Профиль",
       "state": "ai"
     },
     {
@@ -24853,8 +24853,8 @@
       "id": "harmonyos.regenerate",
       "en": "Regenerate",
       "group": "General",
-      "revision": "c0e892446831cfbf",
-      "text": "Регенерация",
+      "revision": "ae44376c0b1b2a4d",
+      "text": "Создать заново",
       "state": "ai"
     },
     {
@@ -24869,8 +24869,8 @@
       "id": "harmonyos.no_recommend_suggestion",
       "en": "No recommendations found. Try playing and favoriting more songs first.",
       "group": "General",
-      "revision": "5666aeb5883b93a6",
-      "text": "Попробуй сначала поиграть и полюбить песни.",
+      "revision": "c6310fde572e3c52",
+      "text": "Рекомендаций пока нет. Послушайте больше треков и добавьте любимые в избранное.",
       "state": "ai"
     },
     {
@@ -25189,8 +25189,8 @@
       "id": "harmonyos.dsd_eq_prompt_message",
       "en": "This DSD (DSF/DFF) track requires the built-in playback engine. Enable the equalizer in Settings → Play Settings → Equalizer and try again.",
       "group": "General",
-      "revision": "08eac275167728b7",
-      "text": "Этот трек DSD (DSF/DFF) требует встроенного двигателя воспроизведения. Включите уравнитель в параметрах β Play Play Conventions β Equalizer и попробуйте снова.",
+      "revision": "c31c88b6747b8483",
+      "text": "Для этой записи DSD (DSF/DFF) нужен встроенный проигрыватель. Включите эквалайзер в разделе «Настройки → Воспроизведение → Эквалайзер» и повторите попытку.",
       "state": "ai"
     },
     {
@@ -25205,8 +25205,8 @@
       "id": "harmonyos.dts_eq_prompt_message",
       "en": "This DTS track requires the built-in playback engine (system version 6.1.0 or later). Enable the equalizer in Settings → Play Settings → Equalizer and try again.",
       "group": "General",
-      "revision": "ec83ee20532cccd6",
-      "text": "Для этого дорожка DTS требуется встроенный двигатель воспроизведения (система версия 6.1.0 или позже).",
+      "revision": "c024fb9a664a2c85",
+      "text": "Для трека DTS нужен встроенный движок воспроизведения (версия системы 6.1.0 или новее). Включите эквалайзер в разделе «Настройки → Настройки воспроизведения → Эквалайзер» и повторите попытку.",
       "state": "ai"
     },
     {
@@ -25405,8 +25405,8 @@
       "id": "harmonyos.extend_casting_failed",
       "en": "Extended screen mirroring failed! Possible reasons:\n1. No available device detected. Please ensure your screen mirroring device has the feature enabled and is connected to this device.\n2. Device capability limited. The target device may not support \"Extended Screen Mirroring\" mode or has an outdated system (requires the target device to run at least HarmonyOS 4.0 or above).\n",
       "group": "General",
-      "revision": "2c821da7193692ea",
-      "text": "Ошибка просмотра расширенного экрана! Возможные причины:\n1. Никакого устройства обнаружено не было. Пожалуйста, убедитесь, что зеркальное устройство вашего экрана включено и подключено к этому устройству.\n2. Возможности устройства ограничены. Целевое устройство не может поддерживать режим &quot; распростертого зеркального зеркала &quot, либо имеет устаревшую систему (требует, чтобы целевое устройство функционировало не менее HarmonyOS 4,0 или выше).\n",
+      "revision": "d42f70dbc03b195b",
+      "text": "Не удалось расширить экран. Возможные причины:\n1. Нет доступных устройств. Убедитесь, что на приёмнике включена трансляция и он подключён к этому устройству.\n2. Приёмник не поддерживает расширение экрана или его система устарела. Требуется HarmonyOS 4.0 или новее.",
       "state": "ai"
     },
     {
@@ -25437,8 +25437,8 @@
       "id": "harmonyos.extend_casting_inused",
       "en": "Extended screen mirroring is in progress. Please do not perform the same operation again.",
       "group": "General",
-      "revision": "4aefdebf37b487dc",
-      "text": "Расширенное зеркальное зеркальное зеркало. Пожалуйста, не выполняйте ту же операцию снова.",
+      "revision": "524ef7fa0a80e830",
+      "text": "Расширенная трансляция экрана уже запущена. Не запускайте её повторно.",
       "state": "ai"
     },
     {
@@ -25757,16 +25757,16 @@
       "id": "harmonyos.show_playing_music_tag_hint",
       "en": "Show audio format and bitrate on the player",
       "group": "Playback & audio",
-      "revision": "e20cf5f5e89cc8d9",
-      "text": "Показать звуковой формат и битрейт на игроке",
+      "revision": "120a4babc088ef33",
+      "text": "Показывать в плеере формат и битрейт",
       "state": "ai"
     },
     {
       "id": "harmonyos.play_hide_status_bar",
       "en": "Hide status bar on player",
       "group": "Playback & audio",
-      "revision": "b5fe64f91bb3a7b4",
-      "text": "Скрыть строку состояния на игроке",
+      "revision": "b25c74bb7b6e7dac",
+      "text": "Скрывать строку состояния в плеере",
       "state": "ai"
     },
     {
@@ -26037,8 +26037,8 @@
       "id": "harmonyos.car_bluetooth_lyrics_limits",
       "en": "In Title line or Artist line mode, the lock screen and system media cards may show lyrics in both the track information and the lyrics panel. The system refreshes each separately.",
       "group": "Lyrics & subtitles",
-      "revision": "13a25a84ad8ced51",
-      "text": "В режиме &quot; заголовков &quot, или &quot: арт-линии, экран шлюза и системные медиа-карты могут показывать тексты как в дорожке, так и на панели текста. Система освежает каждую отдельно.",
+      "revision": "2db95bdd7386398e",
+      "text": "В режимах «Строка названия» и «Строка исполнителя» текст песни на экране блокировки и в карточках управления может отображаться одновременно в информации о треке и на панели текста. Система обновляет эти области независимо.",
       "state": "ai"
     },
     {
@@ -26227,10 +26227,10 @@
     },
     {
       "id": "harmonyos.radio_not_supported_sdk",
-      "en": "HarmonyOS 6 (API SDK < 20) and below do not support radio function",
+      "en": "Radio is unavailable on this system version (API < 20)",
       "group": "General",
-      "revision": "f886216b596e5083",
-      "text": "HarmonyOS 6 (API SDK < 20) и ниже не поддерживают радиофункцию",
+      "revision": "d233c543488ffc5c",
+      "text": "Эта версия системы не поддерживает радио (API < 20)",
       "state": "ai"
     },
     {
@@ -26293,8 +26293,8 @@
       "id": "harmonyos.server_url_cover_ending_error",
       "en": "Server URL must end with /cover",
       "group": "Library & metadata",
-      "revision": "8e2d80aedd5be1b9",
-      "text": "Сервер URL должен заканчиваться / обложкой",
+      "revision": "1895586a738267fc",
+      "text": "Адрес сервера должен оканчиваться на /cover",
       "state": "ai"
     },
     {
@@ -27349,8 +27349,8 @@
       "id": "harmonyos.select_success_updated",
       "en": "Selection successful, match result has been updated",
       "group": "General",
-      "revision": "914e84003c7ebe89",
-      "text": "Выбрано успешно, результаты соответствия обновлены",
+      "revision": "582276d3ed4374d1",
+      "text": "Выбор сохранён. Результаты сопоставления обновлены.",
       "state": "ai"
     },
     {
@@ -27381,8 +27381,8 @@
       "id": "harmonyos.tab_exact_match",
       "en": "Exact Match",
       "group": "General",
-      "revision": "2bc628d9ca756724",
-      "text": "Точное совпадение",
+      "revision": "ac60329c562bc7cd",
+      "text": "Полное совпадение",
       "state": "ai"
     },
     {
@@ -27405,16 +27405,16 @@
       "id": "harmonyos.processing_status",
       "en": "Processing, %d/%d processed. Success: %d songs, Partial match: %d songs, Failed: %d songs; Time used: %s, Estimated remaining time: %s",
       "group": "General",
-      "revision": "d9dbb2a3e30e3161",
-      "text": "Обработка, %d/%d обработана. Успех: %d песни, частичный матч: %d песни, неудача: %d песен; использование времени: %s, Оценочное оставшееся время: %s",
+      "revision": "1b51d5cbc4e634af",
+      "text": "Обработано: %d/%d · Успешно: %d · Частичные: %d · Ошибки: %d · Время: %s · Осталось: %s",
       "state": "ai"
     },
     {
       "id": "harmonyos.processing_completed",
       "en": "Processing completed, %d processed. Success: %d songs, Partial match: %d songs, Failed: %d songs; Time used: %s",
       "group": "General",
-      "revision": "2c30179474dccb8f",
-      "text": "Процесс завершен, %d обработан. Успех: %d песни, частичный матч: %d песни, неудача: %d песни; использование времени: %s",
+      "revision": "0df2ba5a5b8e50bf",
+      "text": "Готово: %d · Успешно: %d · Частичные: %d · Ошибки: %d · Время: %s",
       "state": "ai"
     },
     {
@@ -27437,8 +27437,8 @@
       "id": "harmonyos.exact_match_count",
       "en": "Exact Match (%d)",
       "group": "General",
-      "revision": "ac25688f083e72f3",
-      "text": "Точное совпадение (%d)",
+      "revision": "685686410760dc4a",
+      "text": "Полное совпадение (%d)",
       "state": "ai"
     },
     {
@@ -27469,16 +27469,16 @@
       "id": "harmonyos.remove_all_partial_matches_confirm",
       "en": "About to remove all \"Partial Match\" songs, continue?",
       "group": "General",
-      "revision": "074b4df20fe2f2c3",
-      "text": "Собираешься удалить все песни \"Partial Match\", продолжай?",
+      "revision": "e40ed516aec7c350",
+      "text": "Убрать все треки с частичным совпадением?",
       "state": "ai"
     },
     {
       "id": "harmonyos.partial_matches_moved_to_failed",
       "en": "All \"Partial Match\" songs have been moved to the failed list",
       "group": "General",
-      "revision": "beb720ecc27cc517",
-      "text": "Все песни \"Partial Match\" были перенесены в неудавшийся список",
+      "revision": "34cb99bc184481ae",
+      "text": "Все треки с частичным совпадением перенесены в список «Ошибка».",
       "state": "ai"
     },
     {
@@ -27565,16 +27565,16 @@
       "id": "harmonyos.confirm_remove_partial_matches",
       "en": "About to remove all \"Partial Match\" songs, continue?",
       "group": "General",
-      "revision": "9775ff5215323f00",
-      "text": "Собираешься удалить все песни \"Partial Match\", продолжай?",
+      "revision": "fe728312b4221afb",
+      "text": "Убрать все треки с частичным совпадением?",
       "state": "ai"
     },
     {
       "id": "harmonyos.all_partial_matches_moved_to_failed",
       "en": "All \"Partial Match\" songs have been moved to the failed list",
       "group": "General",
-      "revision": "bbf72c1865e526a6",
-      "text": "Все песни \"Partial Match\" были перенесены в неудавшийся список",
+      "revision": "7dab0ae2e882e6fb",
+      "text": "Все треки с частичным совпадением перенесены в список «Ошибка».",
       "state": "ai"
     },
     {
@@ -28133,8 +28133,8 @@
       "id": "harmonyos.sort_by_name",
       "en": "Name",
       "group": "Library & metadata",
-      "revision": "c1628e1d1d8f9c2b",
-      "text": "Имя",
+      "revision": "1c7ff0b99fdce4b9",
+      "text": "Название",
       "state": "ai"
     },
     {
@@ -28261,8 +28261,8 @@
       "id": "harmonyos.queue_cannot_remove_playing",
       "en": "Can't remove the song that's playing",
       "group": "Playlists & queue",
-      "revision": "d49145fbbe47ad46",
-      "text": "Не могу удалить песню, которая играет",
+      "revision": "60f46a7ac80603b3",
+      "text": "Нельзя убрать из очереди трек, который сейчас играет.",
       "state": "ai"
     },
     {
@@ -29102,9 +29102,9 @@
       "id": "harmonyos.start_playing",
       "en": "Start playing",
       "group": "Playback & audio",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "88f1d18a6bc1eca1",
+      "text": "Начать воспроизведение",
+      "state": "ai"
     },
     {
       "id": "harmonyos.no_songs_found",
@@ -29150,8 +29150,8 @@
       "id": "harmonyos.playlist_name",
       "en": "Name",
       "group": "Playlists & queue",
-      "revision": "bb6f2786d004d059",
-      "text": "Имя",
+      "revision": "04a25acd17918f30",
+      "text": "Название плейлиста",
       "state": "ai"
     },
     {
@@ -29206,8 +29206,8 @@
       "id": "harmonyos.radio_station_name",
       "en": "Name",
       "group": "General",
-      "revision": "c930fae941fc8f0c",
-      "text": "Имя",
+      "revision": "67772eb3e7f96a56",
+      "text": "Название",
       "state": "ai"
     },
     {
@@ -29510,8 +29510,8 @@
       "id": "harmonyos.txt_artist_song_format",
       "en": ", input format: `[Artist] - [Song]`",
       "group": "Library & metadata",
-      "revision": "7e56e4386cfa140d",
-      "text": ", формат ввода: \"[Искусствование] - [песня]\"",
+      "revision": "cd7e8fee75f95148",
+      "text": ", формат ввода: `[Исполнитель] - [Трек]`",
       "state": "ai"
     },
     {
@@ -30110,16 +30110,16 @@
       "id": "harmonyos.playlist_type_txt_artist_song",
       "en": "txt (`Artist - Song` format)",
       "group": "Playlists & queue",
-      "revision": "d4dcc315b48bc658",
-      "text": "Txt ( &quot; Artist - Song' formulator)",
+      "revision": "6e1f0b4494503198",
+      "text": "txt (`Исполнитель - Трек`)",
       "state": "ai"
     },
     {
       "id": "harmonyos.playlist_type_txt_song_artist",
       "en": "txt (`Song - Artist` format)",
       "group": "Playlists & queue",
-      "revision": "78098668aeba335b",
-      "text": "Txt ( &quot; Song - художественный формат)",
+      "revision": "e46dadc64109a1d5",
+      "text": "txt (`Трек - Исполнитель`)",
       "state": "ai"
     },
     {
@@ -30550,17 +30550,17 @@
       "id": "harmonyos.play_with_download_label",
       "en": "Stream while downloading",
       "group": "Downloads & cache",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "221ba95ae485480a",
+      "text": "Загрузка при воспроизведении",
+      "state": "ai"
     },
     {
       "id": "harmonyos.play_with_download_label_transcode",
       "en": "After transcoding, you can download and play at the same time (with some delay)",
       "group": "Downloads & cache",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "94eb60aedc7d5782",
+      "text": "Загрузка и воспроизведение после перекодирования (с небольшой задержкой)",
+      "state": "ai"
     },
     {
       "id": "harmonyos.play_with_download_desc",
@@ -31126,8 +31126,8 @@
       "id": "harmonyos.play_source_local_priority",
       "en": "Local Cache First",
       "group": "Playback & audio",
-      "revision": "e651c06bae4b5451",
-      "text": "Местный кэш первый",
+      "revision": "e975b09260c5e05e",
+      "text": "Сначала локальный кеш",
       "state": "ai"
     },
     {
@@ -31174,8 +31174,8 @@
       "id": "harmonyos.play_with_download_force_local_priority",
       "en": "Download-while-playing is enabled, local cache priority is required",
       "group": "Downloads & cache",
-      "revision": "03f03cab0a497d31",
-      "text": "Включено загрузка-проигрывание, необходимо уделять приоритетное внимание местным кэшам",
+      "revision": "fc5b32ea106e1040",
+      "text": "Для загрузки во время воспроизведения нужен приоритет локального кеша.",
       "state": "ai"
     },
     {
@@ -31270,8 +31270,8 @@
       "id": "harmonyos.confirm_batch_delete_downloaded",
       "en": "Remove %d downloads? Files still used by other entries are kept.",
       "group": "Downloads & cache",
-      "revision": "90fc9f1b226a0fc8",
-      "text": "Удалить загрузки (%d)? Файлы, используемые другими записями, сохранятся.",
+      "revision": "6d8dc6df4eef2132",
+      "text": "Удалить загрузки для %d треков? Файлы, на которые ссылаются другие записи, сохранятся.",
       "state": "ai"
     },
     {
@@ -31678,8 +31678,8 @@
       "id": "harmonyos.confirm_delete_downloaded_music",
       "en": "Remove this download? The file is kept if other entries still use it.",
       "group": "Downloads & cache",
-      "revision": "2cbdc7a3781b8e75",
-      "text": "Удалить эту загрузку? Если файл используется другими записями, он сохранится.",
+      "revision": "89a3a4e7ecf55342",
+      "text": "Удалить эту загрузку? Если на файл ссылаются другие записи, он сохранится.",
       "state": "ai"
     },
     {
@@ -32710,8 +32710,8 @@
       "id": "harmonyos.local_write_engine_json",
       "en": "Sidecar only (recommended)",
       "group": "General",
-      "revision": "b59d96b8278fc739",
-      "text": "Только коляска (рекомендуется)",
+      "revision": "071f4836006040d2",
+      "text": "Только отдельный файл (рекомендуется)",
       "state": "ai"
     },
     {
@@ -32726,16 +32726,16 @@
       "id": "harmonyos.tag_write_failed_fallback",
       "en": "Writing to the audio file failed; saved via sidecar instead (the audio file was not modified)",
       "group": "General",
-      "revision": "a19d6908886b24d8",
-      "text": "Не удалось записать аудио файл; сохранено с помощью коляски вместо него (аудио файл не был изменен)",
+      "revision": "0a868ae643f79bd9",
+      "text": "Не удалось записать изменения в аудиофайл. Они сохранены в отдельном файле. Аудиофайл не изменён.",
       "state": "ai"
     },
     {
       "id": "harmonyos.meta_saving",
       "en": "Saving...",
       "group": "Library & metadata",
-      "revision": "b63b84821c7f9e59",
-      "text": "Спасаю...",
+      "revision": "36778b28ee923569",
+      "text": "Сохранение…",
       "state": "ai"
     },
     {
@@ -32774,16 +32774,16 @@
       "id": "harmonyos.webdav_prefer_external",
       "en": "WebDAV works best with external files: writes a tiny sidecar, never downloads or alters the whole audio, and loads faster next time.",
       "group": "Connections & sync",
-      "revision": "0947f92c5eeb68cb",
-      "text": "WebDAV работает лучше с внешними файлами: пишет крошечный коляску, никогда не загружает или не изменяет весь звук, и загружает быстрее в следующий раз.",
+      "revision": "b056f1afbb4d6484",
+      "text": "Для WebDAV лучше сохранять изменения в небольшом отдельном файле. Аудиофайл не скачивается и не изменяется, а последующее чтение ускоряется.",
       "state": "ai"
     },
     {
       "id": "harmonyos.meta_saved",
       "en": "Metadata saved",
       "group": "Library & metadata",
-      "revision": "dd0e8553870bee11",
-      "text": "Экономия метаданных",
+      "revision": "842b05ec861d5b56",
+      "text": "Метаданные сохранены",
       "state": "ai"
     },
     {
@@ -32846,8 +32846,8 @@
       "id": "harmonyos.dup_scan",
       "en": "Scan",
       "group": "Library & metadata",
-      "revision": "dd37bd1ddbd1886a",
-      "text": "Сканирование",
+      "revision": "f83daf0339bd3bb2",
+      "text": "Сканировать",
       "state": "ai"
     },
     {
@@ -32958,8 +32958,8 @@
       "id": "harmonyos.dup_keep",
       "en": "Keep",
       "group": "General",
-      "revision": "8adae85a3256de32",
-      "text": "Сохранить",
+      "revision": "946263d1fa25c682",
+      "text": "Оставить",
       "state": "ai"
     },
     {
@@ -33438,16 +33438,16 @@
       "id": "harmonyos.force_cache_stream_short",
       "en": "Download-while-play (on automatically)",
       "group": "Downloads & cache",
-      "revision": "e256c50e080de72c",
-      "text": "Загрузка-загрузка-загрузка (автоматически)",
+      "revision": "f383c2bd5e8c3971",
+      "text": "Загрузка при воспроизведении (включено автоматически)",
       "state": "ai"
     },
     {
       "id": "harmonyos.force_cache_stream_title",
       "en": "Download-while-play · on automatically",
       "group": "Downloads & cache",
-      "revision": "818631a3ecb91543",
-      "text": "Загрузить-загрузить-запустить · автоматически",
+      "revision": "cbfaec34f8ab5aed",
+      "text": "Загрузка при воспроизведении · включено автоматически",
       "state": "ai"
     },
     {
@@ -33478,8 +33478,8 @@
       "id": "harmonyos.play_with_download_short",
       "en": "Download-while-play",
       "group": "Downloads & cache",
-      "revision": "b55c080efff26923",
-      "text": "Загрузить-загрузить",
+      "revision": "f7dd0d676edc1a40",
+      "text": "Загрузка при воспроизведении",
       "state": "ai"
     },
     {
@@ -34174,8 +34174,8 @@
       "id": "harmonyos.xsi_match_stat",
       "en": "Matched %d / %d songs",
       "group": "General",
-      "revision": "d5e0267eecc02b35",
-      "text": "Соответствовали %d/%d песням",
+      "revision": "828f179771659089",
+      "text": "Совпадений: %d из %d",
       "state": "ai"
     },
     {
@@ -34662,9 +34662,9 @@
       "id": "harmonyos.vip_sub_autorenew_note",
       "en": "· Monthly / Annual memberships are auto-renewing: you pay the selected plan price now, and Huawei charges the same price 24 hours before each period (1 month / 1 year) ends until you cancel.\n· You will see a \"Renewing soon\" notice on the Me page 5 days before renewal.\n· To cancel: tap \"Manage / cancel auto-renewal\" below, or go to Settings → HUAWEI ID → Payments & billing → Subscriptions and cancel the SonaWave subscription. You keep access until the current period ends and will not be charged again.\n· Prefer no auto-renewal? Choose Lifetime for a one-time purchase.",
       "group": "Accounts & membership",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "5ad7bf128d71ce24",
+      "text": "· Месячная и годовая подписки продлеваются автоматически. Сейчас вы платите по выбранному тарифу. За 24 часа до конца каждого периода (1 месяц или 1 год) Huawei будет списывать ту же сумму до отмены подписки.\n· За 5 дней до продления в разделе «Профиль» появится напоминание.\n· Нажмите «Управление автопродлением и отмена» ниже или отмените подписку SonaWave в разделе «Настройки → HUAWEI ID → Платежи и счета → Подписки». Доступ сохранится до конца текущего периода. Новых списаний не будет.\n· Для разовой покупки без автопродления выберите бессрочную подписку.",
+      "state": "ai"
     },
     {
       "id": "harmonyos.vip_renew_title",
@@ -34678,9 +34678,9 @@
       "id": "harmonyos.vip_renew_manage",
       "en": "Manage / cancel auto-renewal",
       "group": "Accounts & membership",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "3b54d5655a2f5f1b",
+      "text": "Управление автопродлением и отмена",
+      "state": "ai"
     },
     {
       "id": "harmonyos.vip_per_month",
@@ -34726,8 +34726,8 @@
       "id": "harmonyos.vip_agree_prefix",
       "en": "I have read and agree to the ",
       "group": "Accounts & membership",
-      "revision": "21955b111d5fe4a8",
-      "text": "Я читал и соглашался с ",
+      "revision": "e13a2b18e7f4b816",
+      "text": "Я ознакомился(-ась) со следующими документами и принимаю их условия: ",
       "state": "ai"
     },
     {
@@ -34750,17 +34750,17 @@
       "id": "harmonyos.vip_agree_link_renew",
       "en": "Auto-Renewal Service Agreement",
       "group": "Accounts & membership",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "e506b34c441c2c26",
+      "text": "Условия автоматического продления",
+      "state": "ai"
     },
     {
       "id": "harmonyos.vip_renew_agreement",
       "en": "Auto-Renewal Service Agreement",
       "group": "Accounts & membership",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "7e03e029e19d49ce",
+      "text": "Условия автоматического продления",
+      "state": "ai"
     },
     {
       "id": "harmonyos.vip_agree_required",
@@ -34774,9 +34774,9 @@
       "id": "harmonyos.vip_confirm_sub_title",
       "en": "Confirm auto-renewing subscription",
       "group": "Accounts & membership",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "f429912ba6bf36f8",
+      "text": "Подтвердить подписку с автопродлением",
+      "state": "ai"
     },
     {
       "id": "harmonyos.vip_confirm_sub_msg",
@@ -35046,8 +35046,8 @@
       "id": "harmonyos.vip_legacy_guide",
       "en": "Find it in AppGallery → Me → Payments and orders → this app's order → copy the full transaction number (prefix varies by payment method, e.g. Pe or WX)",
       "group": "Accounts & membership",
-      "revision": "24753ec600454143",
-      "text": "Найдите его в AppGallery . . Me . Платежи и заказы . . Заказ этого приложения копирует полный номер операции (префикс варьируется в зависимости от способа платежа, например Pe или WX)",
+      "revision": "111aedb2a452255b",
+      "text": "Как найти номер транзакции: AppGallery → Профиль → Платежи и заказы → покупка этого приложения → скопируйте номер транзакции целиком.",
       "state": "ai"
     },
     {
@@ -35134,8 +35134,8 @@
       "id": "harmonyos.vip_manage_subscription_failed",
       "en": "Subscription management didn't open? Go to Settings → HUAWEI ID → Payments & billing → Subscriptions.",
       "group": "Accounts & membership",
-      "revision": "a7c990ebea135223",
-      "text": "Управление подпиской не открылось? Перейти к настройкам ~ HUAWEI ID __ Платежи и выписка ♫ Подписка.",
+      "revision": "12725d9d00b75fbd",
+      "text": "Не удалось открыть управление подписками? Перейдите в раздел «Настройки → HUAWEI ID → Платежи и счета → Подписки».",
       "state": "ai"
     },
     {
@@ -35190,8 +35190,8 @@
       "id": "harmonyos.vip_logout_confirm",
       "en": "Sign out of your account?",
       "group": "Accounts & membership",
-      "revision": "15510a23979981f6",
-      "text": "Расписаться с твоего счета?",
+      "revision": "af7fbd55206fcb24",
+      "text": "Выйти из аккаунта?",
       "state": "ai"
     },
     {
@@ -35206,8 +35206,8 @@
       "id": "harmonyos.vip_delete_account_confirm",
       "en": "This deletes your cloud account and membership data. A restored legacy order cannot be bound again.\nDeleting your account does not stop an auto-renewing subscription — cancel it in \"Manage subscription\" first. Continue?",
       "group": "Accounts & membership",
-      "revision": "97dfe174682c620e",
-      "text": "Это удаляет ваш облачный счет и данные о членстве.\nУдаление вашего счета не остановит абонентскую абонентскую подписку — сначала отмените ее в \"Управляющей подписке\". Продолжайте?",
+      "revision": "384d696092a7cb33",
+      "text": "Будут удалены ваша облачная учётная запись и данные о подписке. Повторно привязать восстановленный старый заказ нельзя.\nУдаление учётной записи не остановит списания по подписке с автопродлением. Сначала отмените её в разделе «Управление подпиской». Удалить учётную запись?",
       "state": "ai"
     },
     {
@@ -35302,8 +35302,8 @@
       "id": "harmonyos.continue_sync_local_off",
       "en": "Sync is off on this device. Turn it on in Settings → Cloud sync → Nearby device sync and try again.",
       "group": "Connections & sync",
-      "revision": "13111493d85f6d75",
-      "text": "Синхронизация этого устройства. Включите его в параметрах ≥ Синхронизация облака ♫ Синхронизация устройства рядом с ним и попробуйте снова.",
+      "revision": "fba29c76ac890d36",
+      "text": "Синхронизация с другими устройствами выключена. Откройте «Настройки → Облачная синхронизация → Синхронизация с устройствами поблизости», включите её и повторите попытку.",
       "state": "ai"
     },
     {
@@ -35318,8 +35318,8 @@
       "id": "harmonyos.continue_sync_both_off",
       "en": "Sync is off on both devices. Turn it on in Settings → Cloud sync → Nearby device sync on each device and try again.",
       "group": "Connections & sync",
-      "revision": "89c75f09d4b27c88",
-      "text": "Синхронизация устройства на обоих устройствах. Включите его в параметрах ≥ Синхронизация облака ♫ Синхронизация прибора рядом с каждым устройством и попробуйте снова.",
+      "revision": "256a63f38e4816d1",
+      "text": "Синхронизация выключена на обоих устройствах. На каждом откройте «Настройки → Облачная синхронизация → Синхронизация с устройствами поблизости», включите её и повторите попытку.",
       "state": "ai"
     },
     {
@@ -35342,8 +35342,8 @@
       "id": "harmonyos.vip_feature_playwithdownload",
       "en": "Play-while-downloading is a VIP feature",
       "group": "Downloads & cache",
-      "revision": "5049536ea1603191",
-      "text": "Воспроизвести-погрузить - это функция VIP",
+      "revision": "33d9a43ab62cb5a2",
+      "text": "Загрузка во время воспроизведения доступна только с VIP.",
       "state": "ai"
     },
     {
@@ -35470,8 +35470,8 @@
       "id": "harmonyos.apptest_need_install",
       "en": "AppTest is required. Opening its install page — come back and tap again once installed.",
       "group": "General",
-      "revision": "70c2ec6f5a41f2a5",
-      "text": "Откройте страницу для установки — возвращайтесь и проткните вновь.",
+      "revision": "e7ab69763b2b2e22",
+      "text": "Открыта страница установки AppTest. Установите приложение, вернитесь сюда и нажмите ещё раз.",
       "state": "ai"
     },
     {
@@ -35678,8 +35678,8 @@
       "id": "harmonyos.local_empty_hint",
       "en": "Tap the button below, or the \"+\" in the top-right corner of Home, to add a music folder or files. You can also add them under Me → Settings → Local Music",
       "group": "General",
-      "revision": "8a1ccb6f404b1d63",
-      "text": "Нажмите кнопку внизу, или \"+\" в правом верхнем углу дома, чтобы добавить музыкальную папку или файлы. Вы также можете добавить их в Me β Controls ♫ Местная музыка",
+      "revision": "b7296035cf614e8d",
+      "text": "Чтобы добавить папку или файлы с музыкой, нажмите кнопку внизу или «+» в правом верхнем углу главной страницы. Также можно развернуть раздел «Локальная музыка» в меню «Профиль → Настройки».",
       "state": "ai"
     },
     {
@@ -35846,16 +35846,16 @@
       "id": "harmonyos.local_refs_clear",
       "en": "Clear",
       "group": "General",
-      "revision": "d6cda9676ed7e143",
-      "text": "Очистить",
+      "revision": "1b3f0b92eb7c25ee",
+      "text": "Убрать ссылки",
       "state": "ai"
     },
     {
       "id": "harmonyos.local_refs_clear_confirm",
       "en": "Clear all referenced audio files? This only removes the authorization references — files themselves are not deleted. These songs will be removed from the library after the next scan.",
       "group": "General",
-      "revision": "acc28e64b751b4e6",
-      "text": "Очистить все ссылки на аудио файлы? Это только удаляет ссылки на разрешение — сами файлы не удаляются. Эти песни будут удалены из библиотеки после следующего сканирования.",
+      "revision": "508690d5466d398e",
+      "text": "Убрать все ссылки на аудиофайлы? Будут удалены только ссылки с правом доступа. Сами файлы сохранятся. После следующего сканирования треки исчезнут из медиатеки.",
       "state": "ai"
     },
     {
@@ -36150,9 +36150,9 @@
       "id": "harmonyos.meta_assets_hint",
       "en": "Embedded writes into the audio file itself (written and verified on a copy first, so other players see it too). External writes sidecar .cover.jpg / .lrc files and leaves the audio untouched. Rescans never overwrite these edits.",
       "group": "Library & metadata",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "deca3fad6a9b8ebd",
+      "text": "При встраивании данные записываются в аудиофайл и доступны другим плеерам. Сначала запись проверяется на копии. При внешнем хранении создаются одноимённые файлы .cover.jpg и .lrc, а аудиофайл не меняется. Повторное сканирование сохранит изменения в обоих случаях.",
+      "state": "ai"
     },
     {
       "id": "harmonyos.download_enqueue_progress",
@@ -36174,8 +36174,8 @@
       "id": "harmonyos.meta_basic_slot",
       "en": "Save to",
       "group": "Library & metadata",
-      "revision": "f6fc2e7fad5c564c",
-      "text": "Сохранить",
+      "revision": "958f7c5dac00e146",
+      "text": "Место сохранения",
       "state": "ai"
     },
     {
@@ -36190,24 +36190,24 @@
       "id": "harmonyos.meta_hint_webdav_external",
       "en": "Separate artists with \"/\" or commas. Manage genres as individual tags. Changes are saved to the library and PUT as a .json sidecar next to the song on the server (no download, the audio file itself is untouched), so they read back after a reinstall or on another device. Rescans never overwrite these edits.",
       "group": "Library & metadata",
-      "revision": "2992bbff7e01a128",
-      "text": "Отдельные исполнители с \"/\" или запятыми. Управление жанрами как индивидуальными тегами. Изменения сохранены в библиотеке и PUT как .json коляска рядом с песней на сервере (без загрузки, сам аудио файл не затрагивается), поэтому они читают обратно после перезагрузки или на другом устройстве.",
+      "revision": "647af9d93661248b",
+      "text": "Разделяйте исполнителей символом / или запятой. В разделе управления можно добавлять жанры по одному. Изменения сохраняются в медиатеке и передаются на диск методом PUT в одноимённый файл .json. Сам аудиофайл не скачивается и не меняется. Данные можно прочитать после переустановки или на другом устройстве. Повторное сканирование их не затронет.",
       "state": "ai"
     },
     {
       "id": "harmonyos.meta_hint_remote_external",
       "en": "Separate artists with \"/\" or commas. Manage genres as individual tags. Changes are saved to the library and to a .json sidecar next to the song (no download, the audio file is untouched); they survive reinstalls and are not overwritten by a rescan.",
       "group": "Library & metadata",
-      "revision": "8f0b66758e6f9b79",
-      "text": "Отдельные исполнители с \"/\" или запятыми. Управление жанрами как индивидуальными тегами. Изменения сохраняются в библиотеке и .json коляске рядом с песней (не загружается, аудио файл не тронут); они выживают после перезагрузки и не переписаны rescan.",
+      "revision": "2ea64d23c3c2ac16",
+      "text": "Разделяйте исполнителей символом / или запятой. В разделе управления можно добавлять жанры по одному. Изменения сохраняются в медиатеке и в одноимённом файле .json рядом с треком. Сам аудиофайл не скачивается и не меняется. Данные можно прочитать после переустановки или на другом устройстве. Повторное сканирование их не затронет.",
       "state": "ai"
     },
     {
       "id": "harmonyos.webdav_folder_delete_confirm",
       "en": "This will delete \"%s\" and the %d songs inside it from the server. This cannot be undone. Continue?",
       "group": "Library & metadata",
-      "revision": "d1ae4cf0ecc66e23",
-      "text": "Папка «%s» и треки в ней (%d) будут удалены с сервера. Это действие нельзя отменить. Продолжить?",
+      "revision": "2c0cf503b83d2fab",
+      "text": "Удалить папку «%s» со всеми треками (%d) с сервера WebDAV? Это действие нельзя отменить.",
       "state": "ai"
     },
     {
@@ -36222,8 +36222,8 @@
       "id": "harmonyos.webdav_folders_delete_confirm",
       "en": "This will delete %d folders (%d songs) from the server. This cannot be undone. Continue?",
       "group": "Library & metadata",
-      "revision": "dacfdf89f9504b89",
-      "text": "Это удалит %d папку (%d песни) с сервера. Это невозможно отменить. Продолжать?",
+      "revision": "00d2fe400d5f89d8",
+      "text": "Удалить папки (%d) и все треки в них (%d) с сервера WebDAV? Это действие нельзя отменить.",
       "state": "ai"
     },
     {
@@ -36238,16 +36238,16 @@
       "id": "harmonyos.webdav_songs_delete_confirm",
       "en": "This will delete %d songs from the server. This cannot be undone. Continue?",
       "group": "Library & metadata",
-      "revision": "08ecb174b740c293",
-      "text": "Это удалит %d песню с сервера. Это нельзя отменить. Продолжать?",
+      "revision": "551a3790b6a7626a",
+      "text": "Удалить треки (%d) с сервера WebDAV? Это действие нельзя отменить.",
       "state": "ai"
     },
     {
       "id": "harmonyos.webdav_song_delete_confirm",
       "en": "\"%s\" will be deleted from the WebDAV drive. This cannot be undone. Continue?",
       "group": "Library & metadata",
-      "revision": "9144174d0017faf0",
-      "text": "\"%s\" будет удален с привода WebDAV. Это нельзя отменить. Продолжать?",
+      "revision": "afcf0ea79e2a5661",
+      "text": "Удалить «%s» с сервера WebDAV? Это действие нельзя отменить.",
       "state": "ai"
     },
     {
@@ -36278,8 +36278,8 @@
       "id": "harmonyos.meta_slot_pending_external",
       "en": "Will be written to a sidecar file on save",
       "group": "Library & metadata",
-      "revision": "8757825556405ce0",
-      "text": "Будет записано в файле коляски",
+      "revision": "a7b639c056d6d32b",
+      "text": "При сохранении данные будут записаны в отдельный файл с тем же именем",
       "state": "ai"
     },
     {
@@ -36478,8 +36478,8 @@
       "id": "harmonyos.third_party_err_404_cover",
       "en": "Endpoint not found (HTTP 404). Make sure the URL path ends with /cover.",
       "group": "Library & metadata",
-      "revision": "94a1dda143480a2d",
-      "text": "Конечный пункт не найден (HTTP 404). Убедитесь, что путь URL заканчивается прикрытием.",
+      "revision": "45dcadc422822e5e",
+      "text": "Метод не найден (HTTP 404). Убедитесь, что путь в URL оканчивается на /cover.",
       "state": "ai"
     },
     {
@@ -36646,8 +36646,8 @@
       "id": "harmonyos.metafill_remote_scan_warn",
       "en": "This server is %s. Covers and lyrics found will be written back as sibling .cover.jpg / .lrc files, with a copy kept on this device. Every track needs network round-trips, so a large library can take a long time — stay on Wi-Fi and keep the app in the foreground. Continue?",
       "group": "Library & metadata",
-      "revision": "eb67a036520b23ec",
-      "text": "Сервер: %s. Найденные обложки и тексты песен будут записаны на сервер в файлы .cover.jpg и .lrc рядом с треками. Копия сохранится на этом устройстве. Для каждого трека нужны сетевые запросы, поэтому обработка большой медиатеки может занять много времени. Оставайтесь в сети Wi-Fi и не сворачивайте приложение. Продолжить?",
+      "revision": "46d914efc9340024",
+      "text": "Тип сервера — %s. Обложки и тексты будут сохранены на сервере в одноимённых файлах .cover.jpg и .lrc, а копии останутся на устройстве. Для каждого трека требуется доступ к сети. Обработка большой медиатеки может занять много времени. Подключитесь к Wi-Fi и не сворачивайте приложение. Продолжить?",
       "state": "ai"
     },
     {
@@ -36966,8 +36966,8 @@
       "id": "harmonyos.meta_purge_stale_done",
       "en": "Removed",
       "group": "Library & metadata",
-      "revision": "7c95b27a308758c9",
-      "text": "Удалить",
+      "revision": "9b43c18d10549be6",
+      "text": "Очистка завершена",
       "state": "ai"
     },
     {
@@ -37214,8 +37214,8 @@
       "id": "harmonyos.ob_title_source",
       "en": "Where is your music?",
       "group": "Connections & sync",
-      "revision": "0a34cdb1b7bad0a9",
-      "text": "Где твоя музыка?",
+      "revision": "dce0b025e8d2f18c",
+      "text": "Где хранится ваша музыка?",
       "state": "ai"
     },
     {
@@ -37414,8 +37414,8 @@
       "id": "harmonyos.ob_hint_emby",
       "en": "The password field accepts your password or an Emby API key (Dashboard → Advanced → API Keys). Admin accounts can also delete tracks and edit metadata.",
       "group": "Connections & sync",
-      "revision": "f353db0e9399f489",
-      "text": "Поле паролей принимает ваш пароль или ключ Emby API (Dashboard β Advanced API Keys). Административные счета могут также удалять дорожки и редактировать метаданные.",
+      "revision": "e082b82aaf29b015",
+      "text": "Введите пароль или ключ API Emby, созданный в панели управления в разделе «Дополнительно → Ключи API». Администраторы также могут удалять треки и редактировать метаданные.",
       "state": "ai"
     },
     {
@@ -37551,8 +37551,8 @@
       "id": "harmonyos.ob_sum_name",
       "en": "Name",
       "group": "Connections & sync",
-      "revision": "74067b3435a3ff8d",
-      "text": "Имя",
+      "revision": "d5fd7cb1c240685c",
+      "text": "Название сервера",
       "state": "ai"
     },
     {
@@ -37591,9 +37591,9 @@
       "id": "harmonyos.ob_sum_download",
       "en": "Play while downloading",
       "group": "Downloads & cache",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "e2971585e324e804",
+      "text": "Загрузка при воспроизведении",
+      "state": "ai"
     },
     {
       "id": "harmonyos.ob_sum_precache",
@@ -37679,8 +37679,8 @@
       "id": "harmonyos.ob_after_hint",
       "en": "To change anything later, go to My → the settings icon at the top right, then edit this server.",
       "group": "Connections & sync",
-      "revision": "c96643684460d01c",
-      "text": "Чтобы изменить что-нибудь позже, пойдите в My β значок настройок сверху справа, затем отредактируйте этот сервер.",
+      "revision": "b93f25911a436ccc",
+      "text": "Для изменения настроек откройте «Профиль» → значок настроек в правом верхнем углу и выберите добавленный сервер.",
       "state": "ai"
     },
     {
@@ -37767,8 +37767,8 @@
       "id": "harmonyos.ob_multi_addr_same_opts",
       "en": "Each address has its own playback source, transcoding and download-while-playing settings. Tap an address to change them.",
       "group": "Connections & sync",
-      "revision": "029397170cccaab1",
-      "text": "Каждый адрес имеет свой собственный источник воспроизведения, транскодирование и скачивающиеся настройки. Нажмите адрес, чтобы изменить их.",
+      "revision": "083aacb031e03832",
+      "text": "Для каждого адреса можно отдельно настроить источник воспроизведения, перекодирование и загрузку при воспроизведении. Нажмите на адрес, чтобы изменить настройки.",
       "state": "ai"
     },
     {
@@ -37839,8 +37839,8 @@
       "id": "harmonyos.ob_local_after_hint",
       "en": "To change folders or import more later, edit the local source under My → Settings → Servers.",
       "group": "Connections & sync",
-      "revision": "e8965541a301180e",
-      "text": "Чтобы поменять папки или импортировать позже, отредактировать местный источник под моими настройками.",
+      "revision": "73da3aa0162f4d68",
+      "text": "Чтобы сменить папку или импортировать ещё музыку, откройте «Профиль → Настройки → Серверы» и измените настройки локальной музыки.",
       "state": "ai"
     },
     {
@@ -37919,8 +37919,8 @@
       "id": "harmonyos.ob_account_free_desc",
       "en": "Skip the VIP items for now — you can subscribe later under My → Membership.",
       "group": "Accounts & membership",
-      "revision": "d50bdf0f6c143ca3",
-      "text": "Пропустите на данный момент VIP пункт — вы можете подписаться позже под моим членством.",
+      "revision": "f0225a83016589af",
+      "text": "Функции со значком VIP можно пока пропустить. Подписку можно оформить позже в разделе «Профиль → Подписка».",
       "state": "ai"
     },
     {
@@ -38199,8 +38199,8 @@
       "id": "harmonyos.third_party_services_desc",
       "en": "Connect self-hosted lyrics/cover services",
       "group": "General",
-      "revision": "4138862f81f3c542",
-      "text": "Подключать самопровозглашенные тексты/обслуживание",
+      "revision": "0486d9c9c53503b5",
+      "text": "Подключите собственные сервисы текстов песен и обложек",
       "state": "ai"
     },
     {
@@ -38775,9 +38775,9 @@
       "id": "harmonyos.ob_hint_fnmusic",
       "en": "The address must point at the music service itself, usually https://your-nas/music — keep the trailing /music. Sign in with a Music account, not your fnOS NAS account (fnOS does not offer that kind of authorised sign-in).",
       "group": "Connections & sync",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "0694d3ced174e288",
+      "text": "Введите адрес музыкального сервиса, обычно https://your-nas/music. Окончание /music обязательно. Используйте отдельную учётную запись сервиса «Музыка». Вход с учётной записью NAS fnOS не поддерживается.",
+      "state": "ai"
     },
     {
       "id": "harmonyos.ob_hint_fnmusic_id",
@@ -38951,8 +38951,8 @@
       "id": "harmonyos.local_batch_delete_confirm_n",
       "en": "%d tracks will be deleted. This cannot be undone. Continue?",
       "group": "General",
-      "revision": "3a99982582d0b800",
-      "text": "%d следы будут удалены. Это нельзя отменить. Продолжайте?",
+      "revision": "b4546ab1c21b0df3",
+      "text": "Удалить треки (%d)? Это действие нельзя отменить.",
       "state": "ai"
     },
     {
@@ -38983,8 +38983,8 @@
       "id": "harmonyos.local_deleting",
       "en": "Deleting",
       "group": "General",
-      "revision": "b3a313409001d988",
-      "text": "Удаление",
+      "revision": "38cf8b551aedf56e",
+      "text": "Удаление…",
       "state": "ai"
     },
     {
@@ -39191,9 +39191,9 @@
       "id": "harmonyos.folder_name_invalid",
       "en": "Name cannot be empty or contain / \\ : * ? \" < > |",
       "group": "Library & metadata",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "6bbe8723ad7a5e3b",
+      "text": "Имя не должно быть пустым или содержать следующие символы: / \\ : * ? \" < > |",
+      "state": "ai"
     },
     {
       "id": "harmonyos.folder_already_exists",
@@ -39503,8 +39503,8 @@
       "id": "harmonyos.theme_custom_hint",
       "en": "Choose a base color with the wheel and brightness slider. Text, gradients and player colors are matched automatically. Preview first, then apply.",
       "group": "Appearance & settings",
-      "revision": "8a677443c55ce726",
-      "text": "Выберите базовый цвет с помощью колеса и скользящего устройства яркости. Текст, градиенты и цвета игрока автоматически совпадают. Просмотр сначала, затем примените.",
+      "revision": "a5da48dcf806fa41",
+      "text": "Выберите базовый цвет с помощью колеса и скользящего устройства яркости. Текст, градиенты и цвета плеера автоматически совпадают. Просмотр сначала, затем примените.",
       "state": "ai"
     },
     {
@@ -39991,40 +39991,40 @@
       "id": "harmonyos.import_discard_confirm",
       "en": "Discard the match results? Nothing will be saved.",
       "group": "General",
-      "revision": "ef681574c791f731",
-      "text": "Отклоняются ли результаты матча? Ничего не будет спасено.",
+      "revision": "f19745481ae26f96",
+      "text": "Отбросить результаты сопоставления? Найденные совпадения не сохранятся.",
       "state": "ai"
     },
     {
       "id": "harmonyos.import_cancel_confirm",
       "en": "Cancel this match run? Nothing matched will be saved.",
       "group": "General",
-      "revision": "18f0d284fc35561f",
-      "text": "Отменить этот матч? Ничего не будет сохранено.",
+      "revision": "e61e73556079931e",
+      "text": "Отменить сопоставление? Найденные совпадения не сохранятся.",
       "state": "ai"
     },
     {
       "id": "harmonyos.import_clear_similar_action",
       "en": "Clear all partial matches",
       "group": "General",
-      "revision": "7a2b3912a168bdbe",
-      "text": "Очистить все частичные спички",
+      "revision": "f7dba59bbdafcee5",
+      "text": "Убрать все частичные совпадения",
       "state": "ai"
     },
     {
       "id": "harmonyos.import_clear_similar_confirm",
       "en": "Clear all %d partial matches? They move to the Failed list and will not be saved.",
       "group": "General",
-      "revision": "e72534b920a7f575",
-      "text": "Очистить все частичные спички %d? Они переходят в список неудач и не будут сохранены.",
+      "revision": "eabb98ae3784610e",
+      "text": "Убрать все треки с частичным совпадением (%d)? Они попадут в список «Ошибка» и не будут сохранены в плейлисте.",
       "state": "ai"
     },
     {
       "id": "harmonyos.import_clear_similar_done",
       "en": "Cleared %d partial matches",
       "group": "General",
-      "revision": "fe08c4b9a3619f3f",
-      "text": "Очищено %d частичное совпадение",
+      "revision": "979e0a05d7e2852c",
+      "text": "Убрано треков с частичным совпадением: %d",
       "state": "ai"
     },
     {
@@ -40087,8 +40087,8 @@
       "id": "harmonyos.radio_write_denied_local",
       "en": "Server does not allow adding stations (admin required); saved locally",
       "group": "General",
-      "revision": "c22dbaf90fcd706b",
-      "text": "Сервер не допускает добавления станций (требуется); экономия на месте",
+      "revision": "f2a5802557dac454",
+      "text": "Для добавления радиостанций на сервер нужны права администратора. Станция сохранена на устройстве.",
       "state": "ai"
     },
     {
@@ -40951,8 +40951,8 @@
       "id": "harmonyos.smb_path_hint",
       "en": "Where the library lives inside the share. The first segment must be the share name, e.g. /music or /personal_folder/Music",
       "group": "Connections & sync",
-      "revision": "71cb3111892c724f",
-      "text": "Где библиотека живёт внутри раздела. Первым сегментом должно быть название обмена, например, /музыка или/личное_балонтер/музыка",
+      "revision": "bb3db5ad48beddda",
+      "text": "Путь к медиатеке. Сначала укажите имя общего ресурса, например /music или /personal_folder/Music.",
       "state": "ai"
     },
     {
@@ -40991,8 +40991,8 @@
       "id": "harmonyos.smb_picker_no_share_enum",
       "en": "The server won't list its shares. Type the share name into Access path instead, e.g. /music",
       "group": "Connections & sync",
-      "revision": "ed1747ab52f76af5",
-      "text": "Сервер не перечислит свои акции. Нажмите имя акций на трассу доступа, например / Music",
+      "revision": "ba5119d03a6a5860",
+      "text": "Сервер не разрешает вывод списка общих ресурсов. Введите имя ресурса в поле пути, например /music.",
       "state": "ai"
     },
     {
@@ -41031,24 +41031,24 @@
       "id": "harmonyos.smb_folder_delete_confirm",
       "en": "This will delete \"%s\" and the %d songs inside it from the share. This cannot be undone. Continue?",
       "group": "Library & metadata",
-      "revision": "0f065bb022af5fe7",
-      "text": "Папка «%s» и треки в ней (%d) будут удалены из общей папки. Это действие нельзя отменить. Продолжить?",
+      "revision": "b404812662f15620",
+      "text": "Удалить папку «%s» со всеми треками (%d) из общей папки SMB? Это действие нельзя отменить.",
       "state": "ai"
     },
     {
       "id": "harmonyos.smb_folders_delete_confirm",
       "en": "This will delete %d folders and %d songs from the share. This cannot be undone. Continue?",
       "group": "Library & metadata",
-      "revision": "366126770399fa43",
-      "text": "Из общей папки будут удалены папки (%d) и треки (%d). Это действие нельзя отменить. Продолжить?",
+      "revision": "7143f7c52803fa5f",
+      "text": "Удалить папки (%d) и все треки в них (%d) из общей папки SMB? Это действие нельзя отменить.",
       "state": "ai"
     },
     {
       "id": "harmonyos.smb_songs_delete_confirm",
       "en": "This will delete %d songs from the share. This cannot be undone. Continue?",
       "group": "Library & metadata",
-      "revision": "6369f3a279c7906d",
-      "text": "Из общей папки будут удалены треки (%d). Это действие нельзя отменить. Продолжить?",
+      "revision": "5b2508a82dd42c5f",
+      "text": "Удалить треки (%d) из общей папки SMB? Это действие нельзя отменить.",
       "state": "ai"
     },
     {
@@ -41063,8 +41063,8 @@
       "id": "harmonyos.smb_prefer_external",
       "en": "External sidecars are recommended for SMB: it writes one small file instead of downloading and rewriting the whole audio file, and reads back faster",
       "group": "Connections & sync",
-      "revision": "afa957b471dae8c4",
-      "text": "Внешние коляски рекомендуются для SMB: он пишет один маленький файл вместо загрузки и перезаписи всего аудио файла и читает быстрее",
+      "revision": "290b72cc43842340",
+      "text": "Для SMB лучше сохранять изменения в небольшом отдельном файле. Аудиофайл не скачивается и не изменяется, а последующее чтение ускоряется.",
       "state": "ai"
     },
     {
@@ -41199,8 +41199,8 @@
       "id": "harmonyos.lyric_calibrate_front_zero",
       "en": "Already at 0:00, can't go earlier",
       "group": "Lyrics & subtitles",
-      "revision": "fcd74d561a668e4d",
-      "text": "Уже в 00:00, нельзя идти раньше.",
+      "revision": "9b7cdedcd209966e",
+      "text": "Уже в начале трека (0:00). Перемотать назад нельзя.",
       "state": "ai"
     },
     {
@@ -41255,56 +41255,56 @@
       "id": "harmonyos.lyric_global_offset",
       "en": "Global lyric offset",
       "group": "Lyrics & subtitles",
-      "revision": "69eeedcef7b3bf10",
-      "text": "Глобальная лирическая компенсация",
+      "revision": "7eadd75908961d18",
+      "text": "Общий сдвиг текстов песен",
       "state": "ai"
     },
     {
       "id": "harmonyos.lyric_global_offset_desc",
       "en": "Shifts every song, to offset Bluetooth headphone latency. For a single song, long-press its lyrics on the player",
       "group": "Lyrics & subtitles",
-      "revision": "74fb562f07f80a57",
-      "text": "Сдвигает тексты всех песен вперёд или назад для компенсации задержки Bluetooth-наушников. Чтобы настроить один трек, нажмите и удерживайте текст песни в плеере.",
+      "revision": "c586278f4e22d777",
+      "text": "Сдвигает время показа текстов всех песен, чтобы компенсировать задержку Bluetooth-наушников. Чтобы настроить одну песню, нажмите и удерживайте её текст в плеере.",
       "state": "ai"
     },
     {
       "id": "harmonyos.lyric_freeze",
-      "en": "Write to .lrc file (survives re-scan)",
+      "en": "Save to a .lrc file for use on other devices",
       "group": "Lyrics & subtitles",
-      "revision": "80fa499d17cbe826",
-      "text": "Написать файл .lrc (выжившие пересканированы)",
+      "revision": "31240b8803e4cec8",
+      "text": "Сохранить в файл .lrc для переноса на другое устройство",
       "state": "ai"
     },
     {
       "id": "harmonyos.lyric_freeze_ok",
       "en": "Written to the .lrc sidecar",
       "group": "Lyrics & subtitles",
-      "revision": "c07e4746ab5d0a60",
-      "text": "Записано в сопутствующий файл .lrc",
+      "revision": "88ed6ad25f951aa6",
+      "text": "Сохранено в одноимённом файле .lrc",
       "state": "ai"
     },
     {
       "id": "harmonyos.lyric_freeze_failed",
       "en": "Write failed; calibration is still saved on this device",
       "group": "Lyrics & subtitles",
-      "revision": "87d5aa722c3af76c",
-      "text": "Ошибка записи; калибровка сохранена на этом устройстве",
+      "revision": "56f4644a9c4c2ea4",
+      "text": "Ошибка записи. Настройка сохранена на этом устройстве.",
       "state": "ai"
     },
     {
       "id": "harmonyos.lyric_freeze_unsupported",
       "en": "This server has no lyric write API; calibration stays on this device",
       "group": "Lyrics & subtitles",
-      "revision": "3a668796cbf59b03",
-      "text": "У этого сервера нет слов API; калибровка остается на этом устройстве",
+      "revision": "46a37676642d8c77",
+      "text": "Сервер не поддерживает запись текстов песен. Настройка сохранена только на этом устройстве.",
       "state": "ai"
     },
     {
       "id": "harmonyos.lyric_calibrate_limit",
       "en": "At the ±60s limit",
       "group": "Lyrics & subtitles",
-      "revision": "769271bc2ee5ce1a",
-      "text": "При пределе ±60s",
+      "revision": "f5a0f89a3231ef7d",
+      "text": "Достигнут предел ±60 с",
       "state": "ai"
     },
     {
@@ -41391,8 +41391,8 @@
       "id": "harmonyos.lyric_translate_now",
       "en": "Translate",
       "group": "Lyrics & subtitles",
-      "revision": "f2b4dc1ded8ea1f6",
-      "text": "Перевод",
+      "revision": "c819989c11456a9c",
+      "text": "Перевести",
       "state": "ai"
     },
     {
@@ -41975,8 +41975,8 @@
       "id": "harmonyos.usb_dev_ready",
       "en": "Ready, takes over on playback",
       "group": "Playback & audio",
-      "revision": "e453a74c8ec40d03",
-      "text": "Готовы, займёмся воспроизведением",
+      "revision": "e69fa8928c70f1bc",
+      "text": "Готово. Перехват при запуске воспроизведения",
       "state": "ai"
     },
     {
@@ -42071,8 +42071,8 @@
       "id": "harmonyos.usb_xfer_errors",
       "en": "ISO errors",
       "group": "Playback & audio",
-      "revision": "10d7933d05318874",
-      "text": "Погрешности ИСО",
+      "revision": "cca13bd98c438080",
+      "text": "Ошибки изохронной передачи",
       "state": "ai"
     },
     {
@@ -42111,8 +42111,8 @@
       "id": "harmonyos.usb_exclusive_caution",
       "en": "USB exclusive output uses more power and is watched closely by the system in the background. If you lock the screen or keep switching to other music or video apps, the system may cut power and background resources and playback can stutter or drop out. The safe way to use it is to just listen while it is on; power the hub externally when the DAC is connected through a hub or dock; and leave \"Read DAC hardware buttons\" off unless you use those buttons.",
       "group": "Playback & audio",
-      "revision": "b804fa05aeb4d799",
-      "text": "USB Эксклюзивный выход использует больше энергии и пристально следит за системой на заднем плане. Если вы заблокируете экран или продолжите переключаться на другие музыкальные или видеоприложения, система может отключать питание и фоновые ресурсы, а воспроизведение может заикаться или выбрасываться. Безопасный способ использовать его - это просто слушать, пока он включен; питание узла снаружи, когда он работает DAC соединен через цоколь или док; и оставьте \"Read DAC Выключите кнопки, если вы не используете эти кнопки.",
+      "revision": "7d0d0af1de4b7845",
+      "text": "Эксклюзивный вывод по USB расходует больше энергии и сильнее ограничивается системой в фоне. Перед включением учтите: При блокировке экрана или частом переключении между музыкальными и видеоприложениями система может ограничить питание и фоновые ресурсы. Звук может прерываться. Для стабильного воспроизведения оставайтесь в приложении. Если DAC подключён через концентратор или док-станцию, подключите внешнее питание к концентратору. Оставьте «Считывать кнопки DAC» выключенным, если не пользуетесь этими кнопками.",
       "state": "ai"
     },
     {
@@ -42127,32 +42127,32 @@
       "id": "harmonyos.usb_exclusive_caution_intro",
       "en": "USB exclusive output uses more power and is watched closely by the system in the background. Before turning it on:",
       "group": "Playback & audio",
-      "revision": "d6d8f2eaaa7ed5ac",
-      "text": "USB эксклюзивный выпуск использует больше энергии, и система внимательно следит за ним на заднем плане.",
+      "revision": "d5a9e95fa19b8439",
+      "text": "Эксклюзивный вывод по USB расходует больше энергии и сильнее ограничивается системой в фоне. Перед включением учтите:",
       "state": "ai"
     },
     {
       "id": "harmonyos.usb_exclusive_caution_item_focus",
       "en": "Locking the screen or switching back and forth to other music or video apps may make the system cut power and background resources, so playback can stutter or drop out. The safe way is to just listen while it is on.",
       "group": "Playback & audio",
-      "revision": "521bf2a596913cdd",
-      "text": "Закрыть экран или переключиться на другие музыкальные или видеоприложения, может привести к тому, что система отключит питание и фоновые ресурсы, так что плейб может заикаться или вылететь. Безопасный способ - это просто слушать, пока она включена.",
+      "revision": "268a6f760f474906",
+      "text": "При блокировке экрана или частом переключении между музыкальными и видеоприложениями система может ограничить питание и фоновые ресурсы. Звук может прерываться. Для стабильного воспроизведения оставайтесь в приложении.",
       "state": "ai"
     },
     {
       "id": "harmonyos.usb_exclusive_caution_item_power",
       "en": "Power the hub externally when the DAC is connected through a hub or dock.",
       "group": "Playback & audio",
-      "revision": "7320e3066e139138",
-      "text": "Подача электроэнергии на узел извне, когда DAC соединен через узел или док.",
+      "revision": "875a54d2d401534d",
+      "text": "Если DAC подключён через концентратор или док-станцию, подключите внешнее питание к концентратору.",
       "state": "ai"
     },
     {
       "id": "harmonyos.usb_exclusive_caution_item_hid",
       "en": "Leave \"Read DAC hardware buttons\" off unless you use those buttons.",
       "group": "Playback & audio",
-      "revision": "89aef85bee71fb07",
-      "text": "Оставьте \"Read DAC\" пуговицы с аппаратными средствами, если вы не используете эти кнопки.",
+      "revision": "53313e971a1a6583",
+      "text": "Оставьте «Считывать кнопки DAC» выключенным, если не пользуетесь этими кнопками.",
       "state": "ai"
     },
     {
@@ -42319,16 +42319,16 @@
       "id": "harmonyos.usb_out_bits_sub",
       "en": "Auto = follow the source: 16-bit sources play at 16 bit, higher-resolution sources at the highest bit depth the DAC supports",
       "group": "Playback & audio",
-      "revision": "588b818e7878848d",
-      "text": "Auto = следуйте за источником: 16-битные источники играют на 16 битах, источники с более высоким разрешением на самой высокой глубине бита DAC опоры",
+      "revision": "91f216897e95747a",
+      "text": "В авторежиме звук с глубиной 16 бит выводится в 16 бит, а при большей глубине используется максимальная разрядность ЦАП (DAC).",
       "state": "ai"
     },
     {
       "id": "harmonyos.usb_out_rate_sub",
       "en": "Auto = follow the source; rates the DAC lacks are resampled to the nearest one",
       "group": "Playback & audio",
-      "revision": "888ebb703ab9f19b",
-      "text": "Auto = следуйте за источником; оценки дефицита DAC перепроверяются до ближайшего",
+      "revision": "1804c91b160980f2",
+      "text": "В авторежиме используется частота исходной записи. Если ЦАП (DAC) её не поддерживает, звук преобразуется к ближайшей доступной частоте.",
       "state": "ai"
     },
     {
@@ -42351,8 +42351,8 @@
       "id": "harmonyos.usb_dsd_mode_sub",
       "en": "Auto: DoP first, then native DSD, falling back to PCM when the DAC cannot take it. A DSD track that is playing is re-mounted right away",
       "group": "Playback & audio",
-      "revision": "b4097c2549e9ad1d",
-      "text": "Авто: сначала DOP, затем коренной DSD, опускаясь назад PCM когда DAC не выдержит. DSD Трек, который играет, перестроен прямо сейчас",
+      "revision": "ca6633210fd04bee",
+      "text": "Автоматически выбирается DoP, затем нативный DSD. Если ЦАП (DAC) не поддерживает оба варианта, звук преобразуется в PCM. Текущий трек DSD перезагружается с той же позиции.",
       "state": "ai"
     },
     {
@@ -42383,33 +42383,33 @@
       "id": "harmonyos.usb_dsd_caps_dop",
       "en": "DoP up to %s",
       "group": "Playback & audio",
-      "revision": "a840f6c118dec947",
-      "text": "До %s года",
+      "revision": "1963850dcb0718cc",
+      "text": "DoP до %s",
       "state": "ai"
     },
     {
       "id": "harmonyos.usb_dsd_caps_native",
       "en": "native up to %s",
       "group": "Playback & audio",
-      "revision": "ba591985eb836d5a",
-      "text": "до %s года",
+      "revision": "c4b55e1ed8b1a8dc",
+      "text": "Нативный DSD до %s",
       "state": "ai"
     },
     {
       "id": "harmonyos.usb_dsd_caps_none",
       "en": "This DAC declares no ≥24-bit / 176.4 kHz path, so DSD can only be converted to PCM",
       "group": "Playback & audio",
-      "revision": "e1361b7f1a70e152",
-      "text": "Это DAC указывает нет ≥24-бит / 176,4 kHz путь, так что DSD может быть преобразован только в PCM",
+      "revision": "13b81a455f66d8f1",
+      "text": "ЦАП (DAC) не сообщил о поддержке ≥24 бит / 176,4 кГц. DSD можно вывести только с преобразованием в PCM.",
       "state": "ai"
     },
     {
       "id": "harmonyos.usb_volume_dsd_sub",
       "en": "DSD direct output: the bit stream cannot be scaled, volume is up to the DAC; 0% mutes",
       "group": "Playback & audio",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "c754bca876317e5d",
+      "text": "При прямом выводе DSD битовый поток нельзя масштабировать. Громкость задаёт DAC. Положение 0% отключает звук.",
+      "state": "ai"
     },
     {
       "id": "harmonyos.usb_exclusive_note",
@@ -42455,9 +42455,9 @@
       "id": "harmonyos.usb_experimental",
       "en": "Experimental: direct USB DAC output is still being refined. It has been verified on a couple of UAC1 full-speed devices (PCM) and a UAC2 high-speed device (PCM / DoP / native DSD); other DACs may still behave differently. If you hear artifacts or a track will not play, turn the switch off to fall back to the system output, and please report it with a log.",
       "group": "Playback & audio",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "46e73cd02b59fe64",
+      "text": "Прямой вывод на USB-ЦАП пока экспериментальный. Проверено лишь несколько устройств UAC1 Full Speed (PCM) и UAC2 High Speed (PCM, DoP, нативный DSD). Другие ЦАП могут работать иначе. При помехах, отсутствии звука или сбоях воспроизведения выключите переключатель выше, чтобы вернуться к системному выводу, и отправьте сообщение об ошибке с журналом.",
+      "state": "ai"
     },
     {
       "id": "harmonyos.audio_effect_formats",
@@ -42503,16 +42503,16 @@
       "id": "harmonyos.usb_instant_pause",
       "en": "Low-latency mode",
       "group": "Playback & audio",
-      "revision": "c10810f5669ff576",
-      "text": "Режим низкой широты",
+      "revision": "59c8d53b36a8c716",
+      "text": "Режим низкой задержки",
       "state": "ai"
     },
     {
       "id": "harmonyos.usb_instant_pause_sub",
       "en": "Shrinks the buffer from half a second to about 1/8 s so pause and seek feel immediate. While the screen is locked or the app is in the background it goes back to half a second (small buffers drop out when the phone is busy), then shrinks again in the foreground",
       "group": "Playback & audio",
-      "revision": "2755176e978d8a3e",
-      "text": "Замкните буфер с полусекунды до примерно 1/8 секунды, так что остановитесь и почувствуйте себя немедленно. Пока экран заперт или приложение находится на заднем плане, он возвращается на полсекунды (малые буферы выпадают, когда телефон занят), а затем снова уменьшается на переднем плане.",
+      "revision": "5d3b6ac122628026",
+      "text": "Для быстрой паузы и перемотки буфер сокращается с полусекунды до примерно 1/8 с. Во избежание прерываний под нагрузкой в фоне или при блокировке экрана он возвращается к полусекунде. При возврате в приложение снова сокращается.",
       "state": "ai"
     },
     {
@@ -42527,17 +42527,17 @@
       "id": "harmonyos.usb_hid_keys",
       "en": "Read DAC hardware buttons",
       "group": "Playback & audio",
-      "revision": "b7e66a45eb004e4e",
-      "text": "Читать кнопки аппаратных средств DAC",
+      "revision": "c4a10e079bea6155",
+      "text": "Считывать кнопки DAC",
       "state": "ai"
     },
     {
       "id": "harmonyos.usb_hid_keys_sub",
       "en": "The DAC's own play/pause, next/previous and volume buttons. Off by default: with it on, playback may stutter periodically while locked or in the background, so leave it off unless you use those buttons",
       "group": "Playback & audio",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "605e16970edc5dfc",
+      "text": "Использовать кнопки DAC для воспроизведения, паузы, переключения треков и регулировки громкости. По умолчанию выключено. Возможны периодические прерывания звука в фоне или при заблокированном экране. Включайте, только если пользуетесь этими кнопками.",
+      "state": "ai"
     },
     {
       "id": "harmonyos.usb_force_sw_volume_sub",
@@ -42583,24 +42583,24 @@
       "id": "harmonyos.apptest_need_install_title",
       "en": "AppTest is required",
       "group": "General",
-      "revision": "fc1509e04007eee5",
-      "text": "Требуются испытания",
+      "revision": "64861ca7b7eff83c",
+      "text": "Требуется AppTest",
       "state": "ai"
     },
     {
       "id": "harmonyos.apptest_need_install_message",
       "en": "Joining the beta needs Huawei's AppTest app. Its install page has been opened for you. Once installed, come back here and tap Join Beta again.",
       "group": "General",
-      "revision": "604e8a2bf928908d",
-      "text": "Присоединиться к бета-мобилю Хуауи. Для вас открыта страница его установки. После установки, вернитесь сюда и запустите снова \"Присоединись к Бете\".",
+      "revision": "f84c221d5ea03b07",
+      "text": "Для участия в бета-тестировании нужно приложение Huawei AppTest. Страница установки уже открыта. После установки вернитесь сюда и снова нажмите кнопку участия в тестировании.",
       "state": "ai"
     },
     {
       "id": "harmonyos.apptest_need_install_web_message",
       "en": "AppTest is not installed. The invite page has been opened in your browser. Install AppTest as the page suggests, then come back here and tap Join Beta again.",
       "group": "General",
-      "revision": "b04838ce9d179192",
-      "text": "Не установлен AppTest. Пригласительная страница открыта в вашем браузере. Установите AppTest, как это предполагает страница, а затем возвращайтесь сюда и нажмите на Бету снова.",
+      "revision": "d4de3dd261205b2c",
+      "text": "Приложение AppTest не найдено. В браузере открыта страница приглашения. Установите AppTest по инструкции, вернитесь сюда и снова нажмите кнопку участия в тестировании.",
       "state": "ai"
     },
     {
@@ -42759,8 +42759,8 @@
       "id": "harmonyos.hwdrive_songs_delete_confirm",
       "en": "Delete %d songs from Huawei Cloud Drive? This cannot be undone.",
       "group": "Library & metadata",
-      "revision": "4ed7a53f360813e7",
-      "text": "Удалить %d треков из Huawei Cloud Drive? Это действие нельзя отменить.",
+      "revision": "c635efd7f95441fe",
+      "text": "Удалить треки (%d) из Huawei Cloud Drive? Это действие нельзя отменить.",
       "state": "ai"
     },
     {
@@ -42815,8 +42815,8 @@
       "id": "harmonyos.hwdrive_prefer_external",
       "en": "Cloud Drive songs save to sidecar files: editing embedded tags would download and re-upload the whole track.",
       "group": "General",
-      "revision": "0628eb3cf77edae0",
-      "text": "Песни Cloud Drive сохранят файлы в коляске: редактирование встроенных тегов загрузит и перезагрузит весь трек.",
+      "revision": "dabd30221371b2e5",
+      "text": "Для треков из облака Huawei изменения сохраняются в отдельных файлах. Для изменения встроенных тегов пришлось бы скачать и заново загрузить весь трек.",
       "state": "ai"
     },
     {
@@ -43119,8 +43119,8 @@
       "id": "harmonyos.metafill_intro_remote",
       "en": "Results are written back to the server as sibling .cover.jpg / .lrc files, with a copy kept on this device. Audio files themselves are never modified.",
       "group": "Library & metadata",
-      "revision": "323715fd91ae98cf",
-      "text": "Результаты записываются на сервер в файлы .cover.jpg и .lrc рядом с треками. Копия сохраняется на этом устройстве. Сами аудиофайлы не изменяются.",
+      "revision": "db052eb559978f70",
+      "text": "Данные будут сохранены на сервере в одноимённых файлах .cover.jpg и .lrc, а копия останется на устройстве. Аудиофайл не изменится.",
       "state": "ai"
     },
     {
@@ -43279,8 +43279,8 @@
       "id": "harmonyos.ob_drive_auth_hint",
       "en": "The authorization is only used to read music under the folder you choose. You can revoke it any time in Settings → Servers.",
       "group": "Connections & sync",
-      "revision": "bd8866c5551a5ec3",
-      "text": "Разрешение используется только для чтения музыки под выбранной папкой. Вы можете отменить его в любое время в параметрах __ серверов.",
+      "revision": "f3cf66eeaf8d6f08",
+      "text": "Разрешение нужно только для чтения музыки из выбранной папки. Его можно отозвать в любое время в разделе «Настройки → Серверы».",
       "state": "ai"
     },
     {
@@ -43327,9 +43327,9 @@
       "id": "harmonyos.ob_src_baidupan_desc",
       "en": "Play music straight from your Baidu Netdisk. Just sign in to Baidu and authorize — no server to set up. Note: Baidu only lets third-party apps read their own app folder, so first move your music folder into \"我的应用数据/听澜盒\" (My App Data) inside Baidu Netdisk. Moving within the netdisk is instant, nothing is re-uploaded. Playback speed depends on your Baidu membership; playback may stutter on a free account. Titles, artists and covers come from the files' own tags; playback streams while downloading.",
       "group": "Connections & sync",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "c8427a1041c8ca10",
+      "text": "Слушайте музыку из Baidu Netdisk. Войдите в Baidu и предоставьте доступ. Свой сервер не нужен. Baidu разрешает доступ только к собственной папке приложения. В Baidu Netdisk переместите папку с музыкой в «我的应用数据/听澜盒». Перемещение выполняется сразу и без повторной загрузки. Скорость зависит от тарифа Baidu. На бесплатном тарифе возможны перебои. Названия, исполнители и обложки берутся из тегов файлов. Воспроизведение начинается во время загрузки.",
+      "state": "ai"
     },
     {
       "id": "harmonyos.baidupan_auth_label",
@@ -43423,8 +43423,8 @@
       "id": "harmonyos.baidupan_folder_hint",
       "en": "Baidu only lets third-party apps read their own app folder. In Baidu Netdisk, move your music folder into \"我的应用数据/听澜盒\". Moving within the netdisk is instant, nothing is re-uploaded.",
       "group": "Library & metadata",
-      "revision": "7cbd57d98b802fb0",
-      "text": "Baidu разрешает сторонним приложениям читать только свою папку. В Baidu Netdisk переместите папку с музыкой в «我的应用数据/听澜盒». Это происходит сразу, без повторной загрузки.",
+      "revision": "60ede2a164dd9c38",
+      "text": "Baidu разрешает доступ только к собственной папке приложения. В Baidu Netdisk переместите папку с музыкой в «我的应用数据/听澜盒». Перемещение выполняется сразу и без повторной загрузки.",
       "state": "ai"
     },
     {
@@ -43687,16 +43687,16 @@
       "id": "harmonyos.baidupan_app_dir_empty",
       "en": "No songs in \"我的应用数据/听澜盒\" yet. Move your music there in Baidu Netdisk first.",
       "group": "General",
-      "revision": "86920ca1d2175425",
-      "text": "В «我的应用数据/听澜盒» пока нет треков. Сначала переместите туда музыку в Baidu Netdisk.",
+      "revision": "cb440cc53d229e17",
+      "text": "В «我的应用数据/听澜盒» нет треков. Сначала переместите туда музыку в Baidu Netdisk.",
       "state": "ai"
     },
     {
       "id": "harmonyos.baidupan_rescan_confirm",
       "en": "Rescan the \"我的应用数据/听澜盒\" folder in Baidu Netdisk to add new songs and remove deleted ones?",
       "group": "Library & metadata",
-      "revision": "c94bd28ae417d635",
-      "text": "Повторно просканировать папку «我的应用数据/听澜盒» в Baidu Netdisk, чтобы добавить новые треки и убрать из списка удалённые?",
+      "revision": "823b75513f5c6505",
+      "text": "Проверить «我的应用数据/听澜盒» в Baidu Netdisk, добавить новые треки и убрать удалённые из медиатеки?",
       "state": "ai"
     },
     {
@@ -43727,8 +43727,8 @@
       "id": "harmonyos.baidupan_prefer_external",
       "en": "Baidu Netdisk songs save to sidecar files: editing embedded tags would download and re-upload the whole track.",
       "group": "General",
-      "revision": "3199a0438e52d39a",
-      "text": "Baidu Netdisk песня, сохраняющая файлы для коляски: редактирование встроенных тегов загрузит и перезагрузит весь трек.",
+      "revision": "96c2b758f9b0df8c",
+      "text": "Для треков из Baidu Netdisk изменения сохраняются в отдельных файлах. Для изменения встроенных тегов пришлось бы скачать и заново загрузить весь трек.",
       "state": "ai"
     },
     {
@@ -43839,8 +43839,8 @@
       "id": "harmonyos.ob_baidu_auth_hint",
       "en": "Authorization only covers the \"我的应用数据/听澜盒\" folder. You can revoke it any time in your Baidu account settings.",
       "group": "Connections & sync",
-      "revision": "88722fffb52c6ebc",
-      "text": "Доступ предоставляется только к папке «我的应用数据/听澜盒». Отозвать его можно в любой момент в настройках аккаунта Baidu.",
+      "revision": "366bb2ee729de804",
+      "text": "Доступ предоставляется только к папке «我的应用数据/听澜盒». Его можно отозвать в настройках учётной записи Baidu в любой момент.",
       "state": "ai"
     },
     {
@@ -44335,8 +44335,8 @@
       "id": "harmonyos.shelf_cover_action",
       "en": "Bookshelf cover action",
       "group": "Audiobooks & podcasts",
-      "revision": "f6fe430e7d4ff12a",
-      "text": "Книжная обложка",
+      "revision": "c2ab39f7de61e461",
+      "text": "Нажатие на обложку на полке",
       "state": "ai"
     },
     {
@@ -44599,8 +44599,8 @@
       "id": "harmonyos.shelf_add_done",
       "en": "Added to bookshelf",
       "group": "Audiobooks & podcasts",
-      "revision": "641e96027750eff6",
-      "text": "Добавить в книжную полку",
+      "revision": "3e7d32f00728499d",
+      "text": "Уже на полке",
       "state": "ai"
     },
     {
@@ -45311,8 +45311,8 @@
       "id": "harmonyos.book_meta_search",
       "en": "Match online",
       "group": "Audiobooks & podcasts",
-      "revision": "1b68ad6d03ea9840",
-      "text": "Совпадение в сети",
+      "revision": "5fbb1b27a1cff7f3",
+      "text": "Сопоставить онлайн",
       "state": "ai"
     },
     {
@@ -45375,8 +45375,8 @@
       "id": "harmonyos.book_meta_saving",
       "en": "Saving...",
       "group": "Audiobooks & podcasts",
-      "revision": "69c133e3bc42888d",
-      "text": "Спасаю...",
+      "revision": "665cd35b5b150ca2",
+      "text": "Сохранение…",
       "state": "ai"
     },
     {
@@ -45423,8 +45423,8 @@
       "id": "harmonyos.shelf_tab_books",
       "en": "Shelf %d",
       "group": "Audiobooks & podcasts",
-      "revision": "00eeb9e0e93ce0d3",
-      "text": "шельф %d",
+      "revision": "3f700fcf5a72e017",
+      "text": "Полка %d",
       "state": "ai"
     },
     {
@@ -45807,8 +45807,8 @@
       "id": "harmonyos.qr_scan_action",
       "en": "Scan",
       "group": "Library & metadata",
-      "revision": "040a5ff904d64875",
-      "text": "Сканирование",
+      "revision": "b24533de3d94294b",
+      "text": "Сканировать",
       "state": "ai"
     },
     {
@@ -45823,8 +45823,8 @@
       "id": "harmonyos.color_mode_auto",
       "en": "Match system",
       "group": "Appearance & settings",
-      "revision": "4c5707d475d2adc7",
-      "text": "Система матча",
+      "revision": "a1d1fcf820ee69ca",
+      "text": "Как в системе",
       "state": "ai"
     },
     {
@@ -46095,8 +46095,8 @@
       "id": "harmonyos.ob_skip_confirm_later",
       "en": "If you skip, you can add music later in My → Settings → Add Server.",
       "group": "Connections & sync",
-      "revision": "11e0a05ba697ea55",
-      "text": "Если вы пропустите, вы сможете добавить музыку позже в мои параметры Добавить сервер.",
+      "revision": "e2b25771144d7809",
+      "text": "Если пропустить этот шаг, источник музыки можно добавить позже в разделе «Профиль → Настройки → Добавить сервер».",
       "state": "ai"
     },
     {
@@ -46215,8 +46215,8 @@
       "id": "harmonyos.qr_restore_replace_warn",
       "en": "Restoring replaces the servers and settings on this device with the other device's (same as importing a config file).",
       "group": "Accounts & membership",
-      "revision": "6e72372e8e386e15",
-      "text": "Реставрация заменяет серверы и настройки на этом устройстве другими устройствами (такими же, как импорт конвейерных файлов).",
+      "revision": "743f851118d06be7",
+      "text": "При восстановлении серверы и настройки на этом устройстве будут заменены данными с другого устройства, как при импорте файла конфигурации.",
       "state": "ai"
     },
     {
@@ -47072,16 +47072,16 @@
       "id": "harmonyos.tray_hide_lyrics",
       "en": "Hide desktop lyrics",
       "group": "Lyrics & subtitles",
-      "revision": "d8fba04904cbd1ab",
-      "text": "Скрыть текст песни на рабочем столе",
+      "revision": "c0859bfbc8affae2",
+      "text": "Скрыть текст на рабочем столе",
       "state": "ai"
     },
     {
       "id": "harmonyos.tray_nothing",
       "en": "Not playing",
       "group": "General",
-      "revision": "10e571476a53bb64",
-      "text": "Ничего не воспроизводится",
+      "revision": "cc6825c09a4ebbda",
+      "text": "Ничего не играет",
       "state": "ai"
     },
     {
@@ -47200,8 +47200,8 @@
       "id": "harmonyos.lyric_color_mode_desc",
       "en": "Set the color player appearance independently of the rest of the app",
       "group": "Lyrics & subtitles",
-      "revision": "012fa8aa54c229bc",
-      "text": "Установите внешний вид цветного игрока независимо от остальной части приложения",
+      "revision": "3d1e47d5a2b78cde",
+      "text": "Установите внешний вид цветного плеера независимо от остальной части приложения",
       "state": "ai"
     },
     {
@@ -47496,8 +47496,8 @@
       "id": "harmonyos.ugreen_path_hint",
       "en": "Use Browse to choose a music folder, or enter its full path, such as /volume1/Music. Your account needs read access to this folder.",
       "group": "Connections & sync",
-      "revision": "8b5b73339a70ce15",
-      "text": "Используйте Brese для выбора музыкальной папки или введите ее полный путь, например / Volume1/Music. Ваш аккаунт нуждается в доступе к этой папке.",
+      "revision": "9c94978461e44c58",
+      "text": "Выберите папку с музыкой или введите полный путь, например /volume1/Music. У вашей учётной записи должно быть право на чтение этой папки.",
       "state": "ai"
     },
     {
@@ -47552,8 +47552,8 @@
       "id": "harmonyos.ugreen_onboarding_steps",
       "en": "UGREEN ID → NAS account → Music folder",
       "group": "Connections & sync",
-      "revision": "142fb92cd782dc4c",
-      "text": "UGREEN ID ≥ NAS аккаунт β музыкальная папка",
+      "revision": "907ea84d704f4232",
+      "text": "Введите UGREEN ID → Войдите в аккаунт NAS → Выберите папку с музыкой",
       "state": "ai"
     },
     {
@@ -47688,8 +47688,8 @@
       "id": "harmonyos.fn_access_code_clear_hint",
       "en": "Saving will clear the access code for this address.",
       "group": "General",
-      "revision": "7a6d3fd010b729b7",
-      "text": "Экономия очистит код доступа для этого адреса.",
+      "revision": "70bc4f076d747ffa",
+      "text": "При сохранении код доступа для этого адреса будет удалён.",
       "state": "ai"
     },
     {
@@ -48272,8 +48272,8 @@
       "id": "harmonyos.ob_purpose_cover_hint",
       "en": "You can change this in Playback Settings → Bookshelf cover action.",
       "group": "Library & metadata",
-      "revision": "c3856b1b21479d18",
-      "text": "Вы можете изменить это в параметрах Воспроизведения β Bookshelf обложка.",
+      "revision": "de789fc662fbcfcc",
+      "text": "Позже это можно изменить в разделе «Настройки воспроизведения → Нажатие на обложку на полке».",
       "state": "ai"
     },
     {
@@ -48424,8 +48424,8 @@
       "id": "harmonyos.file_podcast_saving_backup",
       "en": "Saving backup",
       "group": "Audiobooks & podcasts",
-      "revision": "bac897d9ddbda00d",
-      "text": "Сохранение резервного копирования",
+      "revision": "b54a9f00774cc042",
+      "text": "Сохранение резервной копии…",
       "state": "ai"
     },
     {
@@ -48664,8 +48664,8 @@
       "id": "harmonyos.abs_sort_name",
       "en": "Name",
       "group": "Audiobooks & podcasts",
-      "revision": "1949a05b57ac1273",
-      "text": "Имя",
+      "revision": "80c79946a715de0e",
+      "text": "По названию",
       "state": "ai"
     },
     {
@@ -49216,8 +49216,8 @@
       "id": "harmonyos.search_source_rules",
       "en": "Local first: use cached matches; request the server when none are available.\nOnline: request the server every time.\nMerge: combine cached and server results by item ID, keeping different versions with the same name. Keep local results if the server is unavailable.\nFor music servers. Local files, cloud drives and file shares keep their scanned index; audiobooks keep their existing behavior. Playlist names and genre filters remain local.",
       "group": "Library & metadata",
-      "revision": "c77ad7ed36cf4c55",
-      "text": "Сначала местные: используйте спички в клетках; запрашивайте сервер, когда его нет.\nОнлайн: каждый раз запрашивать сервер.\nОбъединение: комбинирование результатов в кадрах и сервере с идентификатором объекта, хранение различных версий с одним и тем же именем. Сохранить локальные результаты, если сервер отсутствует.\nДля музыкальных серверов. Местные файлы, диски облаков и акции файлов сохраняют свой сканированный индекс; аудиокниги сохраняют свое нынешнее поведение. Имена воспроизведения и фильтры жанра остаются локальными.",
+      "revision": "985453b9dbd2f7c9",
+      "text": "Сначала локально: использовать результаты из кеша. Обращаться к серверу только при отсутствии результатов.\nВ сети: всегда обращаться к серверу.\nОбъединить: объединять результаты из кеша и с сервера по ID, сохраняя разные версии с одинаковым названием. Если сервер недоступен, оставить локальные результаты.\nНастройки действуют для музыкальных серверов. Локальные файлы, облачные диски и общие папки по-прежнему используют индекс сканирования. Для аудиокниг ничего не меняется. Названия плейлистов и фильтры по жанру берутся с устройства.",
       "state": "ai"
     },
     {
@@ -49296,8 +49296,8 @@
       "id": "harmonyos.cl_lockIntro",
       "en": "Protect this device. Playback, browsing and search stay available.",
       "group": "General",
-      "revision": "8e9c5fc14c3bab19",
-      "text": "Защитите это устройство. Воспроизведение, просмотр и поиск остаются доступными.",
+      "revision": "20618595af982d8c",
+      "text": "Защищает только это устройство. Просмотр, поиск и воспроизведение остаются доступны.",
       "state": "ai"
     },
     {
@@ -49344,8 +49344,8 @@
       "id": "harmonyos.cl_lockData",
       "en": "Transfer settings and clear history",
       "group": "General",
-      "revision": "412ac4cf9feee8ff",
-      "text": "Параметры передачи и ясная история",
+      "revision": "8bbc049b3277344f",
+      "text": "Перенос настроек и очистка истории",
       "state": "ai"
     },
     {
@@ -49384,32 +49384,32 @@
       "id": "harmonyos.cl_lockSettings",
       "en": "Open settings",
       "group": "Appearance & settings",
-      "revision": "8a684d9d15802eb6",
-      "text": "Открыть настройки",
+      "revision": "34c6882ff948b007",
+      "text": "Открытие настроек",
       "state": "ai"
     },
     {
       "id": "harmonyos.cl_lockGroups",
       "en": "Protected actions",
       "group": "General",
-      "revision": "54b5d114cdf8f6dd",
-      "text": "Защитные действия",
+      "revision": "e1d3cdc36f760e7e",
+      "text": "Что защищать",
       "state": "ai"
     },
     {
       "id": "harmonyos.cl_lockPin",
       "en": "Enter child lock PIN",
       "group": "General",
-      "revision": "1a6af7521cd2564d",
-      "text": "Введите детский замок PIN",
+      "revision": "b738e32005085d4d",
+      "text": "Введите PIN-код родительского контроля",
       "state": "ai"
     },
     {
       "id": "harmonyos.cl_lockNew",
       "en": "Set a 4–6 digit PIN",
       "group": "General",
-      "revision": "443c559348e6ebd2",
-      "text": "Установить 4-6 цифру PIN",
+      "revision": "b25a008472f3e11f",
+      "text": "Задайте PIN-код из 4–6 цифр",
       "state": "ai"
     },
     {
@@ -49424,8 +49424,8 @@
       "id": "harmonyos.cl_lockMismatch",
       "en": "PINs do not match",
       "group": "General",
-      "revision": "461a4b87bdd61b60",
-      "text": "PINS не совпадают",
+      "revision": "3d087bc9b6f3c9b2",
+      "text": "PIN-коды не совпадают.",
       "state": "ai"
     },
     {
@@ -49472,32 +49472,32 @@
       "id": "harmonyos.cl_lockExportPin",
       "en": "Enter this device’s PIN to include the child lock in the profile.",
       "group": "General",
-      "revision": "9e20d06939b580c8",
-      "text": "Введите PIN этого устройства для включения детского замка в профиль.",
+      "revision": "a60e7fe1c796001e",
+      "text": "Чтобы включить родительский контроль в настройки для экспорта, введите его PIN-код на этом устройстве.",
       "state": "ai"
     },
     {
       "id": "harmonyos.cl_lockImportReplace",
       "en": "Restoring will replace this device’s child lock. Enter its current PIN to continue.",
       "group": "General",
-      "revision": "10a5f1895f70f3d8",
-      "text": "Реставрация заменит этот детский замок. Введите его текущий PIN для продолжения.",
+      "revision": "863c90a4f1db3203",
+      "text": "Восстановление заменит настройки родительского контроля на этом устройстве. Введите его текущий PIN-код.",
       "state": "ai"
     },
     {
       "id": "harmonyos.cl_lockImportDisable",
       "en": "This profile will turn off child lock on this device. Enter the current PIN to turn it off.",
       "group": "General",
-      "revision": "8b70c8d56483d522",
-      "text": "Этот профиль выключит детский замок на этом устройстве. Введите текущий PIN, чтобы выключить его.",
+      "revision": "080adf5cf37ca101",
+      "text": "Эти настройки отключат родительский контроль на устройстве. Для отключения введите текущий PIN-код.",
       "state": "ai"
     },
     {
       "id": "harmonyos.cl_lockImportRecovery",
       "en": "This device will use the PIN from the profile. Save this new recovery code for this device only. Cancel to skip the import.",
       "group": "Library & metadata",
-      "revision": "82efa610ead84c66",
-      "text": "Это устройство будет использовать PIN из профиля. Сохранить этот новый код восстановления только для этого устройства. Отмена для пропуска импорта.",
+      "revision": "971809ec80dcfa63",
+      "text": "Будет применён PIN-код из профиля. Сохраните новый код восстановления отдельно. Он подходит только для этого устройства. Нажмите «Отмена», чтобы пропустить импорт.",
       "state": "ai"
     },
     {
@@ -49520,24 +49520,24 @@
       "id": "harmonyos.cl_lockRecoveryHint",
       "en": "Keep this recovery code safe. It replaces the previous code when you save the PIN. Without an email, this is the only way to reset it.",
       "group": "Library & metadata",
-      "revision": "1cf2ee616ab772b1",
-      "text": "Сохраняйте этот код в безопасности. Он заменяет предыдущий код, когда вы сохраняете PIN. Без электронной почты, это единственный способ его перезагрузить.",
+      "revision": "1f5d9d1ae606bf35",
+      "text": "Сохраните код восстановления. После сохранения PIN-кода прежний код восстановления станет недействительным. Без почты сбросить PIN-код можно только с помощью этого кода.",
       "state": "ai"
     },
     {
       "id": "harmonyos.cl_lockSaved",
       "en": "I saved the code",
       "group": "General",
-      "revision": "95a3532818bc80ee",
-      "text": "Я сохранил код.",
+      "revision": "0402e8134f10dbb4",
+      "text": "Код сохранён",
       "state": "ai"
     },
     {
       "id": "harmonyos.cl_lockUseEmail",
       "en": "Reset via the original account email",
       "group": "Accounts & membership",
-      "revision": "2edb367a8f24df38",
-      "text": "Перезагрузить через оригинальный адрес электронной почты",
+      "revision": "2884548aabe63830",
+      "text": "Сбросить через почту исходного аккаунта",
       "state": "ai"
     },
     {
@@ -49552,32 +49552,32 @@
       "id": "harmonyos.cl_lockChanged",
       "en": "PIN reset. Try your action again.",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "db7c039bb0416e04",
+      "text": "PIN-код сброшен. Повторите действие.",
+      "state": "ai"
     },
     {
       "id": "harmonyos.cl_lockChange",
       "en": "Change PIN",
       "group": "General",
-      "revision": "17f3fcaa6982f94e",
-      "text": "Изменение PIN",
+      "revision": "9c19941b9d1c13e7",
+      "text": "Изменить PIN-код родительского контроля",
       "state": "ai"
     },
     {
       "id": "harmonyos.cl_lockDuration",
       "en": "Stay unlocked",
       "group": "General",
-      "revision": "c1b54eb638536f30",
-      "text": "Время до повторной блокировки",
+      "revision": "4fe4667fd463f4a4",
+      "text": "Срок действия разблокировки",
       "state": "ai"
     },
     {
       "id": "harmonyos.cl_lockOnce",
       "en": "This action only",
       "group": "General",
-      "revision": "6e56d96facbf6f14",
-      "text": "Только это действие",
+      "revision": "edc2c3963bebe6d1",
+      "text": "Только для этого действия",
       "state": "ai"
     },
     {
@@ -49592,32 +49592,32 @@
       "id": "harmonyos.cl_lockBackspace",
       "en": "Backspace",
       "group": "General",
-      "revision": "9819fe534c048617",
-      "text": "Заднее пространство",
+      "revision": "9bf4111c273f282b",
+      "text": "Стереть последнюю цифру",
       "state": "ai"
     },
     {
       "id": "harmonyos.cl_lockEnable",
       "en": "Enable child lock",
       "group": "General",
-      "revision": "7bd9d9f307a9d716",
-      "text": "Включить замок ребенка",
+      "revision": "c8739bcf576861de",
+      "text": "Включить родительский контроль",
       "state": "ai"
     },
     {
       "id": "harmonyos.cl_lockDisable",
       "en": "Disable child lock",
       "group": "General",
-      "revision": "28bb8275975756ca",
-      "text": "Отключить детский замок",
+      "revision": "c5bdb816b7ac43d4",
+      "text": "Отключить родительский контроль",
       "state": "ai"
     },
     {
       "id": "harmonyos.cl_lockCode",
       "en": "Enter the 6-digit email code",
       "group": "General",
-      "revision": "1b1bb762f1405985",
-      "text": "Введите 6-цифровый электронный код",
+      "revision": "f0b1ba301a962054",
+      "text": "Введите 6-значный код из письма",
       "state": "ai"
     },
     {
@@ -49664,8 +49664,8 @@
       "id": "harmonyos.emby_signin_help",
       "en": "Enter your password or an Emby API key from Advanced → API Keys in the dashboard. Administrators can also delete songs and edit metadata. Emby does not support ratings or sharing.",
       "group": "Connections & sync",
-      "revision": "e04c73d9c3552173",
-      "text": "Введите ваш пароль или ключ Emby API из Advanced β API Keys в панели. Администраторы могут также удалить песни и редактировать метаданные. Emby не поддерживает рейтинги или обмен.",
+      "revision": "27c6d809caf52ea1",
+      "text": "Введите пароль или ключ API Emby, созданный в панели управления в разделе «Дополнительно → Ключи API». Администраторы также могут удалять треки и редактировать метаданные. В Emby недоступны оценки и отправка ссылок на треки.",
       "state": "ai"
     },
     {
@@ -49704,8 +49704,8 @@
       "id": "harmonyos.playlist_import_totals",
       "en": "Exact matches %s · Partial matches %s · Failed %s",
       "group": "Playlists & queue",
-      "revision": "9a11a8746e626af4",
-      "text": "Точное совпадение %s · частичное совпадение %s · не сработало %s",
+      "revision": "abcf506337599c64",
+      "text": "Полные %s · Частичные %s · Ошибки %s",
       "state": "ai"
     },
     {
@@ -49952,9 +49952,9 @@
       "id": "harmonyos.song_removal_done",
       "en": "Deleted",
       "group": "Library & metadata",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "c86e1db334cec415",
+      "text": "Удалено",
+      "state": "ai"
     },
     {
       "id": "harmonyos.song_removal_file_error",
@@ -49968,8 +49968,8 @@
       "id": "harmonyos.emby_source_delete_confirm",
       "en": "Delete “%s” from the Emby server? This permanently deletes the original file and cannot be undone.",
       "group": "Connections & sync",
-      "revision": "a442704579c4692c",
-      "text": "Удалить «%s» с сервера Emby? Исходный файл будет удалён с сервера без возможности восстановления.",
+      "revision": "148097ccaf9795db",
+      "text": "Удалить «%s» с сервера Emby? Исходный файл на сервере будет удалён без возможности восстановления.",
       "state": "ai"
     },
     {

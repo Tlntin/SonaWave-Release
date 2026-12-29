@@ -21973,8 +21973,8 @@
       "id": "harmonyos.music_widget_vinyl_name",
       "en": "Vinyl player",
       "group": "Appearance & settings",
-      "revision": "6531ea5c4a6d71a5",
-      "text": "ビニールプレイヤー",
+      "revision": "7b5bb23e4b83261d",
+      "text": "レコードプレーヤー",
       "state": "ai"
     },
     {
@@ -21989,8 +21989,8 @@
       "id": "harmonyos.music_widget_open",
       "en": "Open SonaWave",
       "group": "Appearance & settings",
-      "revision": "55a7e5cb85df8f14",
-      "text": "オープンSonaWave",
+      "revision": "755e043230965f45",
+      "text": "SonaWave を開く",
       "state": "ai"
     },
     {
@@ -22013,8 +22013,8 @@
       "id": "harmonyos.auto_download_vip",
       "en": "Playlist auto-downloads require VIP.",
       "group": "Downloads & cache",
-      "revision": "e94b6e4781ba4d8c",
-      "text": "再生リストの自動ダウンロードには、VIPが必要です。",
+      "revision": "e414ccc78e2d531d",
+      "text": "プレイリストの自動ダウンロードには VIP 会員登録が必要です。",
       "state": "ai"
     },
     {
@@ -22029,8 +22029,8 @@
       "id": "harmonyos.auto_download_menu_vip",
       "en": "Auto-download · VIP",
       "group": "Downloads & cache",
-      "revision": "090b4f719b419b50",
-      "text": "自動ダウンロード VIP",
+      "revision": "bb0826485b587e3a",
+      "text": "自動ダウンロード · VIP",
       "state": "ai"
     },
     {
@@ -22573,8 +22573,8 @@
       "id": "harmonyos.update_notice_saving",
       "en": "Saving settings…",
       "group": "General",
-      "revision": "90aebb446a1ef035",
-      "text": "設定の節約...",
+      "revision": "93966c7dffbd9d99",
+      "text": "設定を保存中…",
       "state": "ai"
     },
     {
@@ -22629,8 +22629,8 @@
       "id": "harmonyos.update_notice_open_apptest",
       "en": "Open AppTest",
       "group": "General",
-      "revision": "7a27aa6a2dcc9232",
-      "text": "オープン AppTest",
+      "revision": "dc0eb8cc3ce70a8e",
+      "text": "AppTest を開く",
       "state": "ai"
     },
     {
@@ -22725,8 +22725,8 @@
       "id": "harmonyos.song_cover_restore_defaults",
       "en": "Reset defaults",
       "group": "Library & metadata",
-      "revision": "5a2b17814e03cecd",
-      "text": "デフォルトをリセット",
+      "revision": "89171aaf3f63fc42",
+      "text": "初期設定に戻す",
       "state": "ai"
     },
     {
@@ -23029,32 +23029,32 @@
       "id": "harmonyos.ugreen_song_delete_confirm",
       "en": "Delete “%s” from the UGREEN NAS? Please confirm you have a backup.",
       "group": "Library & metadata",
-      "revision": "d59b42287da3e959",
-      "text": "「%s」をUGREEN NASから削除しますか? バックアップがあることを確認してください。",
+      "revision": "60275a0ef1dde9a0",
+      "text": "UGREEN NAS から「%s」を削除しますか？バックアップがあることを確認してください。",
       "state": "ai"
     },
     {
       "id": "harmonyos.ugreen_songs_delete_confirm",
       "en": "Delete %d songs from the UGREEN NAS? Please confirm you have a backup.",
       "group": "Library & metadata",
-      "revision": "865da307a221ee7d",
-      "text": "UGREEN NAS から %d 曲を削除しますか? バックアップがあることを確認してください。",
+      "revision": "09a9cd7686de6f6b",
+      "text": "UGREEN NAS から%d 曲を削除しますか？バックアップがあることを確認してください。",
       "state": "ai"
     },
     {
       "id": "harmonyos.ugreen_folder_delete_confirm",
       "en": "Delete “%s” and its %d songs from the UGREEN NAS? Please confirm you have a backup.",
       "group": "Library & metadata",
-      "revision": "0c3b0bfcf937f2c8",
-      "text": "「%s」とその%d曲をUGREEN NASから削除しますか? バックアップがあることを確認してください。",
+      "revision": "5c800fcf2b5e5b90",
+      "text": "UGREEN NAS からフォルダ「%s」とその中の %d 曲を削除しますか？バックアップがあることを確認してください。",
       "state": "ai"
     },
     {
       "id": "harmonyos.ugreen_folders_delete_confirm",
       "en": "Delete %d folders and their %d songs from the UGREEN NAS? Please confirm you have a backup.",
       "group": "Library & metadata",
-      "revision": "f19312f0fcf39ff2",
-      "text": "%d フォルダとその %d 曲を UGREEN NAS から削除しますか? バックアップがあることを確認してください。",
+      "revision": "b9c10a0ff4ae8085",
+      "text": "UGREEN NAS から%d 個のフォルダとその中の計 %d 曲を削除しますか？バックアップがあることを確認してください。",
       "state": "ai"
     },
     {
@@ -23117,8 +23117,8 @@
       "id": "harmonyos.playlist_cover_saving",
       "en": "Saving cover…",
       "group": "Playlists & queue",
-      "revision": "265358964f35de99",
-      "text": "カバーを守る...",
+      "revision": "6799232f24da8322",
+      "text": "カバー画像を保存中…",
       "state": "ai"
     },
     {
@@ -23717,9 +23717,9 @@
       "id": "harmonyos.gapless_description",
       "en": "Supports WAV, FLAC, MP3, Opus and AAC. Gapless transitions require a ready next track with matching sample rate and channel count. Silence within the files may remain.",
       "group": "Playback & audio",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "e9a135d2cc33a3ca",
+      "text": "WAV、FLAC、MP3、Opus、AAC に対応。ギャップレス再生には次の曲の準備が完了し、サンプリングレートとチャンネル数が一致している必要があります。ファイル内の無音部分は残る場合があります。",
+      "state": "ai"
     },
     {
       "id": "harmonyos.gapless_on",
@@ -23829,9 +23829,9 @@
       "id": "harmonyos.dav_path_hint",
       "en": "Where your library sits under the WebDAV root. Default / (whole share). If your music is in a Music folder, enter /Music",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "e1cb95715418e204",
+      "text": "WebDAVのルートから音楽ライブラリまでのパスです。既定の / は共有領域全体を指します。Music フォルダなら /Music と入力します。",
+      "state": "ai"
     },
     {
       "id": "harmonyos.dav_path_label",
@@ -24213,8 +24213,8 @@
       "id": "harmonyos.device_sync_enable",
       "en": "Nearby device sync",
       "group": "Connections & sync",
-      "revision": "12ad1d296c82764f",
-      "text": "近くのデバイス Sync",
+      "revision": "827335be9f2941e7",
+      "text": "近くのデバイスと同期",
       "state": "ai"
     },
     {
@@ -24397,8 +24397,8 @@
       "id": "harmonyos.my_profile",
       "en": "My",
       "group": "General",
-      "revision": "5685c2589c4d208e",
-      "text": "私の",
+      "revision": "50898b1276507568",
+      "text": "マイページ",
       "state": "ai"
     },
     {
@@ -24853,8 +24853,8 @@
       "id": "harmonyos.regenerate",
       "en": "Regenerate",
       "group": "General",
-      "revision": "73cb1de4aa497c67",
-      "text": "再生",
+      "revision": "ef003c36ec5954ec",
+      "text": "再生成",
       "state": "ai"
     },
     {
@@ -24869,8 +24869,8 @@
       "id": "harmonyos.no_recommend_suggestion",
       "en": "No recommendations found. Try playing and favoriting more songs first.",
       "group": "General",
-      "revision": "3ec89ee5e0f10fee",
-      "text": "試しにプレイし、より多くの曲を先に好みます。",
+      "revision": "1126ff18bbbe0ebc",
+      "text": "おすすめはまだありません。曲を再生して、お気に入りに追加してみてください。",
       "state": "ai"
     },
     {
@@ -25757,17 +25757,17 @@
       "id": "harmonyos.show_playing_music_tag_hint",
       "en": "Show audio format and bitrate on the player",
       "group": "Playback & audio",
-      "revision": "08680b4d28bb6c9b",
-      "text": "オーディオ形式とビットレートをプレーヤーに表示",
+      "revision": "1774843da6874b37",
+      "text": "再生画面に音声形式とビットレートを表示",
       "state": "ai"
     },
     {
       "id": "harmonyos.play_hide_status_bar",
       "en": "Hide status bar on player",
       "group": "Playback & audio",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "53500f0959c79cfc",
+      "text": "再生画面でステータスバーを隠す",
+      "state": "ai"
     },
     {
       "id": "harmonyos.lyric_hide_status_bar",
@@ -26227,11 +26227,11 @@
     },
     {
       "id": "harmonyos.radio_not_supported_sdk",
-      "en": "HarmonyOS 6 (API SDK < 20) and below do not support radio function",
+      "en": "Radio is unavailable on this system version (API < 20)",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "a40a450ea90771fa",
+      "text": "このシステムバージョンではラジオを利用できません (API < 20)",
+      "state": "ai"
     },
     {
       "id": "harmonyos.lyrics_url_example",
@@ -27349,8 +27349,8 @@
       "id": "harmonyos.select_success_updated",
       "en": "Selection successful, match result has been updated",
       "group": "General",
-      "revision": "0843f3c2fe31322f",
-      "text": "試合結果、試合結果が更新されました。",
+      "revision": "8b940869a476cc11",
+      "text": "選択内容を反映し、照合結果を更新しました。",
       "state": "ai"
     },
     {
@@ -27381,16 +27381,16 @@
       "id": "harmonyos.tab_exact_match",
       "en": "Exact Match",
       "group": "General",
-      "revision": "62ff1a5beffa8da2",
-      "text": "正確な試合",
+      "revision": "b61473e8e4cb8909",
+      "text": "完全一致",
       "state": "ai"
     },
     {
       "id": "harmonyos.tab_partial_match",
       "en": "Partial Match",
       "group": "General",
-      "revision": "d017ae9d37b8443a",
-      "text": "部分試合",
+      "revision": "d8bbe6f184f7e544",
+      "text": "部分一致",
       "state": "ai"
     },
     {
@@ -27405,16 +27405,16 @@
       "id": "harmonyos.processing_status",
       "en": "Processing, %d/%d processed. Success: %d songs, Partial match: %d songs, Failed: %d songs; Time used: %s, Estimated remaining time: %s",
       "group": "General",
-      "revision": "52bc29544658b04e",
-      "text": "処理、%d/%d 処理. 成功:%d 曲, パーティル マッチ:%d 曲,失敗:%d 曲; 使用時間:%s, 残りの推定時間:%s",
+      "revision": "597f574a0babc6b9",
+      "text": "処理中: %d/%d · 成功: %d · 部分一致: %d · 失敗: %d · 経過時間: %s · 残り時間: %s",
       "state": "ai"
     },
     {
       "id": "harmonyos.processing_completed",
       "en": "Processing completed, %d processed. Success: %d songs, Partial match: %d songs, Failed: %d songs; Time used: %s",
       "group": "General",
-      "revision": "93755a1029e3af70",
-      "text": "プロセス完了、%dプロセス成功:%d曲、パーティルマッチ:%d曲、失敗:%d曲、使用時間:%s",
+      "revision": "b704074f5d27ba7a",
+      "text": "処理完了: %d · 成功: %d · 部分一致: %d · 失敗: %d · 経過時間: %s",
       "state": "ai"
     },
     {
@@ -27437,16 +27437,16 @@
       "id": "harmonyos.exact_match_count",
       "en": "Exact Match (%d)",
       "group": "General",
-      "revision": "5ba085670958158e",
-      "text": "正確な試合(%d)",
+      "revision": "97dfac626f5fd349",
+      "text": "完全一致 (%d)",
       "state": "ai"
     },
     {
       "id": "harmonyos.partial_match_count",
       "en": "Partial Match (%d)",
       "group": "General",
-      "revision": "c1d05309867bcca1",
-      "text": "パーティー・マッチ(%d)",
+      "revision": "c35276830590405e",
+      "text": "部分一致 (%d)",
       "state": "ai"
     },
     {
@@ -27469,17 +27469,17 @@
       "id": "harmonyos.remove_all_partial_matches_confirm",
       "en": "About to remove all \"Partial Match\" songs, continue?",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "a22ca6dee0e6416a",
+      "text": "部分一致した曲をすべて除外しますか？",
+      "state": "ai"
     },
     {
       "id": "harmonyos.partial_matches_moved_to_failed",
       "en": "All \"Partial Match\" songs have been moved to the failed list",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "1f9fbd2255d4eb59",
+      "text": "部分一致した曲をすべて「失敗」に移動しました。",
+      "state": "ai"
     },
     {
       "id": "harmonyos.copy_success",
@@ -27565,17 +27565,17 @@
       "id": "harmonyos.confirm_remove_partial_matches",
       "en": "About to remove all \"Partial Match\" songs, continue?",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "3d8de26ba07d8ce4",
+      "text": "部分一致した曲をすべて除外しますか？",
+      "state": "ai"
     },
     {
       "id": "harmonyos.all_partial_matches_moved_to_failed",
       "en": "All \"Partial Match\" songs have been moved to the failed list",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "28edb8cfa27c552f",
+      "text": "部分一致した曲をすべて「失敗」に移動しました。",
+      "state": "ai"
     },
     {
       "id": "harmonyos.create_playlist_success",
@@ -28133,8 +28133,8 @@
       "id": "harmonyos.sort_by_name",
       "en": "Name",
       "group": "Library & metadata",
-      "revision": "bb9eb151c36d5ab2",
-      "text": "名称",
+      "revision": "aa384c35444ab92c",
+      "text": "名前",
       "state": "ai"
     },
     {
@@ -28261,9 +28261,9 @@
       "id": "harmonyos.queue_cannot_remove_playing",
       "en": "Can't remove the song that's playing",
       "group": "Playlists & queue",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "e9e453507ce9c2c1",
+      "text": "再生中の曲はキューから削除できません。",
+      "state": "ai"
     },
     {
       "id": "harmonyos.edit_playlist",
@@ -29102,8 +29102,8 @@
       "id": "harmonyos.start_playing",
       "en": "Start playing",
       "group": "Playback & audio",
-      "revision": "a1969a761d5af4f2",
-      "text": "プレイ開始",
+      "revision": "64bfd86b1a709225",
+      "text": "再生を開始",
       "state": "ai"
     },
     {
@@ -29150,8 +29150,8 @@
       "id": "harmonyos.playlist_name",
       "en": "Name",
       "group": "Playlists & queue",
-      "revision": "db235d3fe1d63826",
-      "text": "名称",
+      "revision": "bc30c0dc3e2e4c83",
+      "text": "プレイリスト名",
       "state": "ai"
     },
     {
@@ -29206,8 +29206,8 @@
       "id": "harmonyos.radio_station_name",
       "en": "Name",
       "group": "General",
-      "revision": "b0fa0e57dccc8bde",
-      "text": "名称",
+      "revision": "5ff6265f9f58b358",
+      "text": "名前",
       "state": "ai"
     },
     {
@@ -29510,8 +29510,8 @@
       "id": "harmonyos.txt_artist_song_format",
       "en": ", input format: `[Artist] - [Song]`",
       "group": "Library & metadata",
-      "revision": "0c7cd98862fcd677",
-      "text": "入力形式: `[アーティスト] - [歌]`",
+      "revision": "97849621f87ba2a5",
+      "text": "、入力形式：`[アーティスト] - [曲名]`",
       "state": "ai"
     },
     {
@@ -30110,16 +30110,16 @@
       "id": "harmonyos.playlist_type_txt_artist_song",
       "en": "txt (`Artist - Song` format)",
       "group": "Playlists & queue",
-      "revision": "4964ba10dbe7793c",
-      "text": "txt(アーティスト・ソング・フォーマット)",
+      "revision": "640a949dbb71b42e",
+      "text": "txt (`アーティスト - 曲名`)",
       "state": "ai"
     },
     {
       "id": "harmonyos.playlist_type_txt_song_artist",
       "en": "txt (`Song - Artist` format)",
       "group": "Playlists & queue",
-      "revision": "82076e556839f91e",
-      "text": "txt(「歌 - アーティスト」形式)",
+      "revision": "7264bcad2a2e3371",
+      "text": "txt (`曲名 - アーティスト`)",
       "state": "ai"
     },
     {
@@ -30550,16 +30550,16 @@
       "id": "harmonyos.play_with_download_label",
       "en": "Stream while downloading",
       "group": "Downloads & cache",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "22086cfb80a4b14e",
+      "text": "再生しながらダウンロード",
+      "state": "ai"
     },
     {
       "id": "harmonyos.play_with_download_label_transcode",
       "en": "After transcoding, you can download and play at the same time (with some delay)",
       "group": "Downloads & cache",
-      "revision": "60ec50bb96184636",
-      "text": "トランスコーディング後、同時にダウンロードして再生できます(少し遅延)。",
+      "revision": "328ffc134168c347",
+      "text": "変換後にダウンロードしながら再生します（少し遅れます）",
       "state": "ai"
     },
     {
@@ -31126,9 +31126,9 @@
       "id": "harmonyos.play_source_local_priority",
       "en": "Local Cache First",
       "group": "Playback & audio",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "c50933b9c188567f",
+      "text": "ローカルキャッシュ優先",
+      "state": "ai"
     },
     {
       "id": "harmonyos.play_foreign_local_label",
@@ -31174,9 +31174,9 @@
       "id": "harmonyos.play_with_download_force_local_priority",
       "en": "Download-while-playing is enabled, local cache priority is required",
       "group": "Downloads & cache",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "1df7dee9c2ae4cf0",
+      "text": "再生しながらダウンロードするには、ローカルキャッシュを優先する必要があります。",
+      "state": "ai"
     },
     {
       "id": "harmonyos.delete_local_music",
@@ -31270,8 +31270,8 @@
       "id": "harmonyos.confirm_batch_delete_downloaded",
       "en": "Remove %d downloads? Files still used by other entries are kept.",
       "group": "Downloads & cache",
-      "revision": "3b056cb7c87040d8",
-      "text": "ダウンロードを%d件削除しますか？ほかの項目が使用しているファイルは保持されます。",
+      "revision": "eadc0941089b3e5f",
+      "text": "%d 曲のダウンロードを削除しますか？他の項目から参照されているファイルは残ります。",
       "state": "ai"
     },
     {
@@ -31678,8 +31678,8 @@
       "id": "harmonyos.confirm_delete_downloaded_music",
       "en": "Remove this download? The file is kept if other entries still use it.",
       "group": "Downloads & cache",
-      "revision": "e8cc2d3bcd1dbaff",
-      "text": "このダウンロードを削除しますか？ほかの項目が使用しているファイルは保持されます。",
+      "revision": "59ab6f4c5c31421e",
+      "text": "このダウンロードを削除しますか？他の項目から参照されている場合はファイルが残ります。",
       "state": "ai"
     },
     {
@@ -32710,9 +32710,9 @@
       "id": "harmonyos.local_write_engine_json",
       "en": "Sidecar only (recommended)",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "1bd3abac08a8b147",
+      "text": "別ファイルのみに保存（推奨）",
+      "state": "ai"
     },
     {
       "id": "harmonyos.local_write_engine_tag",
@@ -32726,16 +32726,16 @@
       "id": "harmonyos.tag_write_failed_fallback",
       "en": "Writing to the audio file failed; saved via sidecar instead (the audio file was not modified)",
       "group": "General",
-      "revision": "13545379eff4de2d",
-      "text": "オーディオファイルへの書き込みは失敗し、代わりにsidecar で保存されました(オーディオ ファイルは変更されませんでした)",
+      "revision": "4cc06f45e7a3b28c",
+      "text": "音声ファイルに書き込めなかったため、変更内容を別ファイルに保存しました。元の音声ファイルは変更されていません。",
       "state": "ai"
     },
     {
       "id": "harmonyos.meta_saving",
       "en": "Saving...",
       "group": "Library & metadata",
-      "revision": "c0073d468c055b1e",
-      "text": "保存中...",
+      "revision": "c8156e6607842940",
+      "text": "保存中…",
       "state": "ai"
     },
     {
@@ -32782,8 +32782,8 @@
       "id": "harmonyos.meta_saved",
       "en": "Metadata saved",
       "group": "Library & metadata",
-      "revision": "2d3fecfcb087a5e9",
-      "text": "メタデータ保存",
+      "revision": "a1a9347c6e9e1c4f",
+      "text": "メタデータを保存しました",
       "state": "ai"
     },
     {
@@ -32958,8 +32958,8 @@
       "id": "harmonyos.dup_keep",
       "en": "Keep",
       "group": "General",
-      "revision": "0d3fd99d0e1f59c0",
-      "text": "保留",
+      "revision": "54068a92c31489ce",
+      "text": "残す",
       "state": "ai"
     },
     {
@@ -33438,17 +33438,17 @@
       "id": "harmonyos.force_cache_stream_short",
       "en": "Download-while-play (on automatically)",
       "group": "Downloads & cache",
-      "revision": "edebc51a792028e1",
-      "text": "Download-while-play(自動的にオン)",
+      "revision": "37a4a5dcf598d0c8",
+      "text": "再生しながらダウンロード (自動でオン)",
       "state": "ai"
     },
     {
       "id": "harmonyos.force_cache_stream_title",
       "en": "Download-while-play · on automatically",
       "group": "Downloads & cache",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "be8e8290fbe8a583",
+      "text": "再生しながらダウンロード · 自動でオン",
+      "state": "ai"
     },
     {
       "id": "harmonyos.force_cache_stream_hint",
@@ -33478,8 +33478,8 @@
       "id": "harmonyos.play_with_download_short",
       "en": "Download-while-play",
       "group": "Downloads & cache",
-      "revision": "c94cc7121656c07d",
-      "text": "Download-while-play ダウンロード",
+      "revision": "1283074e92326ea7",
+      "text": "再生しながらダウンロード",
       "state": "ai"
     },
     {
@@ -34174,8 +34174,8 @@
       "id": "harmonyos.xsi_match_stat",
       "en": "Matched %d / %d songs",
       "group": "General",
-      "revision": "4350d37933dbee96",
-      "text": "%d / %d 曲",
+      "revision": "75600dba025ef6f5",
+      "text": "一致した曲：%d / %d",
       "state": "ai"
     },
     {
@@ -34662,9 +34662,9 @@
       "id": "harmonyos.vip_sub_autorenew_note",
       "en": "· Monthly / Annual memberships are auto-renewing: you pay the selected plan price now, and Huawei charges the same price 24 hours before each period (1 month / 1 year) ends until you cancel.\n· You will see a \"Renewing soon\" notice on the Me page 5 days before renewal.\n· To cancel: tap \"Manage / cancel auto-renewal\" below, or go to Settings → HUAWEI ID → Payments & billing → Subscriptions and cancel the SonaWave subscription. You keep access until the current period ends and will not be charged again.\n· Prefer no auto-renewal? Choose Lifetime for a one-time purchase.",
       "group": "Accounts & membership",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "e2e52100554c8970",
+      "text": "· 月額・年額プランは自動更新です。申込時に選択した料金をお支払いいただきます。解約するまで、各期間（1か月または1年）の終了24時間前にHuaweiが同額を請求します。\n· 更新の5日前にマイページにお知らせが表示されます。\n· 下の「自動更新の管理・解約」をタップするか、「設定 → HUAWEI ID → お支払いと請求 → サブスクリプション」でSonaWaveを選んで解約してください。解約後も現在の期間が終わるまで利用でき、次回以降の請求はありません。\n· 自動更新を希望しない場合は、買い切りの永久会員をお選びください。",
+      "state": "ai"
     },
     {
       "id": "harmonyos.vip_renew_title",
@@ -34678,9 +34678,9 @@
       "id": "harmonyos.vip_renew_manage",
       "en": "Manage / cancel auto-renewal",
       "group": "Accounts & membership",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "6871c2450b0ff081",
+      "text": "自動更新の管理・解約",
+      "state": "ai"
     },
     {
       "id": "harmonyos.vip_per_month",
@@ -34726,16 +34726,16 @@
       "id": "harmonyos.vip_agree_prefix",
       "en": "I have read and agree to the ",
       "group": "Accounts & membership",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "9b542973342fafda",
+      "text": "以下の規約を読み、同意します。",
+      "state": "ai"
     },
     {
       "id": "harmonyos.vip_agree_and",
       "en": " and ",
       "group": "Accounts & membership",
-      "revision": "14749bce45195106",
-      "text": " そして ",
+      "revision": "c49e8c0c93ecd299",
+      "text": "と",
       "state": "ai"
     },
     {
@@ -34750,17 +34750,17 @@
       "id": "harmonyos.vip_agree_link_renew",
       "en": "Auto-Renewal Service Agreement",
       "group": "Accounts & membership",
-      "revision": "9bf75002d41c31a0",
-      "text": "自動更新サービス契約書",
+      "revision": "0991a60725d1c8f8",
+      "text": "自動更新利用規約",
       "state": "ai"
     },
     {
       "id": "harmonyos.vip_renew_agreement",
       "en": "Auto-Renewal Service Agreement",
       "group": "Accounts & membership",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "898469d924d0bc7e",
+      "text": "自動更新利用規約",
+      "state": "ai"
     },
     {
       "id": "harmonyos.vip_agree_required",
@@ -34774,9 +34774,9 @@
       "id": "harmonyos.vip_confirm_sub_title",
       "en": "Confirm auto-renewing subscription",
       "group": "Accounts & membership",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "13c703869b7f4900",
+      "text": "自動更新のサブスクリプションを確認",
+      "state": "ai"
     },
     {
       "id": "harmonyos.vip_confirm_sub_msg",
@@ -35190,9 +35190,9 @@
       "id": "harmonyos.vip_logout_confirm",
       "en": "Sign out of your account?",
       "group": "Accounts & membership",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "efc5f4ed2d317706",
+      "text": "ログアウトしますか？",
+      "state": "ai"
     },
     {
       "id": "harmonyos.vip_delete_account",
@@ -35206,9 +35206,9 @@
       "id": "harmonyos.vip_delete_account_confirm",
       "en": "This deletes your cloud account and membership data. A restored legacy order cannot be bound again.\nDeleting your account does not stop an auto-renewing subscription — cancel it in \"Manage subscription\" first. Continue?",
       "group": "Accounts & membership",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "c0e5969b0a9eaedc",
+      "text": "クラウドアカウントと会員データを削除します。連携済みの旧注文は再連携できません。\nアカウントを削除しても自動更新の請求は止まりません。先に「サブスクリプション管理」で解約してください。アカウントを削除しますか？",
+      "state": "ai"
     },
     {
       "id": "harmonyos.vip_user_agreement",
@@ -35342,9 +35342,9 @@
       "id": "harmonyos.vip_feature_playwithdownload",
       "en": "Play-while-downloading is a VIP feature",
       "group": "Downloads & cache",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "68c77788d4268f49",
+      "text": "再生しながらのダウンロードはVIP限定機能です。",
+      "state": "ai"
     },
     {
       "id": "harmonyos.vip_feature_playforeignlocal",
@@ -35470,8 +35470,8 @@
       "id": "harmonyos.apptest_need_install",
       "en": "AppTest is required. Opening its install page — come back and tap again once installed.",
       "group": "General",
-      "revision": "852d102dc65c919b",
-      "text": "AppTest が必要です. AppTest のインストールページを開く - 戻ってきて、インストールしたときに再びタップします。",
+      "revision": "574e09cb8e8d8c69",
+      "text": "AppTest のインストールページを開きました。インストール後、ここに戻ってもう一度タップしてください。",
       "state": "ai"
     },
     {
@@ -35678,8 +35678,8 @@
       "id": "harmonyos.local_empty_hint",
       "en": "Tap the button below, or the \"+\" in the top-right corner of Home, to add a music folder or files. You can also add them under Me → Settings → Local Music",
       "group": "General",
-      "revision": "57165ee444840db8",
-      "text": "ホームの右上隅のボタンまたは「+」をタップして、音楽フォルダやファイルを追加できます。",
+      "revision": "c4b91d69b608be2e",
+      "text": "下のボタンかホーム右上の「+」をタップすると、音楽フォルダやファイルを追加できます。「マイページ → 設定」で「端末の音楽」を展開して追加することもできます。",
       "state": "ai"
     },
     {
@@ -35846,16 +35846,16 @@
       "id": "harmonyos.local_refs_clear",
       "en": "Clear",
       "group": "General",
-      "revision": "ca5f3ee3279990d5",
-      "text": "クリア",
+      "revision": "e834358a5f896b78",
+      "text": "参照を解除",
       "state": "ai"
     },
     {
       "id": "harmonyos.local_refs_clear_confirm",
       "en": "Clear all referenced audio files? This only removes the authorization references — files themselves are not deleted. These songs will be removed from the library after the next scan.",
       "group": "General",
-      "revision": "d9439b79be30ed4e",
-      "text": "すべての参照されたオーディオファイルを削除しますか? これにより、ライセンスの参照だけが削除されます - ファイル自体は削除されません。これらの曲は次のスキャン後にライブラリから削除されます。",
+      "revision": "1ef1884b7e120e6b",
+      "text": "音声ファイルへの参照をすべて解除しますか？アクセス許可に基づく参照のみを解除し、ファイル自体は削除しません。次回スキャン時に対象の曲がライブラリから削除されます。",
       "state": "ai"
     },
     {
@@ -36174,8 +36174,8 @@
       "id": "harmonyos.meta_basic_slot",
       "en": "Save to",
       "group": "Library & metadata",
-      "revision": "bcc1eaa1679f124d",
-      "text": "保存位置",
+      "revision": "b403fd748a777ebf",
+      "text": "保存先",
       "state": "ai"
     },
     {
@@ -36206,9 +36206,9 @@
       "id": "harmonyos.webdav_folder_delete_confirm",
       "en": "This will delete \"%s\" and the %d songs inside it from the server. This cannot be undone. Continue?",
       "group": "Library & metadata",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "8b150e8818f53d17",
+      "text": "WebDAV サーバーからフォルダ「%s」とその中の %d 曲を削除しますか？この操作は取り消せません。",
+      "state": "ai"
     },
     {
       "id": "harmonyos.webdav_folder_deleted",
@@ -36222,9 +36222,9 @@
       "id": "harmonyos.webdav_folders_delete_confirm",
       "en": "This will delete %d folders (%d songs) from the server. This cannot be undone. Continue?",
       "group": "Library & metadata",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "e069799f81655c58",
+      "text": "WebDAV サーバーから%d 個のフォルダとその中の計 %d 曲を削除しますか？この操作は取り消せません。",
+      "state": "ai"
     },
     {
       "id": "harmonyos.webdav_folders_deleted",
@@ -36238,17 +36238,17 @@
       "id": "harmonyos.webdav_songs_delete_confirm",
       "en": "This will delete %d songs from the server. This cannot be undone. Continue?",
       "group": "Library & metadata",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "c902c17594e55141",
+      "text": "WebDAV サーバーから%d 曲を削除しますか？この操作は取り消せません。",
+      "state": "ai"
     },
     {
       "id": "harmonyos.webdav_song_delete_confirm",
       "en": "\"%s\" will be deleted from the WebDAV drive. This cannot be undone. Continue?",
       "group": "Library & metadata",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "9b2dc3ef879e4bf8",
+      "text": "WebDAV サーバーから「%s」を削除しますか？この操作は取り消せません。",
+      "state": "ai"
     },
     {
       "id": "harmonyos.webdav_delete_failed",
@@ -36966,8 +36966,8 @@
       "id": "harmonyos.meta_purge_stale_done",
       "en": "Removed",
       "group": "Library & metadata",
-      "revision": "41dc095f93962ca6",
-      "text": "削除",
+      "revision": "d7e00cfa3cda1b3e",
+      "text": "整理しました",
       "state": "ai"
     },
     {
@@ -37070,8 +37070,8 @@
       "id": "harmonyos.ob_welcome_title",
       "en": "Welcome to SonaWave",
       "group": "Connections & sync",
-      "revision": "e0af389fcd584c5e",
-      "text": "ようこそSonaWave",
+      "revision": "5baebbe2562aa0a3",
+      "text": "SonaWave へようこそ",
       "state": "ai"
     },
     {
@@ -37214,8 +37214,8 @@
       "id": "harmonyos.ob_title_source",
       "en": "Where is your music?",
       "group": "Connections & sync",
-      "revision": "b9da946689a8a815",
-      "text": "あなたの音楽はどこにありますか?",
+      "revision": "5e5b715102f488af",
+      "text": "音楽の保存先はどこですか？",
       "state": "ai"
     },
     {
@@ -37551,8 +37551,8 @@
       "id": "harmonyos.ob_sum_name",
       "en": "Name",
       "group": "Connections & sync",
-      "revision": "1e5983feaccab21a",
-      "text": "名称",
+      "revision": "112d8d724e8c7dd4",
+      "text": "サーバー名",
       "state": "ai"
     },
     {
@@ -37591,9 +37591,9 @@
       "id": "harmonyos.ob_sum_download",
       "en": "Play while downloading",
       "group": "Downloads & cache",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "aff3cc65039c95bb",
+      "text": "再生しながらダウンロード",
+      "state": "ai"
     },
     {
       "id": "harmonyos.ob_sum_precache",
@@ -37679,9 +37679,9 @@
       "id": "harmonyos.ob_after_hint",
       "en": "To change anything later, go to My → the settings icon at the top right, then edit this server.",
       "group": "Connections & sync",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "7c9aaa878e6b76ee",
+      "text": "追加したサーバーを編集するには、「マイページ → 設定（右上のアイコン）」で該当するサーバーを選んでください。",
+      "state": "ai"
     },
     {
       "id": "harmonyos.ob_multi_addr_title",
@@ -37767,8 +37767,8 @@
       "id": "harmonyos.ob_multi_addr_same_opts",
       "en": "Each address has its own playback source, transcoding and download-while-playing settings. Tap an address to change them.",
       "group": "Connections & sync",
-      "revision": "34af3c4d4ae7423b",
-      "text": "各アドレスには、独自の再生源、トランスコードおよびダウンロードしながら再生する設定があります。",
+      "revision": "dd0d0b8d207d9603",
+      "text": "アドレスごとに再生元、変換、再生中のダウンロードを設定できます。変更するにはアドレスをタップしてください。",
       "state": "ai"
     },
     {
@@ -37839,9 +37839,9 @@
       "id": "harmonyos.ob_local_after_hint",
       "en": "To change folders or import more later, edit the local source under My → Settings → Servers.",
       "group": "Connections & sync",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "87bdc64c9e679945",
+      "text": "フォルダの変更や曲の追加は「マイページ → 設定 → サーバー」で「端末の音楽」を編集してください。",
+      "state": "ai"
     },
     {
       "id": "harmonyos.ob_local_empty_hint",
@@ -37919,8 +37919,8 @@
       "id": "harmonyos.ob_account_free_desc",
       "en": "Skip the VIP items for now — you can subscribe later under My → Membership.",
       "group": "Accounts & membership",
-      "revision": "9c1b90031ea37ffa",
-      "text": "現時点でVIPのアイテムをジャンプ - あなたは後で私の → メンバーシップの下でサブスクリプションすることができます。",
+      "revision": "5d6b3acdc4fe9033",
+      "text": "VIP機能は今はスキップしても、「マイページ → メンバーシップ」から後で登録できます。",
       "state": "ai"
     },
     {
@@ -38199,9 +38199,9 @@
       "id": "harmonyos.third_party_services_desc",
       "en": "Connect self-hosted lyrics/cover services",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "b9f4ce37a6318f4a",
+      "text": "自前の歌詞・ジャケット画像サービスに接続",
+      "state": "ai"
     },
     {
       "id": "harmonyos.local_source_no_audio_cache",
@@ -38775,9 +38775,9 @@
       "id": "harmonyos.ob_hint_fnmusic",
       "en": "The address must point at the music service itself, usually https://your-nas/music — keep the trailing /music. Sign in with a Music account, not your fnOS NAS account (fnOS does not offer that kind of authorised sign-in).",
       "group": "Connections & sync",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "cbe2002b43d7ae0e",
+      "text": "音楽サービスのアドレス（通常は https://your-nas/music）を入力します。末尾の /music は必須です。音楽サービス専用のアカウントを使用してください。fnOS の NAS アカウントではログインできません。",
+      "state": "ai"
     },
     {
       "id": "harmonyos.ob_hint_fnmusic_id",
@@ -38951,8 +38951,8 @@
       "id": "harmonyos.local_batch_delete_confirm_n",
       "en": "%d tracks will be deleted. This cannot be undone. Continue?",
       "group": "General",
-      "revision": "c872a400b0b4de7b",
-      "text": "%d トラックは削除されます. これは取り消すことができません. 続ける?",
+      "revision": "5aa45b89ab1d678f",
+      "text": "%d 曲を削除しますか？この操作は取り消せません。",
       "state": "ai"
     },
     {
@@ -38983,8 +38983,8 @@
       "id": "harmonyos.local_deleting",
       "en": "Deleting",
       "group": "General",
-      "revision": "dd2e253c036d5f0f",
-      "text": "削除",
+      "revision": "a5d07023288887b2",
+      "text": "削除中…",
       "state": "ai"
     },
     {
@@ -39191,8 +39191,8 @@
       "id": "harmonyos.folder_name_invalid",
       "en": "Name cannot be empty or contain / \\ : * ? \" < > |",
       "group": "Library & metadata",
-      "revision": "972e6f05a7968629",
-      "text": "名前が空っぽで、または / \\ : * を含むことはできません。",
+      "revision": "d1b5a2daf9362b9f",
+      "text": "名前を入力してください。次の文字は使用できません： / \\ : * ? \" < > |",
       "state": "ai"
     },
     {
@@ -39991,41 +39991,41 @@
       "id": "harmonyos.import_discard_confirm",
       "en": "Discard the match results? Nothing will be saved.",
       "group": "General",
-      "revision": "39d66ac12212a481",
-      "text": "試合結果を削除しますか? 何も保存されません。",
+      "revision": "1ce9765bc9a40397",
+      "text": "照合結果を破棄しますか？一致した項目は保存されません。",
       "state": "ai"
     },
     {
       "id": "harmonyos.import_cancel_confirm",
       "en": "Cancel this match run? Nothing matched will be saved.",
       "group": "General",
-      "revision": "96643dbf07883c20",
-      "text": "この試合をキャンセルしますか? 合致したものは保存されません。",
+      "revision": "12b1fcbad07b0fa7",
+      "text": "照合を中止しますか？一致した項目は保存されません。",
       "state": "ai"
     },
     {
       "id": "harmonyos.import_clear_similar_action",
       "en": "Clear all partial matches",
       "group": "General",
-      "revision": "a3e0bc22629de2c0",
-      "text": "すべての部分的な試合をクリア",
+      "revision": "a90f0818e1275db1",
+      "text": "部分一致をすべてクリア",
       "state": "ai"
     },
     {
       "id": "harmonyos.import_clear_similar_confirm",
       "en": "Clear all %d partial matches? They move to the Failed list and will not be saved.",
       "group": "General",
-      "revision": "c70a269d76c80f15",
-      "text": "すべての%dパーティマッピングをクリアしますか? 失敗リストに移動し、保存されません。",
+      "revision": "708dea5ec0434fce",
+      "text": "部分一致した%d曲をすべて除外しますか？「失敗」に移動し、プレイリストには保存されません。",
       "state": "ai"
     },
     {
       "id": "harmonyos.import_clear_similar_done",
       "en": "Cleared %d partial matches",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "4fa6f3dbd1ff4522",
+      "text": "部分一致した%d曲を除外しました",
+      "state": "ai"
     },
     {
       "id": "harmonyos.import_save_target_new_desc",
@@ -40087,9 +40087,9 @@
       "id": "harmonyos.radio_write_denied_local",
       "en": "Server does not allow adding stations (admin required); saved locally",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "196bfd449ffb05c4",
+      "text": "サーバーへの放送局の追加には管理者権限が必要なため、この端末に保存しました。",
+      "state": "ai"
     },
     {
       "id": "harmonyos.radio_write_unsupported_local",
@@ -40951,9 +40951,9 @@
       "id": "harmonyos.smb_path_hint",
       "en": "Where the library lives inside the share. The first segment must be the share name, e.g. /music or /personal_folder/Music",
       "group": "Connections & sync",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "d7cd21f4a9385e7a",
+      "text": "ライブラリのパスの先頭には共有名を指定してください。例：/music、/personal_folder/Music",
+      "state": "ai"
     },
     {
       "id": "harmonyos.anonymous_login_label",
@@ -41031,25 +41031,25 @@
       "id": "harmonyos.smb_folder_delete_confirm",
       "en": "This will delete \"%s\" and the %d songs inside it from the share. This cannot be undone. Continue?",
       "group": "Library & metadata",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "666fc20418d8319f",
+      "text": "SMB 共有からフォルダ「%s」とその中の %d 曲を削除しますか？この操作は取り消せません。",
+      "state": "ai"
     },
     {
       "id": "harmonyos.smb_folders_delete_confirm",
       "en": "This will delete %d folders and %d songs from the share. This cannot be undone. Continue?",
       "group": "Library & metadata",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "b4462696682231f2",
+      "text": "SMB 共有から%d 個のフォルダとその中の計 %d 曲を削除しますか？この操作は取り消せません。",
+      "state": "ai"
     },
     {
       "id": "harmonyos.smb_songs_delete_confirm",
       "en": "This will delete %d songs from the share. This cannot be undone. Continue?",
       "group": "Library & metadata",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "8b36e72a2e284d0a",
+      "text": "SMB 共有から%d 曲を削除しますか？この操作は取り消せません。",
+      "state": "ai"
     },
     {
       "id": "harmonyos.smb_delete_failed",
@@ -41255,56 +41255,56 @@
       "id": "harmonyos.lyric_global_offset",
       "en": "Global lyric offset",
       "group": "Lyrics & subtitles",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "b722f4890b714f9b",
+      "text": "歌詞の一括タイミング調整",
+      "state": "ai"
     },
     {
       "id": "harmonyos.lyric_global_offset_desc",
       "en": "Shifts every song, to offset Bluetooth headphone latency. For a single song, long-press its lyrics on the player",
       "group": "Lyrics & subtitles",
-      "revision": "6b69df6c9e72379d",
-      "text": "Bluetooth イヤホンの遅延に合わせ、すべての曲の歌詞表示を早めたり遅らせたりします。1曲だけ調整するには、再生画面で歌詞を長押ししてください。",
+      "revision": "1cb600530da8d806",
+      "text": "Bluetoothイヤホンの遅延に合わせて、すべての曲の歌詞表示を早めたり遅らせたりできます。曲ごとに調整するには、再生画面で歌詞を長押ししてください。",
       "state": "ai"
     },
     {
       "id": "harmonyos.lyric_freeze",
-      "en": "Write to .lrc file (survives re-scan)",
+      "en": "Save to a .lrc file for use on other devices",
       "group": "Lyrics & subtitles",
-      "revision": "53490a204065f48d",
-      "text": ".lrc ファイルに書き込む(survives re-scan)",
+      "revision": "0947cb7233b78dac",
+      "text": ".lrc ファイルに保存（他の端末でも利用可能）",
       "state": "ai"
     },
     {
       "id": "harmonyos.lyric_freeze_ok",
       "en": "Written to the .lrc sidecar",
       "group": "Lyrics & subtitles",
-      "revision": "af5bc1e91e99aaeb",
-      "text": "対応する .lrc ファイルに保存しました",
+      "revision": "c8094f2124d9b634",
+      "text": "同名の .lrc ファイルに保存しました",
       "state": "ai"
     },
     {
       "id": "harmonyos.lyric_freeze_failed",
       "en": "Write failed; calibration is still saved on this device",
       "group": "Lyrics & subtitles",
-      "revision": "553eed38257942a8",
-      "text": "書き込みが失敗し、このデバイスでカリブレーションが保存されます。",
+      "revision": "e79b166ba86459d0",
+      "text": "書き込めませんでした。調整結果はこの端末に保存されています。",
       "state": "ai"
     },
     {
       "id": "harmonyos.lyric_freeze_unsupported",
       "en": "This server has no lyric write API; calibration stays on this device",
       "group": "Lyrics & subtitles",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "b84e22fecff78b60",
+      "text": "このサーバーでは歌詞を書き込めないため、調整結果はこの端末にのみ保存されます。",
+      "state": "ai"
     },
     {
       "id": "harmonyos.lyric_calibrate_limit",
       "en": "At the ±60s limit",
       "group": "Lyrics & subtitles",
-      "revision": "c8b3d8f90a6be4e9",
-      "text": "～60s 限界～",
+      "revision": "6df53c3ccfe8730f",
+      "text": "±60 秒の上限に達しました",
       "state": "ai"
     },
     {
@@ -42071,8 +42071,8 @@
       "id": "harmonyos.usb_xfer_errors",
       "en": "ISO errors",
       "group": "Playback & audio",
-      "revision": "3369769cd09c6287",
-      "text": "ISOエラー",
+      "revision": "2d6721d6158f498b",
+      "text": "アイソクロナス転送エラー",
       "state": "ai"
     },
     {
@@ -42111,8 +42111,8 @@
       "id": "harmonyos.usb_exclusive_caution",
       "en": "USB exclusive output uses more power and is watched closely by the system in the background. If you lock the screen or keep switching to other music or video apps, the system may cut power and background resources and playback can stutter or drop out. The safe way to use it is to just listen while it is on; power the hub externally when the DAC is connected through a hub or dock; and leave \"Read DAC hardware buttons\" off unless you use those buttons.",
       "group": "Playback & audio",
-      "revision": "f424312185cda9b0",
-      "text": "USB 独自の出力はより多くの電力を消費し、バックグラウンドでシステムによって密接に監視されます。画面をロックしたり、他の音楽やビデオアプリケーションに切り替え続ける場合、システムは電力やバックグラムリソースを削減し、再生がストッキングしたり落としたりする可能性があります。それを使用する安全な方法は、オンしている間だけ聴くこと、DAC がハブまたはドックを通じて接続されているときにハブを外部に電源を付けること、およびそれらのボタンを使用しない限り「DAC ハードウェアボタンを読む」をオフにします。",
+      "revision": "88e4bac912e1c759",
+      "text": "USB 排他出力は消費電力が大きく、バックグラウンドでの制限も厳しくなります。有効にする前にご確認ください。画面をロックしたり、他の音楽・動画アプリと頻繁に切り替えたりすると、システムが給電やバックグラウンド処理を制限し、音が途切れることがあります。安定して聴くには、このアプリを開いたままにしてください。DAC をハブやドック経由で接続する場合は、ハブに外部電源を接続してください。ボタンを使わない場合は「DAC 本体のボタンを読み取る」をオフのままにしてください。",
       "state": "ai"
     },
     {
@@ -42127,32 +42127,32 @@
       "id": "harmonyos.usb_exclusive_caution_intro",
       "en": "USB exclusive output uses more power and is watched closely by the system in the background. Before turning it on:",
       "group": "Playback & audio",
-      "revision": "fe8c0a95740906f0",
-      "text": "USB 専用出力は、より多くの電力を消費し、バックグラウンドでシステムによって注意深く監視されます。",
+      "revision": "af4255650973b222",
+      "text": "USB 排他出力は消費電力が大きく、バックグラウンドでの制限も厳しくなります。有効にする前にご確認ください。",
       "state": "ai"
     },
     {
       "id": "harmonyos.usb_exclusive_caution_item_focus",
       "en": "Locking the screen or switching back and forth to other music or video apps may make the system cut power and background resources, so playback can stutter or drop out. The safe way is to just listen while it is on.",
       "group": "Playback & audio",
-      "revision": "4107d6b7f2616426",
-      "text": "画面をロックしたり、他の音楽やビデオアプリケーションに戻って切り替えることで、システムが電源やバックグラウンドリソースを削減する可能性がありますので、再生がストッキングしたり落としたりすることがあります。",
+      "revision": "7fb8b0c74d2a569a",
+      "text": "画面をロックしたり、他の音楽・動画アプリと頻繁に切り替えたりすると、システムが給電やバックグラウンド処理を制限し、音が途切れることがあります。安定して聴くには、このアプリを開いたままにしてください。",
       "state": "ai"
     },
     {
       "id": "harmonyos.usb_exclusive_caution_item_power",
       "en": "Power the hub externally when the DAC is connected through a hub or dock.",
       "group": "Playback & audio",
-      "revision": "7e87db72e114215c",
-      "text": "DAC がハブまたはドックを通じて接続されているときに、ハブを外部で電源します。",
+      "revision": "1563999ddfb2fb6a",
+      "text": "DAC をハブやドック経由で接続する場合は、ハブに外部電源を接続してください。",
       "state": "ai"
     },
     {
       "id": "harmonyos.usb_exclusive_caution_item_hid",
       "en": "Leave \"Read DAC hardware buttons\" off unless you use those buttons.",
       "group": "Playback & audio",
-      "revision": "2775cbaf67f9587d",
-      "text": "「DAC ハードウェアボタンを読む」をオフにします。",
+      "revision": "108f552de46684fd",
+      "text": "ボタンを使わない場合は「DAC 本体のボタンを読み取る」をオフのままにしてください。",
       "state": "ai"
     },
     {
@@ -42319,17 +42319,17 @@
       "id": "harmonyos.usb_out_bits_sub",
       "en": "Auto = follow the source: 16-bit sources play at 16 bit, higher-resolution sources at the highest bit depth the DAC supports",
       "group": "Playback & audio",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "bcd8d3afa977c8ff",
+      "text": "自動の場合、16 ビットの音源は 16 ビットで、それを超える音源は DAC が対応する最大ビット深度で出力します。",
+      "state": "ai"
     },
     {
       "id": "harmonyos.usb_out_rate_sub",
       "en": "Auto = follow the source; rates the DAC lacks are resampled to the nearest one",
       "group": "Playback & audio",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "63abf2054c66979a",
+      "text": "自動では音源のサンプリングレートを使用します。DAC が対応していない場合は、最も近い対応レートに変換します。",
+      "state": "ai"
     },
     {
       "id": "harmonyos.usb_dsd_mode",
@@ -42351,9 +42351,9 @@
       "id": "harmonyos.usb_dsd_mode_sub",
       "en": "Auto: DoP first, then native DSD, falling back to PCM when the DAC cannot take it. A DSD track that is playing is re-mounted right away",
       "group": "Playback & audio",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "fbbb1d9c8f75397b",
+      "text": "自動では DoP、ネイティブ DSD の順に選び、DAC がどちらにも対応しない場合は PCM に変換します。再生中の DSD 曲は現在の位置で再読み込みされます。",
+      "state": "ai"
     },
     {
       "id": "harmonyos.usb_dsd_auto",
@@ -42383,33 +42383,33 @@
       "id": "harmonyos.usb_dsd_caps_dop",
       "en": "DoP up to %s",
       "group": "Playback & audio",
-      "revision": "63a722a01bf52e97",
-      "text": "DoP %s まで",
+      "revision": "72fb4c6e68e5813a",
+      "text": "DoP は %s まで",
       "state": "ai"
     },
     {
       "id": "harmonyos.usb_dsd_caps_native",
       "en": "native up to %s",
       "group": "Playback & audio",
-      "revision": "4e04e76db08bd957",
-      "text": "ナチュラル %s",
+      "revision": "75aa61e54cddab41",
+      "text": "ネイティブ DSD は %s まで",
       "state": "ai"
     },
     {
       "id": "harmonyos.usb_dsd_caps_none",
       "en": "This DAC declares no ≥24-bit / 176.4 kHz path, so DSD can only be converted to PCM",
       "group": "Playback & audio",
-      "revision": "ef07fc27c209ec07",
-      "text": "この DAC は ≥24 ビット / 176.4 kHz パスがないことを宣言しますので、DSD は PCM にのみ変換できます。",
+      "revision": "87c41dfa8f76387e",
+      "text": "この DAC は 24 ビット以上 / 176.4 kHz の出力に対応していないため、DSD は PCM に変換して出力します。",
       "state": "ai"
     },
     {
       "id": "harmonyos.usb_volume_dsd_sub",
       "en": "DSD direct output: the bit stream cannot be scaled, volume is up to the DAC; 0% mutes",
       "group": "Playback & audio",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "0a5c914e880cd58e",
+      "text": "DSD 直接出力中はビットストリームを調整できないため、音量は DAC で決まります。スライダーを 0% にすると消音します。",
+      "state": "ai"
     },
     {
       "id": "harmonyos.usb_exclusive_note",
@@ -42455,9 +42455,9 @@
       "id": "harmonyos.usb_experimental",
       "en": "Experimental: direct USB DAC output is still being refined. It has been verified on a couple of UAC1 full-speed devices (PCM) and a UAC2 high-speed device (PCM / DoP / native DSD); other DACs may still behave differently. If you hear artifacts or a track will not play, turn the switch off to fall back to the system output, and please report it with a log.",
       "group": "Playback & audio",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "a540f507535a1e09",
+      "text": "USB DACへの直接出力は試験的な機能です。動作確認はUAC1フルスピード（PCM）とUAC2ハイスピード（PCM、DoP、ネイティブDSD）の各数台に限られ、機種によって動作が異なります。ノイズや無音、再生の異常がある場合は、上のスイッチをオフにしてシステム出力に戻し、ログを添えてご報告ください。",
+      "state": "ai"
     },
     {
       "id": "harmonyos.audio_effect_formats",
@@ -42503,16 +42503,16 @@
       "id": "harmonyos.usb_instant_pause",
       "en": "Low-latency mode",
       "group": "Playback & audio",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "6c085031def9a3c1",
+      "text": "低遅延モード",
+      "state": "ai"
     },
     {
       "id": "harmonyos.usb_instant_pause_sub",
       "en": "Shrinks the buffer from half a second to about 1/8 s so pause and seek feel immediate. While the screen is locked or the app is in the background it goes back to half a second (small buffers drop out when the phone is busy), then shrinks again in the foreground",
       "group": "Playback & audio",
-      "revision": "2bb93fb199dbd27e",
-      "text": "バッファを半秒から約 1/8 秒に縮小するので、休憩し、すぐに感じるようにしてください。画面がロックされているか、アプリが背景にいる間、半秒に戻ります(携帯電話が忙しいときに小さなバッファが落ちる)、その後、前面で再び縮小します。",
+      "revision": "e378a9283cf245b5",
+      "text": "一時停止やシークの反応を速めるため、バッファを半秒から約 1/8 秒に短縮します。高負荷時の音切れを防ぐため、画面ロック中やバックグラウンドでは半秒に戻し、アプリに戻ると再び短縮します。",
       "state": "ai"
     },
     {
@@ -42527,16 +42527,16 @@
       "id": "harmonyos.usb_hid_keys",
       "en": "Read DAC hardware buttons",
       "group": "Playback & audio",
-      "revision": "551d8ba205d306ed",
-      "text": "DAC ハードウェアボタン",
+      "revision": "4cbcace947eb65a9",
+      "text": "DAC 本体のボタンを読み取る",
       "state": "ai"
     },
     {
       "id": "harmonyos.usb_hid_keys_sub",
       "en": "The DAC's own play/pause, next/previous and volume buttons. Off by default: with it on, playback may stutter periodically while locked or in the background, so leave it off unless you use those buttons",
       "group": "Playback & audio",
-      "revision": "2139919767f3d9c4",
-      "text": "DACの独自の再生/休止、次回/前のボタンとボリュームボタン. デフォルトでオフ: 起動すると、再生が閉じ込められたり、バックグラウンドで起動する場合がありますので、これらのボタンを使用しない限り、オフにしてください。",
+      "revision": "6a5fd9d07a2eacdd",
+      "text": "DAC 本体の再生・一時停止、曲送り・曲戻し、音量ボタンを使います。初期設定はオフです。オンにすると画面ロック中やバックグラウンド再生中に音が周期的に途切れる場合があります。ボタンを使う場合のみオンにしてください。",
       "state": "ai"
     },
     {
@@ -42583,8 +42583,8 @@
       "id": "harmonyos.apptest_need_install_title",
       "en": "AppTest is required",
       "group": "General",
-      "revision": "7e0bd603db1df060",
-      "text": "AppTest 必須",
+      "revision": "88f334ce784a76ea",
+      "text": "AppTest が必要です",
       "state": "ai"
     },
     {
@@ -42759,8 +42759,8 @@
       "id": "harmonyos.hwdrive_songs_delete_confirm",
       "en": "Delete %d songs from Huawei Cloud Drive? This cannot be undone.",
       "group": "Library & metadata",
-      "revision": "704231bcc41e9d5e",
-      "text": "Huawei Cloud Drive から %d 曲を削除しますか？この操作は取り消せません。",
+      "revision": "e6b0a0e7a26d76a5",
+      "text": "Huawei Cloud Drive から%d 曲を削除しますか？この操作は取り消せません。",
       "state": "ai"
     },
     {
@@ -43327,9 +43327,9 @@
       "id": "harmonyos.ob_src_baidupan_desc",
       "en": "Play music straight from your Baidu Netdisk. Just sign in to Baidu and authorize — no server to set up. Note: Baidu only lets third-party apps read their own app folder, so first move your music folder into \"我的应用数据/听澜盒\" (My App Data) inside Baidu Netdisk. Moving within the netdisk is instant, nothing is re-uploaded. Playback speed depends on your Baidu membership; playback may stutter on a free account. Titles, artists and covers come from the files' own tags; playback streams while downloading.",
       "group": "Connections & sync",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "6e8cd3444789cd33",
+      "text": "Baidu にログインしてアクセスを許可すると、サーバーを設定せずに Baidu Netdisk から音楽を再生できます。 Baidu Netdisk ではアプリ専用フォルダのみ読み取れます。音楽フォルダを「我的应用数据/听澜盒」に移動してください。移動はすぐに完了し、再アップロードは不要です。 速度は Baidu の会員プランにより異なり、無料の場合は音が途切れることがあります。曲名、アーティスト、カバーはファイルのタグから取得し、ダウンロードしながら再生します。",
+      "state": "ai"
     },
     {
       "id": "harmonyos.baidupan_auth_label",
@@ -43415,16 +43415,16 @@
       "id": "harmonyos.baidupan_app_dir_display",
       "en": "我的应用数据/听澜盒 (My App Data)",
       "group": "Playback & audio",
-      "revision": "2510676796170e4c",
-      "text": "我的应用数据/听澜盒（マイアプリデータ）",
+      "revision": "730cc167ce92f779",
+      "text": "我的应用数据/听澜盒 (マイアプリデータ)",
       "state": "ai"
     },
     {
       "id": "harmonyos.baidupan_folder_hint",
       "en": "Baidu only lets third-party apps read their own app folder. In Baidu Netdisk, move your music folder into \"我的应用数据/听澜盒\". Moving within the netdisk is instant, nothing is re-uploaded.",
       "group": "Library & metadata",
-      "revision": "a0a729a48d8e25f6",
-      "text": "Baidu では外部アプリは自分のフォルダしか読み取れません。Baidu Netdisk で音楽フォルダを「我的应用数据/听澜盒」に移動してください。再アップロードは不要で、すぐに移動できます。",
+      "revision": "f860466019093cf6",
+      "text": "Baidu Netdisk ではアプリ専用フォルダのみ読み取れます。音楽フォルダを「我的应用数据/听澜盒」に移動してください。移動はすぐに完了し、再アップロードは不要です。",
       "state": "ai"
     },
     {
@@ -43687,16 +43687,16 @@
       "id": "harmonyos.baidupan_app_dir_empty",
       "en": "No songs in \"我的应用数据/听澜盒\" yet. Move your music there in Baidu Netdisk first.",
       "group": "General",
-      "revision": "ad7c4834b501f7c7",
-      "text": "「我的应用数据/听澜盒」に曲がありません。先に Baidu Netdisk でこのフォルダに音楽を移動してください。",
+      "revision": "be3c50b12c8ddf09",
+      "text": "「我的应用数据/听澜盒」に曲がありません。Baidu Netdisk で曲をこのフォルダに移動してください。",
       "state": "ai"
     },
     {
       "id": "harmonyos.baidupan_rescan_confirm",
       "en": "Rescan the \"我的应用数据/听澜盒\" folder in Baidu Netdisk to add new songs and remove deleted ones?",
       "group": "Library & metadata",
-      "revision": "25a18faafdfe7397",
-      "text": "Baidu Netdisk の「我的应用数据/听澜盒」を再スキャンして、新しい曲を追加し、削除済みの曲を一覧から外しますか？",
+      "revision": "a67bba90bdd71f8f",
+      "text": "Baidu Netdisk の「我的应用数据/听澜盒」を再スキャンし、新しい曲を追加して削除済みの曲をライブラリから外しますか？",
       "state": "ai"
     },
     {
@@ -43839,8 +43839,8 @@
       "id": "harmonyos.ob_baidu_auth_hint",
       "en": "Authorization only covers the \"我的应用数据/听澜盒\" folder. You can revoke it any time in your Baidu account settings.",
       "group": "Connections & sync",
-      "revision": "9aacc9e996855160",
-      "text": "アクセスできるのは「我的应用数据/听澜盒」フォルダだけです。Baidu アカウントの設定からいつでも許可を取り消せます。",
+      "revision": "90decf74dcac3307",
+      "text": "アクセス許可は「我的应用数据/听澜盒」のみが対象です。Baidu のアカウント設定でいつでも解除できます。",
       "state": "ai"
     },
     {
@@ -44335,9 +44335,9 @@
       "id": "harmonyos.shelf_cover_action",
       "en": "Bookshelf cover action",
       "group": "Audiobooks & podcasts",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "08654aaa2912472b",
+      "text": "本棚の表紙をタップしたときの動作",
+      "state": "ai"
     },
     {
       "id": "harmonyos.shelf_play_direct",
@@ -44599,17 +44599,17 @@
       "id": "harmonyos.shelf_add_done",
       "en": "Added to bookshelf",
       "group": "Audiobooks & podcasts",
-      "revision": "c57822dd99e1666e",
-      "text": "Bookshelf に追加",
+      "revision": "1b2aa7b138e22116",
+      "text": "本棚に追加済み",
       "state": "ai"
     },
     {
       "id": "harmonyos.shelf_add_failed",
       "en": "Could not add to bookshelf",
       "group": "Audiobooks & podcasts",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "95b644605578ba8f",
+      "text": "本棚に追加できませんでした",
+      "state": "ai"
     },
     {
       "id": "harmonyos.shelf_already_added",
@@ -44799,8 +44799,8 @@
       "id": "harmonyos.shelf_in",
       "en": "On bookshelf",
       "group": "Audiobooks & podcasts",
-      "revision": "4d3161d7d3a0c398",
-      "text": "ブックシェルフ",
+      "revision": "f95c5d669b50bedb",
+      "text": "本棚に追加済み",
       "state": "ai"
     },
     {
@@ -45311,8 +45311,8 @@
       "id": "harmonyos.book_meta_search",
       "en": "Match online",
       "group": "Audiobooks & podcasts",
-      "revision": "e15e30c93ba6e537",
-      "text": "オンライン試合",
+      "revision": "d66249c5d42b28f8",
+      "text": "オンラインで照合",
       "state": "ai"
     },
     {
@@ -45375,8 +45375,8 @@
       "id": "harmonyos.book_meta_saving",
       "en": "Saving...",
       "group": "Audiobooks & podcasts",
-      "revision": "c3d76863a01dd30b",
-      "text": "保存中...",
+      "revision": "b7622ac78a21be06",
+      "text": "保存中…",
       "state": "ai"
     },
     {
@@ -45423,9 +45423,9 @@
       "id": "harmonyos.shelf_tab_books",
       "en": "Shelf %d",
       "group": "Audiobooks & podcasts",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "bb9a6757031e8a66",
+      "text": "本棚 %d",
+      "state": "ai"
     },
     {
       "id": "harmonyos.shelf_search_in_shelf",
@@ -45823,8 +45823,8 @@
       "id": "harmonyos.color_mode_auto",
       "en": "Match system",
       "group": "Appearance & settings",
-      "revision": "28017ac0932e48a4",
-      "text": "試合システム",
+      "revision": "f15c956b7be9f75e",
+      "text": "システム設定に従う",
       "state": "ai"
     },
     {
@@ -46095,9 +46095,9 @@
       "id": "harmonyos.ob_skip_confirm_later",
       "en": "If you skip, you can add music later in My → Settings → Add Server.",
       "group": "Connections & sync",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "10ecdaffcae9b6ca",
+      "text": "スキップしても「マイページ → 設定 → サーバーを追加」から後で音楽ソースを追加できます。",
+      "state": "ai"
     },
     {
       "id": "harmonyos.ob_skip_toast",
@@ -46215,8 +46215,8 @@
       "id": "harmonyos.qr_restore_replace_warn",
       "en": "Restoring replaces the servers and settings on this device with the other device's (same as importing a config file).",
       "group": "Accounts & membership",
-      "revision": "d1a8823b0a7006ce",
-      "text": "復元は、このデバイスのサーバーと設定を他のデバイスのものに置き換えます(config ファイルをインポートするのと同じです)。",
+      "revision": "329b99c45ddf62e6",
+      "text": "設定ファイルの読み込みと同様に、この端末のサーバーと設定を相手の端末の内容で置き換えます。",
       "state": "ai"
     },
     {
@@ -47080,8 +47080,8 @@
       "id": "harmonyos.tray_nothing",
       "en": "Not playing",
       "group": "General",
-      "revision": "e530a5c692ca9efd",
-      "text": "再生していません",
+      "revision": "1ecbe469778bd94f",
+      "text": "再生停止中",
       "state": "ai"
     },
     {
@@ -47496,9 +47496,9 @@
       "id": "harmonyos.ugreen_path_hint",
       "en": "Use Browse to choose a music folder, or enter its full path, such as /volume1/Music. Your account needs read access to this folder.",
       "group": "Connections & sync",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "c85852e463aa7960",
+      "text": "「参照」で音楽フォルダを選ぶか、フルパスを入力します（例：/volume1/Music）。フォルダの読み取り権限が必要です。",
+      "state": "ai"
     },
     {
       "id": "harmonyos.ugreen_mode_address",
@@ -47688,8 +47688,8 @@
       "id": "harmonyos.fn_access_code_clear_hint",
       "en": "Saving will clear the access code for this address.",
       "group": "General",
-      "revision": "7252da46969036ca",
-      "text": "保存は、このアドレスのアクセスコードをクリアします。",
+      "revision": "610ec1db015e9901",
+      "text": "保存すると、このアドレスのアクセスコードが消去されます。",
       "state": "ai"
     },
     {
@@ -48424,8 +48424,8 @@
       "id": "harmonyos.file_podcast_saving_backup",
       "en": "Saving backup",
       "group": "Audiobooks & podcasts",
-      "revision": "92a0d6b9457ea5f7",
-      "text": "保存バックアップ",
+      "revision": "bedd970efc69b4ee",
+      "text": "バックアップを保存中…",
       "state": "ai"
     },
     {
@@ -48568,8 +48568,8 @@
       "id": "harmonyos.abs_auto_shelf",
       "en": "Automatically add listening items to bookshelf",
       "group": "Audiobooks & podcasts",
-      "revision": "5299423967a8aa32",
-      "text": "聴いたコンテンツを本棚に自動で追加",
+      "revision": "afd01439cec95189",
+      "text": "聴いた作品を自動で本棚に追加",
       "state": "ai"
     },
     {
@@ -48664,8 +48664,8 @@
       "id": "harmonyos.abs_sort_name",
       "en": "Name",
       "group": "Audiobooks & podcasts",
-      "revision": "41bf3485f3e6d298",
-      "text": "名称",
+      "revision": "7ff2f92295abcb0c",
+      "text": "名前順",
       "state": "ai"
     },
     {
@@ -48848,8 +48848,8 @@
       "id": "harmonyos.abs_auto_shelf_short",
       "en": "Add listening items to bookshelf",
       "group": "Audiobooks & podcasts",
-      "revision": "51ba9e7510edd394",
-      "text": "Bookshelf に聴くアイテムを追加",
+      "revision": "e798a7ddf608ea33",
+      "text": "本棚に自動追加",
       "state": "ai"
     },
     {
@@ -49040,8 +49040,8 @@
       "id": "harmonyos.search_source_title",
       "en": "Browse & Refresh",
       "group": "Library & metadata",
-      "revision": "005650f939c26267",
-      "text": "Browse & Refresh について",
+      "revision": "51b73fed61361cac",
+      "text": "閲覧と更新",
       "state": "ai"
     },
     {
@@ -49296,9 +49296,9 @@
       "id": "harmonyos.cl_lockIntro",
       "en": "Protect this device. Playback, browsing and search stay available.",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "5204ed2181901207",
+      "text": "この端末だけを保護します。再生、閲覧、検索は引き続き利用できます。",
+      "state": "ai"
     },
     {
       "id": "harmonyos.cl_lockAccount",
@@ -49344,9 +49344,9 @@
       "id": "harmonyos.cl_lockData",
       "en": "Transfer settings and clear history",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "859358894df638b7",
+      "text": "設定の移行と履歴の消去",
+      "state": "ai"
     },
     {
       "id": "harmonyos.cl_lockCloud",
@@ -49384,32 +49384,32 @@
       "id": "harmonyos.cl_lockSettings",
       "en": "Open settings",
       "group": "Appearance & settings",
-      "revision": "58fed21a083c9757",
-      "text": "オープン設定",
+      "revision": "c556825efe535839",
+      "text": "設定を開く",
       "state": "ai"
     },
     {
       "id": "harmonyos.cl_lockGroups",
       "en": "Protected actions",
       "group": "General",
-      "revision": "0587a40187c880cf",
-      "text": "保護された活動",
+      "revision": "bed6a00c18be1adb",
+      "text": "保護する操作",
       "state": "ai"
     },
     {
       "id": "harmonyos.cl_lockPin",
       "en": "Enter child lock PIN",
       "group": "General",
-      "revision": "76abfe81e781dd10",
-      "text": "子供のロック PIN",
+      "revision": "70b800e2d3380ae0",
+      "text": "チャイルドロックの PIN を入力",
       "state": "ai"
     },
     {
       "id": "harmonyos.cl_lockNew",
       "en": "Set a 4–6 digit PIN",
       "group": "General",
-      "revision": "7a7a13131e3a9f4a",
-      "text": "4～6桁のPINを設定する",
+      "revision": "e40193dfba3fa4ae",
+      "text": "4～6 桁の PIN を設定",
       "state": "ai"
     },
     {
@@ -49424,8 +49424,8 @@
       "id": "harmonyos.cl_lockMismatch",
       "en": "PINs do not match",
       "group": "General",
-      "revision": "75171251a67894c9",
-      "text": "ピンは対戦しない",
+      "revision": "979cc2da68efc136",
+      "text": "入力した PIN が一致しません。",
       "state": "ai"
     },
     {
@@ -49472,33 +49472,33 @@
       "id": "harmonyos.cl_lockExportPin",
       "en": "Enter this device’s PIN to include the child lock in the profile.",
       "group": "General",
-      "revision": "b8f7aa858ab19daa",
-      "text": "このデバイスのPINを入力して、子供のロックをプロフィールに含める。",
+      "revision": "f324f0b1447a3ec9",
+      "text": "設定にチャイルドロックを含めるには、この端末のチャイルドロックの PIN を入力してください。",
       "state": "ai"
     },
     {
       "id": "harmonyos.cl_lockImportReplace",
       "en": "Restoring will replace this device’s child lock. Enter its current PIN to continue.",
       "group": "General",
-      "revision": "a6a00ce9fec5f1ac",
-      "text": "復元は、このデバイスの子供のロックを置き換えます。現在の PIN を入力して、継続します。",
+      "revision": "dbb0639f1ae22710",
+      "text": "復元すると、この端末のチャイルドロックが置き換わります。続けるには現在の PIN を入力してください。",
       "state": "ai"
     },
     {
       "id": "harmonyos.cl_lockImportDisable",
       "en": "This profile will turn off child lock on this device. Enter the current PIN to turn it off.",
       "group": "General",
-      "revision": "e444be1b3a23449d",
-      "text": "このプロフィールは、このデバイスの子供のロックをオフにします。現在のPINを入力してそれをオフにしてください。",
+      "revision": "2ca4fb45396f5432",
+      "text": "この設定を読み込むと端末のチャイルドロックが解除されます。解除するには現在の PIN を入力してください。",
       "state": "ai"
     },
     {
       "id": "harmonyos.cl_lockImportRecovery",
       "en": "This device will use the PIN from the profile. Save this new recovery code for this device only. Cancel to skip the import.",
       "group": "Library & metadata",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "ceeba65cfe0f9801",
+      "text": "設定ファイルの PIN を使用します。新しい復旧コードはこの端末専用です。別途保管してください。キャンセルすると読み込みを中止します。",
+      "state": "ai"
     },
     {
       "id": "harmonyos.cl_profileCancelled",
@@ -49520,24 +49520,24 @@
       "id": "harmonyos.cl_lockRecoveryHint",
       "en": "Keep this recovery code safe. It replaces the previous code when you save the PIN. Without an email, this is the only way to reset it.",
       "group": "Library & metadata",
-      "revision": "9c66cc4312800ceb",
-      "text": "この復元コードを安全に保つ. PIN を保存すると前のコードを置き換えます. メールなしでは、これがリセットする唯一の方法です。",
+      "revision": "34200b8168876754",
+      "text": "復旧コードは大切に保管してください。PIN を保存すると古いコードは無効になります。メールを利用できない場合、PIN のリセットにはこのコードが必要です。",
       "state": "ai"
     },
     {
       "id": "harmonyos.cl_lockSaved",
       "en": "I saved the code",
       "group": "General",
-      "revision": "6ce36ac3b47e0549",
-      "text": "コードを保存しました。",
+      "revision": "edf745778ef3fd5a",
+      "text": "復旧コードを保存しました",
       "state": "ai"
     },
     {
       "id": "harmonyos.cl_lockUseEmail",
       "en": "Reset via the original account email",
       "group": "Accounts & membership",
-      "revision": "8920298b8ba7e056",
-      "text": "オリジナルアカウントのメールでリセット",
+      "revision": "9138b8c3a238490f",
+      "text": "元のアカウントのメールでリセット",
       "state": "ai"
     },
     {
@@ -49552,16 +49552,16 @@
       "id": "harmonyos.cl_lockChanged",
       "en": "PIN reset. Try your action again.",
       "group": "General",
-      "revision": "b3b6b6052dbcf9ad",
-      "text": "PIN リセット. 再度操作してみてください。",
+      "revision": "b53d8347917bf03f",
+      "text": "PIN をリセットしました。もう一度操作してください。",
       "state": "ai"
     },
     {
       "id": "harmonyos.cl_lockChange",
       "en": "Change PIN",
       "group": "General",
-      "revision": "a37947935c3cd6d2",
-      "text": "PINの変更",
+      "revision": "1612c84e63a4f2b8",
+      "text": "チャイルドロックのPINを変更",
       "state": "ai"
     },
     {
@@ -49576,8 +49576,8 @@
       "id": "harmonyos.cl_lockOnce",
       "en": "This action only",
       "group": "General",
-      "revision": "91baa760f59f7177",
-      "text": "この行動は、単に",
+      "revision": "1220582dd208a5f6",
+      "text": "今回の操作のみ",
       "state": "ai"
     },
     {
@@ -49592,32 +49592,32 @@
       "id": "harmonyos.cl_lockBackspace",
       "en": "Backspace",
       "group": "General",
-      "revision": "b0efdff020cac45e",
-      "text": "バックスペース",
+      "revision": "fc14db0277135e70",
+      "text": "1文字削除",
       "state": "ai"
     },
     {
       "id": "harmonyos.cl_lockEnable",
       "en": "Enable child lock",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "423f274091e001d5",
+      "text": "チャイルドロックを有効にする",
+      "state": "ai"
     },
     {
       "id": "harmonyos.cl_lockDisable",
       "en": "Disable child lock",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "3c9668f4e6597fc0",
+      "text": "チャイルドロックを解除",
+      "state": "ai"
     },
     {
       "id": "harmonyos.cl_lockCode",
       "en": "Enter the 6-digit email code",
       "group": "General",
-      "revision": "c85a74c762f2be10",
-      "text": "6桁のメールコードを入力する",
+      "revision": "22c65a03470df757",
+      "text": "メールで届いた6桁の確認コードを入力",
       "state": "ai"
     },
     {
@@ -49704,8 +49704,8 @@
       "id": "harmonyos.playlist_import_totals",
       "en": "Exact matches %s · Partial matches %s · Failed %s",
       "group": "Playlists & queue",
-      "revision": "f6fc7065b2a6a811",
-      "text": "正確な試合 %s · 部分的な試合 %s · 失敗 %s",
+      "revision": "b5b4aa11dfd33852",
+      "text": "完全一致 %s · 部分一致 %s · 失敗 %s",
       "state": "ai"
     },
     {
@@ -49952,8 +49952,8 @@
       "id": "harmonyos.song_removal_done",
       "en": "Deleted",
       "group": "Library & metadata",
-      "revision": "afe5ae282d9ce5b2",
-      "text": "削除",
+      "revision": "7d8baf70a6ed07ca",
+      "text": "削除しました",
       "state": "ai"
     },
     {
@@ -49968,8 +49968,8 @@
       "id": "harmonyos.emby_source_delete_confirm",
       "en": "Delete “%s” from the Emby server? This permanently deletes the original file and cannot be undone.",
       "group": "Connections & sync",
-      "revision": "0d714aa8cba61735",
-      "text": "Emby サーバーから「%s」を削除しますか？サーバー上の元のファイルが完全に削除されます。この操作は取り消せません。",
+      "revision": "0a1d772480984f9e",
+      "text": "Emby サーバーから「%s」を削除しますか？サーバー上の元ファイルが完全に削除され、元に戻せません。",
       "state": "ai"
     },
     {

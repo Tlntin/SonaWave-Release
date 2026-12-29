@@ -26227,11 +26227,11 @@
     },
     {
       "id": "harmonyos.radio_not_supported_sdk",
-      "en": "HarmonyOS 6 (API SDK < 20) and below do not support radio function",
+      "en": "Radio is unavailable on this system version (API < 20)",
       "group": "General",
-      "revision": "5e023abc7f9de614",
-      "text": "HarmonyOS 6 (API SDK < 20) y versiones anteriores no admiten la función de radio",
-      "state": "edited"
+      "revision": "8d6cccb3ef55a0f9",
+      "text": "Esta versión del sistema no admite la radio (API < 20)",
+      "state": "existing"
     },
     {
       "id": "harmonyos.lyrics_url_example",
@@ -41269,11 +41269,11 @@
     },
     {
       "id": "harmonyos.lyric_freeze",
-      "en": "Write to .lrc file (survives re-scan)",
+      "en": "Save to a .lrc file for use on other devices",
       "group": "Lyrics & subtitles",
-      "revision": "1f131b0d28339cef",
-      "text": "Guardar en un archivo .lrc (se conserva al repetir el escaneo)",
-      "state": "edited"
+      "revision": "f2b5d78bd0be6e48",
+      "text": "Guardar en un archivo .lrc para usarlo en otros dispositivos",
+      "state": "existing"
     },
     {
       "id": "harmonyos.lyric_freeze_ok",
