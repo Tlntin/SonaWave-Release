@@ -37,6 +37,94 @@
       "state": "existing"
     },
     {
+      "id": "flutter.lockCloud",
+      "en": "Cloud sync and backups",
+      "group": "Connections & sync",
+      "revision": "89858065864d1e1f",
+      "text": "雲端同步與備份",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudSaveAll",
+      "en": "Back up selected items with data? Each device keeps 3 server backups without passwords and 5 per other item and library. Sync data will stay unchanged.",
+      "group": "Connections & sync",
+      "revision": "ad8fab6e85362eda",
+      "text": "一次備份已選且有資料的項目，不合併雲端資料。每部裝置保留 3 份不含密碼的伺服器設定，其他項目按項目和曲庫各保留 5 份。",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudCurrentCopies",
+      "en": "Current sync copies",
+      "group": "Connections & sync",
+      "revision": "19a7cffba98f9180",
+      "text": "目前的同步副本",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudModified",
+      "en": "Modified",
+      "group": "Connections & sync",
+      "revision": "f86f61d87402e532",
+      "text": "修改於",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudOtherLibrary",
+      "en": "Switch to the matching library to restore",
+      "group": "Library & metadata",
+      "revision": "e3e453c4df884cf0",
+      "text": "請切換到對應曲庫再還原",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudVerifyKey",
+      "en": "Verify original sync key",
+      "group": "Connections & sync",
+      "revision": "e21859ce88d19a29",
+      "text": "驗證原同步密鑰",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudVerifyHint",
+      "en": "This device will use the key only if it opens every copy. Nothing will be uploaded or merged.",
+      "group": "Connections & sync",
+      "revision": "db7d6598099b1c98",
+      "text": "所有副本驗證通過後才會更新本機密鑰。驗證期間不會上傳或合併資料。",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudQueueHint",
+      "en": "When idle, a fully matched queue is loaded paused. Otherwise review it before playing.",
+      "group": "Playlists & queue",
+      "revision": "f74d294f8e7acc88",
+      "text": "閒置時，完全相符的佇列會載入並保持暫停。播放中或僅部分相符時，先預覽再接續。",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudQueueLoaded",
+      "en": "Queue loaded and paused",
+      "group": "Playlists & queue",
+      "revision": "a21a3abbf2b94bfb",
+      "text": "已載入播放佇列，保持暫停",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudQueueMissing",
+      "en": "Cannot match the current track. Local queue kept.",
+      "group": "Playlists & queue",
+      "revision": "e6d38f19ac029cd7",
+      "text": "無法配對目前曲目，已保留本機佇列",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudQueueEmpty",
+      "en": "No queue for this library",
+      "group": "Playlists & queue",
+      "revision": "d88a4a54ee3ff8aa",
+      "text": "此曲庫暫無共享佇列",
+      "state": "existing"
+    },
+    {
       "id": "flutter.cloudVersionDelete",
       "en": "Delete this version",
       "group": "Connections & sync",
@@ -486,10 +574,10 @@
     },
     {
       "id": "flutter.cloudHistoryHint",
-      "en": "Only plays from the current library in the past year are uploaded, newest first. A smaller range keeps your local history intact.",
+      "en": "Each library uploads its most recent plays from the past year up to the selected limit. Lowering it keeps local history intact.",
       "group": "Connections & sync",
-      "revision": "ef70dbd970fc7467",
-      "text": "只上傳目前曲庫近一年內的聽歌記錄，從最新一筆開始選取。縮小範圍不會刪除本機記錄。",
+      "revision": "cf9dd63c8fbe7d20",
+      "text": "各曲庫分別上傳近一年內最新的聽歌記錄。項目上限按曲庫計算，縮小範圍不會刪除本機記錄。",
       "state": "existing"
     },
     {
@@ -638,10 +726,10 @@
     },
     {
       "id": "flutter.cloudBackupScope",
-      "en": "Shows backups of selected items. Library items are limited to the current library.",
+      "en": "Shows selected items. History covers all libraries. Switch to the matching library to restore it.",
       "group": "Connections & sync",
-      "revision": "dac1fc52d296d250",
-      "text": "只顯示已選項目及目前曲庫的備份。",
+      "revision": "ddb56726e79023ee",
+      "text": "顯示已選項目。聽歌記錄包括各曲庫，還原時請先切換到對應曲庫。",
       "state": "existing"
     },
     {

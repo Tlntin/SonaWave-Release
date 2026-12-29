@@ -20,6 +20,61 @@
     "group": "Connections & sync"
   },
   {
+    "id": "flutter.lockCloud",
+    "en": "Cloud sync and backups",
+    "group": "Connections & sync"
+  },
+  {
+    "id": "flutter.cloudSaveAll",
+    "en": "Back up selected items with data? Each device keeps 3 server backups without passwords and 5 per other item and library. Sync data will stay unchanged.",
+    "group": "Connections & sync"
+  },
+  {
+    "id": "flutter.cloudCurrentCopies",
+    "en": "Current sync copies",
+    "group": "Connections & sync"
+  },
+  {
+    "id": "flutter.cloudModified",
+    "en": "Modified",
+    "group": "Connections & sync"
+  },
+  {
+    "id": "flutter.cloudOtherLibrary",
+    "en": "Switch to the matching library to restore",
+    "group": "Library & metadata"
+  },
+  {
+    "id": "flutter.cloudVerifyKey",
+    "en": "Verify original sync key",
+    "group": "Connections & sync"
+  },
+  {
+    "id": "flutter.cloudVerifyHint",
+    "en": "This device will use the key only if it opens every copy. Nothing will be uploaded or merged.",
+    "group": "Connections & sync"
+  },
+  {
+    "id": "flutter.cloudQueueHint",
+    "en": "When idle, a fully matched queue is loaded paused. Otherwise review it before playing.",
+    "group": "Playlists & queue"
+  },
+  {
+    "id": "flutter.cloudQueueLoaded",
+    "en": "Queue loaded and paused",
+    "group": "Playlists & queue"
+  },
+  {
+    "id": "flutter.cloudQueueMissing",
+    "en": "Cannot match the current track. Local queue kept.",
+    "group": "Playlists & queue"
+  },
+  {
+    "id": "flutter.cloudQueueEmpty",
+    "en": "No queue for this library",
+    "group": "Playlists & queue"
+  },
+  {
     "id": "flutter.cloudVersionDelete",
     "en": "Delete this version",
     "group": "Connections & sync"
@@ -301,7 +356,7 @@
   },
   {
     "id": "flutter.cloudHistoryHint",
-    "en": "Only plays from the current library in the past year are uploaded, newest first. A smaller range keeps your local history intact.",
+    "en": "Each library uploads its most recent plays from the past year up to the selected limit. Lowering it keeps local history intact.",
     "group": "Connections & sync"
   },
   {
@@ -396,7 +451,7 @@
   },
   {
     "id": "flutter.cloudBackupScope",
-    "en": "Shows backups of selected items. Library items are limited to the current library.",
+    "en": "Shows selected items. History covers all libraries. Switch to the matching library to restore it.",
     "group": "Connections & sync"
   },
   {

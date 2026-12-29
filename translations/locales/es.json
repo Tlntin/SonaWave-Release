@@ -37,6 +37,94 @@
       "state": "existing"
     },
     {
+      "id": "flutter.lockCloud",
+      "en": "Cloud sync and backups",
+      "group": "Connections & sync",
+      "revision": "30139a11eb57aaeb",
+      "text": "Sincronización y copias en la nube",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudSaveAll",
+      "en": "Back up selected items with data? Each device keeps 3 server backups without passwords and 5 per other item and library. Sync data will stay unchanged.",
+      "group": "Connections & sync",
+      "revision": "904129b9516cd314",
+      "text": "¿Guardar los elementos seleccionados con datos? Cada dispositivo conserva 3 copias de servidores sin contraseñas y 5 por cada otro elemento y biblioteca. Los datos de sincronización no cambiarán.",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudCurrentCopies",
+      "en": "Current sync copies",
+      "group": "Connections & sync",
+      "revision": "cd304a4a425d5e96",
+      "text": "Copias de sincronización actuales",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudModified",
+      "en": "Modified",
+      "group": "Connections & sync",
+      "revision": "d10d3123912665f5",
+      "text": "Modificado",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudOtherLibrary",
+      "en": "Switch to the matching library to restore",
+      "group": "Library & metadata",
+      "revision": "dcf8ea76ec3e422d",
+      "text": "Cambia a la biblioteca correspondiente para restaurar",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudVerifyKey",
+      "en": "Verify original sync key",
+      "group": "Connections & sync",
+      "revision": "617185737e60a5ae",
+      "text": "Verificar la clave de sincronización original",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudVerifyHint",
+      "en": "This device will use the key only if it opens every copy. Nothing will be uploaded or merged.",
+      "group": "Connections & sync",
+      "revision": "9a4864ba0a608e0d",
+      "text": "Se usará la clave en este dispositivo solo si abre todas las copias. No se subirán ni combinarán datos.",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudQueueHint",
+      "en": "When idle, a fully matched queue is loaded paused. Otherwise review it before playing.",
+      "group": "Playlists & queue",
+      "revision": "e34011c89881a4a1",
+      "text": "Si no hay reproducción y coinciden todas las pistas, la cola se carga en pausa. En otros casos, revísala antes de reproducir.",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudQueueLoaded",
+      "en": "Queue loaded and paused",
+      "group": "Playlists & queue",
+      "revision": "965c05cba4d88f47",
+      "text": "Cola cargada en pausa",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudQueueMissing",
+      "en": "Cannot match the current track. Local queue kept.",
+      "group": "Playlists & queue",
+      "revision": "2006d5a811e93360",
+      "text": "No se pudo identificar la pista actual. Se conservó la cola local.",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudQueueEmpty",
+      "en": "No queue for this library",
+      "group": "Playlists & queue",
+      "revision": "4d8d379f5bc60100",
+      "text": "No hay cola para esta biblioteca",
+      "state": "existing"
+    },
+    {
       "id": "flutter.cloudVersionDelete",
       "en": "Delete this version",
       "group": "Connections & sync",
@@ -486,10 +574,10 @@
     },
     {
       "id": "flutter.cloudHistoryHint",
-      "en": "Only plays from the current library in the past year are uploaded, newest first. A smaller range keeps your local history intact.",
+      "en": "Each library uploads its most recent plays from the past year up to the selected limit. Lowering it keeps local history intact.",
       "group": "Connections & sync",
-      "revision": "3176de98a2c48799",
-      "text": "Solo se suben reproducciones de la biblioteca actual del último año, empezando por las más recientes. Reducir el límite conserva el historial local.",
+      "revision": "a1ce1dadb763ab3b",
+      "text": "El límite se aplica por biblioteca a las reproducciones más recientes del último año. Reducirlo conserva el historial local.",
       "state": "existing"
     },
     {
@@ -638,10 +726,10 @@
     },
     {
       "id": "flutter.cloudBackupScope",
-      "en": "Shows backups of selected items. Library items are limited to the current library.",
+      "en": "Shows selected items. History covers all libraries. Switch to the matching library to restore it.",
       "group": "Connections & sync",
-      "revision": "9a1a3cc8de877ab4",
-      "text": "Se muestran las copias del contenido seleccionado y de la biblioteca actual.",
+      "revision": "a044e30e0a87f8c8",
+      "text": "Se muestran los elementos seleccionados y el historial de todas las bibliotecas. Cambia a la correspondiente para restaurarlo.",
       "state": "existing"
     },
     {
