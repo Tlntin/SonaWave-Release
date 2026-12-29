@@ -8,7 +8,7 @@ English is the source language. Help with one button, one screen or a whole lang
 
 SonaWave and the Windows installer support **English, Simplified Chinese, Traditional Chinese (Hong Kong) and Spanish**. English is the source. Choose **In the app** to review Spanish or either Chinese translation.
 
-Under **New languages**, you can contribute Arabic, French, German, Indonesian, Italian, Japanese, Korean, Portuguese (Brazil), Russian and Turkish. Select **Untranslated** to find strings that still need a translation.
+Under **New languages**, French, German, Italian, Japanese, Korean, Portuguese (Brazil) and Russian have [AI drafts awaiting review](REVIEW-2026-12.md). Choose **AI draft** to check a suggestion against English or **Untranslated** to translate a missing string. Arabic, Indonesian and Turkish are also open for contributions.
 
 ## Contributors
 

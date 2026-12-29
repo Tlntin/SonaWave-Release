@@ -576,7 +576,7 @@
       "id": "flutter.cloudHistoryHint",
       "en": "Each library uploads its most recent plays from the past year up to the selected limit. Lowering it keeps local history intact.",
       "group": "Connections & sync",
-      "revision": "a1ce1dadb763ab3b",
+      "revision": "c99587388c74d3ed",
       "text": "El límite se aplica por biblioteca a las reproducciones más recientes del último año. Reducirlo conserva el historial local.",
       "state": "existing"
     },
@@ -728,7 +728,7 @@
       "id": "flutter.cloudBackupScope",
       "en": "Shows selected items. History covers all libraries. Switch to the matching library to restore it.",
       "group": "Connections & sync",
-      "revision": "a044e30e0a87f8c8",
+      "revision": "6a2c2ea21c204e8b",
       "text": "Se muestran los elementos seleccionados y el historial de todas las bibliotecas. Cambia a la correspondiente para restaurarlo.",
       "state": "existing"
     },
@@ -4339,6 +4339,46 @@
       "revision": "f31a12e5417299d4",
       "text": "Tema",
       "state": "ai"
+    },
+    {
+      "id": "flutter.interfaceMaterial",
+      "en": "Interface material",
+      "group": "General",
+      "revision": "a1093f1d7b22bc0e",
+      "text": "Material de la interfaz",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.materialAuto",
+      "en": "Automatic ({material})",
+      "group": "General",
+      "revision": "52a821f6db3b339b",
+      "text": "Automático ({material})",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.materialSolid",
+      "en": "Solid",
+      "group": "General",
+      "revision": "00e5d3dfadec4ad3",
+      "text": "Opaco",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.materialLight",
+      "en": "Lightweight",
+      "group": "General",
+      "revision": "5078a8b50b7444ee",
+      "text": "Ligero",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.materialFrosted",
+      "en": "Frosted glass",
+      "group": "General",
+      "revision": "34b76f31824fe62d",
+      "text": "Vidrio esmerilado",
+      "state": "existing"
     },
     {
       "id": "flutter.themeSystem",

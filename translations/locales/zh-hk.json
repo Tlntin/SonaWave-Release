@@ -576,7 +576,7 @@
       "id": "flutter.cloudHistoryHint",
       "en": "Each library uploads its most recent plays from the past year up to the selected limit. Lowering it keeps local history intact.",
       "group": "Connections & sync",
-      "revision": "cf9dd63c8fbe7d20",
+      "revision": "b7bad8c211f70483",
       "text": "各曲庫分別上傳近一年內最新的聽歌記錄。項目上限按曲庫計算，縮小範圍不會刪除本機記錄。",
       "state": "existing"
     },
@@ -728,7 +728,7 @@
       "id": "flutter.cloudBackupScope",
       "en": "Shows selected items. History covers all libraries. Switch to the matching library to restore it.",
       "group": "Connections & sync",
-      "revision": "ddb56726e79023ee",
+      "revision": "4f84c2aaecd03068",
       "text": "顯示已選項目。聽歌記錄包括各曲庫，還原時請先切換到對應曲庫。",
       "state": "existing"
     },
@@ -4338,6 +4338,46 @@
       "group": "Appearance & settings",
       "revision": "ac4b690dcf473927",
       "text": "主題",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.interfaceMaterial",
+      "en": "Interface material",
+      "group": "General",
+      "revision": "f7fd049eebe7275c",
+      "text": "介面材質",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.materialAuto",
+      "en": "Automatic ({material})",
+      "group": "General",
+      "revision": "0c898e967d549e5d",
+      "text": "自動（{material}）",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.materialSolid",
+      "en": "Solid",
+      "group": "General",
+      "revision": "3800709373c4a8d4",
+      "text": "簡約",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.materialLight",
+      "en": "Lightweight",
+      "group": "General",
+      "revision": "20d1754757ed1aca",
+      "text": "輕盈",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.materialFrosted",
+      "en": "Frosted glass",
+      "group": "General",
+      "revision": "81ee09bd9984bb73",
+      "text": "柔光玻璃",
       "state": "existing"
     },
     {

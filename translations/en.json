@@ -2728,6 +2728,31 @@
     "group": "Appearance & settings"
   },
   {
+    "id": "flutter.interfaceMaterial",
+    "en": "Interface material",
+    "group": "General"
+  },
+  {
+    "id": "flutter.materialAuto",
+    "en": "Automatic ({material})",
+    "group": "General"
+  },
+  {
+    "id": "flutter.materialSolid",
+    "en": "Solid",
+    "group": "General"
+  },
+  {
+    "id": "flutter.materialLight",
+    "en": "Lightweight",
+    "group": "General"
+  },
+  {
+    "id": "flutter.materialFrosted",
+    "en": "Frosted glass",
+    "group": "General"
+  },
+  {
     "id": "flutter.themeSystem",
     "en": "Follow system",
     "group": "Appearance & settings"
