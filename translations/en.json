@@ -1,5 +1,130 @@
 [
   {
+    "id": "flutter.backupRestored",
+    "en": "Restored to this device.",
+    "group": "Accounts & membership"
+  },
+  {
+    "id": "flutter.serverLoginNeeded",
+    "en": "Sign-in details required",
+    "group": "Accounts & membership"
+  },
+  {
+    "id": "flutter.serverPasswordNeeded",
+    "en": "Server password required",
+    "group": "Connections & sync"
+  },
+  {
+    "id": "flutter.serverLoginHelp",
+    "en": "Check the address, enter your username and password, save, then select this server again.",
+    "group": "Accounts & membership"
+  },
+  {
+    "id": "flutter.serverLoginEdit",
+    "en": "Enter sign-in details",
+    "group": "Accounts & membership"
+  },
+  {
+    "id": "flutter.backupActive",
+    "en": "In use here",
+    "group": "Connections & sync"
+  },
+  {
+    "id": "flutter.backupKeepCurrent",
+    "en": "Keep current server settings",
+    "group": "Connections & sync"
+  },
+  {
+    "id": "flutter.backupPassword",
+    "en": "Manage password",
+    "group": "Connections & sync"
+  },
+  {
+    "id": "flutter.backupUnlock",
+    "en": "Verify and continue",
+    "group": "Connections & sync"
+  },
+  {
+    "id": "flutter.backupVersionKey",
+    "en": "Enter this version’s password",
+    "group": "Connections & sync"
+  },
+  {
+    "id": "flutter.backupRemoveKey",
+    "en": "Remove version password",
+    "group": "Connections & sync"
+  },
+  {
+    "id": "flutter.backupCreate",
+    "en": "Create a new backup and enable sync",
+    "group": "Connections & sync"
+  },
+  {
+    "id": "flutter.backupDelete",
+    "en": "Delete this backup",
+    "group": "Connections & sync"
+  },
+  {
+    "id": "flutter.backupDeleteAll",
+    "en": "Delete entire encrypted backup",
+    "group": "Connections & sync"
+  },
+  {
+    "id": "flutter.backupDeleteLive",
+    "en": "Permanently delete this sync copy? Its historical versions and local data will be kept.",
+    "group": "Connections & sync"
+  },
+  {
+    "id": "flutter.backupDeleteFile",
+    "en": "This file is locked. Continuing permanently deletes its sync data and all versions. Unlock it first to keep other versions.",
+    "group": "Connections & sync"
+  },
+  {
+    "id": "flutter.backupWarning",
+    "en": "Selected items can replace local data. Automatic sync will pause if connected. You may need to sign in to new servers and sync tracks before restoring their libraries.",
+    "group": "Connections & sync"
+  },
+  {
+    "id": "flutter.backupUnavailable",
+    "en": "Library unavailable or ambiguous. Check your servers and sync tracks.",
+    "group": "Connections & sync"
+  },
+  {
+    "id": "flutter.backupPartial",
+    "en": "Restore interrupted. Some items may have been saved. Check your local data.",
+    "group": "Connections & sync"
+  },
+  {
+    "id": "flutter.backupPrepare",
+    "en": "Preparing backup",
+    "group": "Connections & sync"
+  },
+  {
+    "id": "flutter.backupCollect",
+    "en": "Collecting library data",
+    "group": "Connections & sync"
+  },
+  {
+    "id": "flutter.backupUpload",
+    "en": "Uploading backup",
+    "group": "Connections & sync"
+  },
+  {
+    "id": "flutter.backupRead",
+    "en": "Reading backup",
+    "group": "Connections & sync"
+  },
+  {
+    "id": "flutter.backupCheck",
+    "en": "Checking libraries",
+    "group": "Connections & sync"
+  },
+  {
+    "id": "flutter.backupWrite",
+    "en": "Restoring",
+    "group": "Connections & sync"
+  },
+  {
     "id": "flutter.cloudAutoServers",
     "en": "Automatic server backups",
     "group": "Connections & sync"
@@ -231,7 +356,7 @@
   },
   {
     "id": "flutter.cloudRestorePrompt",
-    "en": "Restoring will enable automatic sync. Continue?",
+    "en": "View available backups? Browsing and restoring keep sync off.",
     "group": "Accounts & membership"
   },
   {
@@ -241,7 +366,7 @@
   },
   {
     "id": "flutter.cloudRestoreAction",
-    "en": "Restore and enable sync",
+    "en": "Choose backup",
     "group": "Accounts & membership"
   },
   {
@@ -411,7 +536,7 @@
   },
   {
     "id": "flutter.cloudBackupBrowse",
-    "en": "Viewing the directory does not enable sync. Restoring requires sync and the original key.",
+    "en": "Select a backup to see what you can restore. Sync stays off.",
     "group": "Connections & sync"
   },
   {
@@ -451,7 +576,7 @@
   },
   {
     "id": "flutter.cloudBackupScope",
-    "en": "Shows selected items. History covers all libraries. Switch to the matching library to restore it.",
+    "en": "Choose libraries, servers and other items from each version.",
     "group": "Connections & sync"
   },
   {
@@ -551,7 +676,12 @@
   },
   {
     "id": "flutter.cloudSyncHint",
-    "en": "Only selected items sync. File library deletions sync too. Cloud preferences win on first connection.",
+    "en": "Automatic sync and Sync Now include selected items in all ready libraries, including deletions in file libraries. Only the current queue syncs. Cloud preferences take priority on first connection.",
+    "group": "Connections & sync"
+  },
+  {
+    "id": "flutter.cloudOtherConflicts",
+    "en": "Some items are paused due to conflicts. Switch to each affected library to resolve them. Overrides apply only to the current library.",
     "group": "Connections & sync"
   },
   {
@@ -9085,7 +9215,7 @@
   },
   {
     "id": "flutter.backupRestore",
-    "en": "Restore from library backup",
+    "en": "Restore selected items",
     "group": "Accounts & membership"
   },
   {

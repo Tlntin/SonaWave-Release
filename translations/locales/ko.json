@@ -5,6 +5,206 @@
   "kind": "full",
   "entries": [
     {
+      "id": "flutter.backupRestored",
+      "en": "Restored to this device.",
+      "group": "Accounts & membership",
+      "revision": "ca55ebd0008674e0",
+      "text": "이 기기에 복원했습니다.",
+      "state": "ai"
+    },
+    {
+      "id": "flutter.serverLoginNeeded",
+      "en": "Sign-in details required",
+      "group": "Accounts & membership",
+      "revision": "a3d52ddd91133e08",
+      "text": "로그인 정보 필요",
+      "state": "ai"
+    },
+    {
+      "id": "flutter.serverPasswordNeeded",
+      "en": "Server password required",
+      "group": "Connections & sync",
+      "revision": "09418787c5fa2200",
+      "text": "서버 비밀번호 필요",
+      "state": "ai"
+    },
+    {
+      "id": "flutter.serverLoginHelp",
+      "en": "Check the address, enter your username and password, save, then select this server again.",
+      "group": "Accounts & membership",
+      "revision": "71573ddacdd682d0",
+      "text": "주소를 확인하고 사용자 이름과 비밀번호를 입력한 뒤 저장하고 서버를 다시 선택하세요.",
+      "state": "ai"
+    },
+    {
+      "id": "flutter.serverLoginEdit",
+      "en": "Enter sign-in details",
+      "group": "Accounts & membership",
+      "revision": "e59786a911cdf9f1",
+      "text": "로그인 정보 입력",
+      "state": "ai"
+    },
+    {
+      "id": "flutter.backupActive",
+      "en": "In use here",
+      "group": "Connections & sync",
+      "revision": "453765f9f383f0c4",
+      "text": "이 기기에서 사용 중",
+      "state": "ai"
+    },
+    {
+      "id": "flutter.backupKeepCurrent",
+      "en": "Keep current server settings",
+      "group": "Connections & sync",
+      "revision": "871c2219651146f5",
+      "text": "현재 서버 설정 유지",
+      "state": "ai"
+    },
+    {
+      "id": "flutter.backupPassword",
+      "en": "Manage password",
+      "group": "Connections & sync",
+      "revision": "d0285bcbf21cf646",
+      "text": "비밀번호 관리",
+      "state": "ai"
+    },
+    {
+      "id": "flutter.backupUnlock",
+      "en": "Verify and continue",
+      "group": "Connections & sync",
+      "revision": "f9e5d4d0c7a85923",
+      "text": "확인 후 계속",
+      "state": "ai"
+    },
+    {
+      "id": "flutter.backupVersionKey",
+      "en": "Enter this version’s password",
+      "group": "Connections & sync",
+      "revision": "faa7076292e9c3d7",
+      "text": "이 버전의 비밀번호 입력",
+      "state": "ai"
+    },
+    {
+      "id": "flutter.backupRemoveKey",
+      "en": "Remove version password",
+      "group": "Connections & sync",
+      "revision": "19135241c2973624",
+      "text": "버전 비밀번호 삭제",
+      "state": "ai"
+    },
+    {
+      "id": "flutter.backupCreate",
+      "en": "Create a new backup and enable sync",
+      "group": "Connections & sync",
+      "revision": "f1c3486b0b74938d",
+      "text": "새 백업을 만들고 동기화 켜기",
+      "state": "ai"
+    },
+    {
+      "id": "flutter.backupDelete",
+      "en": "Delete this backup",
+      "group": "Connections & sync",
+      "revision": "90236dc2ae98b810",
+      "text": "이 백업 삭제",
+      "state": "ai"
+    },
+    {
+      "id": "flutter.backupDeleteAll",
+      "en": "Delete entire encrypted backup",
+      "group": "Connections & sync",
+      "revision": "c535be77661985a5",
+      "text": "암호화된 백업 전체 삭제",
+      "state": "ai"
+    },
+    {
+      "id": "flutter.backupDeleteLive",
+      "en": "Permanently delete this sync copy? Its historical versions and local data will be kept.",
+      "group": "Connections & sync",
+      "revision": "346915c9cd99b861",
+      "text": "이 동기화 사본을 영구 삭제할까요? 이전 버전과 기기 데이터는 유지됩니다.",
+      "state": "ai"
+    },
+    {
+      "id": "flutter.backupDeleteFile",
+      "en": "This file is locked. Continuing permanently deletes its sync data and all versions. Unlock it first to keep other versions.",
+      "group": "Connections & sync",
+      "revision": "df8542ca611b49da",
+      "text": "파일이 잠겨 있습니다. 계속하면 파일의 동기화 데이터와 모든 버전이 영구 삭제됩니다. 다른 버전을 유지하려면 먼저 잠금을 해제하세요.",
+      "state": "ai"
+    },
+    {
+      "id": "flutter.backupWarning",
+      "en": "Selected items can replace local data. Automatic sync will pause if connected. You may need to sign in to new servers and sync tracks before restoring their libraries.",
+      "group": "Connections & sync",
+      "revision": "77bbd1f5535d7374",
+      "text": "선택한 항목이 기기 데이터를 덮어쓸 수 있습니다. 자동 동기화는 일시 중지됩니다. 새 서버의 라이브러리를 복원하기 전에 로그인 및 곡 동기화가 필요할 수 있습니다.",
+      "state": "ai"
+    },
+    {
+      "id": "flutter.backupUnavailable",
+      "en": "Library unavailable or ambiguous. Check your servers and sync tracks.",
+      "group": "Connections & sync",
+      "revision": "dbca8e2aef223ffe",
+      "text": "라이브러리를 식별할 수 없습니다. 서버를 확인하고 곡을 동기화하세요.",
+      "state": "ai"
+    },
+    {
+      "id": "flutter.backupPartial",
+      "en": "Restore interrupted. Some items may have been saved. Check your local data.",
+      "group": "Connections & sync",
+      "revision": "9babfda07507a6f1",
+      "text": "복원이 중단되었습니다. 일부 항목이 저장되었을 수 있으니 기기 데이터를 확인하세요.",
+      "state": "ai"
+    },
+    {
+      "id": "flutter.backupPrepare",
+      "en": "Preparing backup",
+      "group": "Connections & sync",
+      "revision": "5bac76107e3df764",
+      "text": "백업 준비 중",
+      "state": "ai"
+    },
+    {
+      "id": "flutter.backupCollect",
+      "en": "Collecting library data",
+      "group": "Connections & sync",
+      "revision": "1b91e1f7a57c2938",
+      "text": "라이브러리 데이터 수집 중",
+      "state": "ai"
+    },
+    {
+      "id": "flutter.backupUpload",
+      "en": "Uploading backup",
+      "group": "Connections & sync",
+      "revision": "31be0182880fd428",
+      "text": "백업 업로드 중",
+      "state": "ai"
+    },
+    {
+      "id": "flutter.backupRead",
+      "en": "Reading backup",
+      "group": "Connections & sync",
+      "revision": "8be589ff45a11669",
+      "text": "백업 읽는 중",
+      "state": "ai"
+    },
+    {
+      "id": "flutter.backupCheck",
+      "en": "Checking libraries",
+      "group": "Connections & sync",
+      "revision": "3e88613aac7876c1",
+      "text": "라이브러리 확인 중",
+      "state": "ai"
+    },
+    {
+      "id": "flutter.backupWrite",
+      "en": "Restoring",
+      "group": "Connections & sync",
+      "revision": "41bbd9cc71230a67",
+      "text": "복원 중",
+      "state": "ai"
+    },
+    {
       "id": "flutter.cloudAutoServers",
       "en": "Automatic server backups",
       "group": "Connections & sync",
@@ -374,10 +574,10 @@
     },
     {
       "id": "flutter.cloudRestorePrompt",
-      "en": "Restoring will enable automatic sync. Continue?",
+      "en": "View available backups? Browsing and restoring keep sync off.",
       "group": "Accounts & membership",
-      "revision": "23493f07481f28ed",
-      "text": "복원하면 자동 동기화가 활성화됩니다. 계속하시겠습니까?",
+      "revision": "76d8459fbfc7ad40",
+      "text": "백업을 볼까요? 조회 및 복원 후에도 동기화는 꺼져 있습니다.",
       "state": "ai"
     },
     {
@@ -390,10 +590,10 @@
     },
     {
       "id": "flutter.cloudRestoreAction",
-      "en": "Restore and enable sync",
+      "en": "Choose backup",
       "group": "Accounts & membership",
-      "revision": "816a24e9900a8022",
-      "text": "Sync를 복원하고 활성화하기",
+      "revision": "f346d389c246b85b",
+      "text": "백업 선택",
       "state": "ai"
     },
     {
@@ -662,10 +862,10 @@
     },
     {
       "id": "flutter.cloudBackupBrowse",
-      "en": "Viewing the directory does not enable sync. Restoring requires sync and the original key.",
+      "en": "Select a backup to see what you can restore. Sync stays off.",
       "group": "Connections & sync",
-      "revision": "04e225232249e13b",
-      "text": "버전 목록을 보기만 하면 동기화가 켜지지 않습니다. 복원하려면 동기화를 켜고 원래 키를 사용하세요.",
+      "revision": "260d0a705b8e5af7",
+      "text": "백업을 선택해 내용을 확인하세요. 동기화는 꺼져 있습니다.",
       "state": "ai"
     },
     {
@@ -726,10 +926,10 @@
     },
     {
       "id": "flutter.cloudBackupScope",
-      "en": "Shows selected items. History covers all libraries. Switch to the matching library to restore it.",
+      "en": "Choose libraries, servers and other items from each version.",
       "group": "Connections & sync",
-      "revision": "23df17a71d6d3810",
-      "text": "선택한 항목을 표시합니다. 역사 모든 라이브러리를 다루고 있습니다. 일치하는 라이브러리로 전환하여 복원합니다.",
+      "revision": "807544e6ff0b89a0",
+      "text": "버전별로 라이브러리, 서버 및 기타 항목을 선택하세요.",
       "state": "ai"
     },
     {
@@ -886,11 +1086,19 @@
     },
     {
       "id": "flutter.cloudSyncHint",
-      "en": "Only selected items sync. File library deletions sync too. Cloud preferences win on first connection.",
+      "en": "Automatic sync and Sync Now include selected items in all ready libraries, including deletions in file libraries. Only the current queue syncs. Cloud preferences take priority on first connection.",
       "group": "Connections & sync",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "81694c6af012bd17",
+      "text": "자동 동기화와 지금 동기화는 준비된 모든 라이브러리에서 선택한 항목과 파일 라이브러리의 삭제 내역을 반영합니다. 재생 대기열은 현재 라이브러리만 동기화합니다. 처음 연결할 때는 클라우드 설정을 우선합니다.",
+      "state": "ai"
+    },
+    {
+      "id": "flutter.cloudOtherConflicts",
+      "en": "Some items are paused due to conflicts. Switch to each affected library to resolve them. Overrides apply only to the current library.",
+      "group": "Connections & sync",
+      "revision": "3ad220288d4fff22",
+      "text": "충돌이 있는 항목의 병합을 일시 중지했습니다. 해당 라이브러리로 전환하여 해결하세요. 덮어쓰기는 현재 라이브러리에만 적용됩니다.",
+      "state": "ai"
     },
     {
       "id": "flutter.cloudSyncAuto",
@@ -14442,11 +14650,11 @@
     },
     {
       "id": "flutter.backupRestore",
-      "en": "Restore from library backup",
+      "en": "Restore selected items",
       "group": "Accounts & membership",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "aa60427c61879647",
+      "text": "선택 항목 복원",
+      "state": "ai"
     },
     {
       "id": "flutter.backupHint",

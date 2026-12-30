@@ -5,6 +5,206 @@
   "kind": "full",
   "entries": [
     {
+      "id": "flutter.backupRestored",
+      "en": "Restored to this device.",
+      "group": "Accounts & membership",
+      "revision": "f7fe930517368204",
+      "text": "Auf diesem Gerät wiederhergestellt.",
+      "state": "ai"
+    },
+    {
+      "id": "flutter.serverLoginNeeded",
+      "en": "Sign-in details required",
+      "group": "Accounts & membership",
+      "revision": "f86163ade88bf496",
+      "text": "Anmeldedaten erforderlich",
+      "state": "ai"
+    },
+    {
+      "id": "flutter.serverPasswordNeeded",
+      "en": "Server password required",
+      "group": "Connections & sync",
+      "revision": "d55bc2e2b943b5ee",
+      "text": "Serverpasswort erforderlich",
+      "state": "ai"
+    },
+    {
+      "id": "flutter.serverLoginHelp",
+      "en": "Check the address, enter your username and password, save, then select this server again.",
+      "group": "Accounts & membership",
+      "revision": "4755502769364500",
+      "text": "Prüfe die Adresse, ergänze Benutzername und Passwort, speichere und wähle den Server erneut aus.",
+      "state": "ai"
+    },
+    {
+      "id": "flutter.serverLoginEdit",
+      "en": "Enter sign-in details",
+      "group": "Accounts & membership",
+      "revision": "590708e25f8baab6",
+      "text": "Anmeldedaten eingeben",
+      "state": "ai"
+    },
+    {
+      "id": "flutter.backupActive",
+      "en": "In use here",
+      "group": "Connections & sync",
+      "revision": "4c20723aadbd1daa",
+      "text": "Hier in Gebrauch",
+      "state": "ai"
+    },
+    {
+      "id": "flutter.backupKeepCurrent",
+      "en": "Keep current server settings",
+      "group": "Connections & sync",
+      "revision": "60188ed4b44d64ee",
+      "text": "Aktuelle Servereinstellungen beibehalten",
+      "state": "ai"
+    },
+    {
+      "id": "flutter.backupPassword",
+      "en": "Manage password",
+      "group": "Connections & sync",
+      "revision": "a38e4dc8739ab9f6",
+      "text": "Passwort verwalten",
+      "state": "ai"
+    },
+    {
+      "id": "flutter.backupUnlock",
+      "en": "Verify and continue",
+      "group": "Connections & sync",
+      "revision": "a87ef06031a0fa5e",
+      "text": "Prüfen und fortfahren",
+      "state": "ai"
+    },
+    {
+      "id": "flutter.backupVersionKey",
+      "en": "Enter this version’s password",
+      "group": "Connections & sync",
+      "revision": "fcf8a2347ac0b334",
+      "text": "Passwort dieser Version eingeben",
+      "state": "ai"
+    },
+    {
+      "id": "flutter.backupRemoveKey",
+      "en": "Remove version password",
+      "group": "Connections & sync",
+      "revision": "074e25de6aac94b0",
+      "text": "Versionspasswort entfernen",
+      "state": "ai"
+    },
+    {
+      "id": "flutter.backupCreate",
+      "en": "Create a new backup and enable sync",
+      "group": "Connections & sync",
+      "revision": "b693679858423938",
+      "text": "Neue Sicherung erstellen und Synchronisierung aktivieren",
+      "state": "ai"
+    },
+    {
+      "id": "flutter.backupDelete",
+      "en": "Delete this backup",
+      "group": "Connections & sync",
+      "revision": "0526133b19d90803",
+      "text": "Diese Sicherung löschen",
+      "state": "ai"
+    },
+    {
+      "id": "flutter.backupDeleteAll",
+      "en": "Delete entire encrypted backup",
+      "group": "Connections & sync",
+      "revision": "def74edca5ded82c",
+      "text": "Gesamte verschlüsselte Sicherung löschen",
+      "state": "ai"
+    },
+    {
+      "id": "flutter.backupDeleteLive",
+      "en": "Permanently delete this sync copy? Its historical versions and local data will be kept.",
+      "group": "Connections & sync",
+      "revision": "8d76f71e4690726c",
+      "text": "Diese Synchronisierungskopie endgültig löschen? Frühere Versionen und lokale Daten bleiben erhalten.",
+      "state": "ai"
+    },
+    {
+      "id": "flutter.backupDeleteFile",
+      "en": "This file is locked. Continuing permanently deletes its sync data and all versions. Unlock it first to keep other versions.",
+      "group": "Connections & sync",
+      "revision": "82c111ceb5550852",
+      "text": "Die Datei ist gesperrt. Alle enthaltenen Daten und Versionen werden endgültig gelöscht. Zum Behalten anderer Versionen zuerst entsperren.",
+      "state": "ai"
+    },
+    {
+      "id": "flutter.backupWarning",
+      "en": "Selected items can replace local data. Automatic sync will pause if connected. You may need to sign in to new servers and sync tracks before restoring their libraries.",
+      "group": "Connections & sync",
+      "revision": "504924aa983b8245",
+      "text": "Die Auswahl kann lokale Daten überschreiben. Die automatische Synchronisierung wird pausiert. Melde dich ggf. bei neuen Servern an und synchronisiere die Titel, bevor du Bibliotheken wiederherstellst.",
+      "state": "ai"
+    },
+    {
+      "id": "flutter.backupUnavailable",
+      "en": "Library unavailable or ambiguous. Check your servers and sync tracks.",
+      "group": "Connections & sync",
+      "revision": "d3ca2c74d032abd5",
+      "text": "Bibliothek nicht verfügbar oder mehrdeutig. Prüfe die Server und synchronisiere die Titel.",
+      "state": "ai"
+    },
+    {
+      "id": "flutter.backupPartial",
+      "en": "Restore interrupted. Some items may have been saved. Check your local data.",
+      "group": "Connections & sync",
+      "revision": "31f2ad01fbcceffc",
+      "text": "Wiederherstellung unterbrochen. Prüfe deine lokalen Daten, einige Elemente wurden eventuell gespeichert.",
+      "state": "ai"
+    },
+    {
+      "id": "flutter.backupPrepare",
+      "en": "Preparing backup",
+      "group": "Connections & sync",
+      "revision": "a230c528e6fb5f1f",
+      "text": "Sicherung wird vorbereitet",
+      "state": "ai"
+    },
+    {
+      "id": "flutter.backupCollect",
+      "en": "Collecting library data",
+      "group": "Connections & sync",
+      "revision": "5e26e0853af2474b",
+      "text": "Bibliotheksdaten werden gesammelt",
+      "state": "ai"
+    },
+    {
+      "id": "flutter.backupUpload",
+      "en": "Uploading backup",
+      "group": "Connections & sync",
+      "revision": "a32a48bd74451dc6",
+      "text": "Sicherung wird hochgeladen",
+      "state": "ai"
+    },
+    {
+      "id": "flutter.backupRead",
+      "en": "Reading backup",
+      "group": "Connections & sync",
+      "revision": "390ec13acd673bfa",
+      "text": "Sicherung wird gelesen",
+      "state": "ai"
+    },
+    {
+      "id": "flutter.backupCheck",
+      "en": "Checking libraries",
+      "group": "Connections & sync",
+      "revision": "9d9bff1fcfb1409e",
+      "text": "Bibliotheken werden geprüft",
+      "state": "ai"
+    },
+    {
+      "id": "flutter.backupWrite",
+      "en": "Restoring",
+      "group": "Connections & sync",
+      "revision": "42d092a26f159aeb",
+      "text": "Wiederherstellung läuft",
+      "state": "ai"
+    },
+    {
       "id": "flutter.cloudAutoServers",
       "en": "Automatic server backups",
       "group": "Connections & sync",
@@ -374,10 +574,10 @@
     },
     {
       "id": "flutter.cloudRestorePrompt",
-      "en": "Restoring will enable automatic sync. Continue?",
+      "en": "View available backups? Browsing and restoring keep sync off.",
       "group": "Accounts & membership",
-      "revision": "69254bde599a2619",
-      "text": "Die Wiederherstellung aktiviert die automatische Synchronisierung. Fortfahren?",
+      "revision": "d6be9ffd2f843b06",
+      "text": "Sicherungen anzeigen? Die Synchronisierung bleibt beim Anzeigen und Wiederherstellen deaktiviert.",
       "state": "ai"
     },
     {
@@ -390,10 +590,10 @@
     },
     {
       "id": "flutter.cloudRestoreAction",
-      "en": "Restore and enable sync",
+      "en": "Choose backup",
       "group": "Accounts & membership",
-      "revision": "511d2c43f92a6470",
-      "text": "wiederherstellen und synchronisieren aktivieren",
+      "revision": "4fb036643c5cd1a1",
+      "text": "Sicherung auswählen",
       "state": "ai"
     },
     {
@@ -662,10 +862,10 @@
     },
     {
       "id": "flutter.cloudBackupBrowse",
-      "en": "Viewing the directory does not enable sync. Restoring requires sync and the original key.",
+      "en": "Select a backup to see what you can restore. Sync stays off.",
       "group": "Connections & sync",
-      "revision": "2ef5689eb05e359c",
-      "text": "Das Anzeigen der Versionsliste aktiviert die Synchronisierung nicht. Zum Wiederherstellen sind die Synchronisierung und der ursprüngliche Schlüssel erforderlich.",
+      "revision": "247556afb190714f",
+      "text": "Wähle eine Sicherung aus, um den Inhalt zu prüfen. Die Synchronisierung bleibt aus.",
       "state": "ai"
     },
     {
@@ -726,10 +926,10 @@
     },
     {
       "id": "flutter.cloudBackupScope",
-      "en": "Shows selected items. History covers all libraries. Switch to the matching library to restore it.",
+      "en": "Choose libraries, servers and other items from each version.",
       "group": "Connections & sync",
-      "revision": "b70b7dc2f275d69b",
-      "text": "Zeigt ausgewählte Elemente an. Die Historie deckt alle Bibliotheken ab. Wechseln Sie zur passenden Bibliothek, um sie wiederherzustellen.",
+      "revision": "b34638a91e84cdb9",
+      "text": "Wähle Bibliotheken, Server und weitere Elemente je Version aus.",
       "state": "ai"
     },
     {
@@ -886,11 +1086,19 @@
     },
     {
       "id": "flutter.cloudSyncHint",
-      "en": "Only selected items sync. File library deletions sync too. Cloud preferences win on first connection.",
+      "en": "Automatic sync and Sync Now include selected items in all ready libraries, including deletions in file libraries. Only the current queue syncs. Cloud preferences take priority on first connection.",
       "group": "Connections & sync",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "0a0ce5376c07d2f8",
+      "text": "Automatische und manuelle Synchronisierung berücksichtigen ausgewählte Elemente aller bereiten Mediatheken, auch Löschungen in Dateimediatheken. Nur die aktuelle Warteschlange wird synchronisiert. Beim ersten Verbinden haben Cloud-Einstellungen Vorrang.",
+      "state": "ai"
+    },
+    {
+      "id": "flutter.cloudOtherConflicts",
+      "en": "Some items are paused due to conflicts. Switch to each affected library to resolve them. Overrides apply only to the current library.",
+      "group": "Connections & sync",
+      "revision": "1aa22fdd24fe8773",
+      "text": "Einige Elemente sind wegen Konflikten pausiert. Wechsle zur jeweiligen Mediathek, um sie zu lösen. Überschreiben betrifft nur die aktuelle Mediathek.",
+      "state": "ai"
     },
     {
       "id": "flutter.cloudSyncAuto",
@@ -14442,10 +14650,10 @@
     },
     {
       "id": "flutter.backupRestore",
-      "en": "Restore from library backup",
+      "en": "Restore selected items",
       "group": "Accounts & membership",
-      "revision": "600f7c8aeab2ba4d",
-      "text": "Wiederherstellen von Bibliothekssicherung",
+      "revision": "ee5fde52e8cbf437",
+      "text": "Auswahl wiederherstellen",
       "state": "ai"
     },
     {

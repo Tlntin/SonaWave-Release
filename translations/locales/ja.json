@@ -5,6 +5,206 @@
   "kind": "full",
   "entries": [
     {
+      "id": "flutter.backupRestored",
+      "en": "Restored to this device.",
+      "group": "Accounts & membership",
+      "revision": "95417a2be142a518",
+      "text": "この端末に復元しました。",
+      "state": "ai"
+    },
+    {
+      "id": "flutter.serverLoginNeeded",
+      "en": "Sign-in details required",
+      "group": "Accounts & membership",
+      "revision": "bbcbab14e75f1b0c",
+      "text": "ログイン情報が必要です",
+      "state": "ai"
+    },
+    {
+      "id": "flutter.serverPasswordNeeded",
+      "en": "Server password required",
+      "group": "Connections & sync",
+      "revision": "73caa33605a1e9ee",
+      "text": "サーバーのパスワードが必要です",
+      "state": "ai"
+    },
+    {
+      "id": "flutter.serverLoginHelp",
+      "en": "Check the address, enter your username and password, save, then select this server again.",
+      "group": "Accounts & membership",
+      "revision": "b9ae5eac3ab81dea",
+      "text": "アドレスを確認し、ユーザー名とパスワードを入力して保存してから、もう一度サーバーを選んでください。",
+      "state": "ai"
+    },
+    {
+      "id": "flutter.serverLoginEdit",
+      "en": "Enter sign-in details",
+      "group": "Accounts & membership",
+      "revision": "1cd7cfeb8888899a",
+      "text": "ログイン情報を入力",
+      "state": "ai"
+    },
+    {
+      "id": "flutter.backupActive",
+      "en": "In use here",
+      "group": "Connections & sync",
+      "revision": "2b30bb97b0dbc894",
+      "text": "この端末で使用中",
+      "state": "ai"
+    },
+    {
+      "id": "flutter.backupKeepCurrent",
+      "en": "Keep current server settings",
+      "group": "Connections & sync",
+      "revision": "17ea806a5a4eba5b",
+      "text": "現在のサーバー設定を保持",
+      "state": "ai"
+    },
+    {
+      "id": "flutter.backupPassword",
+      "en": "Manage password",
+      "group": "Connections & sync",
+      "revision": "10f60c3b8b06154f",
+      "text": "パスワードを管理",
+      "state": "ai"
+    },
+    {
+      "id": "flutter.backupUnlock",
+      "en": "Verify and continue",
+      "group": "Connections & sync",
+      "revision": "19e01601d4418854",
+      "text": "確認して続ける",
+      "state": "ai"
+    },
+    {
+      "id": "flutter.backupVersionKey",
+      "en": "Enter this version’s password",
+      "group": "Connections & sync",
+      "revision": "160529241ae2f182",
+      "text": "このバージョンのパスワードを入力",
+      "state": "ai"
+    },
+    {
+      "id": "flutter.backupRemoveKey",
+      "en": "Remove version password",
+      "group": "Connections & sync",
+      "revision": "1de2055373db1b1d",
+      "text": "個別のパスワードを削除",
+      "state": "ai"
+    },
+    {
+      "id": "flutter.backupCreate",
+      "en": "Create a new backup and enable sync",
+      "group": "Connections & sync",
+      "revision": "d332a93b48dfbacd",
+      "text": "新規バックアップを作成して同期を有効にする",
+      "state": "ai"
+    },
+    {
+      "id": "flutter.backupDelete",
+      "en": "Delete this backup",
+      "group": "Connections & sync",
+      "revision": "70708f78921dc0fb",
+      "text": "このバックアップを削除",
+      "state": "ai"
+    },
+    {
+      "id": "flutter.backupDeleteAll",
+      "en": "Delete entire encrypted backup",
+      "group": "Connections & sync",
+      "revision": "f8c6ad51113f7394",
+      "text": "暗号化されたバックアップ全体を削除",
+      "state": "ai"
+    },
+    {
+      "id": "flutter.backupDeleteLive",
+      "en": "Permanently delete this sync copy? Its historical versions and local data will be kept.",
+      "group": "Connections & sync",
+      "revision": "6fed66a22adad790",
+      "text": "この同期コピーを完全に削除しますか？過去のバージョンと端末のデータは保持されます。",
+      "state": "ai"
+    },
+    {
+      "id": "flutter.backupDeleteFile",
+      "en": "This file is locked. Continuing permanently deletes its sync data and all versions. Unlock it first to keep other versions.",
+      "group": "Connections & sync",
+      "revision": "dc4dd7c2dc23cda3",
+      "text": "ファイルがロックされています。続行すると、このファイル内の同期データと全バージョンが完全に削除されます。他のバージョンを残すには先にロックを解除してください。",
+      "state": "ai"
+    },
+    {
+      "id": "flutter.backupWarning",
+      "en": "Selected items can replace local data. Automatic sync will pause if connected. You may need to sign in to new servers and sync tracks before restoring their libraries.",
+      "group": "Connections & sync",
+      "revision": "6b0e6b04c52b0e54",
+      "text": "選択した項目で端末のデータが上書きされる場合があります。自動同期は一時停止します。新しいサーバーのライブラリを復元する前に、ログインと楽曲の同期が必要な場合があります。",
+      "state": "ai"
+    },
+    {
+      "id": "flutter.backupUnavailable",
+      "en": "Library unavailable or ambiguous. Check your servers and sync tracks.",
+      "group": "Connections & sync",
+      "revision": "4cebe54deef5e4de",
+      "text": "ライブラリを特定できません。サーバーを確認して楽曲を同期してください。",
+      "state": "ai"
+    },
+    {
+      "id": "flutter.backupPartial",
+      "en": "Restore interrupted. Some items may have been saved. Check your local data.",
+      "group": "Connections & sync",
+      "revision": "7a9ad65bf5999428",
+      "text": "復元が中断されました。一部の項目が保存された可能性があります。端末のデータを確認してください。",
+      "state": "ai"
+    },
+    {
+      "id": "flutter.backupPrepare",
+      "en": "Preparing backup",
+      "group": "Connections & sync",
+      "revision": "8f53eff153edefdb",
+      "text": "バックアップを準備中",
+      "state": "ai"
+    },
+    {
+      "id": "flutter.backupCollect",
+      "en": "Collecting library data",
+      "group": "Connections & sync",
+      "revision": "e853b79f2006434f",
+      "text": "ライブラリのデータを収集中",
+      "state": "ai"
+    },
+    {
+      "id": "flutter.backupUpload",
+      "en": "Uploading backup",
+      "group": "Connections & sync",
+      "revision": "7782d30e945ebd4d",
+      "text": "バックアップをアップロード中",
+      "state": "ai"
+    },
+    {
+      "id": "flutter.backupRead",
+      "en": "Reading backup",
+      "group": "Connections & sync",
+      "revision": "5e4297077878692b",
+      "text": "バックアップを読み込み中",
+      "state": "ai"
+    },
+    {
+      "id": "flutter.backupCheck",
+      "en": "Checking libraries",
+      "group": "Connections & sync",
+      "revision": "2b62d85a1bfa4440",
+      "text": "ライブラリを確認中",
+      "state": "ai"
+    },
+    {
+      "id": "flutter.backupWrite",
+      "en": "Restoring",
+      "group": "Connections & sync",
+      "revision": "daa881e0b7fc6599",
+      "text": "復元中",
+      "state": "ai"
+    },
+    {
       "id": "flutter.cloudAutoServers",
       "en": "Automatic server backups",
       "group": "Connections & sync",
@@ -374,10 +574,10 @@
     },
     {
       "id": "flutter.cloudRestorePrompt",
-      "en": "Restoring will enable automatic sync. Continue?",
+      "en": "View available backups? Browsing and restoring keep sync off.",
       "group": "Accounts & membership",
-      "revision": "43ae1f1a12d84411",
-      "text": "復元すると自動同期が有効になります。続行しますか？",
+      "revision": "f386a3f706877e4d",
+      "text": "バックアップを表示しますか？表示や復元を行っても同期はオフのままです。",
       "state": "ai"
     },
     {
@@ -390,10 +590,10 @@
     },
     {
       "id": "flutter.cloudRestoreAction",
-      "en": "Restore and enable sync",
+      "en": "Choose backup",
       "group": "Accounts & membership",
-      "revision": "4fc6d2601a4d8699",
-      "text": "Sync を復元してアクティブにする",
+      "revision": "974a8579ea1abe05",
+      "text": "バックアップを選択",
       "state": "ai"
     },
     {
@@ -662,10 +862,10 @@
     },
     {
       "id": "flutter.cloudBackupBrowse",
-      "en": "Viewing the directory does not enable sync. Restoring requires sync and the original key.",
+      "en": "Select a backup to see what you can restore. Sync stays off.",
       "group": "Connections & sync",
-      "revision": "734c9345d8bfbc33",
-      "text": "バージョン一覧を表示するだけでは同期は有効になりません。復元には同期を有効にし、元の鍵を使用する必要があります。",
+      "revision": "d9c4408406e25613",
+      "text": "バックアップを選んで内容を確認できます。同期はオフのままです。",
       "state": "ai"
     },
     {
@@ -726,10 +926,10 @@
     },
     {
       "id": "flutter.cloudBackupScope",
-      "en": "Shows selected items. History covers all libraries. Switch to the matching library to restore it.",
+      "en": "Choose libraries, servers and other items from each version.",
       "group": "Connections & sync",
-      "revision": "4e976801fe265996",
-      "text": "選択した項目を表示します. 歴史はすべてのライブラリをカバーします. 適合するライブラリに切り替えて復元します。",
+      "revision": "2ef92d3e8e225b94",
+      "text": "バージョンごとにライブラリやサーバーなどを選択できます。",
       "state": "ai"
     },
     {
@@ -886,10 +1086,18 @@
     },
     {
       "id": "flutter.cloudSyncHint",
-      "en": "Only selected items sync. File library deletions sync too. Cloud preferences win on first connection.",
+      "en": "Automatic sync and Sync Now include selected items in all ready libraries, including deletions in file libraries. Only the current queue syncs. Cloud preferences take priority on first connection.",
       "group": "Connections & sync",
-      "revision": "b10e595fd2e4d587",
-      "text": "選択したアイテムのみを同期します。ファイルライブラリ削除も同期します. クラウドの設定は、最初の接続で優勝します。",
+      "revision": "fb240b87b92289a8",
+      "text": "自動同期と手動同期では、準備ができたすべてのライブラリで選択した項目を同期します。ファイルのライブラリでの削除も反映されます。キューは現在のライブラリのみ同期します。初回接続時はクラウドの設定を優先します。",
+      "state": "ai"
+    },
+    {
+      "id": "flutter.cloudOtherConflicts",
+      "en": "Some items are paused due to conflicts. Switch to each affected library to resolve them. Overrides apply only to the current library.",
+      "group": "Connections & sync",
+      "revision": "43dbc2b520ecc4fe",
+      "text": "競合がある項目の同期を一時停止しました。対象のライブラリに切り替えて解決してください。上書きは現在のライブラリにのみ適用されます。",
       "state": "ai"
     },
     {
@@ -14442,10 +14650,10 @@
     },
     {
       "id": "flutter.backupRestore",
-      "en": "Restore from library backup",
+      "en": "Restore selected items",
       "group": "Accounts & membership",
-      "revision": "7c9c0e233531e642",
-      "text": "ライブラリバックアップから復元",
+      "revision": "0522a76c1785a591",
+      "text": "選択した項目を復元",
       "state": "ai"
     },
     {

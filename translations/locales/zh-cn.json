@@ -5,6 +5,206 @@
   "kind": "full",
   "entries": [
     {
+      "id": "flutter.backupRestored",
+      "en": "Restored to this device.",
+      "group": "Accounts & membership",
+      "revision": "e671a31af8423c21",
+      "text": "已恢复到本机",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.serverLoginNeeded",
+      "en": "Sign-in details required",
+      "group": "Accounts & membership",
+      "revision": "81555d10698a9e8b",
+      "text": "需要补充登录信息",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.serverPasswordNeeded",
+      "en": "Server password required",
+      "group": "Connections & sync",
+      "revision": "73e6e50e8f0b5003",
+      "text": "需要服务器登录密码",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.serverLoginHelp",
+      "en": "Check the address, enter your username and password, save, then select this server again.",
+      "group": "Accounts & membership",
+      "revision": "7c78c83015bce4fc",
+      "text": "请核对地址，补全账号和密码并保存，然后重新选择这台服务器。",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.serverLoginEdit",
+      "en": "Enter sign-in details",
+      "group": "Accounts & membership",
+      "revision": "f26aa473f5e710b5",
+      "text": "补充登录信息",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.backupActive",
+      "en": "In use here",
+      "group": "Connections & sync",
+      "revision": "f16dcfbe81c00e1d",
+      "text": "本机使用中",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.backupKeepCurrent",
+      "en": "Keep current server settings",
+      "group": "Connections & sync",
+      "revision": "9a6042d7f1835916",
+      "text": "保留当前服务器配置",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.backupPassword",
+      "en": "Manage password",
+      "group": "Connections & sync",
+      "revision": "ca88b8c515a7a3df",
+      "text": "管理密码",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.backupUnlock",
+      "en": "Verify and continue",
+      "group": "Connections & sync",
+      "revision": "7c0b606df46b47a9",
+      "text": "验证并继续",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.backupVersionKey",
+      "en": "Enter this version’s password",
+      "group": "Connections & sync",
+      "revision": "ec7420004737b321",
+      "text": "输入此版本的独立密码",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.backupRemoveKey",
+      "en": "Remove version password",
+      "group": "Connections & sync",
+      "revision": "8dd06b7d50371b8b",
+      "text": "移除独立密码",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.backupCreate",
+      "en": "Create a new backup and enable sync",
+      "group": "Connections & sync",
+      "revision": "aa7e50aab837d88f",
+      "text": "创建新备份并开启同步",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.backupDelete",
+      "en": "Delete this backup",
+      "group": "Connections & sync",
+      "revision": "5135907e18b46542",
+      "text": "删除此备份",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.backupDeleteAll",
+      "en": "Delete entire encrypted backup",
+      "group": "Connections & sync",
+      "revision": "03b909c327567c0c",
+      "text": "删除整份加密备份",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.backupDeleteLive",
+      "en": "Permanently delete this sync copy? Its historical versions and local data will be kept.",
+      "group": "Connections & sync",
+      "revision": "fcafcfd90b51a3c4",
+      "text": "永久删除此同步副本？其中的历史版本和本机数据会保留。",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.backupDeleteFile",
+      "en": "This file is locked. Continuing permanently deletes its sync data and all versions. Unlock it first to keep other versions.",
+      "group": "Connections & sync",
+      "revision": "98094369a734f662",
+      "text": "无法解密此文件。继续将永久删除其中的同步数据和所有历史版本。若要保留其他版本，请先解密。",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.backupWarning",
+      "en": "Selected items can replace local data. Automatic sync will pause if connected. You may need to sign in to new servers and sync tracks before restoring their libraries.",
+      "group": "Connections & sync",
+      "revision": "e501779b8c35a72f",
+      "text": "所选内容会覆盖相应本机数据。已连接的自动同步会暂停。新增的服务器可能需要补充登录密码并同步曲目，才能继续恢复曲库。",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.backupUnavailable",
+      "en": "Library unavailable or ambiguous. Check your servers and sync tracks.",
+      "group": "Connections & sync",
+      "revision": "4975c059da9f5f92",
+      "text": "曲库未就绪或无法唯一匹配，请检查服务器并同步曲目。",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.backupPartial",
+      "en": "Restore interrupted. Some items may have been saved. Check your local data.",
+      "group": "Connections & sync",
+      "revision": "b1e8b8999f56e3e8",
+      "text": "恢复中断，部分内容可能已写入，请核对本机数据。",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.backupPrepare",
+      "en": "Preparing backup",
+      "group": "Connections & sync",
+      "revision": "52b46adcefcfe55f",
+      "text": "正在准备备份",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.backupCollect",
+      "en": "Collecting library data",
+      "group": "Connections & sync",
+      "revision": "3851af82f3979dab",
+      "text": "正在收集曲库数据",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.backupUpload",
+      "en": "Uploading backup",
+      "group": "Connections & sync",
+      "revision": "9031824bf97f7103",
+      "text": "正在上传备份",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.backupRead",
+      "en": "Reading backup",
+      "group": "Connections & sync",
+      "revision": "811c504949297c76",
+      "text": "正在读取备份",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.backupCheck",
+      "en": "Checking libraries",
+      "group": "Connections & sync",
+      "revision": "502878cfa62a379d",
+      "text": "正在核对曲库",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.backupWrite",
+      "en": "Restoring",
+      "group": "Connections & sync",
+      "revision": "000f2434cfcca0ab",
+      "text": "正在恢复",
+      "state": "existing"
+    },
+    {
       "id": "flutter.cloudAutoServers",
       "en": "Automatic server backups",
       "group": "Connections & sync",
@@ -374,10 +574,10 @@
     },
     {
       "id": "flutter.cloudRestorePrompt",
-      "en": "Restoring will enable automatic sync. Continue?",
+      "en": "View available backups? Browsing and restoring keep sync off.",
       "group": "Accounts & membership",
-      "revision": "e17c5542934dd7c7",
-      "text": "恢复后将开启自动同步。是否继续？",
+      "revision": "2259f052767b6417",
+      "text": "查看可恢复的备份？查看和恢复都不会开启同步。",
       "state": "existing"
     },
     {
@@ -390,10 +590,10 @@
     },
     {
       "id": "flutter.cloudRestoreAction",
-      "en": "Restore and enable sync",
+      "en": "Choose backup",
       "group": "Accounts & membership",
-      "revision": "39389a6d819a50fc",
-      "text": "恢复并开启同步",
+      "revision": "a6ec13f040f2279e",
+      "text": "选择备份",
       "state": "existing"
     },
     {
@@ -662,10 +862,10 @@
     },
     {
       "id": "flutter.cloudBackupBrowse",
-      "en": "Viewing the directory does not enable sync. Restoring requires sync and the original key.",
+      "en": "Select a backup to see what you can restore. Sync stays off.",
       "group": "Connections & sync",
-      "revision": "01d167786a1d4767",
-      "text": "仅查看版本目录，不会开启同步。恢复时需开启同步并使用原密钥。",
+      "revision": "42309aa01b6de768",
+      "text": "选择备份查看可恢复的内容。查看和恢复都不会开启同步。",
       "state": "existing"
     },
     {
@@ -726,10 +926,10 @@
     },
     {
       "id": "flutter.cloudBackupScope",
-      "en": "Shows selected items. History covers all libraries. Switch to the matching library to restore it.",
+      "en": "Choose libraries, servers and other items from each version.",
       "group": "Connections & sync",
-      "revision": "c5b179b2a9ffe490",
-      "text": "显示已选项目。听歌记录包含各曲库，恢复时请先切换到对应曲库。",
+      "revision": "9858b9762831237c",
+      "text": "可按版本选择曲库、服务器和其他项目。",
       "state": "existing"
     },
     {
@@ -886,10 +1086,18 @@
     },
     {
       "id": "flutter.cloudSyncHint",
-      "en": "Only selected items sync. File library deletions sync too. Cloud preferences win on first connection.",
+      "en": "Automatic sync and Sync Now include selected items in all ready libraries, including deletions in file libraries. Only the current queue syncs. Cloud preferences take priority on first connection.",
       "group": "Connections & sync",
-      "revision": "7f589475bb961684",
-      "text": "仅同步勾选的项目。文件曲库的删除操作也会同步。首次连接优先采用云端偏好。",
+      "revision": "18cee8fff3541e5c",
+      "text": "自动同步和立即同步会处理所有已就绪曲库中勾选的项目，包括文件曲库中的删除操作。队列只同步当前曲库。首次连接优先采用云端偏好。",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudOtherConflicts",
+      "en": "Some items are paused due to conflicts. Switch to each affected library to resolve them. Overrides apply only to the current library.",
+      "group": "Connections & sync",
+      "revision": "e4ba75b55b53070f",
+      "text": "以下曲库有冲突，相关项目已暂停合并。请切换到对应曲库处理，覆盖操作只影响当前曲库。",
       "state": "existing"
     },
     {
@@ -14442,10 +14650,10 @@
     },
     {
       "id": "flutter.backupRestore",
-      "en": "Restore from library backup",
+      "en": "Restore selected items",
       "group": "Accounts & membership",
-      "revision": "6f62dd4ed6a0039c",
-      "text": "从曲库备份恢复",
+      "revision": "c94169364be10e7f",
+      "text": "恢复所选内容",
       "state": "existing"
     },
     {
