@@ -1181,6 +1181,22 @@
       "state": "ai"
     },
     {
+      "id": "flutter.cloudSyncSettings",
+      "en": "Sync settings",
+      "group": "Connections & sync",
+      "revision": "da184d2e7d7d70a0",
+      "text": "同期設定",
+      "state": "ai"
+    },
+    {
+      "id": "flutter.cloudSyncItems",
+      "en": "What to sync",
+      "group": "Connections & sync",
+      "revision": "1889062786159822",
+      "text": "同期する項目",
+      "state": "ai"
+    },
+    {
       "id": "flutter.cloudSyncTitle",
       "en": "Cloud sync",
       "group": "Connections & sync",

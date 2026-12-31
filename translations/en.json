@@ -735,6 +735,16 @@
     "group": "Connections & sync"
   },
   {
+    "id": "flutter.cloudSyncSettings",
+    "en": "Sync settings",
+    "group": "Connections & sync"
+  },
+  {
+    "id": "flutter.cloudSyncItems",
+    "en": "What to sync",
+    "group": "Connections & sync"
+  },
+  {
     "id": "flutter.cloudSyncTitle",
     "en": "Cloud sync",
     "group": "Connections & sync"

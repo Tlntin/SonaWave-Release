@@ -1181,6 +1181,22 @@
       "state": "existing"
     },
     {
+      "id": "flutter.cloudSyncSettings",
+      "en": "Sync settings",
+      "group": "Connections & sync",
+      "revision": "d798e9dfd9880472",
+      "text": "同步设置",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudSyncItems",
+      "en": "What to sync",
+      "group": "Connections & sync",
+      "revision": "bc62d6affdaaba54",
+      "text": "同步内容",
+      "state": "existing"
+    },
+    {
       "id": "flutter.cloudSyncTitle",
       "en": "Cloud sync",
       "group": "Connections & sync",
