@@ -41325,10 +41325,10 @@
     },
     {
       "id": "harmonyos.lyric_calibrate_delta_label",
-      "en": "This move",
+      "en": "Adjustment",
       "group": "Lyrics & subtitles",
-      "revision": "7e9b013a8b6ac767",
-      "text": "本次拖动",
+      "revision": "568f1241daf4c8ee",
+      "text": "本次调整",
       "state": "existing"
     },
     {
@@ -41349,18 +41349,18 @@
     },
     {
       "id": "harmonyos.lyric_nudge_back",
-      "en": "−0.5s",
+      "en": "Earlier by %s seconds",
       "group": "Lyrics & subtitles",
-      "revision": "59e860dcaf55a134",
-      "text": "−0.5秒",
+      "revision": "8f1a4646411ac5d1",
+      "text": "提前 %s 秒",
       "state": "existing"
     },
     {
       "id": "harmonyos.lyric_nudge_forward",
-      "en": "+0.5s",
+      "en": "Later by %s seconds",
       "group": "Lyrics & subtitles",
-      "revision": "e1eadca5711dc984",
-      "text": "+0.5秒",
+      "revision": "2ca0b0ba0d1cef50",
+      "text": "延后 %s 秒",
       "state": "existing"
     },
     {
@@ -50274,6 +50274,46 @@
       "group": "Library & metadata",
       "revision": "2c3ee7f82a291897",
       "text": "用这个目录当曲库",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.cloud_storage_used",
+      "en": "Cloud storage used %1$s / %2$s MiB",
+      "group": "Connections & sync",
+      "revision": "e3cc59d88353ed29",
+      "text": "云端已用 %1$s / %2$s MiB",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.cloud_storage_free",
+      "en": "%1$s KiB available",
+      "group": "Connections & sync",
+      "revision": "10a18ef54455b83a",
+      "text": "剩余 %1$s KiB",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.cloud_storage_low",
+      "en": "Cloud storage is at least 90% full. Remove old copies or back up fewer plays.",
+      "group": "Connections & sync",
+      "revision": "ae3c34b01fe6b239",
+      "text": "已用 90% 以上。请清理旧副本或缩小听歌记录范围。",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.cloud_storage_devices",
+      "en": "Cloud storage and device copies",
+      "group": "Connections & sync",
+      "revision": "a361dbe64daa4042",
+      "text": "云端空间与设备副本",
+      "state": "existing"
+    },
+    {
+      "id": "harmonyos.cloud_storage_this",
+      "en": "This device · %1$s",
+      "group": "Connections & sync",
+      "revision": "14ca04eecbd2128f",
+      "text": "本机 · %1$s",
       "state": "existing"
     }
   ]

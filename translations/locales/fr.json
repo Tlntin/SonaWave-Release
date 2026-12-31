@@ -41325,10 +41325,10 @@
     },
     {
       "id": "harmonyos.lyric_calibrate_delta_label",
-      "en": "This move",
+      "en": "Adjustment",
       "group": "Lyrics & subtitles",
-      "revision": "55887658bcd5649b",
-      "text": "Ce mouvement",
+      "revision": "4e29acd212d79180",
+      "text": "Décalage",
       "state": "ai"
     },
     {
@@ -41349,18 +41349,18 @@
     },
     {
       "id": "harmonyos.lyric_nudge_back",
-      "en": "−0.5s",
+      "en": "Earlier by %s seconds",
       "group": "Lyrics & subtitles",
-      "revision": "e59ae6a6a57525cf",
-      "text": "−0,5s",
+      "revision": "72f34dfd68fdc05b",
+      "text": "Avancer de %s seconde",
       "state": "ai"
     },
     {
       "id": "harmonyos.lyric_nudge_forward",
-      "en": "+0.5s",
+      "en": "Later by %s seconds",
       "group": "Lyrics & subtitles",
-      "revision": "7bad195052a4a9ea",
-      "text": "+0,5s",
+      "revision": "908900782cfc625d",
+      "text": "Retarder de %s seconde",
       "state": "ai"
     },
     {
@@ -50274,6 +50274,46 @@
       "group": "Library & metadata",
       "revision": "3aab53e9d3514648",
       "text": "Utilisez ce dossier comme votre bibliothèque",
+      "state": "ai"
+    },
+    {
+      "id": "harmonyos.cloud_storage_used",
+      "en": "Cloud storage used %1$s / %2$s MiB",
+      "group": "Connections & sync",
+      "revision": "c4684314292cf62c",
+      "text": "%1$s / %2$s Mio utilisés",
+      "state": "ai"
+    },
+    {
+      "id": "harmonyos.cloud_storage_free",
+      "en": "%1$s KiB available",
+      "group": "Connections & sync",
+      "revision": "8ad8114bcaa9da15",
+      "text": "%1$s Kio disponibles",
+      "state": "ai"
+    },
+    {
+      "id": "harmonyos.cloud_storage_low",
+      "en": "Cloud storage is at least 90% full. Remove old copies or back up fewer plays.",
+      "group": "Connections & sync",
+      "revision": "a8d11050faf5c077",
+      "text": "Au moins 90 % de l’espace cloud est utilisé. Supprimez des copies anciennes ou réduisez l’historique à sauvegarder.",
+      "state": "ai"
+    },
+    {
+      "id": "harmonyos.cloud_storage_devices",
+      "en": "Cloud storage and device copies",
+      "group": "Connections & sync",
+      "revision": "3f8c00ff5cbca1e6",
+      "text": "Stockage cloud et copies par appareil",
+      "state": "ai"
+    },
+    {
+      "id": "harmonyos.cloud_storage_this",
+      "en": "This device · %1$s",
+      "group": "Connections & sync",
+      "revision": "cb3bd69227c1b2d9",
+      "text": "Cet appareil · %1$s",
       "state": "ai"
     }
   ]

@@ -41325,10 +41325,10 @@
     },
     {
       "id": "harmonyos.lyric_calibrate_delta_label",
-      "en": "This move",
+      "en": "Adjustment",
       "group": "Lyrics & subtitles",
-      "revision": "57d9ef9c02199b1d",
-      "text": "Questa mossa",
+      "revision": "9cee11ca076d796a",
+      "text": "Modifica",
       "state": "ai"
     },
     {
@@ -41349,18 +41349,18 @@
     },
     {
       "id": "harmonyos.lyric_nudge_back",
-      "en": "−0.5s",
+      "en": "Earlier by %s seconds",
       "group": "Lyrics & subtitles",
-      "revision": "4aea3bea0ef80496",
-      "text": "0.5s",
+      "revision": "6dc487690fb46cfd",
+      "text": "Anticipa di %s secondi",
       "state": "ai"
     },
     {
       "id": "harmonyos.lyric_nudge_forward",
-      "en": "+0.5s",
+      "en": "Later by %s seconds",
       "group": "Lyrics & subtitles",
-      "revision": "d5e5271adacd5936",
-      "text": "+0.5s",
+      "revision": "b15d408b9e6dd408",
+      "text": "Ritarda di %s secondi",
       "state": "ai"
     },
     {
@@ -50274,6 +50274,46 @@
       "group": "Library & metadata",
       "revision": "eb6f1db288b53489",
       "text": "Usa questa cartella come libreria",
+      "state": "ai"
+    },
+    {
+      "id": "harmonyos.cloud_storage_used",
+      "en": "Cloud storage used %1$s / %2$s MiB",
+      "group": "Connections & sync",
+      "revision": "7bb80cff49a64c24",
+      "text": "%1$s / %2$s MiB usati",
+      "state": "ai"
+    },
+    {
+      "id": "harmonyos.cloud_storage_free",
+      "en": "%1$s KiB available",
+      "group": "Connections & sync",
+      "revision": "b683576733ae5537",
+      "text": "%1$s KiB disponibili",
+      "state": "ai"
+    },
+    {
+      "id": "harmonyos.cloud_storage_low",
+      "en": "Cloud storage is at least 90% full. Remove old copies or back up fewer plays.",
+      "group": "Connections & sync",
+      "revision": "9acf97c6261a7923",
+      "text": "Hai usato almeno il 90% dello spazio cloud. Elimina le vecchie copie o salva meno ascolti.",
+      "state": "ai"
+    },
+    {
+      "id": "harmonyos.cloud_storage_devices",
+      "en": "Cloud storage and device copies",
+      "group": "Connections & sync",
+      "revision": "006ea29ef9dd6b27",
+      "text": "Archiviazione cloud e copie del dispositivo",
+      "state": "ai"
+    },
+    {
+      "id": "harmonyos.cloud_storage_this",
+      "en": "This device · %1$s",
+      "group": "Connections & sync",
+      "revision": "241382cb15df4f3c",
+      "text": "Questo dispositivo · %1$s",
       "state": "ai"
     }
   ]

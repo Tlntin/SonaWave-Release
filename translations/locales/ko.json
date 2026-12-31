@@ -41325,10 +41325,10 @@
     },
     {
       "id": "harmonyos.lyric_calibrate_delta_label",
-      "en": "This move",
+      "en": "Adjustment",
       "group": "Lyrics & subtitles",
-      "revision": "1d828a6b73aafe5c",
-      "text": "이 운동은",
+      "revision": "123e238de817ea4c",
+      "text": "조정값",
       "state": "ai"
     },
     {
@@ -41349,18 +41349,18 @@
     },
     {
       "id": "harmonyos.lyric_nudge_back",
-      "en": "−0.5s",
+      "en": "Earlier by %s seconds",
       "group": "Lyrics & subtitles",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "5c51f7341c2fcc24",
+      "text": "%s초 앞당기기",
+      "state": "ai"
     },
     {
       "id": "harmonyos.lyric_nudge_forward",
-      "en": "+0.5s",
+      "en": "Later by %s seconds",
       "group": "Lyrics & subtitles",
-      "revision": "46447e39b3ec469a",
-      "text": "+ 0.5s",
+      "revision": "96d3e0356d060b30",
+      "text": "%s초 늦추기",
       "state": "ai"
     },
     {
@@ -50275,6 +50275,46 @@
       "revision": "new",
       "text": "",
       "state": "missing"
+    },
+    {
+      "id": "harmonyos.cloud_storage_used",
+      "en": "Cloud storage used %1$s / %2$s MiB",
+      "group": "Connections & sync",
+      "revision": "9f88d273d28aafef",
+      "text": "%1$s / %2$s MiB 사용 중",
+      "state": "ai"
+    },
+    {
+      "id": "harmonyos.cloud_storage_free",
+      "en": "%1$s KiB available",
+      "group": "Connections & sync",
+      "revision": "59d16e176b0d8780",
+      "text": "%1$s KiB 남음",
+      "state": "ai"
+    },
+    {
+      "id": "harmonyos.cloud_storage_low",
+      "en": "Cloud storage is at least 90% full. Remove old copies or back up fewer plays.",
+      "group": "Connections & sync",
+      "revision": "0c06081c782512b1",
+      "text": "클라우드 공간을 90% 이상 사용했습니다. 이전 사본을 삭제하거나 백업할 재생 기록 수를 줄이세요.",
+      "state": "ai"
+    },
+    {
+      "id": "harmonyos.cloud_storage_devices",
+      "en": "Cloud storage and device copies",
+      "group": "Connections & sync",
+      "revision": "7fcf0b57334b76c7",
+      "text": "클라우드 저장 공간 및 기기별 사본",
+      "state": "ai"
+    },
+    {
+      "id": "harmonyos.cloud_storage_this",
+      "en": "This device · %1$s",
+      "group": "Connections & sync",
+      "revision": "c2ba9744e6fe2f31",
+      "text": "이 기기 · %1$s",
+      "state": "ai"
     }
   ]
 }
