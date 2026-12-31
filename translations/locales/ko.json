@@ -245,6 +245,22 @@
       "state": "missing"
     },
     {
+      "id": "flutter.cloudLiteHint",
+      "en": "SonaWave stores settings, servers, radio and the latest listening history. Radio and history changes sync daily. Restoring contacts the feeds again. Unavailable stations may be missing. Use WebDAV for other items.",
+      "group": "Connections & sync",
+      "revision": "1de00ac4e2f52763",
+      "text": "SonaWave는 설정, 서버, 라디오와 최신 청취 기록을 저장합니다. 라디오와 기록 변경 사항은 하루에 한 번 동기화합니다. 복원할 때 구독 주소에 다시 연결하며 일부 방송국이 누락될 수 있습니다. 나머지는 WebDAV를 사용하세요.",
+      "state": "ai"
+    },
+    {
+      "id": "flutter.cloudLiteRadioLimit",
+      "en": "Radio limit exceeded. Up to 100 feeds, 1,000 saved stations and 192 KiB per copy. Reduce the list or use WebDAV.",
+      "group": "Connections & sync",
+      "revision": "c01a60ff8c379bdc",
+      "text": "라디오 한도를 초과했습니다. 구독 100개, 방송국 1,000개, 사본당 192 KiB까지 가능합니다. 목록을 줄이거나 WebDAV를 사용하세요.",
+      "state": "ai"
+    },
+    {
       "id": "flutter.cloudSaveAll",
       "en": "Back up selected items with data? Each device keeps 3 server backups without passwords and 5 per other item and library. Sync data will stay unchanged.",
       "group": "Connections & sync",
@@ -989,28 +1005,52 @@
       "state": "ai"
     },
     {
+      "id": "flutter.cloudStorageUsage",
+      "en": "Used {used} / {total} MiB",
+      "group": "Connections & sync",
+      "revision": "99c82e3be417dce7",
+      "text": "{used} / {total} MiB 사용 중",
+      "state": "ai"
+    },
+    {
+      "id": "flutter.cloudStorageFree",
+      "en": "{free} KiB available",
+      "group": "Connections & sync",
+      "revision": "ff3856400d574330",
+      "text": "{free} KiB 남음",
+      "state": "ai"
+    },
+    {
+      "id": "flutter.cloudStorageLow",
+      "en": "Cloud storage is at least 90% full. Remove old copies or back up fewer plays.",
+      "group": "Connections & sync",
+      "revision": "08dec9448646b77d",
+      "text": "클라우드 공간을 90% 이상 사용했습니다. 이전 사본을 삭제하거나 백업할 재생 기록 수를 줄이세요.",
+      "state": "ai"
+    },
+    {
       "id": "flutter.cloudSyncSpace",
       "en": "Cloud storage and device copies",
       "group": "Connections & sync",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "85a448f8fd20950a",
+      "text": "클라우드 저장 공간 및 기기별 사본",
+      "state": "ai"
     },
     {
       "id": "flutter.cloudSyncThis",
       "en": "This device",
       "group": "Connections & sync",
-      "revision": "358bbcff39c6ec50",
-      "text": "이 장치",
+      "revision": "a09a8f2c5af561b3",
+      "text": "이 기기",
       "state": "ai"
     },
     {
       "id": "flutter.cloudSyncDrop",
       "en": "Delete device copy",
       "group": "Connections & sync",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "a857b251f0e618da",
+      "text": "기기 사본 삭제",
+      "state": "ai"
     },
     {
       "id": "flutter.cloudSyncDropWarn",
@@ -11961,10 +12001,10 @@
     },
     {
       "id": "flutter.updateSource",
-      "en": "Update source",
+      "en": "Download source",
       "group": "Connections & sync",
-      "revision": "1f412c976d9eb5c7",
-      "text": "업데이트 소스",
+      "revision": "2f5adef77621b3f7",
+      "text": "다운로드 출처",
       "state": "ai"
     },
     {
@@ -12001,10 +12041,10 @@
     },
     {
       "id": "flutter.updateAutoCheck",
-      "en": "Check for updates on launch",
+      "en": "Check for updates automatically",
       "group": "General",
-      "revision": "23d61a566b8f6270",
-      "text": "시작 시 업데이트 확인",
+      "revision": "d6229b2c6cc19e84",
+      "text": "자동으로 업데이트 확인",
       "state": "ai"
     },
     {
@@ -12024,11 +12064,19 @@
       "state": "ai"
     },
     {
+      "id": "flutter.updateCached",
+      "en": "Offline · Last known release",
+      "group": "Downloads & cache",
+      "revision": "a3ffe372963b263b",
+      "text": "마지막으로 저장된 결과",
+      "state": "ai"
+    },
+    {
       "id": "flutter.updateFailed",
-      "en": "Couldn't check for updates. Try switching the update source.",
+      "en": "Update failed. Please try again later.",
       "group": "General",
-      "revision": "a7f1469e4733847c",
-      "text": "업데이트를 확인할 수 없습니다. 업데이트 소스를 변경해 보세요.",
+      "revision": "6009566de46748e0",
+      "text": "업데이트에 실패했습니다. 나중에 다시 시도하세요.",
       "state": "ai"
     },
     {
@@ -15414,19 +15462,27 @@
       "state": "ai"
     },
     {
-      "id": "flutter.lyricCalEarlier",
-      "en": "−0.5 s",
+      "id": "flutter.lyricCalAdjustment",
+      "en": "Adjustment",
       "group": "Lyrics & subtitles",
-      "revision": "bbce8a181fe062e2",
-      "text": "- 0.5 s",
+      "revision": "15c2e3f766de658c",
+      "text": "조정값",
+      "state": "ai"
+    },
+    {
+      "id": "flutter.lyricCalEarlier",
+      "en": "Earlier by {v} seconds",
+      "group": "Lyrics & subtitles",
+      "revision": "5ee98fecfadec73f",
+      "text": "{v}초 앞당기기",
       "state": "ai"
     },
     {
       "id": "flutter.lyricCalLater",
-      "en": "+0.5 s",
+      "en": "Later by {v} seconds",
       "group": "Lyrics & subtitles",
-      "revision": "12c3ed31634e7eba",
-      "text": "+ 0.5 s",
+      "revision": "950bf894f8830bbe",
+      "text": "{v}초 늦추기",
       "state": "ai"
     },
     {

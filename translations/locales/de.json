@@ -245,6 +245,22 @@
       "state": "ai"
     },
     {
+      "id": "flutter.cloudLiteHint",
+      "en": "SonaWave stores settings, servers, radio and the latest listening history. Radio and history changes sync daily. Restoring contacts the feeds again. Unavailable stations may be missing. Use WebDAV for other items.",
+      "group": "Connections & sync",
+      "revision": "d373d6ffbd28ca6f",
+      "text": "SonaWave speichert Einstellungen, Server, Radio und den aktuellen Hörverlauf. Radio und Verlauf werden bei Änderungen täglich synchronisiert. Beim Wiederherstellen werden die Quellen erneut abgerufen. Sender können fehlen. Verwende für andere Inhalte WebDAV.",
+      "state": "ai"
+    },
+    {
+      "id": "flutter.cloudLiteRadioLimit",
+      "en": "Radio limit exceeded. Up to 100 feeds, 1,000 saved stations and 192 KiB per copy. Reduce the list or use WebDAV.",
+      "group": "Connections & sync",
+      "revision": "1e22a497dc197b01",
+      "text": "Radiolimit überschritten. Bis zu 100 Abos, 1.000 Sender und 192 KiB pro Kopie. Liste kürzen oder WebDAV verwenden.",
+      "state": "ai"
+    },
+    {
       "id": "flutter.cloudSaveAll",
       "en": "Back up selected items with data? Each device keeps 3 server backups without passwords and 5 per other item and library. Sync data will stay unchanged.",
       "group": "Connections & sync",
@@ -986,6 +1002,30 @@
       "group": "Connections & sync",
       "revision": "95a7d415768fd08b",
       "text": "Ein anderes Gerät hat den Verlauf überschrieben. Das Zusammenführen wurde angehalten. Wähle die Richtung für das Überschreiben.",
+      "state": "ai"
+    },
+    {
+      "id": "flutter.cloudStorageUsage",
+      "en": "Used {used} / {total} MiB",
+      "group": "Connections & sync",
+      "revision": "16f5339325ff2d8d",
+      "text": "{used} / {total} MiB belegt",
+      "state": "ai"
+    },
+    {
+      "id": "flutter.cloudStorageFree",
+      "en": "{free} KiB available",
+      "group": "Connections & sync",
+      "revision": "88264b1bbd34e0b0",
+      "text": "{free} KiB frei",
+      "state": "ai"
+    },
+    {
+      "id": "flutter.cloudStorageLow",
+      "en": "Cloud storage is at least 90% full. Remove old copies or back up fewer plays.",
+      "group": "Connections & sync",
+      "revision": "484d930a4ea36b28",
+      "text": "Mindestens 90 % des Cloud-Speichers sind belegt. Entferne alte Kopien oder sichere weniger Wiedergaben.",
       "state": "ai"
     },
     {
@@ -11961,10 +12001,10 @@
     },
     {
       "id": "flutter.updateSource",
-      "en": "Update source",
+      "en": "Download source",
       "group": "Connections & sync",
-      "revision": "c5c303c8fdbf9f5d",
-      "text": "Updatequelle",
+      "revision": "49debc690b93da6d",
+      "text": "Downloadquelle",
       "state": "ai"
     },
     {
@@ -12001,10 +12041,10 @@
     },
     {
       "id": "flutter.updateAutoCheck",
-      "en": "Check for updates on launch",
+      "en": "Check for updates automatically",
       "group": "General",
-      "revision": "dd3bf322d11f940b",
-      "text": "Beim Start nach Updates suchen",
+      "revision": "b45992d65efad4f7",
+      "text": "Automatisch nach Updates suchen",
       "state": "ai"
     },
     {
@@ -12024,11 +12064,19 @@
       "state": "ai"
     },
     {
+      "id": "flutter.updateCached",
+      "en": "Offline · Last known release",
+      "group": "Downloads & cache",
+      "revision": "116873815e83a30e",
+      "text": "Zuletzt gespeicherter Stand",
+      "state": "ai"
+    },
+    {
       "id": "flutter.updateFailed",
-      "en": "Couldn't check for updates. Try switching the update source.",
+      "en": "Update failed. Please try again later.",
       "group": "General",
-      "revision": "74cec229dad04f1c",
-      "text": "Suche nach Updates fehlgeschlagen. Versuche es mit einer anderen Updatequelle.",
+      "revision": "bff11e1888ef8a83",
+      "text": "Update fehlgeschlagen. Bitte später erneut versuchen.",
       "state": "ai"
     },
     {
@@ -15414,19 +15462,27 @@
       "state": "ai"
     },
     {
-      "id": "flutter.lyricCalEarlier",
-      "en": "−0.5 s",
+      "id": "flutter.lyricCalAdjustment",
+      "en": "Adjustment",
       "group": "Lyrics & subtitles",
-      "revision": "9ce11d6c77695fe6",
-      "text": "−0,5 s",
+      "revision": "acc3823cff1b9b0f",
+      "text": "Änderung",
+      "state": "ai"
+    },
+    {
+      "id": "flutter.lyricCalEarlier",
+      "en": "Earlier by {v} seconds",
+      "group": "Lyrics & subtitles",
+      "revision": "82e8aec7e73fde22",
+      "text": "{v} Sekunden früher",
       "state": "ai"
     },
     {
       "id": "flutter.lyricCalLater",
-      "en": "+0.5 s",
+      "en": "Later by {v} seconds",
       "group": "Lyrics & subtitles",
-      "revision": "b17a81be11e56e1d",
-      "text": "+0,5 s",
+      "revision": "e2879b7581db8e54",
+      "text": "{v} Sekunden später",
       "state": "ai"
     },
     {

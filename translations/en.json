@@ -150,6 +150,16 @@
     "group": "Connections & sync"
   },
   {
+    "id": "flutter.cloudLiteHint",
+    "en": "SonaWave stores settings, servers, radio and the latest listening history. Radio and history changes sync daily. Restoring contacts the feeds again. Unavailable stations may be missing. Use WebDAV for other items.",
+    "group": "Connections & sync"
+  },
+  {
+    "id": "flutter.cloudLiteRadioLimit",
+    "en": "Radio limit exceeded. Up to 100 feeds, 1,000 saved stations and 192 KiB per copy. Reduce the list or use WebDAV.",
+    "group": "Connections & sync"
+  },
+  {
     "id": "flutter.cloudSaveAll",
     "en": "Back up selected items with data? Each device keeps 3 server backups without passwords and 5 per other item and library. Sync data will stay unchanged.",
     "group": "Connections & sync"
@@ -612,6 +622,21 @@
   {
     "id": "flutter.cloudSyncConflict",
     "en": "History was replaced elsewhere. Merging paused. Choose a direction.",
+    "group": "Connections & sync"
+  },
+  {
+    "id": "flutter.cloudStorageUsage",
+    "en": "Used {used} / {total} MiB",
+    "group": "Connections & sync"
+  },
+  {
+    "id": "flutter.cloudStorageFree",
+    "en": "{free} KiB available",
+    "group": "Connections & sync"
+  },
+  {
+    "id": "flutter.cloudStorageLow",
+    "en": "Cloud storage is at least 90% full. Remove old copies or back up fewer plays.",
     "group": "Connections & sync"
   },
   {
@@ -7507,7 +7532,7 @@
   },
   {
     "id": "flutter.updateSource",
-    "en": "Update source",
+    "en": "Download source",
     "group": "Connections & sync"
   },
   {
@@ -7532,7 +7557,7 @@
   },
   {
     "id": "flutter.updateAutoCheck",
-    "en": "Check for updates on launch",
+    "en": "Check for updates automatically",
     "group": "General"
   },
   {
@@ -7546,8 +7571,13 @@
     "group": "General"
   },
   {
+    "id": "flutter.updateCached",
+    "en": "Offline · Last known release",
+    "group": "Downloads & cache"
+  },
+  {
     "id": "flutter.updateFailed",
-    "en": "Couldn't check for updates. Try switching the update source.",
+    "en": "Update failed. Please try again later.",
     "group": "General"
   },
   {
@@ -9694,13 +9724,18 @@
     "group": "Lyrics & subtitles"
   },
   {
+    "id": "flutter.lyricCalAdjustment",
+    "en": "Adjustment",
+    "group": "Lyrics & subtitles"
+  },
+  {
     "id": "flutter.lyricCalEarlier",
-    "en": "−0.5 s",
+    "en": "Earlier by {v} seconds",
     "group": "Lyrics & subtitles"
   },
   {
     "id": "flutter.lyricCalLater",
-    "en": "+0.5 s",
+    "en": "Later by {v} seconds",
     "group": "Lyrics & subtitles"
   },
   {

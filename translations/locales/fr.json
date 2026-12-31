@@ -245,6 +245,22 @@
       "state": "ai"
     },
     {
+      "id": "flutter.cloudLiteHint",
+      "en": "SonaWave stores settings, servers, radio and the latest listening history. Radio and history changes sync daily. Restoring contacts the feeds again. Unavailable stations may be missing. Use WebDAV for other items.",
+      "group": "Connections & sync",
+      "revision": "7e76d18da53cf0b2",
+      "text": "SonaWave conserve les réglages, serveurs, radios et le dernier historique. Radios et historique sont synchronisés chaque jour en cas de changement. La restauration relit les sources. Des stations peuvent manquer. Utilisez WebDAV pour le reste.",
+      "state": "ai"
+    },
+    {
+      "id": "flutter.cloudLiteRadioLimit",
+      "en": "Radio limit exceeded. Up to 100 feeds, 1,000 saved stations and 192 KiB per copy. Reduce the list or use WebDAV.",
+      "group": "Connections & sync",
+      "revision": "3e8ba03415746bf0",
+      "text": "Limite radio dépassée. Maximum de 100 abonnements, 1 000 stations et 192 Kio par copie. Réduisez la liste ou utilisez WebDAV.",
+      "state": "ai"
+    },
+    {
       "id": "flutter.cloudSaveAll",
       "en": "Back up selected items with data? Each device keeps 3 server backups without passwords and 5 per other item and library. Sync data will stay unchanged.",
       "group": "Connections & sync",
@@ -989,27 +1005,51 @@
       "state": "ai"
     },
     {
+      "id": "flutter.cloudStorageUsage",
+      "en": "Used {used} / {total} MiB",
+      "group": "Connections & sync",
+      "revision": "c99bf24b70738a7f",
+      "text": "{used} / {total} Mio utilisés",
+      "state": "ai"
+    },
+    {
+      "id": "flutter.cloudStorageFree",
+      "en": "{free} KiB available",
+      "group": "Connections & sync",
+      "revision": "69907606bb99c3e7",
+      "text": "{free} Kio disponibles",
+      "state": "ai"
+    },
+    {
+      "id": "flutter.cloudStorageLow",
+      "en": "Cloud storage is at least 90% full. Remove old copies or back up fewer plays.",
+      "group": "Connections & sync",
+      "revision": "2a57f611d39a307d",
+      "text": "Au moins 90 % de l’espace cloud est utilisé. Supprimez des copies anciennes ou réduisez l’historique à sauvegarder.",
+      "state": "ai"
+    },
+    {
       "id": "flutter.cloudSyncSpace",
       "en": "Cloud storage and device copies",
       "group": "Connections & sync",
-      "revision": "c0f00534f0d2b752",
-      "text": "Stockage en nuage et copies des périphériques",
+      "revision": "12ddc7be7a4f4aaf",
+      "text": "Stockage cloud et copies par appareil",
       "state": "ai"
     },
     {
       "id": "flutter.cloudSyncThis",
       "en": "This device",
       "group": "Connections & sync",
-      "revision": "f7665089ddff23a1",
-      "text": "Ce dispositif",
+      "revision": "1f95dab82c2bd701",
+      "text": "Cet appareil",
       "state": "ai"
     },
     {
       "id": "flutter.cloudSyncDrop",
       "en": "Delete device copy",
       "group": "Connections & sync",
-      "revision": "e059b78b3723b685",
-      "text": "Supprimer copie du périphérique",
+      "revision": "83066741a21a45ab",
+      "text": "Supprimer la copie de cet appareil",
       "state": "ai"
     },
     {
@@ -11961,10 +12001,10 @@
     },
     {
       "id": "flutter.updateSource",
-      "en": "Update source",
+      "en": "Download source",
       "group": "Connections & sync",
-      "revision": "63e69f4b68468590",
-      "text": "Source des mises à jour",
+      "revision": "fb8822e9cd6e0167",
+      "text": "Source de téléchargement",
       "state": "ai"
     },
     {
@@ -12001,10 +12041,10 @@
     },
     {
       "id": "flutter.updateAutoCheck",
-      "en": "Check for updates on launch",
+      "en": "Check for updates automatically",
       "group": "General",
-      "revision": "128c75a98b5617b4",
-      "text": "Vérifier les mises à jour au démarrage",
+      "revision": "fc1d60aa733d4568",
+      "text": "Rechercher automatiquement les mises à jour",
       "state": "ai"
     },
     {
@@ -12024,11 +12064,19 @@
       "state": "ai"
     },
     {
+      "id": "flutter.updateCached",
+      "en": "Offline · Last known release",
+      "group": "Downloads & cache",
+      "revision": "d6d6d42e1d265f5d",
+      "text": "Dernier résultat enregistré",
+      "state": "ai"
+    },
+    {
       "id": "flutter.updateFailed",
-      "en": "Couldn't check for updates. Try switching the update source.",
+      "en": "Update failed. Please try again later.",
       "group": "General",
-      "revision": "4365b59377f8af79",
-      "text": "Impossible de vérifier les mises à jour. Essayez une autre source.",
+      "revision": "fadfe3f3ffc6abc7",
+      "text": "Échec de la mise à jour. Réessayez plus tard.",
       "state": "ai"
     },
     {
@@ -15414,19 +15462,27 @@
       "state": "ai"
     },
     {
-      "id": "flutter.lyricCalEarlier",
-      "en": "−0.5 s",
+      "id": "flutter.lyricCalAdjustment",
+      "en": "Adjustment",
       "group": "Lyrics & subtitles",
-      "revision": "9ce11d6c77695fe6",
-      "text": "−0,5 s",
+      "revision": "9a84564d7b841545",
+      "text": "Décalage",
+      "state": "ai"
+    },
+    {
+      "id": "flutter.lyricCalEarlier",
+      "en": "Earlier by {v} seconds",
+      "group": "Lyrics & subtitles",
+      "revision": "23987c88a8370e87",
+      "text": "Avancer de {v} seconde",
       "state": "ai"
     },
     {
       "id": "flutter.lyricCalLater",
-      "en": "+0.5 s",
+      "en": "Later by {v} seconds",
       "group": "Lyrics & subtitles",
-      "revision": "b17a81be11e56e1d",
-      "text": "+0,5 s",
+      "revision": "548797ae678368bb",
+      "text": "Retarder de {v} seconde",
       "state": "ai"
     },
     {

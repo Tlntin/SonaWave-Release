@@ -245,6 +245,22 @@
       "state": "existing"
     },
     {
+      "id": "flutter.cloudLiteHint",
+      "en": "SonaWave stores settings, servers, radio and the latest listening history. Radio and history changes sync daily. Restoring contacts the feeds again. Unavailable stations may be missing. Use WebDAV for other items.",
+      "group": "Connections & sync",
+      "revision": "872a65054f7220ca",
+      "text": "听澜盒服务器仅支持设置、服务器配置、电台和听歌记录。电台和记录有变化时每天同步一次。只保留最新听歌记录。恢复时设备会重新访问订阅链接，失效的来源可能无法恢复。其他项目请使用 WebDAV。",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudLiteRadioLimit",
+      "en": "Radio limit exceeded. Up to 100 feeds, 1,000 saved stations and 192 KiB per copy. Reduce the list or use WebDAV.",
+      "group": "Connections & sync",
+      "revision": "f84a14f70faf60f3",
+      "text": "电台备份超限。最多 100 个订阅、1,000 个独立电台，每份 192 KiB。请减少内容或使用 WebDAV。",
+      "state": "existing"
+    },
+    {
       "id": "flutter.cloudSaveAll",
       "en": "Back up selected items with data? Each device keeps 3 server backups without passwords and 5 per other item and library. Sync data will stay unchanged.",
       "group": "Connections & sync",
@@ -986,6 +1002,30 @@
       "group": "Connections & sync",
       "revision": "dce597a14eff75c8",
       "text": "其他设备覆盖了历史。已暂停合并，请选择覆盖方向。",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudStorageUsage",
+      "en": "Used {used} / {total} MiB",
+      "group": "Connections & sync",
+      "revision": "cda7cee93f8c15ea",
+      "text": "已用 {used} / {total} MiB",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudStorageFree",
+      "en": "{free} KiB available",
+      "group": "Connections & sync",
+      "revision": "bfb7065e41fe3170",
+      "text": "剩余 {free} KiB",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.cloudStorageLow",
+      "en": "Cloud storage is at least 90% full. Remove old copies or back up fewer plays.",
+      "group": "Connections & sync",
+      "revision": "76a9245cbfa19c8d",
+      "text": "云端空间已用 90% 以上。请清理旧副本或缩小听歌记录范围。",
       "state": "existing"
     },
     {
@@ -11961,10 +12001,10 @@
     },
     {
       "id": "flutter.updateSource",
-      "en": "Update source",
+      "en": "Download source",
       "group": "Connections & sync",
-      "revision": "425ff2f23794025b",
-      "text": "更新来源",
+      "revision": "0ee636d1f292f47d",
+      "text": "下载来源",
       "state": "existing"
     },
     {
@@ -12001,10 +12041,10 @@
     },
     {
       "id": "flutter.updateAutoCheck",
-      "en": "Check for updates on launch",
+      "en": "Check for updates automatically",
       "group": "General",
-      "revision": "d7622080ad52c11f",
-      "text": "启动时自动检查更新",
+      "revision": "2b02d852fcc9c8dc",
+      "text": "自动检查更新",
       "state": "existing"
     },
     {
@@ -12024,11 +12064,19 @@
       "state": "existing"
     },
     {
+      "id": "flutter.updateCached",
+      "en": "Offline · Last known release",
+      "group": "Downloads & cache",
+      "revision": "cc4e5580ccbac8f1",
+      "text": "暂时无法联网，显示上次查询结果",
+      "state": "existing"
+    },
+    {
       "id": "flutter.updateFailed",
-      "en": "Couldn't check for updates. Try switching the update source.",
+      "en": "Update failed. Please try again later.",
       "group": "General",
-      "revision": "d1445a887eba652a",
-      "text": "检查更新失败，可以换个更新来源再试",
+      "revision": "67e853e363913600",
+      "text": "更新失败，请稍后重试",
       "state": "existing"
     },
     {
@@ -15414,19 +15462,27 @@
       "state": "existing"
     },
     {
-      "id": "flutter.lyricCalEarlier",
-      "en": "−0.5 s",
+      "id": "flutter.lyricCalAdjustment",
+      "en": "Adjustment",
       "group": "Lyrics & subtitles",
-      "revision": "c2aecfb4bf916659",
-      "text": "−0.5秒",
+      "revision": "598bf3e9bc4d1288",
+      "text": "本次调整",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.lyricCalEarlier",
+      "en": "Earlier by {v} seconds",
+      "group": "Lyrics & subtitles",
+      "revision": "4d1988f38ca1127b",
+      "text": "提前 {v} 秒",
       "state": "existing"
     },
     {
       "id": "flutter.lyricCalLater",
-      "en": "+0.5 s",
+      "en": "Later by {v} seconds",
       "group": "Lyrics & subtitles",
-      "revision": "df9a47ad1b07d285",
-      "text": "+0.5秒",
+      "revision": "6391eb9b62849c08",
+      "text": "延后 {v} 秒",
       "state": "existing"
     },
     {
