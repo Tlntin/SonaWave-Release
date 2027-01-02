@@ -9846,10 +9846,10 @@
     },
     {
       "id": "flutter.accountDevicesUsed",
-      "en": "Devices {used}/{slots}",
+      "en": "Device slots {used}/{slots}",
       "group": "Accounts & membership",
-      "revision": "279b234c86115abf",
-      "text": "デバイス {used}/{slots}",
+      "revision": "903b159bb2d2c88e",
+      "text": "デバイス枠 {used}/{slots}",
       "state": "ai"
     },
     {
@@ -9961,32 +9961,32 @@
       "id": "flutter.vipBuyDevice",
       "en": "Add 1 device",
       "group": "Accounts & membership",
-      "revision": "38b7c26b73936cd9",
-      "text": "1 デバイス追加",
+      "revision": "9c3b5bf273f6a546",
+      "text": "デバイスを 1 台追加",
       "state": "ai"
     },
     {
       "id": "flutter.vipBuyDeviceHint",
       "en": "One more device on your membership",
       "group": "Accounts & membership",
-      "revision": "6cde1907bc3cd645",
-      "text": "あなたのメンバーシップのためのもう一つのデバイス",
+      "revision": "d571412c7bc655d4",
+      "text": "会員特典を使えるデバイスを 1 台増やします",
       "state": "ai"
     },
     {
       "id": "flutter.vipBuyAnother",
       "en": "Buy another lifetime membership",
       "group": "Accounts & membership",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "92bae17d772a884d",
+      "text": "永久会員権をもう 1 件購入",
+      "state": "ai"
     },
     {
       "id": "flutter.vipBuyAnotherHint",
       "en": "+5 devices",
       "group": "Accounts & membership",
-      "revision": "ceb9573fd59689df",
-      "text": "+5 デバイス",
+      "revision": "a2eb5d864b22cc98",
+      "text": "デバイスを 5 台追加",
       "state": "ai"
     },
     {
@@ -10542,27 +10542,51 @@
       "state": "ai"
     },
     {
-      "id": "flutter.devicesUsedSummary",
-      "en": "{used}/{slots} in use · {left} removals left in 7 days",
+      "id": "flutter.devicesRemovalsLeft",
+      "en": "{left} removals left in 7 days",
       "group": "General",
-      "revision": "a63b498198e5e012",
-      "text": "{used}/{slots} 使用中 · 7 日間で残った削除件数 {left}",
+      "revision": "dabffd543bc3025f",
+      "text": "7 日間であと {left} 回解除できます",
+      "state": "ai"
+    },
+    {
+      "id": "flutter.devicesOverLimit",
+      "en": "{count} over limit",
+      "group": "General",
+      "revision": "8e54bb37abd2de70",
+      "text": "{count} 台超過",
+      "state": "ai"
+    },
+    {
+      "id": "flutter.devicesBreakdown",
+      "en": "Linked: {total} · Play exemptions: {exempt}",
+      "group": "General",
+      "revision": "bbd271a0f1254f70",
+      "text": "登録済み {total} 台 · Play で対象外 {exempt} 台",
+      "state": "ai"
+    },
+    {
+      "id": "flutter.devicesNextSlot",
+      "en": "Slots go to devices in the order they were linked. Next in line: {device}.",
+      "group": "General",
+      "revision": "c6f04b2dabb8488c",
+      "text": "空き枠は登録順に割り当てられます。次は「{device}」です。",
       "state": "ai"
     },
     {
       "id": "flutter.devicesThis",
       "en": "This device",
       "group": "General",
-      "revision": "ca1b30d06d69e9eb",
-      "text": "この装置",
+      "revision": "04251ea9d23d14ef",
+      "text": "このデバイス",
       "state": "ai"
     },
     {
       "id": "flutter.devicesPlayExempt",
       "en": "Play purchase verified · no device slot used",
       "group": "Playback & audio",
-      "revision": "72def89a20df6e4d",
-      "text": "Google Play の購入を確認しました。端末枠は消費しません",
+      "revision": "dafa55e1d6075955",
+      "text": "Play 購入確認済み · 共有枠を使用しません",
       "state": "ai"
     },
     {
@@ -10719,34 +10743,34 @@
     },
     {
       "id": "flutter.devicesOutOfSlots",
-      "en": "Not counted",
+      "en": "Waiting for a slot",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "ec80f23e3770b9d5",
+      "text": "空き待ち",
+      "state": "ai"
     },
     {
       "id": "flutter.devicesBoundAt",
       "en": "Added {bound} · last used {seen}",
       "group": "General",
-      "revision": "df17c6305ad716f0",
-      "text": "追加された {bound} · 最後に使用された {seen}",
+      "revision": "af9452afd3cb3ffe",
+      "text": "登録日 {bound} · 最終使用日 {seen}",
       "state": "ai"
     },
     {
       "id": "flutter.devicesEmpty",
       "en": "No devices yet",
       "group": "General",
-      "revision": "ccec505eaefeb522",
-      "text": "まだ装置なし",
+      "revision": "0023657fa68e93ac",
+      "text": "登録済みのデバイスはありません",
       "state": "ai"
     },
     {
       "id": "flutter.devicesMore",
       "en": "Need more devices?",
       "group": "General",
-      "revision": "f0daaf4f881abe7f",
-      "text": "もっとデバイスが必要ですか?",
+      "revision": "aca9768ec63c5334",
+      "text": "デバイス枠を増やす",
       "state": "ai"
     },
     {
@@ -10754,32 +10778,32 @@
       "en": "Remove",
       "group": "General",
       "hint": "Unlink a device",
-      "revision": "d71d69db0ce2cfd6",
-      "text": "連携を解除",
+      "revision": "9fb3b44da5d1208b",
+      "text": "解除",
       "state": "ai"
     },
     {
       "id": "flutter.devicesUnbindTitle",
       "en": "Remove {name}?",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "5dfde7b602481e49",
+      "text": "「{name}」の登録を解除しますか？",
+      "state": "ai"
     },
     {
       "id": "flutter.devicesUnbindBody",
       "en": "That device will be signed out and run as free. You can remove {left} more device(s) within the 7-day window.",
       "group": "General",
-      "revision": "8f52dd3fe02b18ba",
-      "text": "このデバイスは無料で起動し、7日間のウィンドウ内で{left}以上のデバイス(を)を削除することができます。",
+      "revision": "d5913bf67d7e27be",
+      "text": "このデバイスからログアウトし、無料版に切り替わります。7 日間であと {left} 回解除できます。",
       "state": "ai"
     },
     {
       "id": "flutter.devicesUnbindLimit",
       "en": "You've removed 5 devices in the last 7 days, try again later",
       "group": "General",
-      "revision": "4939e5d425a5580d",
-      "text": "過去 7 日間で 5 台のデバイスを削除しましたが、後で再度お試しください。",
+      "revision": "16a4e04819827bac",
+      "text": "過去 7 日間にすでに 5 台の登録を解除しました。しばらくしてからもう一度お試しください。",
       "state": "ai"
     },
     {

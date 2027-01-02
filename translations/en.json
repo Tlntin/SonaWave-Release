@@ -6181,7 +6181,7 @@
   },
   {
     "id": "flutter.accountDevicesUsed",
-    "en": "Devices {used}/{slots}",
+    "en": "Device slots {used}/{slots}",
     "group": "Accounts & membership"
   },
   {
@@ -6616,8 +6616,23 @@
     "group": "General"
   },
   {
-    "id": "flutter.devicesUsedSummary",
-    "en": "{used}/{slots} in use · {left} removals left in 7 days",
+    "id": "flutter.devicesRemovalsLeft",
+    "en": "{left} removals left in 7 days",
+    "group": "General"
+  },
+  {
+    "id": "flutter.devicesOverLimit",
+    "en": "{count} over limit",
+    "group": "General"
+  },
+  {
+    "id": "flutter.devicesBreakdown",
+    "en": "Linked: {total} · Play exemptions: {exempt}",
+    "group": "General"
+  },
+  {
+    "id": "flutter.devicesNextSlot",
+    "en": "Slots go to devices in the order they were linked. Next in line: {device}.",
     "group": "General"
   },
   {
@@ -6727,7 +6742,7 @@
   },
   {
     "id": "flutter.devicesOutOfSlots",
-    "en": "Not counted",
+    "en": "Waiting for a slot",
     "group": "General"
   },
   {

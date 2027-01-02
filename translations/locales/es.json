@@ -9846,11 +9846,11 @@
     },
     {
       "id": "flutter.accountDevicesUsed",
-      "en": "Devices {used}/{slots}",
+      "en": "Device slots {used}/{slots}",
       "group": "Accounts & membership",
-      "revision": "47901344501835d2",
-      "text": "Dispositivos {used}/{slots}",
-      "state": "ai"
+      "revision": "3128b8a4b82024a0",
+      "text": "Plazas para dispositivos {used}/{slots}",
+      "state": "existing"
     },
     {
       "id": "flutter.accountDeviceLimit",
@@ -10542,12 +10542,36 @@
       "state": "ai"
     },
     {
-      "id": "flutter.devicesUsedSummary",
-      "en": "{used}/{slots} in use · {left} removals left in 7 days",
+      "id": "flutter.devicesRemovalsLeft",
+      "en": "{left} removals left in 7 days",
       "group": "General",
-      "revision": "e64aa175d308bca6",
-      "text": "{used}/{slots} en uso · Puedes desvincular {left} dispositivos más en 7 días",
-      "state": "ai"
+      "revision": "671bed4306e65caf",
+      "text": "Quedan {left} desvinculaciones en 7 días",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.devicesOverLimit",
+      "en": "{count} over limit",
+      "group": "General",
+      "revision": "b9a975993465dd76",
+      "text": "Exceso de {count}",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.devicesBreakdown",
+      "en": "Linked: {total} · Play exemptions: {exempt}",
+      "group": "General",
+      "revision": "7d0b9dfea6314069",
+      "text": "Vinculados: {total} · Exentos por Play: {exempt}",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.devicesNextSlot",
+      "en": "Slots go to devices in the order they were linked. Next in line: {device}.",
+      "group": "General",
+      "revision": "ab4ad59950b947d9",
+      "text": "Las plazas se asignan por orden de vinculación. El siguiente dispositivo es {device}.",
+      "state": "existing"
     },
     {
       "id": "flutter.devicesThis",
@@ -10719,11 +10743,11 @@
     },
     {
       "id": "flutter.devicesOutOfSlots",
-      "en": "Not counted",
+      "en": "Waiting for a slot",
       "group": "General",
-      "revision": "45140479a6d72923",
-      "text": "No se cuenta",
-      "state": "ai"
+      "revision": "e3e17ec4b29fa151",
+      "text": "En espera de plaza",
+      "state": "existing"
     },
     {
       "id": "flutter.devicesBoundAt",

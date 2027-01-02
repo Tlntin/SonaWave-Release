@@ -9846,10 +9846,10 @@
     },
     {
       "id": "flutter.accountDevicesUsed",
-      "en": "Devices {used}/{slots}",
+      "en": "Device slots {used}/{slots}",
       "group": "Accounts & membership",
-      "revision": "987e944888d88963",
-      "text": "设备 {used}/{slots} 台",
+      "revision": "0b37e1a5ed7ead87",
+      "text": "设备名额 {used}/{slots} 台",
       "state": "existing"
     },
     {
@@ -10542,11 +10542,35 @@
       "state": "existing"
     },
     {
-      "id": "flutter.devicesUsedSummary",
-      "en": "{used}/{slots} in use · {left} removals left in 7 days",
+      "id": "flutter.devicesRemovalsLeft",
+      "en": "{left} removals left in 7 days",
       "group": "General",
-      "revision": "807c4ca3f8df82f4",
-      "text": "已用 {used}/{slots} 台 · 7 天内还能解绑 {left} 次",
+      "revision": "7acc0a3b500c569b",
+      "text": "7 天内还能解绑 {left} 次",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.devicesOverLimit",
+      "en": "{count} over limit",
+      "group": "General",
+      "revision": "4c6a85cfe3441248",
+      "text": "超出 {count} 台",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.devicesBreakdown",
+      "en": "Linked: {total} · Play exemptions: {exempt}",
+      "group": "General",
+      "revision": "e7639d54ffae7d23",
+      "text": "已绑定 {total} 台 · Play 免计 {exempt} 台",
+      "state": "existing"
+    },
+    {
+      "id": "flutter.devicesNextSlot",
+      "en": "Slots go to devices in the order they were linked. Next in line: {device}.",
+      "group": "General",
+      "revision": "e0819c0cdb095b95",
+      "text": "新增或释放的名额按绑定顺序分配，下一台是「{device}」。",
       "state": "existing"
     },
     {
@@ -10561,8 +10585,8 @@
       "id": "flutter.devicesPlayExempt",
       "en": "Play purchase verified · no device slot used",
       "group": "Playback & audio",
-      "revision": "53caa7d596f5d640",
-      "text": "已验证 Play 购买 · 不占设备席位",
+      "revision": "7242046ad61ed309",
+      "text": "已验证 Play 购买 · 不占共享名额",
       "state": "existing"
     },
     {
@@ -10719,10 +10743,10 @@
     },
     {
       "id": "flutter.devicesOutOfSlots",
-      "en": "Not counted",
+      "en": "Waiting for a slot",
       "group": "General",
-      "revision": "9cb8711e939b63d3",
-      "text": "席位外",
+      "revision": "12b10cffb3664199",
+      "text": "等待名额",
       "state": "existing"
     },
     {

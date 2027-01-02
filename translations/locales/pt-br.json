@@ -9846,10 +9846,10 @@
     },
     {
       "id": "flutter.accountDevicesUsed",
-      "en": "Devices {used}/{slots}",
+      "en": "Device slots {used}/{slots}",
       "group": "Accounts & membership",
-      "revision": "47901344501835d2",
-      "text": "Dispositivos {used}/{slots}",
+      "revision": "ca754e77ef3dc3ea",
+      "text": "Vagas para dispositivos {used}/{slots}",
       "state": "ai"
     },
     {
@@ -9969,16 +9969,16 @@
       "id": "flutter.vipBuyDeviceHint",
       "en": "One more device on your membership",
       "group": "Accounts & membership",
-      "revision": "2857b40f35bdd3a9",
-      "text": "Mais um dispositivo em sua associação",
+      "revision": "4a4f1c158b972df0",
+      "text": "Uma vaga extra na sua assinatura",
       "state": "ai"
     },
     {
       "id": "flutter.vipBuyAnother",
       "en": "Buy another lifetime membership",
       "group": "Accounts & membership",
-      "revision": "1ecb9f55bc1d36f3",
-      "text": "Comprar outra associação vitalícia",
+      "revision": "8f24eb2b0fb8356f",
+      "text": "Comprar outra assinatura vitalícia",
       "state": "ai"
     },
     {
@@ -10542,11 +10542,35 @@
       "state": "ai"
     },
     {
-      "id": "flutter.devicesUsedSummary",
-      "en": "{used}/{slots} in use · {left} removals left in 7 days",
+      "id": "flutter.devicesRemovalsLeft",
+      "en": "{left} removals left in 7 days",
       "group": "General",
-      "revision": "c099fd4c8e3095e5",
-      "text": "{used}/{slots} em uso    {left} remoções restantes em 7 dias",
+      "revision": "bdd1e11ef8c427c6",
+      "text": "Restam {left} remoções em 7 dias",
+      "state": "ai"
+    },
+    {
+      "id": "flutter.devicesOverLimit",
+      "en": "{count} over limit",
+      "group": "General",
+      "revision": "5b2f66ae1297238d",
+      "text": "{count} acima do limite",
+      "state": "ai"
+    },
+    {
+      "id": "flutter.devicesBreakdown",
+      "en": "Linked: {total} · Play exemptions: {exempt}",
+      "group": "General",
+      "revision": "c868d92f21dc02e6",
+      "text": "Vinculados: {total} · Isentos pelo Play: {exempt}",
+      "state": "ai"
+    },
+    {
+      "id": "flutter.devicesNextSlot",
+      "en": "Slots go to devices in the order they were linked. Next in line: {device}.",
+      "group": "General",
+      "revision": "5cb11ea9ffc87db7",
+      "text": "As vagas são atribuídas por ordem de vinculação. Próximo dispositivo: {device}.",
       "state": "ai"
     },
     {
@@ -10561,8 +10585,8 @@
       "id": "flutter.devicesPlayExempt",
       "en": "Play purchase verified · no device slot used",
       "group": "Playback & audio",
-      "revision": "e69fa0d727d33f5b",
-      "text": "Compra do Google Play verificada · nenhuma vaga de dispositivo usada",
+      "revision": "55654dd21b19dbc0",
+      "text": "Compra no Play verificada · Não ocupa vaga",
       "state": "ai"
     },
     {
@@ -10719,34 +10743,34 @@
     },
     {
       "id": "flutter.devicesOutOfSlots",
-      "en": "Not counted",
+      "en": "Waiting for a slot",
       "group": "General",
-      "revision": "249ba53c2372caf5",
-      "text": "Não contado",
+      "revision": "836e52871b5b1adc",
+      "text": "Aguardando vaga",
       "state": "ai"
     },
     {
       "id": "flutter.devicesBoundAt",
       "en": "Added {bound} · last used {seen}",
       "group": "General",
-      "revision": "9c89a4cc44b04652",
-      "text": "Adicionado {bound}      ltima utilização {seen}",
+      "revision": "3cf4cf9db19088f3",
+      "text": "Adicionado em {bound} · Último uso em {seen}",
       "state": "ai"
     },
     {
       "id": "flutter.devicesEmpty",
       "en": "No devices yet",
       "group": "General",
-      "revision": "a9b02cc026e1cf43",
-      "text": "Nenhum dispositivo ainda",
+      "revision": "19e71345cc83b931",
+      "text": "Nenhum dispositivo vinculado",
       "state": "ai"
     },
     {
       "id": "flutter.devicesMore",
       "en": "Need more devices?",
       "group": "General",
-      "revision": "b09abec25cde06b0",
-      "text": "Precisa de mais dispositivos?",
+      "revision": "ae70b8112df26171",
+      "text": "Precisa de mais vagas?",
       "state": "ai"
     },
     {
@@ -10762,24 +10786,24 @@
       "id": "flutter.devicesUnbindTitle",
       "en": "Remove {name}?",
       "group": "General",
-      "revision": "ad81c99474ac13d6",
-      "text": "Remover {name}?",
+      "revision": "1d281533669ff593",
+      "text": "Desvincular {name}?",
       "state": "ai"
     },
     {
       "id": "flutter.devicesUnbindBody",
       "en": "That device will be signed out and run as free. You can remove {left} more device(s) within the 7-day window.",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "6c1fc2cb8de061ac",
+      "text": "A sessão será encerrada neste dispositivo e ele passará a usar a versão gratuita. Desvinculações restantes no período de 7 dias: {left}.",
+      "state": "ai"
     },
     {
       "id": "flutter.devicesUnbindLimit",
       "en": "You've removed 5 devices in the last 7 days, try again later",
       "group": "General",
-      "revision": "2fa89817797ea1f3",
-      "text": "Você removeu 5 dispositivos nos últimos 7 dias, tente novamente mais tarde",
+      "revision": "66f72ad0ecf02e73",
+      "text": "Você já desvinculou 5 dispositivos nos últimos 7 dias. Tente novamente mais tarde.",
       "state": "ai"
     },
     {

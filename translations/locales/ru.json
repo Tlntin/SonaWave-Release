@@ -9846,10 +9846,10 @@
     },
     {
       "id": "flutter.accountDevicesUsed",
-      "en": "Devices {used}/{slots}",
+      "en": "Device slots {used}/{slots}",
       "group": "Accounts & membership",
-      "revision": "e762f44a901e9f5b",
-      "text": "Устройства {used}/{slots}",
+      "revision": "2141693775a9ea25",
+      "text": "Места для устройств {used}/{slots}",
       "state": "ai"
     },
     {
@@ -9969,24 +9969,24 @@
       "id": "flutter.vipBuyDeviceHint",
       "en": "One more device on your membership",
       "group": "Accounts & membership",
-      "revision": "305892065a879bf2",
-      "text": "Ещё одно устройство для вашего членства",
+      "revision": "ee2b2a63956ba6f5",
+      "text": "Дополнительное место для устройства",
       "state": "ai"
     },
     {
       "id": "flutter.vipBuyAnother",
       "en": "Buy another lifetime membership",
       "group": "Accounts & membership",
-      "revision": "484c66849973fffc",
-      "text": "Приобретите еще одно пожизненное членство",
+      "revision": "14fc530031e1cc75",
+      "text": "Купить ещё одну бессрочную подписку",
       "state": "ai"
     },
     {
       "id": "flutter.vipBuyAnotherHint",
       "en": "+5 devices",
       "group": "Accounts & membership",
-      "revision": "359a25c960991555",
-      "text": "Устройства +5",
+      "revision": "c25f8e62d4a4374d",
+      "text": "+5 устройств",
       "state": "ai"
     },
     {
@@ -10537,16 +10537,40 @@
       "id": "flutter.devicesTitle",
       "en": "Devices",
       "group": "General",
-      "revision": "63d3e69f6c1b0ce3",
-      "text": "Приборы",
+      "revision": "e2d48775361d7a53",
+      "text": "Устройства",
       "state": "ai"
     },
     {
-      "id": "flutter.devicesUsedSummary",
-      "en": "{used}/{slots} in use · {left} removals left in 7 days",
+      "id": "flutter.devicesRemovalsLeft",
+      "en": "{left} removals left in 7 days",
       "group": "General",
-      "revision": "4176d0ab7378ec36",
-      "text": "{used}/{slots} в эксплуатации · {left} абсорбция осталась в течение 7 дней",
+      "revision": "de8dd0c571f91afd",
+      "text": "Осталось отвязок за 7 дней: {left}",
+      "state": "ai"
+    },
+    {
+      "id": "flutter.devicesOverLimit",
+      "en": "{count} over limit",
+      "group": "General",
+      "revision": "8fabdced001da867",
+      "text": "Сверх лимита: {count}",
+      "state": "ai"
+    },
+    {
+      "id": "flutter.devicesBreakdown",
+      "en": "Linked: {total} · Play exemptions: {exempt}",
+      "group": "General",
+      "revision": "23262d3eb4418192",
+      "text": "Привязано: {total} · Без учёта по Play: {exempt}",
+      "state": "ai"
+    },
+    {
+      "id": "flutter.devicesNextSlot",
+      "en": "Slots go to devices in the order they were linked. Next in line: {device}.",
+      "group": "General",
+      "revision": "dc7e05c99c872d4e",
+      "text": "Места распределяются в порядке привязки. Следующее устройство — {device}.",
       "state": "ai"
     },
     {
@@ -10561,8 +10585,8 @@
       "id": "flutter.devicesPlayExempt",
       "en": "Play purchase verified · no device slot used",
       "group": "Playback & audio",
-      "revision": "973a44c0e00609ff",
-      "text": "Покупка в Google Play подтверждена · лимит устройств не расходуется",
+      "revision": "f5b7fbf87eed0c64",
+      "text": "Покупка в Play подтверждена · Место не занято",
       "state": "ai"
     },
     {
@@ -10719,34 +10743,34 @@
     },
     {
       "id": "flutter.devicesOutOfSlots",
-      "en": "Not counted",
+      "en": "Waiting for a slot",
       "group": "General",
-      "revision": "99ef91681421cf8c",
-      "text": "Не учитывается",
+      "revision": "78b65a8fed5d3577",
+      "text": "В очереди",
       "state": "ai"
     },
     {
       "id": "flutter.devicesBoundAt",
       "en": "Added {bound} · last used {seen}",
       "group": "General",
-      "revision": "3fc0a9dd8a990bc3",
-      "text": "Добавлено {bound} · последний использованный {seen}",
+      "revision": "429b3b53bfba5354",
+      "text": "Привязано {bound} · Последнее использование {seen}",
       "state": "ai"
     },
     {
       "id": "flutter.devicesEmpty",
       "en": "No devices yet",
       "group": "General",
-      "revision": "b32e5d8db243d9d4",
-      "text": "Устройств пока нет",
+      "revision": "432a27f214f4630e",
+      "text": "Нет привязанных устройств",
       "state": "ai"
     },
     {
       "id": "flutter.devicesMore",
       "en": "Need more devices?",
       "group": "General",
-      "revision": "d9ebd128923d76e2",
-      "text": "Нужны еще устройства?",
+      "revision": "9ab2449b8f49050b",
+      "text": "Нужно больше мест?",
       "state": "ai"
     },
     {
@@ -10762,24 +10786,24 @@
       "id": "flutter.devicesUnbindTitle",
       "en": "Remove {name}?",
       "group": "General",
-      "revision": "4ffea8ada45233ae",
-      "text": "Удалить {name}?",
+      "revision": "4508544c06b5155d",
+      "text": "Отвязать {name}?",
       "state": "ai"
     },
     {
       "id": "flutter.devicesUnbindBody",
       "en": "That device will be signed out and run as free. You can remove {left} more device(s) within the 7-day window.",
       "group": "General",
-      "revision": "844a1216631ead8e",
-      "text": "Это устройство будет подписано и запущено как бесплатное. Вы можете удалить еще {left} устройство в 7-дневном окне.",
+      "revision": "cbae9840674cad3f",
+      "text": "На устройстве будет выполнен выход из аккаунта. Останется доступна бесплатная версия. За 7 дней можно отвязать ещё столько устройств: {left}.",
       "state": "ai"
     },
     {
       "id": "flutter.devicesUnbindLimit",
       "en": "You've removed 5 devices in the last 7 days, try again later",
       "group": "General",
-      "revision": "13c264d37506e730",
-      "text": "Вы удалили 5 устройств за последние 7 дней, попробуйте позже.",
+      "revision": "dd1662ba5d4d4462",
+      "text": "За последние 7 дней вы уже отвязали 5 устройств. Повторите попытку позже.",
       "state": "ai"
     },
     {

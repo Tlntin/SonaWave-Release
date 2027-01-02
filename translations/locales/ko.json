@@ -9846,10 +9846,10 @@
     },
     {
       "id": "flutter.accountDevicesUsed",
-      "en": "Devices {used}/{slots}",
+      "en": "Device slots {used}/{slots}",
       "group": "Accounts & membership",
-      "revision": "42acf24a2fd670ce",
-      "text": "장비 {used}/{slots}",
+      "revision": "94580d08b813438b",
+      "text": "기기 슬롯 {used}/{slots}대",
       "state": "ai"
     },
     {
@@ -9961,32 +9961,32 @@
       "id": "flutter.vipBuyDevice",
       "en": "Add 1 device",
       "group": "Accounts & membership",
-      "revision": "5a354679bd0309c8",
-      "text": "1 장치 추가",
+      "revision": "7192b3072ab30574",
+      "text": "기기 1대 추가",
       "state": "ai"
     },
     {
       "id": "flutter.vipBuyDeviceHint",
       "en": "One more device on your membership",
       "group": "Accounts & membership",
-      "revision": "0069f490f47abc1f",
-      "text": "당신의 멤버십에 또 하나의 장치",
+      "revision": "48910aac4d2aae2b",
+      "text": "멤버십을 사용할 수 있는 기기 1대 추가",
       "state": "ai"
     },
     {
       "id": "flutter.vipBuyAnother",
       "en": "Buy another lifetime membership",
       "group": "Accounts & membership",
-      "revision": "781f6aec665a9bb8",
-      "text": "또 다른 평생 멤버십 구매",
+      "revision": "fcfe9f0fbb41d5ed",
+      "text": "평생 멤버십 추가 구매",
       "state": "ai"
     },
     {
       "id": "flutter.vipBuyAnotherHint",
       "en": "+5 devices",
       "group": "Accounts & membership",
-      "revision": "d11f9f25b0c9338a",
-      "text": "+5 장치",
+      "revision": "8bad7357a823eb42",
+      "text": "기기 5대 추가",
       "state": "ai"
     },
     {
@@ -10537,32 +10537,56 @@
       "id": "flutter.devicesTitle",
       "en": "Devices",
       "group": "General",
-      "revision": "91cb28671e61fe95",
-      "text": "장비",
+      "revision": "6e35b6a73d6d2c6a",
+      "text": "기기 관리",
       "state": "ai"
     },
     {
-      "id": "flutter.devicesUsedSummary",
-      "en": "{used}/{slots} in use · {left} removals left in 7 days",
+      "id": "flutter.devicesRemovalsLeft",
+      "en": "{left} removals left in 7 days",
       "group": "General",
-      "revision": "41825a07714b6e2c",
-      "text": "{used}/{slots} 사용 중 · 7 일 이내에 {left} 제거가 남아 있습니다",
+      "revision": "57d9bd09e3b7b82b",
+      "text": "7일 내 {left}회 더 연결 해제 가능",
+      "state": "ai"
+    },
+    {
+      "id": "flutter.devicesOverLimit",
+      "en": "{count} over limit",
+      "group": "General",
+      "revision": "6ff48a52795f6909",
+      "text": "{count}대 초과",
+      "state": "ai"
+    },
+    {
+      "id": "flutter.devicesBreakdown",
+      "en": "Linked: {total} · Play exemptions: {exempt}",
+      "group": "General",
+      "revision": "ea21f97d40feb02c",
+      "text": "연결 {total}대 · Play 집계 제외 {exempt}대",
+      "state": "ai"
+    },
+    {
+      "id": "flutter.devicesNextSlot",
+      "en": "Slots go to devices in the order they were linked. Next in line: {device}.",
+      "group": "General",
+      "revision": "d9a276864a00d2d7",
+      "text": "빈 슬롯은 기기를 연결한 순서대로 배정됩니다. 다음 기기는 {device}입니다.",
       "state": "ai"
     },
     {
       "id": "flutter.devicesThis",
       "en": "This device",
       "group": "General",
-      "revision": "4c05f5dbd1012323",
-      "text": "이 장치",
+      "revision": "eb5f7f25714794eb",
+      "text": "이 기기",
       "state": "ai"
     },
     {
       "id": "flutter.devicesPlayExempt",
       "en": "Play purchase verified · no device slot used",
       "group": "Playback & audio",
-      "revision": "bd19a1120c52658e",
-      "text": "Google Play 구매 확인 완료 · 기기 등록 한도를 차감하지 않습니다",
+      "revision": "2f88ae9243f57db3",
+      "text": "Play 구매 확인 완료 · 공유 슬롯 미사용",
       "state": "ai"
     },
     {
@@ -10719,34 +10743,34 @@
     },
     {
       "id": "flutter.devicesOutOfSlots",
-      "en": "Not counted",
+      "en": "Waiting for a slot",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "9609f42fbbdfb3f4",
+      "text": "슬롯 대기 중",
+      "state": "ai"
     },
     {
       "id": "flutter.devicesBoundAt",
       "en": "Added {bound} · last used {seen}",
       "group": "General",
-      "revision": "29bb59a8bb3543a4",
-      "text": "추가 {bound} · 마지막으로 사용된 {seen}",
+      "revision": "51797059590e39fd",
+      "text": "등록일 {bound} · 마지막 사용일 {seen}",
       "state": "ai"
     },
     {
       "id": "flutter.devicesEmpty",
       "en": "No devices yet",
       "group": "General",
-      "revision": "bd4fe3ca09907eec",
-      "text": "아직 장비가 없음",
+      "revision": "dde790f020b67ca3",
+      "text": "연결된 기기가 없습니다",
       "state": "ai"
     },
     {
       "id": "flutter.devicesMore",
       "en": "Need more devices?",
       "group": "General",
-      "revision": "4cc8860076b1f471",
-      "text": "더 많은 장비가 필요하십니까?",
+      "revision": "6ce710d2287bd0da",
+      "text": "기기 슬롯 추가",
       "state": "ai"
     },
     {
@@ -10762,24 +10786,24 @@
       "id": "flutter.devicesUnbindTitle",
       "en": "Remove {name}?",
       "group": "General",
-      "revision": "new",
-      "text": "",
-      "state": "missing"
+      "revision": "d25b65533e07dfa0",
+      "text": "{name} 기기의 연결을 해제할까요?",
+      "state": "ai"
     },
     {
       "id": "flutter.devicesUnbindBody",
       "en": "That device will be signed out and run as free. You can remove {left} more device(s) within the 7-day window.",
       "group": "General",
-      "revision": "1b6ce0b0e6ebd5c3",
-      "text": "그 장치가 체크인되고 무료로 실행됩니다.당신은 7 일 창 안에 {left} 더 장치(s)를 제거할 수 있습니다.",
+      "revision": "07108248321d6dec",
+      "text": "이 기기에서 로그아웃되고 무료 버전으로 전환됩니다. 7일 동안 {left}회 더 연결을 해제할 수 있습니다.",
       "state": "ai"
     },
     {
       "id": "flutter.devicesUnbindLimit",
       "en": "You've removed 5 devices in the last 7 days, try again later",
       "group": "General",
-      "revision": "7900bf3b81f550e9",
-      "text": "지난 7일 동안 5개의 장치를 제거했으니 나중에 다시 시도해 보세요.",
+      "revision": "013d54ef93f3ec6c",
+      "text": "지난 7일 동안 이미 기기 5대의 연결을 해제했습니다. 나중에 다시 시도하세요.",
       "state": "ai"
     },
     {
